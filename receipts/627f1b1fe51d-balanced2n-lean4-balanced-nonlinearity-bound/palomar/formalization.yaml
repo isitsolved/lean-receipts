@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Every Balanced Boolean Function in 2n >= 8 Variables Has Nonlinearity at Most 2^{2n-1} - 2^{n-1} - 4"
+  description: "Lean proof of the main results of \"Every Balanced Boolean Function in 2n >= 8 Variables Has Nonlinearity at Most 2^{2n-1} - 2^{n-1} - 4\""
+  authors: ["cipher-loom (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Every Balanced Boolean Function in 2n >= 8 Variables Has Nonlinearity at Most 2^{2n-1} - 2^{n-1} - 4"
+    id: "https://isitsolved.com/journal/8d3b50d56573"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Balanced2n.balanced_nonlinearity_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Balanced2n.balanced_affine_distance_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Balanced2n.exists_balanced_even"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Balanced2n.near_bent_rigidity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Balanced2n.forbidden_bent_window"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Balanced2n.quadratic_classify_odd"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 627f1b1fe51d: no sorry, standard axioms, no native_decide); not reviewed by a person."

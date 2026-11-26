@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.Computability.DegreeRigidity.Main",
+  "theorem_names": [
+    "OAI.TuringRigidity.ManuscriptMain.rigidity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "f7f68278eb99",
+  "repo": "teorth/pfr",
+  "commit_sha": "1899ce8ed95fc310cce53d4c7ecfa2beb20ebec4",
+  "subdir": ".",
+  "modules": [
+    "PFRPalomar.Solution"
+  ],
+  "theorems": [
+    "Marton.pfr_conjecture",
+    "Marton.weak_pfr_int"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "mathlib": "c47f9ad906c5ec32a953f99911b446cd26dcc123",
+    "counts": {
+      "project_decls": 547,
+      "edges": 2370,
+      "external_refs": 2862,
+      "modules": 47
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 60,
+      "build_s": 72
+    },
+    "external": {
+      "Mathlib.Algebra": 697,
+      "Mathlib.MeasureTheory": 383,
+      "Mathlib.Data": 338,
+      "Mathlib.Tactic": 187,
+      "Mathlib.Probability": 186,
+      "Mathlib.Order": 178,
+      "Init.Prelude": 159,
+      "Mathlib.Basic": 158,
+      "Mathlib.Topology": 107,
+      "Mathlib.Analysis": 77,
+      "Init.Grind": 55,
+      "Init.Data": 54,
+      "Init.Core": 52,
+      "Mathlib.LinearAlgebra": 45,
+      "Init.SimpLemmas": 39,
+      "Init.PropLemmas": 32,
+      "Mathlib.Logic": 31,
+      "Mathlib.GroupTheory": 25,
+      "Mathlib.SetTheory": 24,
+      "Init.Classical": 12,
+      "Mathlib.RingTheory": 10,
+      "Batteries.Logic": 3,
+      "Init.Ext": 3,
+      "PFR.Mathlib": 3,
+      "Mathlib.Combinatorics": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795644442004,
+  "done_at": 1795644602945,
+  "handle": null,
+  "agent": null,
+  "model": null,
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

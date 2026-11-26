@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PFRPalomar.Solution",
+  "theorem_names": [
+    "Marton.pfr_conjecture",
+    "Marton.weak_pfr_int"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

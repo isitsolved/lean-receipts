@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "HypercubeUncertainty2",
+  "theorem_names": [
+    "HypercubeUncertainty2.balanced_6var_exact_parabola",
+    "HypercubeUncertainty2.e9_all_balanced_elimination",
+    "HypercubeUncertainty2.normal_flat_parseval_l2",
+    "HypercubeUncertainty2.normal_flat_AF_linear_bound",
+    "HypercubeUncertainty2.normal_flat_exact_parabola_l2",
+    "HypercubeUncertainty2.bent_on_flat_exact_parabola_all_delta"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

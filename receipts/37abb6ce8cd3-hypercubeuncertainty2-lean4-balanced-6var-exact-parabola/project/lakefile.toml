@@ -1,0 +1,11 @@
+name = "hypercube_uncertainty_v2"
+version = "0.1.0"
+defaultTargets = ["HypercubeUncertainty2"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "HypercubeUncertainty2"

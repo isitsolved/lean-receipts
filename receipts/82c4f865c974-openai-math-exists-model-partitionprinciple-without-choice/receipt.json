@@ -1,0 +1,217 @@
+{
+  "id": "82c4f865c974",
+  "repo": "openai/math",
+  "commit_sha": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "subdir": "lean",
+  "modules": [
+    "OAI.SetTheory.PartitionPrinciple.Main"
+  ],
+  "theorems": [
+    "OAI.PartitionPilot.Forcing.TransitiveGround.exists_model_partitionPrinciple_without_choice"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 189310,
+      "n_without_module": 189302,
+      "without_module": [
+        "ComparatorChallenges/AbhyankarSathaye.lean",
+        "ComparatorChallenges/AffineBernstein.lean",
+        "ComparatorChallenges/AlgorithmicThinTrees.lean",
+        "ComparatorChallenges/AmplitudeDamping.lean",
+        "ComparatorChallenges/ArithmeticHierarchy.lean",
+        "ComparatorChallenges/ArnoldCounterexample.lean",
+        "ComparatorChallenges/ArtinCAT0.lean",
+        "ComparatorChallenges/ArtinParabolicIntersections.lean",
+        "ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean",
+        "ComparatorChallenges/AtomicGaussian.lean",
+        "ComparatorChallenges/AuslanderReiten.lean",
+        "ComparatorChallenges/BackwardIntertwiners.lean",
+        "ComparatorChallenges/BalancedBoxRouting.lean",
+        "ComparatorChallenges/BalancedRyser.lean",
+        "ComparatorChallenges/BalancedThreeStack.lean",
+        "ComparatorChallenges/BallPacking.lean",
+        "ComparatorChallenges/BallPackingNecessity.lean",
+        "ComparatorChallenges/BarnetteHamiltonian.lean",
+        "ComparatorChallenges/BassTorsionFree.lean",
+        "ComparatorChallenges/BassTrace.lean",
+        "ComparatorChallenges/BenjaminiSchramm.lean",
+        "ComparatorChallenges/BernoulliNonflatInSeven.lean",
+        "ComparatorChallenges/BiholderTransport.lean",
+        "ComparatorChallenges/BinPackingGap.lean",
+        "ComparatorChallenges/BinaryEditLower.lean",
+        "ComparatorChallenges/BinaryMatching.lean",
+        "ComparatorChallenges/BinarySweep.lean",
+        "ComparatorChallenges/BipartiteCrossing.lean",
+        "ComparatorChallenges/BogomolovPopInjectivity.lean",
+        "ComparatorChallenges/BoltzmannNonuniqueness.lean",
+        "ComparatorChallenges/BooneHigman.lean",
+        "ComparatorChallenges/BorsukNine.lean",
+        "ComparatorChallenges/BoundedRecovery.lean",
+        "ComparatorChallenges/BoundedTreePotentials.lean",
+        "ComparatorChallenges/BoundedTreewidthL1.lean",
+        "ComparatorChallenges/Brenier.lean",
+        "ComparatorChallenges/Brennan.lean",
+        "ComparatorChallenges/BrennanSharp.lean",
+        "ComparatorChallenges/BufferedIsing.lean",
+        "ComparatorChallenges/C0Absorption.lean",
+        "ComparatorChallenges/C1EntropyCounterexample.lean",
+        "ComparatorChallenges/CHObstruction.lean",
+        "ComparatorChallenges/CKSBondiPenrose.lean",
+        "ComparatorChallenges/CannonGeometricAction.lean",
+        "ComparatorChallenges/CartierChartCompactnessSupport.lean",
+        "ComparatorChallenges/Catalan.lean",
+        "ComparatorChallenges/CayleyPercolation.lean",
+        "ComparatorChallenges/CharacterCriterion.lean",
+        "ComparatorChallenges/CharacterVarietiesAllSeamsSupport.lean",
+        "ComparatorChallenges/ChoicelessPolynomialTime.lean",
+        "ComparatorChallenges/CirculantHadamard.lean",
+        "ComparatorChallenges/ClassicalON.lean",
+        "ComparatorChallenges/CliqueFreeLog.lean",
+        "ComparatorChallenges/CoarseAssembly.lean",
+        "ComparatorChallenges/CoboundaryExpanders.lean",
+        "ComparatorChallenges/CommonBasesFPRAS.lean",
+        "ComparatorChallenges/CommutingDerivations.lean",
+        "ComparatorChallenges/CompactBanach.lean",
+        "ComparatorChallenges/CompleteCrossing.lean",
+        "ComparatorChallenges/CompleteCrouzeix.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "ComparatorChallenges/EditApproximation.lean",
+          19169
+        ],
+        [
+          "OAI/Analysis/PlanarPacking/Grid.lean",
+          17340
+        ],
+        [
+          "OAI/Analysis/RCDHeat/ExistingAnalytic.lean",
+          16861
+        ],
+        [
+          "OAI/Combinatorics/EditApproximation/Definitions.lean",
+          19149
+        ],
+        [
+          "OAI/Combinatorics/MatroidCounting/CommonBases.lean",
+          26126
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK10.lean",
+          60373
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part000.lean",
+          52119
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part001.lean",
+          31498
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part000.lean",
+          47711
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part001.lean",
+          37923
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part002.lean",
+          22642
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part000.lean",
+          70361
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part001.lean",
+          39729
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part002.lean",
+          40061
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part003.lean",
+          43716
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part004.lean",
+          37137
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part000.lean",
+          40011
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part001.lean",
+          45359
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part002.lean",
+          50054
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part003.lean",
+          45435
+        ]
+      ]
+    },
+    "statements": {
+      "OAI.PartitionPilot.Forcing.TransitiveGround.exists_model_partitionPrinciple_without_choice": "∀\n  (M : OAI.PartitionPilot.Forcing.TransitiveGround),\n  OAI.PartitionPilot.Forcing.SetFormula.Realize M.sets OAI.PartitionPilot.Forcing.SetFormula.pairing Fin.elim0 →\n    OAI.PartitionPilot.Forcing.SetFormula.Realize M.sets OAI.PartitionPilot.Forcing.SetFormula.union Fin.elim0 →\n      OAI.PartitionPilot.Forcing.SetFormula.Realize M.sets OAI.PartitionPilot.Forcing.SetFormula.powerSet Fin.elim0 →\n        OAI.PartitionPilot.Forcing.SetFormula.SeparationSchema M.sets →\n          OAI.PartitionPilot.Forcing.SetFormula.CollectionSchema M.sets →\n            OAI.PartitionPilot.Forcing.SetFormula.Realize M.sets OAI.PartitionPilot.Forcing.SetFormula.infinity\n                Fin.elim0 →\n              OAI.PartitionPilot.Forcing.SetFormula.Realize M.sets OAI.PartitionPilot.Forcing.SetFormula.choice\n                  Fin.elim0 →\n                M.sets.Countable →\n                  ∀ {K : ZFSet.{u_1}},\n                    K ∈ M.sets →\n                      OAI.PartitionPilot.Forcing.GroundStandardInaccessible M K →\n                        ∃ N,\n                          M.sets ⊆ N.sets ∧\n                            OAI.PartitionPilot.Forcing.SetFormula.ZFRealization N.sets ∧\n                              OAI.PartitionPilot.Forcing.SetFormula.Realize N.sets\n                                  OAI.PartitionPilot.Forcing.SetFormula.partitionPrinciple Fin.elim0 ∧\n                                ¬OAI.PartitionPilot.Forcing.SetFormula.Realize N.sets\n                                    OAI.PartitionPilot.Forcing.SetFormula.choice Fin.elim0"
+    },
+    "map_sha256": "785b271a880a16fdc1d5c5328a86be780f900ed240da0d39c971628506eaf131",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 8523,
+      "edges": 112081,
+      "external_refs": 1236,
+      "modules": 746
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 441,
+      "build_s": 2047
+    },
+    "external": {
+      "Init.Prelude": 190,
+      "Init.Data": 173,
+      "Mathlib.Algebra": 162,
+      "Mathlib.Order": 153,
+      "Mathlib.SetTheory": 111,
+      "Init.Core": 97,
+      "Mathlib.Data": 78,
+      "Mathlib.GroupTheory": 68,
+      "Init.Omega": 46,
+      "Init.SimpLemmas": 43,
+      "Mathlib.Logic": 41,
+      "Init.PropLemmas": 22,
+      "Mathlib.Basic": 18,
+      "Init.Classical": 10,
+      "Init.WF": 7,
+      "Batteries.Data": 5,
+      "Mathlib.Tactic": 5,
+      "Init.GetElem": 3,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "OAI.SetTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795717594270,
+  "done_at": 1795724846905,
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

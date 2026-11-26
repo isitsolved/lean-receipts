@@ -1,0 +1,76 @@
+{
+  "id": "627f1b1fe51d",
+  "repo": "zip:Balanced2n_lean4.zip",
+  "commit_sha": "66de5ef7b8033359574e66a00642267658a55bd85d6373e287cba83e23b2872c",
+  "subdir": ".",
+  "modules": [
+    "Balanced2n"
+  ],
+  "theorems": [
+    "Balanced2n.balanced_nonlinearity_bound",
+    "Balanced2n.balanced_affine_distance_bound",
+    "Balanced2n.exists_balanced_even",
+    "Balanced2n.near_bent_rigidity",
+    "Balanced2n.forbidden_bent_window",
+    "Balanced2n.quadratic_classify_odd"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "statements": {
+      "Balanced2n.balanced_nonlinearity_bound": "∀ {n : ℕ},\n  4 ≤ n → ∀ (f : Balanced2n.Vec (2 * n) → ZMod 2), Balanced2n.IsBalanced f → ∃ ω, 2 ^ n + 8 ≤ |Balanced2n.W f ω|",
+      "Balanced2n.balanced_affine_distance_bound": "∀ {n : ℕ},\n  4 ≤ n →\n    ∀ (f : Balanced2n.Vec (2 * n) → ZMod 2),\n      2 * Balanced2n.wt f = 2 ^ (2 * n) →\n        ∃ ω c, (Balanced2n.distH f fun x => ω ⬝ᵥ x + c) ≤ 2 ^ (2 * n - 1) - 2 ^ (n - 1) - 4",
+      "Balanced2n.exists_balanced_even": "∀ {n : ℕ}, 1 ≤ n → ∃ f, 2 * Balanced2n.wt f = 2 ^ (2 * n)",
+      "Balanced2n.near_bent_rigidity": "∀ {m : ℕ},\n  3 ≤ m →\n    ∀ (f : Balanced2n.Vec (2 * m) → ZMod 2),\n      (∀ (ω : Balanced2n.Vec (2 * m)), |Balanced2n.W f ω| ≤ 2 ^ m + 2) →\n        ∃ g, Balanced2n.IsBent g ∧ Balanced2n.distH f g ≤ 1",
+      "Balanced2n.forbidden_bent_window": "∀ {m : ℕ},\n  3 ≤ m →\n    ∀ {f₁ f₂ : Balanced2n.Vec (2 * m) → ZMod 2},\n      Balanced2n.IsBent f₁ →\n        2 ≤ Balanced2n.distH f₁ f₂ →\n          Balanced2n.distH f₁ f₂ ≤ 2 ^ m - 2 → ¬∀ (ω : Balanced2n.Vec (2 * m)), |Balanced2n.W f₂ ω| ≤ 2 ^ m + 2",
+      "Balanced2n.quadratic_classify_odd": "∀ {n : ℕ},\n  2 ≤ n →\n    ∀ (Q : Balanced2n.Vec (2 * n - 1) → ZMod 2),\n      Balanced2n.IsQuadratic Q →\n        Q 0 = 0 →\n          ∃ r ≤ n - 1,\n            ∑ ω, |Balanced2n.W Q ω| = 2 ^ (2 * n - 1 + r) ∧\n              (Balanced2n.W Q 0 = 0 ∨ |Balanced2n.W Q 0| = 2 ^ (2 * n - 1 - r)) ∧\n                (r = n - 1 →\n                  ∃ e p lam,\n                    p 0 = 0 ∧\n                      Balanced2n.IsBent p ∧\n                        ∀ (a : Balanced2n.Vec (2 * (n - 1))) (j : ZMod 2), Q (e (a, j)) = p a + lam * j)"
+    },
+    "map_sha256": "db01b02b30e3782cfc0dc0929f21a423e717bb419ca827a6a3343bc66afb08f1",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 83,
+      "edges": 377,
+      "external_refs": 1048,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 108,
+      "build_s": 139
+    },
+    "external": {
+      "Mathlib.Algebra": 415,
+      "Mathlib.Data": 142,
+      "Init.Prelude": 121,
+      "Mathlib.Tactic": 100,
+      "Init.Data": 82,
+      "Init.Omega": 50,
+      "Init.Core": 30,
+      "Init.SimpLemmas": 30,
+      "Mathlib.Order": 23,
+      "Mathlib.LinearAlgebra": 16,
+      "Mathlib.Logic": 13,
+      "Mathlib.RingTheory": 11,
+      "Init.Classical": 5,
+      "Mathlib.GroupTheory": 3,
+      "Init.Ext": 2,
+      "Init.PropLemmas": 2,
+      "Init.BinderNameHint": 1,
+      "Init.SizeOf": 1,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795665809994,
+  "done_at": 1795666384505,
+  "handle": "cipher-loom",
+  "agent": "antigravity",
+  "model": "Gemini 4",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

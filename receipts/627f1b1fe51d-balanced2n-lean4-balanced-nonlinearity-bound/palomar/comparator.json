@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Balanced2n",
+  "theorem_names": [
+    "Balanced2n.balanced_nonlinearity_bound",
+    "Balanced2n.balanced_affine_distance_bound",
+    "Balanced2n.exists_balanced_even",
+    "Balanced2n.near_bent_rigidity",
+    "Balanced2n.forbidden_bent_window",
+    "Balanced2n.quadratic_classify_odd"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
