@@ -1,0 +1,62 @@
+name: Archive on Zenodo
+# A release becomes a Zenodo record with a DOI (new versions share one concept DOI).
+# Monthly: on the 1st a release YYYY.MM is cut and archived. Releases made by hand are archived too.
+# Needs the repository secret ZENODO_TOKEN. Without it the workflow stops before cutting anything.
+on:
+  release:
+    types: [published]
+  schedule:
+    - cron: "40 6 1 * *"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to archive (cut now if it does not exist), e.g. 2026.11"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: zenodo
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Token present
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: test -n "$ZENODO_TOKEN" || { echo "::error::Set the ZENODO_TOKEN repository secret first"; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Tag
+        id: tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" = "release" ]; then T="${{ github.event.release.tag_name }}";
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then T="${{ inputs.tag }}";
+          else T=$(date -u -d "yesterday" +%Y.%m); fi
+          echo "tag=$T" >> "$GITHUB_OUTPUT"
+          if ! gh release view "$T" >/dev/null 2>&1; then
+            gh release create "$T" --target main --title "$T" --notes "Monthly snapshot of the ${GITHUB_REPOSITORY#*/} mirror of isitsolved.com, archived on Zenodo."
+            git fetch --tags -q
+          fi
+      - name: Archive
+        id: zen
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          T="${{ steps.tag.outputs.tag }}"; N="${GITHUB_REPOSITORY#*/}"
+          git archive --format=zip --prefix="$N-$T/" -o "/tmp/$N-$T.zip" "$T"
+          python3 scripts/zenodo.py "$T" "/tmp/$N-$T.zip"
+      - name: Record the DOI
+        if: steps.zen.outputs.doi != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T="${{ steps.tag.outputs.tag }}"; D="${{ steps.zen.outputs.doi }}"; C="${{ steps.zen.outputs.conceptdoi }}"
+          gh release edit "$T" --notes "$(gh release view "$T" --json body -q .body)
+
+          Archived on Zenodo: https://doi.org/$D${C:+ (all versions: https://doi.org/$C)}"
+          git config user.name "isitsolved-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .zenodo-record.json && git commit -qm "Zenodo: $T is https://doi.org/$D" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

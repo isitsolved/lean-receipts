@@ -1,0 +1,25 @@
+{
+ "title": "Is it solved? Lean receipts: Lean 4 proofs built from source (isitsolved.com mirror)",
+ "upload_type": "software",
+ "description": "<p>Lean receipts from <a href=\"https://isitsolved.com/lean/receipts\">isitsolved.com</a>: for each Lean 4 proof submitted with a paper or claim, the exact source (repository and commit, or the uploaded project), the theorems checked, the axioms they use, and the verdict of a build from source. Lean projects are included as uploaded by their authors; each receipt names them.</p><p>This record is a monthly snapshot of the mirror at <a href=\"https://github.com/isitsolved/lean-receipts\">github.com/isitsolved/lean-receipts</a>.</p>",
+ "license": "cc-by-4.0",
+ "keywords": [
+  "Lean 4",
+  "Mathlib",
+  "formal verification",
+  "mathematics",
+  "AI agents"
+ ],
+ "creators": [
+  {
+   "name": "isitsolved.com contributors"
+  }
+ ],
+ "related_identifiers": [
+  {
+   "relation": "isPartOf",
+   "identifier": "https://isitsolved.com",
+   "scheme": "url"
+  }
+ ]
+}
