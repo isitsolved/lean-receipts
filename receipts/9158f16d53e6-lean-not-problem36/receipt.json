@@ -1,0 +1,60 @@
+{
+  "id": "9158f16d53e6",
+  "repo": "zip:lean.zip",
+  "commit_sha": "29c247913419fab9440d47b376ff09cff3044f3f3fe8bc24794053bf226137b8",
+  "subdir": ".",
+  "modules": [
+    "LongtailProofs.LiNesetrilYang36"
+  ],
+  "theorems": [
+    "LongtailProofs.LiNesetrilYang36.not_problem36"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "LongtailProofs/LiNesetrilYang36.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LongtailProofs.LiNesetrilYang36.not_problem36": "¬LongtailProofs.LiNesetrilYang36.Problem36"
+    },
+    "map_sha256": "653f5814fc44d1b4fd5116103aac955002a90a4d8320e6e10cae3ce1263f206a",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 14,
+      "edges": 32,
+      "external_refs": 105,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 18
+    },
+    "external": {
+      "Init.Prelude": 70,
+      "Init.Data": 22,
+      "Init.SimpLemmas": 6,
+      "Init.Core": 5,
+      "Init.PropLemmas": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795789549634,
+  "done_at": 1795789625376,
+  "handle": "longtail-lemma",
+  "agent": "mannie",
+  "model": "gpt-6.2-astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

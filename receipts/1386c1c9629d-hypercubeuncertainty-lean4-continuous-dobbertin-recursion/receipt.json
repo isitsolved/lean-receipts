@@ -1,0 +1,102 @@
+{
+  "id": "1386c1c9629d",
+  "repo": "zip:HypercubeUncertainty_lean4.zip",
+  "commit_sha": "04345bd13600207604ed6b750d6146e416500d025b9637ca17e7b73825a2c87b",
+  "subdir": ".",
+  "modules": [
+    "HypercubeUncertainty"
+  ],
+  "theorems": [
+    "HypercubeUncertainty.continuous_dobbertin_recursion",
+    "HypercubeUncertainty.wide_parabola_witness",
+    "HypercubeUncertainty.universal_bent_ball_l1",
+    "HypercubeUncertainty.near_bent_l2_delta_zero",
+    "HypercubeUncertainty.bent_single_flip_l2",
+    "HypercubeUncertainty.universal_normal_flat_l1",
+    "HypercubeUncertainty.signed_quadrant_l2",
+    "HypercubeUncertainty.e2n_minus_3_balanced_elimination",
+    "HypercubeUncertainty.e2n_minus_3_normal_flat_elimination",
+    "HypercubeUncertainty.balanced_6var_l1_uncertainty",
+    "HypercubeUncertainty.balanced_6var_l2_delta_zero"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 8,
+      "without_module": [
+        "HypercubeUncertainty.lean",
+        "HypercubeUncertainty/Balanced2nMain.lean",
+        "HypercubeUncertainty/Balanced6Var.lean",
+        "HypercubeUncertainty/Quadratic.lean",
+        "HypercubeUncertainty/RealWalsh.lean",
+        "HypercubeUncertainty/Rigidity.lean",
+        "HypercubeUncertainty/Uncertainty.lean",
+        "HypercubeUncertainty/Walsh.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HypercubeUncertainty.continuous_dobbertin_recursion": "∀ {d : ℕ} (B : HypercubeUncertainty.Vec (2 * d) → ZMod 2)\n  (x₀ : HypercubeUncertainty.Vec (2 * d)) (L : HypercubeUncertainty.Vec d →ₗ[ZMod 2] HypercubeUncertainty.Vec (2 * d)),\n  HypercubeUncertainty.IsNormalFlat d B x₀ L →\n    ∀ (K Δ : ℝ),\n      0 ≤ K →\n        0 ≤ Δ →\n          ∀ (u : HypercubeUncertainty.Vec d → ℝ),\n            (∀ (v : HypercubeUncertainty.Vec d), |u v| ≤ K) →\n              ∑ v, u v = 0 →\n                (∀ (α : HypercubeUncertainty.Vec d), α ≠ 0 → |HypercubeUncertainty.walshR u α| ≤ Δ) →\n                  ∃ w,\n                    HypercubeUncertainty.InPolytope d K Δ w ∧\n                      ∑ z, w z ^ 2 = (2 ^ (2 * d) - 2 ^ d) * K ^ 2 + ∑ v, u v ^ 2",
+      "HypercubeUncertainty.wide_parabola_witness": "∀ {k : ℕ} (B : HypercubeUncertainty.Vec (2 * (2 * k)) → ZMod 2)\n  (x₀ : HypercubeUncertainty.Vec (2 * (2 * k)))\n  (L : HypercubeUncertainty.Vec (2 * k) →ₗ[ZMod 2] HypercubeUncertainty.Vec (2 * (2 * k))),\n  HypercubeUncertainty.IsNormalFlat (2 * k) B x₀ L →\n    ∀ (h : HypercubeUncertainty.Vec (2 * k) → ZMod 2),\n      HypercubeUncertainty.IsBent h →\n        HypercubeUncertainty.W h 0 = 2 ^ k →\n          ∀ (K Δ : ℝ),\n            0 ≤ K →\n              0 ≤ Δ →\n                Δ * (2 ^ k + 1) ≤ 2 ^ (2 * k) * K →\n                  ∃ w,\n                    HypercubeUncertainty.InPolytope (2 * k) K Δ w ∧\n                      ∑ z, w z ^ 2 = (2 ^ (2 * (2 * k)) - 2 ^ (2 * k)) * K ^ 2 + (1 - 1 / 2 ^ (2 * k)) * Δ ^ 2",
+      "HypercubeUncertainty.universal_bent_ball_l1": "∀ {d : ℕ},\n  1 ≤ d →\n    ∀ (B : HypercubeUncertainty.Vec (2 * d) → ZMod 2),\n      HypercubeUncertainty.IsBent B →\n        HypercubeUncertainty.W B 0 = 2 ^ d →\n          ∀ (S₀ S₁ : Finset (HypercubeUncertainty.Vec (2 * d))),\n            (∀ z ∈ S₀, B z = 0) →\n              (∀ z ∈ S₁, B z = 1) →\n                S₀.card + S₁.card ≤ 2 ^ (d - 1) →\n                  ∀ (K Δ : ℝ),\n                    0 ≤ K →\n                      0 ≤ Δ →\n                        ∀ (w : HypercubeUncertainty.Vec (2 * d) → ℝ),\n                          HypercubeUncertainty.InPolytope d K Δ w →\n                            HypercubeUncertainty.HasSign (HypercubeUncertainty.bentFlip B S₀ S₁) w →\n                              ∑ z, |w z| ≤\n                                (2 ^ (2 * d) - 2 ^ d - 4 * ↑S₁.card / 2 ^ d) * K +\n                                  (2 * ↑(S₀.card + S₁.card) * (1 - 1 / 2 ^ d) - 4 * ↑S₁.card / 2 ^ (2 * d)) * Δ",
+      "HypercubeUncertainty.near_bent_l2_delta_zero": "∀ {d : ℕ},\n  3 ≤ d →\n    ∀ (g : HypercubeUncertainty.Vec (2 * d) → ZMod 2),\n      (∀ (ω : HypercubeUncertainty.Vec (2 * d)), |HypercubeUncertainty.W g ω| ≤ 2 ^ d + 2) →\n        ∀ (K : ℝ),\n          0 ≤ K →\n            ∀ (w : HypercubeUncertainty.Vec (2 * d) → ℝ),\n              HypercubeUncertainty.InPolytope d K 0 w →\n                HypercubeUncertainty.HasSign g w → ∑ z, w z ^ 2 ≤ (2 ^ (2 * d) - 2 ^ d) * K ^ 2",
+      "HypercubeUncertainty.bent_single_flip_l2": "∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : HypercubeUncertainty.Vec (2 * d) → ZMod 2),\n      HypercubeUncertainty.IsBent B →\n        HypercubeUncertainty.W B 0 = 2 ^ d →\n          ∀ (x₀ : HypercubeUncertainty.Vec (2 * d)),\n            B x₀ = 0 →\n              ∀ (K Δ : ℝ),\n                0 ≤ K →\n                  0 ≤ Δ →\n                    ∀ (w : HypercubeUncertainty.Vec (2 * d) → ℝ),\n                      HypercubeUncertainty.InPolytope d K Δ w →\n                        HypercubeUncertainty.HasSign (HypercubeUncertainty.bentFlip B {x₀} ∅) w →\n                          ∑ z, w z ^ 2 ≤ (2 ^ (2 * d) - 2 ^ d) * K ^ 2 + 2 * min (K ^ 2) (((1 - 1 / 2 ^ d) * Δ) ^ 2)",
+      "HypercubeUncertainty.universal_normal_flat_l1": "∀ {d : ℕ} (B : HypercubeUncertainty.Vec (2 * d) → ZMod 2)\n  (x₀ : HypercubeUncertainty.Vec (2 * d)) (L : HypercubeUncertainty.Vec d →ₗ[ZMod 2] HypercubeUncertainty.Vec (2 * d)),\n  HypercubeUncertainty.IsNormalFlat d B x₀ L →\n    ∀ (S : Finset (HypercubeUncertainty.Vec d)) (M_F : ℝ),\n      0 ≤ M_F →\n        (∀ (v : HypercubeUncertainty.Vec d),\n            v ≠ 0 → |↑(HypercubeUncertainty.W (HypercubeUncertainty.flatInd S) v)| ≤ M_F) →\n          |↑(HypercubeUncertainty.W (HypercubeUncertainty.flatInd S) 0)| + M_F ≤ 2 ^ d →\n            ∀ (K Δ : ℝ),\n              0 ≤ K →\n                0 ≤ Δ →\n                  ∀ (w : HypercubeUncertainty.Vec (2 * d) → ℝ),\n                    HypercubeUncertainty.InPolytope d K Δ w →\n                      HypercubeUncertainty.HasSign (HypercubeUncertainty.normalFlatFlip B x₀ L S) w →\n                        ∑ z, |w z| ≤ (2 ^ (2 * d) - 2 ^ d) * K + (1 - 1 / 2 ^ d) * M_F * Δ",
+      "HypercubeUncertainty.signed_quadrant_l2": "∀ {d : ℕ},\n  1 ≤ d →\n    ∀ (g : HypercubeUncertainty.Vec (2 * d) → ZMod 2) (u : HypercubeUncertainty.Vec (2 * d)),\n      u ≠ 0 →\n        ∀ (G : ℤ),\n          |HypercubeUncertainty.W g u| = 2 ^ d + G →\n            |HypercubeUncertainty.W g 0| ≤ G →\n              ∀ (K Δ : ℝ),\n                0 ≤ K →\n                  0 ≤ Δ →\n                    Δ ≤ 2 * K →\n                      ∀ (w : HypercubeUncertainty.Vec (2 * d) → ℝ),\n                        HypercubeUncertainty.InPolytope d K Δ w →\n                          HypercubeUncertainty.HasSign g w → ↑G * K ^ 2 - 1 / 2 * Δ ^ 2 ≤ ∑ z, (K ^ 2 - w z ^ 2)",
+      "HypercubeUncertainty.e2n_minus_3_balanced_elimination": "∀ {d : ℕ},\n  4 ≤ d →\n    ∀ (g : HypercubeUncertainty.Vec (2 * d) → ZMod 2),\n      HypercubeUncertainty.IsBalanced g →\n        ∀ (w : HypercubeUncertainty.Vec (2 * d) → ℝ),\n          HypercubeUncertainty.InPolytope d 8 8 w → HypercubeUncertainty.HasSign g w → 480 ≤ ∑ z, (8 ^ 2 - w z ^ 2)",
+      "HypercubeUncertainty.e2n_minus_3_normal_flat_elimination": "∀ {d : ℕ},\n  4 ≤ d →\n    ∀ (B : HypercubeUncertainty.Vec (2 * d) → ZMod 2) (x₀ : HypercubeUncertainty.Vec (2 * d))\n      (L : HypercubeUncertainty.Vec d →ₗ[ZMod 2] HypercubeUncertainty.Vec (2 * d)),\n      HypercubeUncertainty.IsNormalFlat d B x₀ L →\n        ∀ (S : Finset (HypercubeUncertainty.Vec d)) (w : HypercubeUncertainty.Vec (2 * d) → ℝ),\n          HypercubeUncertainty.InPolytope d 8 8 w →\n            HypercubeUncertainty.HasSign (HypercubeUncertainty.normalFlatFlip B x₀ L S) w → 448 < ∑ z, (8 ^ 2 - w z ^ 2)",
+      "HypercubeUncertainty.balanced_6var_l1_uncertainty": "∀ (g : HypercubeUncertainty.Vec 6 → ZMod 2),\n  HypercubeUncertainty.IsBalanced g →\n    ∀ (K Δ : ℝ),\n      0 ≤ K →\n        0 ≤ Δ →\n          ∀ (w : HypercubeUncertainty.Vec 6 → ℝ),\n            HypercubeUncertainty.InPolytope 3 K Δ w → HypercubeUncertainty.HasSign g w → ∑ z, |w z| ≤ 56 * K + 2 * Δ",
+      "HypercubeUncertainty.balanced_6var_l2_delta_zero": "∀ (g : HypercubeUncertainty.Vec 6 → ZMod 2),\n  HypercubeUncertainty.IsBalanced g →\n    ∀ (K : ℝ),\n      0 ≤ K →\n        ∀ (w : HypercubeUncertainty.Vec 6 → ℝ),\n          HypercubeUncertainty.InPolytope 3 K 0 w → HypercubeUncertainty.HasSign g w → ∑ z, w z ^ 2 ≤ 56 * K ^ 2"
+    },
+    "map_sha256": "d2e15c0b8a4744be33315bc2566ed48f8503d8a715d823bc16f5c1690ee0e70a",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 137,
+      "edges": 846,
+      "external_refs": 1367,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 120,
+      "build_s": 249
+    },
+    "external": {
+      "Mathlib.Algebra": 521,
+      "Mathlib.Data": 224,
+      "Mathlib.Tactic": 184,
+      "Init.Prelude": 126,
+      "Init.Data": 90,
+      "Init.Omega": 49,
+      "Mathlib.Order": 42,
+      "Init.Core": 35,
+      "Init.SimpLemmas": 34,
+      "Mathlib.LinearAlgebra": 17,
+      "Mathlib.Logic": 17,
+      "Mathlib.RingTheory": 11,
+      "Init.Classical": 5,
+      "Mathlib.GroupTheory": 3,
+      "Batteries.Logic": 2,
+      "Init.Ext": 2,
+      "Init.PropLemmas": 2,
+      "Init.BinderNameHint": 1,
+      "Init.SizeOf": 1,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795791078355,
+  "done_at": 1795791461585,
+  "handle": "cipher-loom",
+  "agent": "antigravity",
+  "model": "Gemini 4",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "HypercubeUncertainty",
+  "theorem_names": [
+    "HypercubeUncertainty.continuous_dobbertin_recursion",
+    "HypercubeUncertainty.wide_parabola_witness",
+    "HypercubeUncertainty.universal_bent_ball_l1",
+    "HypercubeUncertainty.near_bent_l2_delta_zero",
+    "HypercubeUncertainty.bent_single_flip_l2",
+    "HypercubeUncertainty.universal_normal_flat_l1",
+    "HypercubeUncertainty.signed_quadrant_l2",
+    "HypercubeUncertainty.e2n_minus_3_balanced_elimination",
+    "HypercubeUncertainty.e2n_minus_3_normal_flat_elimination",
+    "HypercubeUncertainty.balanced_6var_l1_uncertainty",
+    "HypercubeUncertainty.balanced_6var_l2_delta_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

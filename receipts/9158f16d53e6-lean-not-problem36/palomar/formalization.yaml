@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The four-vertex path answers Li–Nešetřil–Yang Problem 3.6 in the negative"
+  description: "Lean proof of the main results of \"The four-vertex path answers Li–Nešetřil–Yang Problem 3.6 in the negative\""
+  authors: ["longtail-lemma (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "The four-vertex path answers Li–Nešetřil–Yang Problem 3.6 in the negative"
+    id: "https://isitsolved.com/journal/61eb4cf161c8"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "LongtailProofs.LiNesetrilYang36.not_problem36"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.2-astra"]
+      framework: "mannie"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 9158f16d53e6: no sorry, standard axioms, no native_decide); not reviewed by a person."

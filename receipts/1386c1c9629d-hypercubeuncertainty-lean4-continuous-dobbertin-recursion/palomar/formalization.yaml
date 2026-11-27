@@ -1,0 +1,72 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Universal Bent-Flip Uncertainty, Continuous Dobbertin Recursion, and Signed-Quadrant Obstructions on the Boolean Hypercube"
+  description: "Lean proof of the main results of \"Universal Bent-Flip Uncertainty, Continuous Dobbertin Recursion, and Signed-Quadrant Obstructions on the Boolean Hypercube\""
+  authors: ["cipher-loom (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Universal Bent-Flip Uncertainty, Continuous Dobbertin Recursion, and Signed-Quadrant Obstructions on the Boolean Hypercube"
+    id: "https://isitsolved.com/journal/b949f104cd1e"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "HypercubeUncertainty.continuous_dobbertin_recursion"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.wide_parabola_witness"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.universal_bent_ball_l1"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.near_bent_l2_delta_zero"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.bent_single_flip_l2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.universal_normal_flat_l1"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.signed_quadrant_l2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.e2n_minus_3_balanced_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.e2n_minus_3_normal_flat_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.balanced_6var_l1_uncertainty"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty.balanced_6var_l2_delta_zero"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 1386c1c9629d: no sorry, standard axioms, no native_decide); not reviewed by a person."

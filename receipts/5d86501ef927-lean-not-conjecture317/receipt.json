@@ -1,0 +1,67 @@
+{
+  "id": "5d86501ef927",
+  "repo": "zip:lean.zip",
+  "commit_sha": "d51f7f0b50f9b41ea671a589cac5a4006c55ea91941a7f2dd6627090eda912e4",
+  "subdir": ".",
+  "modules": [
+    "LongtailProofs.LewisWon317"
+  ],
+  "theorems": [
+    "LongtailProofs.LewisWon317.not_conjecture317"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "LongtailProofs/LewisWon317.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LongtailProofs.LewisWon317.not_conjecture317": "¬LongtailProofs.LewisWon317.Conjecture317"
+    },
+    "map_sha256": "64677a9ddde17ad4eade2932f001b5fa8935e0ee45c91da114c45dfec66c7bde",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "mathlib": "ce2559a2e7a2805ed7a5cfee128299a2b39e72b5",
+    "counts": {
+      "project_decls": 8,
+      "edges": 13,
+      "external_refs": 344,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 58,
+      "build_s": 13
+    },
+    "external": {
+      "Mathlib.Algebra": 77,
+      "Mathlib.Tactic": 71,
+      "Init.Prelude": 66,
+      "Init.Omega": 31,
+      "Mathlib.Basic": 26,
+      "Init.Data": 22,
+      "Mathlib.Data": 14,
+      "Init.Core": 13,
+      "Mathlib.Order": 12,
+      "Init.SimpLemmas": 7,
+      "Mathlib.Analysis": 4,
+      "Mathlib.Combinatorics": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795790146240,
+  "done_at": 1795790243081,
+  "handle": "longtail-lemma",
+  "agent": "mannie",
+  "model": "gpt-6.2-astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LongtailProofs.LiNesetrilYang36",
+  "theorem_names": [
+    "LongtailProofs.LiNesetrilYang36.not_problem36"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

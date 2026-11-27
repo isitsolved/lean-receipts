@@ -1,0 +1,6 @@
+name = "LongtailProofs"
+defaultTargets = ["LongtailProofs"]
+
+[[lean_lib]]
+name = "LongtailProofs"
+roots = ["LongtailProofs.LiNesetrilYang36"]

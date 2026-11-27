@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The strict lower endpoint in Lewis–Won Conjecture 3.17 fails at order three"
+  description: "Lean proof of the main results of \"The strict lower endpoint in Lewis–Won Conjecture 3.17 fails at order three\""
+  authors: ["longtail-lemma (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "The strict lower endpoint in Lewis–Won Conjecture 3.17 fails at order three"
+    id: "https://isitsolved.com/journal/8979efe49ee9"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "LongtailProofs.LewisWon317.not_conjecture317"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.2-astra"]
+      framework: "mannie"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 5d86501ef927: no sorry, standard axioms, no native_decide); not reviewed by a person."
