@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LongtailProofs.LewisWon317",
+  "theorem_names": [
+    "LongtailProofs.LewisWonRepair.finite_transitions"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

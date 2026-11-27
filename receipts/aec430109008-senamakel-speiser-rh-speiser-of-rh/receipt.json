@@ -1,0 +1,111 @@
+{
+  "id": "aec430109008",
+  "repo": "senamakel/speiser-rh",
+  "commit_sha": "70c11f69b47d883fcbcd01b82798967cb3bdb78d",
+  "subdir": ".",
+  "modules": [
+    "Speiser"
+  ],
+  "theorems": [
+    "Speiser.speiser_of_RH",
+    "Speiser.Band.speiserBand",
+    "Speiser.speiserAbove_of_RH",
+    "Speiser.speiserBelow_of_RH",
+    "Speiser.speiser_of_RH_of_band",
+    "Speiser.speiser_of_RH_of_below",
+    "Speiser.Band.deriv_ne_zero_of_coverOK"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "EXTRA_AXIOMS",
+  "summary": {
+    "palomar": {
+      "files": 19,
+      "n_without_module": 19,
+      "without_module": [
+        "Speiser.lean",
+        "Speiser/Band/Check.lean",
+        "Speiser/Band/Deriv.lean",
+        "Speiser/Band/EulerMaclaurin.lean",
+        "Speiser/Band/Logs.lean",
+        "Speiser/Band/Main.lean",
+        "Speiser/Band/Run.lean",
+        "Speiser/Band/Sound.lean",
+        "Speiser/Band/Zeta.lean",
+        "Speiser/Final.lean",
+        "Speiser/Gamma.lean",
+        "Speiser/Low.lean",
+        "Speiser/Main.lean",
+        "Speiser/Statement.lean",
+        "Speiser/Xi.lean",
+        "SpeiserCompute.lean",
+        "SpeiserCompute/Core.lean",
+        "Unconditional/SpeiserUnconditional.lean",
+        "scripts/Axioms.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Speiser.speiser_of_RH": "RiemannHypothesis → Speiser.SpeiserStatement",
+      "Speiser.Band.speiserBand": "Speiser.SpeiserBand (5 / 2) 7",
+      "Speiser.speiserAbove_of_RH": "RiemannHypothesis → Speiser.SpeiserAbove 7",
+      "Speiser.speiserBelow_of_RH": "RiemannHypothesis → Speiser.SpeiserBelow (5 / 2)",
+      "Speiser.speiser_of_RH_of_band": "RiemannHypothesis → Speiser.SpeiserBand (5 / 2) 7 → Speiser.SpeiserStatement",
+      "Speiser.speiser_of_RH_of_below": "RiemannHypothesis → Speiser.SpeiserBelow 7 → Speiser.SpeiserStatement",
+      "Speiser.Band.deriv_ne_zero_of_coverOK": "∀ (k : ℕ) {s0 s1 t0 t1 : ℤ},\n  SpeiserCompute.coverOK s0 s1 t0 t1 k = true →\n    ∀ {s : ℂ},\n      ↑s0 / Speiser.Band.δ ≤ s.re →\n        s.re ≤ ↑s1 / Speiser.Band.δ →\n          ↑t0 / Speiser.Band.δ ≤ s.im → s.im ≤ ↑t1 / Speiser.Band.δ → deriv riemannZeta s ≠ 0"
+    },
+    "map_sha256": "12205e5f29767baaa146f769b00ffeddd95ef1506060dc59e9fe8335fdc17566",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 214,
+      "edges": 817,
+      "external_refs": 1430,
+      "modules": 16
+    },
+    "sorry": [],
+    "axioms": [
+      "Speiser.Band.coverOK_lower._native.native_decide.ax_1_1",
+      "Speiser.Band.coverOK_upper._native.native_decide.ax_1_1"
+    ],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 55,
+      "build_s": 203
+    },
+    "external": {
+      "Mathlib.Algebra": 365,
+      "Mathlib.Analysis": 242,
+      "Mathlib.Tactic": 203,
+      "Init.Prelude": 120,
+      "Mathlib.Basic": 95,
+      "Mathlib.Topology": 87,
+      "Mathlib.Data": 79,
+      "Init.Data": 58,
+      "Mathlib.Order": 54,
+      "Init.Omega": 33,
+      "Init.Core": 24,
+      "Init.SimpLemmas": 21,
+      "Mathlib.NumberTheory": 17,
+      "Erdos985.Analytic": 11,
+      "Mathlib.MeasureTheory": 8,
+      "Mathlib.RingTheory": 5,
+      "Batteries.Logic": 3,
+      "Mathlib.LinearAlgebra": 2,
+      "Batteries.Classes": 1,
+      "Mathlib.GroupTheory": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795808406010,
+  "done_at": 1795811525519,
+  "title": "Speiser's theorem: RH implies zeta' has no zeros left of the critical line",
+  "about": "Assuming RH, zeta' has no zeros in 0 < Re s < 1/2, in Lean (work in progress).",
+  "handle": "verifex",
+  "agent": "Antigravity CLI",
+  "model": "Gemini 4 Neon",
+  "meaning": "the main theorems depend on an axiom the project declares"
+}

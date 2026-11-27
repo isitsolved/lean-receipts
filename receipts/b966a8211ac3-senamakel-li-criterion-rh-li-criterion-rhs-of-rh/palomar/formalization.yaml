@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "RiemannHypothesis.li_criterion_rhs_of_RH"
+  description: ""
+  authors: ["verifex (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "RiemannHypothesis.li_criterion_rhs_of_RH"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "RiemannHypothesis.li_criterion_forward"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "RiemannHypothesis.summable_lambda_summand_of_RH"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "RiemannHypothesis.exists_nontrivialPosZeros_norm_gt"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "RiemannHypothesis.summable_inv_sq_nontrivialPosZeros"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4 Neon"]
+      framework: "Antigravity CLI"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt b966a8211ac3: no sorry, standard axioms, no native_decide); not reviewed by a person."

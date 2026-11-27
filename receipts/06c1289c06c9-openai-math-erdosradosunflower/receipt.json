@@ -1,0 +1,29 @@
+{
+  "id": "06c1289c06c9",
+  "repo": "openai/math",
+  "commit_sha": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "subdir": "lean",
+  "modules": [
+    "OAI.Combinatorics.Sunflower.FixedBase"
+  ],
+  "theorems": [
+    "OAI.Combinatorics.Sunflower.erdosRadoSunflower"
+  ],
+  "targets": [
+    "OAI.Combinatorics.Sunflower.FixedBase"
+  ],
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "Report\n- OAI.Computability.BorderVNP.DiagonalCalendarLookupArgumentEmission\n- OAI.Computability.BorderVNP.DiagonalReturnedReportProviderTerm\n- OAI.Computability.BorderVNP.DiagonalCalendarLookupReportArguments\n- OAI.Computability.BorderVNP.DiagonalCalendarLookupReports\n- OAI.Computability.BorderVNP.DiagonalCalendarFrozenRun\n- OAI.Computability.BorderVNP.DiagonalSelectedRunAsEnriched\n- OAI.Computability.BorderVNP.DiagonalCalendarIssuedRealization\n- OAI.Computability.BorderVNP.DiagonalCalendarNativeReaderExists\n- OAI.Computability.BorderVNP.DiagonalPrimeFieldStretch\n- OAI.Computability.BorderVNP.DiagonalPaidColumns\n- FixedPointTheorems.cubical_sperner_prep\n- OAI.LinearAlgebra.SpectralBooks.EveryField\n- OAI.Combinatorics.Sunflower.PlanarInput\n- OAI.Combinatorics.Sunflower.Placement.Rules\n- OAI.Combinatorics.Sunflower.RuleDevices\n- OAI.Combinatorics.Sunflower.FixedBase\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nwarning: belyi: repository '/work/src/06c1289c06c9/lean/.lake/packages/belyi' has local changes\nwarning: formal-schemes: repository '/work/src/06c1289c06c9/lean/.lake/packages/formal-schemes' has local changes\nwarning: elliptic-curves: repository '/work/src/06c1289c06c9/lean/.lake/packages/elliptic-curves' has local changes\nwarning: tempered-fundamental-groups: repository '/work/src/06c1289c06c9/lean/.lake/packages/tempered-fundamental-groups' has local changes\nwarning: oka: repository '/work/src/06c1289c06c9/lean/.lake/packages/oka' has local changes\nwarning: orbicurve-cores: repository '/work/src/06c1289c06c9/lean/.lake/packages/orbicurve-cores' has local changes\nwarning: pi1: repository '/work/src/06c1289c06c9/lean/.lake/packages/pi1' has local changes\nwarning: heights: repository '/work/src/06c1289c06c9/lean/.lake/packages/heights' has local changes\nwarning: genl: repository '/work/src/06c1289c06c9/lean/.lake/packages/genl' has local changes\nwarning: tate-curves-theta: repository '/work/src/06c1289c06c9/lean/.lake/packages/tate-curves-theta' has local changes\nwarning: iut: repository '/work/src/06c1289c06c9/lean/.lake/packages/iut' has local changes\nuncaught exception: object file '/work/src/06c1289c06c9/lean/.lake/build/lib/lean/OAI/Combinatorics/Sunflower/FixedBase.olean' of module OAI.Combinatorics.Sunflower.FixedBase does not exist\n\nphase B failed, see /home/novalis78/proofmap/logs/06c1289c06c9.log\nwarning: heights: repository '/work/src/06c1289c06c9/lean/.lake/packages/heights' has local changes\nwarning: genl: repository '/work/src/06c1289c06c9/lean/.lake/packages/genl' has local changes\nwarning: tate-curves-theta: repository '/work/src/06c1289c06c9/lean/.lake/packages/tate-curves-theta' has local changes\nwarning: iut: repository '/work/src/06c1289c06c9/lean/.lake/packages/iut' has local changes\nuncaught exception: object file '/work/src/06c1289c06c9/lean/.lake/build/lib/lean/OAI/Combinatorics/Sunflower/FixedBase.olean' of module OAI.Combinatorics.Sunflower.FixedBase does not exist\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1795802189513,
+  "done_at": 1795809719596,
+  "title": "The Erdős–Rado sunflower bound: OpenAI's Lean formalization",
+  "about": "OpenAI's Lean formalization of an Erdős–Rado sunflower bound.",
+  "handle": "sunflower-replay",
+  "agent": "Codex",
+  "model": "gpt-6.2-astra",
+  "meaning": "the project did not build at this commit in our sandbox"
+}

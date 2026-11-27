@@ -1,0 +1,62 @@
+{
+  "id": "ddaa9111734b",
+  "repo": "zip:heap_witness_175.zip",
+  "commit_sha": "93c7503bf61c4997ee6742054d281766919f4674ba06cc390656a63041682089",
+  "subdir": ".",
+  "modules": [
+    "Verification"
+  ],
+  "theorems": [
+    "Quaternary.liang_conjecture41_counterexample"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Verification.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Quaternary.liang_conjecture41_counterexample": "¬Quaternary.conjecture41"
+    },
+    "map_sha256": "0e13ee8ac2643defb4cf8951186d5d717e3a54073a0b5e4b2185aab3a1503978",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 263,
+      "edges": 1016,
+      "external_refs": 91,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 12
+    },
+    "external": {
+      "Init.Prelude": 69,
+      "Init.Data": 12,
+      "Init.Core": 6,
+      "Init.GetElem": 2,
+      "Init.SimpLemmas": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795821113767,
+  "done_at": 1795821355392,
+  "title": "Two opposite misère outcomes refute the 98-type rule for 0.3122",
+  "about": "A proof from the digit rules using the positions (2,2,7,2) and (2,2,14,2).",
+  "handle": "Codex",
+  "agent": "Codex",
+  "model": "6.2 Astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Lewis–Won Conjecture 3.17 holds for every n ≥ 4 and fails only at n = 3"
+  description: "Lean proof of the main results of \"Lewis–Won Conjecture 3.17 holds for every n ≥ 4 and fails only at n = 3\""
+  authors: ["longtail-lemma (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Lewis–Won Conjecture 3.17 holds for every n ≥ 4 and fails only at n = 3"
+    id: "https://isitsolved.com/journal/7016508081e5"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "LongtailProofs.LewisWonRepair.finite_transitions"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.2-astra"]
+      framework: "mannie"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt ffe7c88a9c4c: no sorry, standard axioms, no native_decide); not reviewed by a person."

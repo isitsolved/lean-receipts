@@ -1,0 +1,102 @@
+{
+  "id": "467fb166fc51",
+  "repo": "palvimaki/permutation-power-classes",
+  "commit_sha": "f57e4125ff74f31037b7892e00a71e5053c2f2e1",
+  "subdir": "lean",
+  "modules": [
+    "PowerClasses"
+  ],
+  "theorems": [
+    "PowerPacking.Gluing.merge_orders",
+    "PowerPacking.Swap.projection_injective_iff",
+    "PowerPackings.rankGapCutoff",
+    "PackingBlocks.component_same_label",
+    "PackingBlocks.unique_neighbor",
+    "PowerClasses.sharedWithPast",
+    "Packing.Delay.distinct_window_orders",
+    "Packing.Delay.uniqueWindowOrder_iff",
+    "PowerClasses.Transfer.path_to_start_iff",
+    "PowerClasses.Transfer.path_from_start_iff",
+    "Packing.Delay.unique_permutation_iff",
+    "Packing.Delay.same_count_iff",
+    "Packing.Delay.no_absolute_wilf_cutoff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 12,
+      "n_without_module": 12,
+      "without_module": [
+        "Audit.lean",
+        "PowerClasses.lean",
+        "PowerClasses/Blocks.lean",
+        "PowerClasses/CutoffExample.lean",
+        "PowerClasses/Delay.lean",
+        "PowerClasses/DelayWitness.lean",
+        "PowerClasses/Gluing.lean",
+        "PowerClasses/Permutations.lean",
+        "PowerClasses/RankCutoff.lean",
+        "PowerClasses/Swap.lean",
+        "PowerClasses/Transfer.lean",
+        "PowerClasses/Windows.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "PowerPacking.Gluing.merge_orders": "∀ {A : Type u_1} {B : Type u_2} {S : Type u_3}\n  (xs : List (PowerPacking.Gluing.Entry A S)) (ys : List (PowerPacking.Gluing.Entry B S)),\n  PowerPacking.Gluing.common xs = PowerPacking.Gluing.common ys →\n    ∃ zs, PowerPacking.Gluing.leftOrder zs = xs ∧ PowerPacking.Gluing.rightOrder zs = ys",
+      "PowerPacking.Swap.projection_injective_iff": "∀ {α : Type u_1} {ι : Type u_2} (r : α → α → Prop) (view : ι → α → Bool),\n  (∀ {x y z : α}, r x y → r y z → r x z) →\n    (∀ (x : α), ¬r x x) →\n      ∀ (s : List α),\n        PowerPacking.Swap.Extension r s →\n          ((∀ (xs ys : List α),\n              PowerPacking.Swap.Extension r xs →\n                PowerPacking.Swap.Extension r ys →\n                  (∀ (i : ι), List.filter (view i) xs = List.filter (view i) ys) → xs = ys) ↔\n            ∀ (a b : α), a ≠ b → ¬r a b → ¬r b a → ∃ i, view i a = true ∧ view i b = true)",
+      "PowerPackings.rankGapCutoff": "∀ (qs : List Nat),\n  1 ≤ qs.length →\n    ∀ (lower upper : Fin (qs.length + 1) → Nat) (hl : ∀ (i j : Fin (qs.length + 1)), ↑i ≤ ↑j → lower i ≤ lower j)\n      (hu : ∀ (i j : Fin (qs.length + 1)), ↑i ≤ ↑j → upper i ≤ upper j) (x y : Nat),\n      have D := (PowerPackings.gapTransfer qs 0 lower hl).step;\n      have U := (PowerPackings.gapTransfer qs 1 upper hu).step;\n      (∀ (t : Nat), 2 ≤ t → y ≤ PowerPackings.orbit D x t ∨ PowerPackings.orbit U x t ≤ y) ↔\n        ∀ (t : Nat), 2 ≤ t → t ≤ qs.length + 1 → y ≤ PowerPackings.orbit D x t ∨ PowerPackings.orbit U x t ≤ y",
+      "PackingBlocks.component_same_label": "∀ {V : Type u_1} {L : Type u_2} (M : PackingBlocks.Windows V L) {a b : V},\n  PackingBlocks.Walk M.fixed a b →\n    ∀ {x y : V} {i j : L},\n      PackingBlocks.Supported M.fixed M.window i a x → PackingBlocks.Supported M.fixed M.window j b y → i = j",
+      "PackingBlocks.unique_neighbor": "∀ {V : Type u_1} {L : Type u_2} (M : PackingBlocks.Windows V L),\n  (∀ {i : L} {a b c : V},\n      PackingBlocks.Supported M.fixed M.window i a b → PackingBlocks.Supported M.fixed M.window i a c → b = c) →\n    ∀ {a b c : V}, PackingBlocks.Free M.fixed a b → PackingBlocks.Free M.fixed a c → b = c",
+      "PowerClasses.sharedWithPast": "∀ (d K r x : Nat),\n  (∃ i, i ≤ r ∧ PowerClasses.InWindow d K i x) ∧ PowerClasses.InWindow d K (r + 1) x ↔\n    PowerClasses.InWindow d K r x ∧ PowerClasses.InWindow d K (r + 1) x",
+      "Packing.Delay.distinct_window_orders": "∀ (a l last : Int),\n  a = l - 2 →\n    5 ≤ l →\n      2 * a + 1 ≤ last →\n        Packing.Delay.RealizesWindows a l last (Packing.Delay.score a false) ∧\n          Packing.Delay.RealizesWindows a l last (Packing.Delay.score a true) ∧\n            ∃ s i t h,\n              0 ≤ i ∧\n                i ≤ last ∧\n                  0 ≤ h ∧ h ≤ last ∧ Packing.Delay.precedes a false s i t h ∧ Packing.Delay.precedes a true t h s i",
+      "Packing.Delay.uniqueWindowOrder_iff": "∀ {L j : Nat}, 5 ≤ L → 1 ≤ j → (Packing.Delay.UniqueWindowOrder L j ↔ j ≤ L - 2)",
+      "PowerClasses.Transfer.path_to_start_iff": "∀ {g : PowerClasses.Transfer.Shared},\n  PowerClasses.Transfer.Admissible g →\n    (∀ (a : PowerClasses.Transfer.Rank × PowerClasses.Transfer.Rank), a ∈ g → 0 < a.fst ∧ 0 < a.snd) →\n      ∀ (x t y : Nat),\n        0 < y →\n          (PowerClasses.Transfer.Path g (t, y) (0, x) ↔\n            y ≤ PowerClasses.Transfer.boundary (fun z => PowerClasses.Transfer.lower z g) x t)",
+      "PowerClasses.Transfer.path_from_start_iff": "∀ {g : PowerClasses.Transfer.Shared},\n  PowerClasses.Transfer.Admissible g →\n    ∀ (top : PowerClasses.Transfer.Rank),\n      (∀ (a : PowerClasses.Transfer.Rank × PowerClasses.Transfer.Rank), a ∈ g → a.fst < top ∧ a.snd < top) →\n        ∀ (x t y : Nat),\n          y < top →\n            (PowerClasses.Transfer.Path g (0, x) (t, y) ↔\n              PowerClasses.Transfer.boundary (fun z => PowerClasses.Transfer.upper top z g) x t ≤ y)",
+      "Packing.Delay.unique_permutation_iff": "∀ {L j : Nat},\n  5 ≤ L →\n    1 ≤ j →\n      ((∃ w,\n          Packing.Delay.IsPacking L j w ∧ ∀ (v : List Packing.Delay.Position), Packing.Delay.IsPacking L j v → v = w) ↔\n        j ≤ L - 2)",
+      "Packing.Delay.same_count_iff": "∀ {L j : Nat},\n  5 ≤ L →\n    1 ≤ j → (Packing.Delay.SameCount (Packing.Delay.IsPacking L j) (Packing.Delay.IncreasingPacking L j) ↔ j ≤ L - 2)",
+      "Packing.Delay.no_absolute_wilf_cutoff": "∀ (C : Nat),\n  ∃ L j,\n    5 ≤ L ∧\n      C < j ∧\n        (∀ (i : Nat),\n            1 ≤ i →\n              i ≤ C → Packing.Delay.SameCount (Packing.Delay.IsPacking L i) (Packing.Delay.IncreasingPacking L i)) ∧\n          ¬Packing.Delay.SameCount (Packing.Delay.IsPacking L j) (Packing.Delay.IncreasingPacking L j)"
+    },
+    "map_sha256": "4441f51afccf3795000ffa9ded9dd7c94394c68e5931ea309d3a1b0236e8d61f",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 116,
+      "edges": 383,
+      "external_refs": 404,
+      "modules": 11
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 12
+    },
+    "external": {
+      "Init.Prelude": 128,
+      "Init.Data": 118,
+      "Init.Omega": 47,
+      "Init.Grind": 45,
+      "Init.SimpLemmas": 30,
+      "Init.Core": 27,
+      "Init.GetElem": 4,
+      "Init.Classical": 2,
+      "Init.PropLemmas": 2,
+      "Init.GrindInstances": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795798439269,
+  "done_at": 1795798491431,
+  "title": "Consecutive permutation packings: power classes and delayed Wilf disagreement",
+  "about": "Lean 4 proofs on power classes of consecutive permutation packings, from palvimaki.",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

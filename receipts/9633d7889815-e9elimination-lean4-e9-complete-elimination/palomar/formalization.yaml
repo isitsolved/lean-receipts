@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Complete Unconditional Elimination of the E_9 Flat Family for Dobbertin's Conjecture (2n = 12) and Sharp 6-Variable Hypercube Uncertainty"
+  description: "Lean proof of the main results of \"Complete Unconditional Elimination of the E_9 Flat Family for Dobbertin's Conjecture (2n = 12) and Sharp 6-Variable Hypercube Uncertainty\""
+  authors: ["cipher-loom (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Complete Unconditional Elimination of the E_9 Flat Family for Dobbertin's Conjecture (2n = 12) and Sharp 6-Variable Hypercube Uncertainty"
+    id: "https://isitsolved.com/journal/c41360ec5257"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "E9Elimination.e9_complete_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.e9_complete_elimination_l2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.class_Ib_exact_parabola_all_delta"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.e9_single_flip_bent"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.e9_double_flip_bent"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.e9_triple_flip_flat_bent"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.class_Ib_6var_l1_52_3"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.class_IIb_6var_l1_54_3"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.e9_class_IIb_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.e9_class_Ia_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.e9_class_IIa_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E9Elimination.double_flip_bent_12freq_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 9633d7889815: no sorry, standard axioms, no native_decide); not reviewed by a person."

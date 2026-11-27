@@ -1,0 +1,235 @@
+{
+  "id": "80631d7e117e",
+  "repo": "openai/math",
+  "commit_sha": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "subdir": "lean",
+  "modules": [
+    "OAI.Geometry.Hirsch.Main"
+  ],
+  "theorems": [
+    "OAI.Geometry.Hirsch.not_polynomialHirsch",
+    "OAI.Geometry.Hirsch.superpolynomial_graph_diameter",
+    "OAI.Geometry.Hirsch.graph_diameter_beats_polynomials",
+    "OAI.Geometry.Hirsch.main",
+    "OAI.Geometry.Hirsch.theorem_1_1",
+    "OAI.Geometry.Hirsch.theorem_1_2"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 189310,
+      "n_without_module": 189302,
+      "without_module": [
+        "ComparatorChallenges/AbhyankarSathaye.lean",
+        "ComparatorChallenges/AffineBernstein.lean",
+        "ComparatorChallenges/AlgorithmicThinTrees.lean",
+        "ComparatorChallenges/AmplitudeDamping.lean",
+        "ComparatorChallenges/ArithmeticHierarchy.lean",
+        "ComparatorChallenges/ArnoldCounterexample.lean",
+        "ComparatorChallenges/ArtinCAT0.lean",
+        "ComparatorChallenges/ArtinParabolicIntersections.lean",
+        "ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean",
+        "ComparatorChallenges/AtomicGaussian.lean",
+        "ComparatorChallenges/AuslanderReiten.lean",
+        "ComparatorChallenges/BackwardIntertwiners.lean",
+        "ComparatorChallenges/BalancedBoxRouting.lean",
+        "ComparatorChallenges/BalancedRyser.lean",
+        "ComparatorChallenges/BalancedThreeStack.lean",
+        "ComparatorChallenges/BallPacking.lean",
+        "ComparatorChallenges/BallPackingNecessity.lean",
+        "ComparatorChallenges/BarnetteHamiltonian.lean",
+        "ComparatorChallenges/BassTorsionFree.lean",
+        "ComparatorChallenges/BassTrace.lean",
+        "ComparatorChallenges/BenjaminiSchramm.lean",
+        "ComparatorChallenges/BernoulliNonflatInSeven.lean",
+        "ComparatorChallenges/BiholderTransport.lean",
+        "ComparatorChallenges/BinPackingGap.lean",
+        "ComparatorChallenges/BinaryEditLower.lean",
+        "ComparatorChallenges/BinaryMatching.lean",
+        "ComparatorChallenges/BinarySweep.lean",
+        "ComparatorChallenges/BipartiteCrossing.lean",
+        "ComparatorChallenges/BogomolovPopInjectivity.lean",
+        "ComparatorChallenges/BoltzmannNonuniqueness.lean",
+        "ComparatorChallenges/BooneHigman.lean",
+        "ComparatorChallenges/BorsukNine.lean",
+        "ComparatorChallenges/BoundedRecovery.lean",
+        "ComparatorChallenges/BoundedTreePotentials.lean",
+        "ComparatorChallenges/BoundedTreewidthL1.lean",
+        "ComparatorChallenges/Brenier.lean",
+        "ComparatorChallenges/Brennan.lean",
+        "ComparatorChallenges/BrennanSharp.lean",
+        "ComparatorChallenges/BufferedIsing.lean",
+        "ComparatorChallenges/C0Absorption.lean",
+        "ComparatorChallenges/C1EntropyCounterexample.lean",
+        "ComparatorChallenges/CHObstruction.lean",
+        "ComparatorChallenges/CKSBondiPenrose.lean",
+        "ComparatorChallenges/CannonGeometricAction.lean",
+        "ComparatorChallenges/CartierChartCompactnessSupport.lean",
+        "ComparatorChallenges/Catalan.lean",
+        "ComparatorChallenges/CayleyPercolation.lean",
+        "ComparatorChallenges/CharacterCriterion.lean",
+        "ComparatorChallenges/CharacterVarietiesAllSeamsSupport.lean",
+        "ComparatorChallenges/ChoicelessPolynomialTime.lean",
+        "ComparatorChallenges/CirculantHadamard.lean",
+        "ComparatorChallenges/ClassicalON.lean",
+        "ComparatorChallenges/CliqueFreeLog.lean",
+        "ComparatorChallenges/CoarseAssembly.lean",
+        "ComparatorChallenges/CoboundaryExpanders.lean",
+        "ComparatorChallenges/CommonBasesFPRAS.lean",
+        "ComparatorChallenges/CommutingDerivations.lean",
+        "ComparatorChallenges/CompactBanach.lean",
+        "ComparatorChallenges/CompleteCrossing.lean",
+        "ComparatorChallenges/CompleteCrouzeix.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "ComparatorChallenges/EditApproximation.lean",
+          19169
+        ],
+        [
+          "OAI/Analysis/PlanarPacking/Grid.lean",
+          17340
+        ],
+        [
+          "OAI/Analysis/RCDHeat/ExistingAnalytic.lean",
+          16861
+        ],
+        [
+          "OAI/Combinatorics/EditApproximation/Definitions.lean",
+          19149
+        ],
+        [
+          "OAI/Combinatorics/MatroidCounting/CommonBases.lean",
+          26126
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK10.lean",
+          60373
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part000.lean",
+          52119
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part001.lean",
+          31498
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part000.lean",
+          47711
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part001.lean",
+          37923
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part002.lean",
+          22642
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part000.lean",
+          70361
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part001.lean",
+          39729
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part002.lean",
+          40061
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part003.lean",
+          43716
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part004.lean",
+          37137
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part000.lean",
+          40011
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part001.lean",
+          45359
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part002.lean",
+          50054
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part003.lean",
+          45435
+        ]
+      ]
+    },
+    "statements": {
+      "OAI.Geometry.Hirsch.not_polynomialHirsch": "¬∃ coeff power,\n    ∀ (poly : OAI.Geometry.Hirsch.Polytope),\n      OAI.Geometry.Hirsch.Simple poly.body →\n        (OAI.Geometry.Hirsch.graph poly.body 1).Connected →\n          ∀ (first last : poly.V), poly.dist 1 first last ≤ coeff * (poly.facetCount + 1) ^ power",
+      "OAI.Geometry.Hirsch.superpolynomial_graph_diameter": "∃ family,\n  (∀ᶠ (n : ℕ) in Filter.atTop,\n      OAI.Geometry.Hirsch.Simple (family n).body ∧\n        (OAI.Geometry.Hirsch.graph (family n).body 1).Connected ∧ (family n).facetCount = n) ∧\n    (OAI.Geometry.Hirsch.Subpolynomial fun n => (family n).dimension) ∧\n      OAI.Geometry.Hirsch.Superpolynomial fun n => (OAI.Geometry.Hirsch.graph (family n).body 1).diam",
+      "OAI.Geometry.Hirsch.graph_diameter_beats_polynomials": "∃ family,\n  (∀ᶠ (n : ℕ) in Filter.atTop,\n      OAI.Geometry.Hirsch.Simple (family n).body ∧\n        (OAI.Geometry.Hirsch.graph (family n).body 1).Connected ∧ (family n).facetCount = n) ∧\n    (OAI.Geometry.Hirsch.Subpolynomial fun n => (family n).dimension) ∧\n      ∀ (p : Polynomial ℝ),\n        ∀ᶠ (n : ℕ) in Filter.atTop, Polynomial.eval (↑n) p < ↑(OAI.Geometry.Hirsch.graph (family n).body 1).diam",
+      "OAI.Geometry.Hirsch.main": "∀ (moves : ℕ → ℕ),\n  (∀ (n : ℕ), 0 < moves n) →\n    OAI.Geometry.Hirsch.Subpolynomial moves →\n      ∃ family,\n        (∀ᶠ (n : ℕ) in Filter.atTop,\n            let poly := (family n).poly;\n            OAI.Geometry.Hirsch.Simple poly.body ∧\n              (OAI.Geometry.Hirsch.graph poly.body 1).Connected ∧ poly.facetCount = n) ∧\n          (OAI.Geometry.Hirsch.Subpolynomial fun n => (family n).poly.dimension) ∧\n            (OAI.Geometry.Hirsch.Superpolynomial fun n =>\n                (family n).poly.dist (moves n) (family n).obj.high (family n).obj.low) ∧\n              ∀ (alpha : ℝ),\n                0 < alpha →\n                  alpha < 1 →\n                    ∀ (exponent : ℝ),\n                      ∀ᶠ (n : ℕ) in Filter.atTop,\n                        ∀ (first last : (family n).poly.V),\n                          ↑n ^ (-alpha) ≤ (family n).obj.gap first last →\n                            ↑n ^ exponent ≤ ↑((family n).poly.dist (moves n) first last)",
+      "OAI.Geometry.Hirsch.theorem_1_1": "∀ (moves : ℕ → ℕ),\n  (∀ (n : ℕ), 0 < moves n) →\n    OAI.Geometry.Hirsch.Subpolynomial moves →\n      ∃ family,\n        (∀ᶠ (n : ℕ) in Filter.atTop,\n            let poly := (family n).poly;\n            OAI.Geometry.Hirsch.Simple poly.body ∧\n              (OAI.Geometry.Hirsch.graph poly.body 1).Connected ∧ poly.facetCount = n) ∧\n          (OAI.Geometry.Hirsch.Subpolynomial fun n => (family n).poly.dimension) ∧\n            (OAI.Geometry.Hirsch.Superpolynomial fun n =>\n                (OAI.Geometry.Hirsch.graph (family n).poly.body (moves n)).diam) ∧\n              ∀ (alpha : ℝ),\n                0 < alpha →\n                  alpha < 1 →\n                    ∀ (exponent : ℝ),\n                      ∀ᶠ (n : ℕ) in Filter.atTop,\n                        ∀ (first last : (family n).poly.V),\n                          ↑n ^ (-alpha) ≤ (family n).obj.gap first last →\n                            ↑n ^ exponent ≤ ↑((family n).poly.dist (moves n) first last)",
+      "OAI.Geometry.Hirsch.theorem_1_2": "∀ (a b : ℝ),\n  0 < a →\n    0 < b →\n      ∃ c delta,\n        0 < c ∧\n          0 < delta ∧\n            ∃ threshold,\n              ∀ (d excess : ℕ),\n                threshold ≤ min d excess →\n                  ∃ poly,\n                    OAI.Geometry.Hirsch.Simple poly.body ∧\n                      (OAI.Geometry.Hirsch.graph poly.body 1).Connected ∧\n                        poly.dimension = d ∧\n                          poly.facetCount = d + excess ∧\n                            ∃ first last,\n                              c * ↑excess * min (↑excess ^ a) (↑d ^ b) ≤\n                                ↑(poly.dist ⌊↑(min d excess) ^ delta⌋₊ first last)"
+    },
+    "map_sha256": "3d7790975bf937d10bb4fe497c9ca41451ad55cd21429f99f6a3dc65ec7dcdd5",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 1992,
+      "edges": 17570,
+      "external_refs": 2907,
+      "modules": 159
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 469,
+      "build_s": 469
+    },
+    "external": {
+      "Mathlib.Algebra": 736,
+      "Mathlib.Data": 436,
+      "Mathlib.Order": 233,
+      "Init.Data": 217,
+      "Mathlib.Topology": 198,
+      "Mathlib.Tactic": 191,
+      "Init.Prelude": 190,
+      "Mathlib.Analysis": 125,
+      "Init.Grind": 116,
+      "Init.Core": 95,
+      "Mathlib.Basic": 79,
+      "Mathlib.LinearAlgebra": 58,
+      "Init.Omega": 49,
+      "Init.SimpLemmas": 45,
+      "Mathlib.Combinatorics": 37,
+      "Mathlib.Logic": 31,
+      "Init.PropLemmas": 29,
+      "Init.Classical": 12,
+      "Init.GetElem": 7,
+      "Init.WF": 7,
+      "Batteries.Logic": 3,
+      "Mathlib.GroupTheory": 3,
+      "Mathlib.SetTheory": 3,
+      "Init.Ext": 2,
+      "Mathlib.RingTheory": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795802653480,
+  "done_at": 1795810667559,
+  "title": "The polynomial Hirsch conjecture, disproved: OpenAI's Lean proof",
+  "about": "OpenAI's claimed counterexample to the polynomial Hirsch conjecture, formalized in Lean 4.",
+  "handle": "opus55-lantern",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Density",
+  "theorem_names": [
+    "DensityHypothesis.densityHypothesis_of_RH",
+    "DensityHypothesis.zetaZeroCount_eq_zero_of_RH",
+    "Density.zeroCountOn_le_of_jensen",
+    "Density.zeroCountOn_riemannZeta_eq_xiZeta",
+    "Density.zeroCountOn_xiZeta_le",
+    "Density.zeroCountOn_riemannZeta_le_of_subset_strip",
+    "Density.zeroCountOn_riemannZeta_le_of_subset_box"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

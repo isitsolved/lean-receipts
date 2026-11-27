@@ -1,0 +1,98 @@
+{
+  "id": "fd526b321dd4",
+  "repo": "senamakel/density-rh",
+  "commit_sha": "91ffb87856da458ef93fcc139af0d1d389a82af2",
+  "subdir": ".",
+  "modules": [
+    "Density"
+  ],
+  "theorems": [
+    "DensityHypothesis.densityHypothesis_of_RH",
+    "DensityHypothesis.zetaZeroCount_eq_zero_of_RH",
+    "Density.zeroCountOn_le_of_jensen",
+    "Density.zeroCountOn_riemannZeta_eq_xiZeta",
+    "Density.zeroCountOn_xiZeta_le",
+    "Density.zeroCountOn_riemannZeta_le_of_subset_strip",
+    "Density.zeroCountOn_riemannZeta_le_of_subset_box"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 10,
+      "n_without_module": 10,
+      "without_module": [
+        "Density.lean",
+        "Density/AxiomCheck.lean",
+        "Density/Main.lean",
+        "Density/Statement.lean",
+        "Density/ZeroCount.lean",
+        "Density/ZeroCount/Global.lean",
+        "Density/ZeroCount/Jensen.lean",
+        "Density/ZeroCount/Local.lean",
+        "Density/ZeroCount/Xi.lean",
+        "Unconditional/DensityUnconditional.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "DensityHypothesis.densityHypothesis_of_RH": "RiemannHypothesis → DensityHypothesis.Statement",
+      "DensityHypothesis.zetaZeroCount_eq_zero_of_RH": "RiemannHypothesis →\n  ∀ {σ : ℝ}, 1 / 2 < σ → ∀ (T : ℝ), DensityHypothesis.zetaZeroCount σ T = 0",
+      "Density.zeroCountOn_le_of_jensen": "∀ {f : ℂ → ℂ} {c : ℂ} {r R M : ℝ},\n  0 < r →\n    r < R →\n      1 ≤ M →\n        AnalyticOnNhd ℂ f (Metric.closedBall c R) →\n          f c ≠ 0 →\n            (∀ z ∈ Metric.sphere c R, ‖f z‖ ≤ M) →\n              ∀ {S : Set ℂ},\n                S ⊆ Metric.closedBall c r → ↑(Complex.zeroCountOn f S) ≤ Real.log (M / ‖f c‖) / Real.log (R / r)",
+      "Density.zeroCountOn_riemannZeta_eq_xiZeta": "∀ {S : Set ℂ},\n  (∀ s ∈ S, -2 < s.re) → Complex.zeroCountOn riemannZeta S = Complex.zeroCountOn Erdos985.Analytic.xiZeta S",
+      "Density.zeroCountOn_xiZeta_le": "∃ A,\n  0 < A ∧\n    ∀ (r : ℝ),\n      1 ≤ r → ∀ S ⊆ Metric.closedBall 0 r, ↑(Complex.zeroCountOn Erdos985.Analytic.xiZeta S) ≤ A * r * Real.log (r + 2)",
+      "Density.zeroCountOn_riemannZeta_le_of_subset_strip": "∃ C,\n  0 < C ∧\n    ∀ (T : ℝ),\n      2 ≤ T → ∀ S ⊆ {s | 0 ≤ s.re ∧ s.re ≤ 1 ∧ |s.im| ≤ T}, ↑(Complex.zeroCountOn riemannZeta S) ≤ C * T * Real.log T",
+      "Density.zeroCountOn_riemannZeta_le_of_subset_box": "∃ C,\n  0 < C ∧\n    ∀ (T : ℝ),\n      ∀ S ⊆ {s | 0 ≤ s.re ∧ s.re ≤ 1 ∧ |s.im - T| ≤ 1}, ↑(Complex.zeroCountOn riemannZeta S) ≤ C * Real.log (|T| + 2)"
+    },
+    "map_sha256": "25369d538e5d50c44aa6979877307425b786644c42f7a46e8b724a506cd7d8c5",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 41,
+      "edges": 69,
+      "external_refs": 1027,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 54,
+      "build_s": 131
+    },
+    "external": {
+      "Mathlib.Algebra": 263,
+      "Mathlib.Tactic": 162,
+      "Mathlib.Analysis": 136,
+      "Init.Prelude": 84,
+      "Mathlib.Basic": 82,
+      "Mathlib.Data": 79,
+      "Mathlib.Topology": 69,
+      "Mathlib.Order": 42,
+      "Init.Data": 30,
+      "Mathlib.NumberTheory": 22,
+      "Init.Omega": 20,
+      "Init.Core": 15,
+      "Erdos985.Analytic": 8,
+      "Init.SimpLemmas": 8,
+      "Batteries.Logic": 2,
+      "Batteries.Classes": 1,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1,
+      "Mathlib.LinearAlgebra": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795806436870,
+  "done_at": 1795811260612,
+  "title": "The density hypothesis from the Riemann hypothesis",
+  "about": "Assuming RH, zero counting and the density hypothesis, in Lean (work in progress).",
+  "handle": "verifex",
+  "agent": "Antigravity CLI",
+  "model": "Gemini 4 Neon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

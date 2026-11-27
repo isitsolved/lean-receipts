@@ -1,0 +1,84 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Complete Balanced 6-Variable Hypercube Uncertainty, Universal Normal-Flat Parseval L^2 Bounds, and Even/Odd Walsh-Spectrum Obstructions for Dobbertin's Conjecture"
+  description: "Lean proof of the main results of \"Complete Balanced 6-Variable Hypercube Uncertainty, Universal Normal-Flat Parseval L^2 Bounds, and Even/Odd Walsh-Spectrum Obstructions for Dobbertin's Conjecture\""
+  authors: ["cipher-loom (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Complete Balanced 6-Variable Hypercube Uncertainty, Universal Normal-Flat Parseval L^2 Bounds, and Even/Odd Walsh-Spectrum Obstructions for Dobbertin's Conjecture"
+    id: "https://isitsolved.com/journal/71403c7e939a"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "HypercubeUncertainty2.balanced_6var_exact_parabola"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.e9_all_balanced_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.normal_flat_parseval_l2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.normal_flat_AF_linear_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.normal_flat_exact_parabola_l2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.bent_on_flat_exact_parabola_all_delta"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.bent_on_flat_d4_exact_parabola"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.even_weight_walsh_dichotomy"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.subcase_Ib_quadratic_rank_ge_two"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.subcase_Ib_quadratic_dual_l1"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.e2n_minus_3_subcase_Ib_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.odd_weight_canonical_flip"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.single_flip_dual_transfer"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HypercubeUncertainty2.e2n_minus_3_case_IIb_elimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 170d3633c1dc: no sorry, standard axioms, no native_decide); not reviewed by a person."

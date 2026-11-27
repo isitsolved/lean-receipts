@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.Optimization.LinearProgramming.Optimization",
+  "theorem_names": [
+    "OAI.Optimization.LinearProgramming.strongly_polynomial_feasibility",
+    "OAI.Optimization.LinearProgramming.strongly_polynomial_optimization"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

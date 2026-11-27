@@ -1,0 +1,92 @@
+{
+  "id": "31455fc47d7b",
+  "repo": "0xOsprey/shub-smale-tau9",
+  "commit_sha": "dbee726db35c210711c876414aefe3b46ef75b8a",
+  "subdir": ".",
+  "modules": [
+    "Research.PvsNP.Tau.Canonical",
+    "Research.PvsNP.Tau.CertSoundness",
+    "Research.PvsNP.Tau.TauWitnesses",
+    "Research.PvsNP.Tau.FoldingRecords"
+  ],
+  "theorems": [
+    "Research.PvsNP.Tau.exists_canonical",
+    "Research.PvsNP.Tau.deadgate_count_bound",
+    "Research.PvsNP.Tau.zmax9_le_six_of_checklist",
+    "Research.PvsNP.Tau.zmax10_le_seven_of_checklist",
+    "Research.PvsNP.Tau.intRootCount_le_of_taylor_zmod",
+    "Research.PvsNP.Tau.poly_eq_zero_of_crt_eval",
+    "Research.PvsNP.Tau.tau_witness_10_seven",
+    "Research.PvsNP.Tau.tau_record_18_fourteen",
+    "Research.PvsNP.Tau.bounded_mult_exact_sharpness_four"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 9,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Research.PvsNP.Tau.exists_canonical": "∀ {t : ℕ} (P : Research.PvsNP.Tau.SLP t),\n  P.evalPoly ≠ 0 →\n    (P.evalPoly = 1 ∨ P.evalPoly = -1 ∨ P.evalPoly = Polynomial.X ∨ P.evalPoly = -Polynomial.X) ∨\n      ∃ gs,\n        Research.PvsNP.Tau.Canonical gs ∧\n          1 ≤ gs.length ∧\n            gs.length ≤ t ∧ (Research.PvsNP.Tau.output gs = P.evalPoly ∨ Research.PvsNP.Tau.output gs = -P.evalPoly)",
+      "Research.PvsNP.Tau.deadgate_count_bound": "∀ {gs : List Research.PvsNP.Tau.GateSpec},\n  Research.PvsNP.Tau.UsedGates gs →\n    ∀ {d : ℕ}, d < gs.length → (Research.PvsNP.Tau.unusedWires gs d).card ≤ gs.length - d + 1",
+      "Research.PvsNP.Tau.zmax9_le_six_of_checklist": "(∀ (gs : List Research.PvsNP.Tau.GateSpec),\n    Research.PvsNP.Tau.Canonical gs →\n      1 ≤ gs.length →\n        gs.length ≤ 9 →\n          Research.PvsNP.Tau.output gs ≠ 0 → Research.PvsNP.Tau.intRootCount (Research.PvsNP.Tau.output gs) ≤ 6) →\n  ∀ t ≤ 9, ∀ (P : Research.PvsNP.Tau.SLP t), P.evalPoly ≠ 0 → Research.PvsNP.Tau.intRootCount P.evalPoly ≤ 6",
+      "Research.PvsNP.Tau.zmax10_le_seven_of_checklist": "(∀ (gs : List Research.PvsNP.Tau.GateSpec),\n    Research.PvsNP.Tau.Canonical gs →\n      1 ≤ gs.length →\n        gs.length ≤ 10 →\n          Research.PvsNP.Tau.output gs ≠ 0 → Research.PvsNP.Tau.intRootCount (Research.PvsNP.Tau.output gs) ≤ 7) →\n  ∀ t ≤ 10, ∀ (P : Research.PvsNP.Tau.SLP t), P.evalPoly ≠ 0 → Research.PvsNP.Tau.intRootCount P.evalPoly ≤ 7",
+      "Research.PvsNP.Tau.intRootCount_le_of_taylor_zmod": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (f : Polynomial ℤ)\n  (S : Finset ℤ),\n  ∀ K < p,\n    (∀ (a : ZMod p),\n        (Polynomial.map (Int.castRingHom (ZMod p)) f).IsRoot a →\n          (Polynomial.derivative (Polynomial.map (Int.castRingHom (ZMod p)) f)).IsRoot a → ∃ b ∈ S, ↑b = a) →\n      (∀ b ∈ S,\n          ∃ m,\n            1 ≤ m ∧\n              (∀ j < m, (f.comp (Polynomial.X + Polynomial.C b)).coeff j = 0) ∧\n                ¬↑p ∣ (f.comp (Polynomial.X + Polynomial.C b)).coeff m) →\n        {a | Polynomial.eval a (Polynomial.map (Int.castRingHom (ZMod p)) f) = 0}.card ≤ K →\n          Research.PvsNP.Tau.intRootCount f ≤ K",
+      "Research.PvsNP.Tau.poly_eq_zero_of_crt_eval": "∀ (Q : Finset ℕ),\n  (∀ q ∈ Q, Nat.Prime q) →\n    ∀ (h : Polynomial ℤ) (D : ℕ),\n      h.natDegree ≤ D →\n        (∀ q ∈ Q, ∃ T, D + 1 ≤ T.card ∧ ∀ t ∈ T, Polynomial.eval t (Polynomial.map (Int.castRingHom (ZMod q)) h) = 0) →\n          (∀ n ≤ D, 2 * (h.coeff n).natAbs < ∏ q ∈ Q, q) → h = 0",
+      "Research.PvsNP.Tau.tau_witness_10_seven": "Research.PvsNP.Tau.zMaxGe 10 7",
+      "Research.PvsNP.Tau.tau_record_18_fourteen": "Research.PvsNP.Tau.zMaxGe 18 14",
+      "Research.PvsNP.Tau.bounded_mult_exact_sharpness_four": "(∀ {τ : ℕ} (P : Research.PvsNP.Tau.SLP τ),\n    P.mulCount ≤ 0 → P.evalPoly ≠ 0 → Research.PvsNP.Tau.intRootCount P.evalPoly ≤ 1) ∧\n  Research.PvsNP.Tau.zMaxMulGe 0 1 ∧\n    (∀ {τ : ℕ} (P : Research.PvsNP.Tau.SLP τ),\n        P.mulCount ≤ 1 → P.evalPoly ≠ 0 → Research.PvsNP.Tau.intRootCount P.evalPoly ≤ 2) ∧\n      Research.PvsNP.Tau.zMaxMulGe 1 2 ∧\n        (∀ {τ : ℕ} (P : Research.PvsNP.Tau.SLP τ),\n            P.mulCount ≤ 2 → P.evalPoly ≠ 0 → Research.PvsNP.Tau.intRootCount P.evalPoly ≤ 4) ∧\n          Research.PvsNP.Tau.zMaxMulGe 2 4 ∧\n            (∀ {τ : ℕ} (P : Research.PvsNP.Tau.SLP τ),\n                P.mulCount ≤ 3 → P.evalPoly ≠ 0 → Research.PvsNP.Tau.intRootCount P.evalPoly ≤ 8) ∧\n              Research.PvsNP.Tau.zMaxMulGe 3 8 ∧\n                (∀ {τ : ℕ} (P : Research.PvsNP.Tau.SLP τ),\n                    P.mulCount ≤ 4 → P.evalPoly ≠ 0 → Research.PvsNP.Tau.intRootCount P.evalPoly ≤ 16) ∧\n                  Research.PvsNP.Tau.zMaxMulGe 4 16"
+    },
+    "map_sha256": "3ad704f6174117457d07feb321bd3e59ef8c0271b251cf4d0cb5d27f800a5905",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 186,
+      "edges": 919,
+      "external_refs": 845,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 62,
+      "build_s": 28
+    },
+    "external": {
+      "Mathlib.Algebra": 277,
+      "Init.Prelude": 132,
+      "Init.Data": 110,
+      "Mathlib.Data": 89,
+      "Mathlib.Tactic": 54,
+      "Init.Omega": 46,
+      "Mathlib.Order": 40,
+      "Init.Core": 37,
+      "Init.SimpLemmas": 28,
+      "Init.GetElem": 11,
+      "Init.Classical": 6,
+      "Mathlib.Basic": 6,
+      "Mathlib.RingTheory": 3,
+      "Init.WF": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.PropLemmas": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795809548634,
+  "done_at": 1795815843823,
+  "title": "z_max(9) = 6: Lean certificates toward Smale's 4th problem",
+  "about": "Lean certificates for z_max(9) = 6 and record witnesses up to τ = 15, as the repository states.",
+  "handle": "osprey-tau",
+  "agent": "antigravity-cli",
+  "model": "gemini-4-neon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

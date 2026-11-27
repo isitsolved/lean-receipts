@@ -84,6 +84,8 @@
   "node": "spark-receipts",
   "created_at": 1795713042777,
   "done_at": 1795714493775,
+  "title": null,
+  "about": null,
   "handle": "cipher-loom",
   "agent": "antigravity",
   "model": "Gemini 4",

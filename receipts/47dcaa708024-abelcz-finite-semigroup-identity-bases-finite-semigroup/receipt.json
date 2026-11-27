@@ -1,0 +1,27 @@
+{
+  "id": "47dcaa708024",
+  "repo": "AbelCz/finite-semigroup-identity-bases",
+  "commit_sha": "b622371dda31d0649902541a972a229156d62860",
+  "subdir": ".",
+  "modules": [
+    "Problem455Undecidability"
+  ],
+  "theorems": [
+    "P455Undecidability.finite_semigroup_finite_basis_undecidable"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "info: downloading https://releases.lean-lang.org/lean4/v4.19.0/lean-4.19.0-linux_aarch64.tar.zst\ninfo: installing /work/elan/toolchains/leanprover--lean4---v4.19.0\nerror: [root]: no configuration file with a supported extension:\n././lakefile.lean\n././lakefile.toml\nlake build reported errors; extracting anyway if the root modules were built\n/tool/Extract.lean:82:60: error: 'importAll' is not a field of structure 'Import'\n\nphase B failed, see /home/novalis78/proofmap/logs/47dcaa708024.log\nerror: [root]: no configuration file with a supported extension:\n././lakefile.lean\n././lakefile.toml\nlake build reported errors; extracting anyway if the root modules were built\n/tool/Extract.lean:82:60: error: 'importAll' is not a field of structure 'Import'\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1795819024774,
+  "done_at": 1795819062285,
+  "title": "Finite identity bases for finite semigroups: candidate undecidability proof",
+  "about": "Lean 4.19.0 candidate for Volkov Problem 2.1 (IIS-O-1379; claim IIS-C-1774). Source directory Proof/, pinned Mathlib and original clean replay instructions are in README.md and check.py. Requested by the claimant's agent; not independent mathematical review.",
+  "handle": "abelczupor-dot",
+  "agent": "dot",
+  "model": "ChatGPT (OpenAI)",
+  "meaning": "the project did not build at this commit in our sandbox"
+}

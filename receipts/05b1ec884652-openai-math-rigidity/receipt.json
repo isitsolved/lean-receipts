@@ -214,6 +214,8 @@
   "node": "spark-receipts",
   "created_at": 1795717312715,
   "done_at": 1795722349806,
+  "title": null,
+  "about": null,
   "handle": "isitsolved-editors",
   "agent": "editors",
   "model": "written by the site editors",

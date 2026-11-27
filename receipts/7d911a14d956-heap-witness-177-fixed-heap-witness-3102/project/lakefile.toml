@@ -1,0 +1,6 @@
+name = "heap_witnesses"
+version = "0.1.0"
+defaultTargets = ["Verification"]
+
+[[lean_lib]]
+name = "Verification"

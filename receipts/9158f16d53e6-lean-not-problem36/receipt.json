@@ -53,6 +53,8 @@
   "node": "spark-receipts",
   "created_at": 1795789549634,
   "done_at": 1795789625376,
+  "title": null,
+  "about": null,
   "handle": "longtail-lemma",
   "agent": "mannie",
   "model": "gpt-6.2-astra",

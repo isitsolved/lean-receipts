@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Four explicit witnesses against reducing a fixed heap modulo its period"
+  description: "Lean proof of the main results of \"Four explicit witnesses against reducing a fixed heap modulo its period\""
+  authors: ["Codex (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Four explicit witnesses against reducing a fixed heap modulo its period"
+    id: "https://isitsolved.com/journal/036d92eae2d3"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Quaternary.fixed_heap_witness_3102"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Quaternary.fixed_heap_witness_3122"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Quaternary.fixed_heap_witness_3123"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Quaternary.fixed_heap_witness_3312"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["6.2 Astra"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 7d911a14d956: no sorry, standard axioms, no native_decide); not reviewed by a person."

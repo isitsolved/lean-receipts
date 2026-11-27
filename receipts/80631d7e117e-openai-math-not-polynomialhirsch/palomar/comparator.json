@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.Geometry.Hirsch.Main",
+  "theorem_names": [
+    "OAI.Geometry.Hirsch.not_polynomialHirsch",
+    "OAI.Geometry.Hirsch.superpolynomial_graph_diameter",
+    "OAI.Geometry.Hirsch.graph_diameter_beats_polynomials",
+    "OAI.Geometry.Hirsch.main",
+    "OAI.Geometry.Hirsch.theorem_1_1",
+    "OAI.Geometry.Hirsch.theorem_1_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

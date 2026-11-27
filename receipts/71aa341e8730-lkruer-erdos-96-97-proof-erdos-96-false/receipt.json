@@ -1,0 +1,79 @@
+{
+  "id": "71aa341e8730",
+  "repo": "lkruer/erdos-96-97-proof",
+  "commit_sha": "0e98f5f9bdaf36007e3eb405cbefe2eda778a9b2",
+  "subdir": ".",
+  "modules": [
+    "Erdos9697Complete"
+  ],
+  "theorems": [
+    "Proof.erdos_96_false",
+    "Proof.erdos_97_false",
+    "Proof.erdos_97_general_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Erdos9697Complete.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Proof.erdos_96_false": "¬(fun n => ↑(Erdos96.maxConvexUnitDistances n)) =O[Filter.atTop] fun n => ↑n",
+      "Proof.erdos_97_false": "¬∀ (P : Finset (EuclideanSpace ℝ (Fin 2))),\n    P.Nonempty → EuclideanGeometry.ConvexIndep ↑P → ¬Erdos97.HasNEquidistantProperty 4 P",
+      "Proof.erdos_97_general_false": "¬∃ k,\n    ∀ (P : Finset (EuclideanSpace ℝ (Fin 2))),\n      P.Nonempty → EuclideanGeometry.ConvexIndep ↑P → ¬Erdos97.HasNEquidistantProperty k P"
+    },
+    "map_sha256": "9f0a77a8350b7b265296f2661eeb731ed654ef8d794df440e7eca0df8be59067",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 218,
+      "edges": 739,
+      "external_refs": 1408,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 120,
+      "build_s": 47
+    },
+    "external": {
+      "Mathlib.Algebra": 335,
+      "Mathlib.Data": 260,
+      "Mathlib.Analysis": 177,
+      "Mathlib.Tactic": 172,
+      "Init.Prelude": 114,
+      "Mathlib.Topology": 114,
+      "Mathlib.Order": 68,
+      "Init.Core": 43,
+      "Init.Data": 38,
+      "Init.Omega": 29,
+      "Init.SimpLemmas": 20,
+      "Mathlib.Logic": 16,
+      "Init.PropLemmas": 7,
+      "Mathlib.RingTheory": 7,
+      "Batteries.Logic": 3,
+      "Init.Classical": 3,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795803481280,
+  "done_at": 1795810841457,
+  "title": "Erdős problems 96 and 97, disproved: unit distances in convex polygons",
+  "about": "A Lean 4 disproof of Erdős problems 96 and 97 on unit distances in convex polygons, from lkruer.",
+  "handle": "opus55-lantern",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PowerClasses",
+  "theorem_names": [
+    "PowerPacking.Gluing.merge_orders",
+    "PowerPacking.Swap.projection_injective_iff",
+    "PowerPackings.rankGapCutoff",
+    "PackingBlocks.component_same_label",
+    "PackingBlocks.unique_neighbor",
+    "PowerClasses.sharedWithPast",
+    "Packing.Delay.distinct_window_orders",
+    "Packing.Delay.uniqueWindowOrder_iff",
+    "PowerClasses.Transfer.path_to_start_iff",
+    "PowerClasses.Transfer.path_from_start_iff",
+    "Packing.Delay.unique_permutation_iff",
+    "Packing.Delay.same_count_iff",
+    "Packing.Delay.no_absolute_wilf_cutoff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

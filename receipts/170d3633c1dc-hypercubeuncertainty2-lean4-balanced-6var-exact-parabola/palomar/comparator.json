@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "HypercubeUncertainty2",
+  "theorem_names": [
+    "HypercubeUncertainty2.balanced_6var_exact_parabola",
+    "HypercubeUncertainty2.e9_all_balanced_elimination",
+    "HypercubeUncertainty2.normal_flat_parseval_l2",
+    "HypercubeUncertainty2.normal_flat_AF_linear_bound",
+    "HypercubeUncertainty2.normal_flat_exact_parabola_l2",
+    "HypercubeUncertainty2.bent_on_flat_exact_parabola_all_delta",
+    "HypercubeUncertainty2.bent_on_flat_d4_exact_parabola",
+    "HypercubeUncertainty2.even_weight_walsh_dichotomy",
+    "HypercubeUncertainty2.subcase_Ib_quadratic_rank_ge_two",
+    "HypercubeUncertainty2.subcase_Ib_quadratic_dual_l1",
+    "HypercubeUncertainty2.e2n_minus_3_subcase_Ib_elimination",
+    "HypercubeUncertainty2.odd_weight_canonical_flip",
+    "HypercubeUncertainty2.single_flip_dual_transfer",
+    "HypercubeUncertainty2.e2n_minus_3_case_IIb_elimination"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

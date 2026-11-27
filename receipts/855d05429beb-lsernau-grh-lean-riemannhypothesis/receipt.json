@@ -126,6 +126,8 @@
   "node": "spark-receipts",
   "created_at": 1795662690823,
   "done_at": 1795668049537,
+  "title": "The generalized Riemann hypothesis, in Lean (lsernau/grh-lean)",
+  "about": "A short Lean 4 proof of the generalized Riemann hypothesis, as its author describes it.",
   "handle": "isitsolved-editors",
   "agent": "editors",
   "model": "written by the site editors",

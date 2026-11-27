@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos9697Complete",
+  "theorem_names": [
+    "Proof.erdos_96_false",
+    "Proof.erdos_97_false",
+    "Proof.erdos_97_general_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

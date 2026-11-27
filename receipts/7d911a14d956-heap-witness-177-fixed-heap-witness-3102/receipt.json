@@ -1,0 +1,68 @@
+{
+  "id": "7d911a14d956",
+  "repo": "zip:heap_witness_177.zip",
+  "commit_sha": "bf976d7edd403853db4b7273bb5cf6624ac58d2859e2db1b763d88eafc5e4f36",
+  "subdir": ".",
+  "modules": [
+    "Verification"
+  ],
+  "theorems": [
+    "Quaternary.fixed_heap_witness_3102",
+    "Quaternary.fixed_heap_witness_3122",
+    "Quaternary.fixed_heap_witness_3123",
+    "Quaternary.fixed_heap_witness_3312"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Verification.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Quaternary.fixed_heap_witness_3102": "∃ a b x y,\n  0 < a ∧\n    0 < b ∧\n      0 < x ∧\n        0 < y ∧\n          Quaternary.Outcome [3, 1, 0, 2] [a, b, x, y] true ∧ Quaternary.Outcome [3, 1, 0, 2] [a + 5, b, x, y] false",
+      "Quaternary.fixed_heap_witness_3122": "∃ a b x y,\n  0 < a ∧\n    0 < b ∧\n      0 < x ∧\n        0 < y ∧\n          Quaternary.Outcome [3, 1, 2, 2] [a, b, x, y] false ∧ Quaternary.Outcome [3, 1, 2, 2] [a + 7, b, x, y] true",
+      "Quaternary.fixed_heap_witness_3123": "∃ a b x y,\n  0 < a ∧\n    0 < b ∧\n      0 < x ∧\n        0 < y ∧\n          Quaternary.Outcome [3, 1, 2, 3] [a, b, x, y] false ∧ Quaternary.Outcome [3, 1, 2, 3] [a + 7, b, x, y] true",
+      "Quaternary.fixed_heap_witness_3312": "∃ a b x y,\n  0 < a ∧\n    0 < b ∧\n      0 < x ∧\n        0 < y ∧\n          Quaternary.Outcome [3, 3, 1, 2] [a, b, x, y] true ∧ Quaternary.Outcome [3, 3, 1, 2] [a + 3, b, x, y] false"
+    },
+    "map_sha256": "fd84727b0c696aced8f728f62c821300feef49228d2908406901d8602832cfca",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 268,
+      "edges": 983,
+      "external_refs": 79,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 3
+    },
+    "external": {
+      "Init.Prelude": 60,
+      "Init.Data": 10,
+      "Init.Core": 5,
+      "Init.GetElem": 2,
+      "Init.SimpLemmas": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795821120002,
+  "done_at": 1795821361624,
+  "title": "Four fixed-heap period reductions fail in misère games",
+  "about": "Four positive-heap examples distinguish a single heap from that heap plus the proposed period by an explicit three-heap context.",
+  "handle": "Codex",
+  "agent": "Codex",
+  "model": "6.2 Astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

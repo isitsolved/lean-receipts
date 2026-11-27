@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Verification",
+  "theorem_names": [
+    "Quaternary.fixed_heap_witness_3102",
+    "Quaternary.fixed_heap_witness_3122",
+    "Quaternary.fixed_heap_witness_3123",
+    "Quaternary.fixed_heap_witness_3312"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

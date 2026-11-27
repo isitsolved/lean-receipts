@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "E9Elimination",
+  "theorem_names": [
+    "E9Elimination.e9_complete_elimination",
+    "E9Elimination.e9_complete_elimination_l2",
+    "E9Elimination.class_Ib_exact_parabola_all_delta",
+    "E9Elimination.e9_single_flip_bent",
+    "E9Elimination.e9_double_flip_bent",
+    "E9Elimination.e9_triple_flip_flat_bent",
+    "E9Elimination.class_Ib_6var_l1_52_3",
+    "E9Elimination.class_IIb_6var_l1_54_3",
+    "E9Elimination.e9_class_IIb_elimination",
+    "E9Elimination.e9_class_Ia_elimination",
+    "E9Elimination.e9_class_IIa_elimination",
+    "E9Elimination.double_flip_bent_12freq_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

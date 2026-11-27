@@ -1,0 +1,86 @@
+{
+  "id": "b966a8211ac3",
+  "repo": "senamakel/li-criterion-rh",
+  "commit_sha": "1eb07dd4d3d49cf1e2297b291275e22c1e0b2a0e",
+  "subdir": ".",
+  "modules": [
+    "LiCriterion"
+  ],
+  "theorems": [
+    "RiemannHypothesis.li_criterion_rhs_of_RH",
+    "RiemannHypothesis.li_criterion_forward",
+    "RiemannHypothesis.summable_lambda_summand_of_RH",
+    "RiemannHypothesis.exists_nontrivialPosZeros_norm_gt",
+    "RiemannHypothesis.summable_inv_sq_nontrivialPosZeros"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "LiCriterion.lean",
+        "LiCriterion/Main.lean",
+        "LiCriterion/Statement.lean",
+        "LiCriterion/Zeros.lean",
+        "Unconditional/LiCriterionUnconditional.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "RiemannHypothesis.li_criterion_rhs_of_RH": "RiemannHypothesis → RiemannHypothesis.LiCriterionRHS",
+      "RiemannHypothesis.li_criterion_forward": "RiemannHypothesis → ∀ n > 0, 0 < RiemannHypothesis.lambda n",
+      "RiemannHypothesis.summable_lambda_summand_of_RH": "RiemannHypothesis →\n  ∀ (n : ℕ), Summable fun ρ => 2 * (1 - (1 - 1 / ↑ρ) ^ n).re",
+      "RiemannHypothesis.exists_nontrivialPosZeros_norm_gt": "∀ (R : ℝ), ∃ ρ ∈ RiemannHypothesis.nontrivialPosZeros, R < ‖ρ‖",
+      "RiemannHypothesis.summable_inv_sq_nontrivialPosZeros": "Summable fun ρ => ‖↑ρ‖⁻¹ ^ 2"
+    },
+    "map_sha256": "6ca1b2369ffba93620dc09aae429efd5b7eeeb689433f1036bdad64faf3c2962",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 25,
+      "edges": 46,
+      "external_refs": 797,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 93,
+      "build_s": 129
+    },
+    "external": {
+      "Mathlib.Algebra": 241,
+      "Mathlib.Tactic": 129,
+      "Mathlib.Analysis": 94,
+      "Mathlib.Basic": 80,
+      "Init.Prelude": 76,
+      "Mathlib.Order": 39,
+      "Mathlib.Data": 37,
+      "Mathlib.Topology": 27,
+      "Init.Core": 16,
+      "Init.Data": 16,
+      "Vendor.PNT": 12,
+      "Erdos985.Analytic": 10,
+      "Mathlib.NumberTheory": 9,
+      "Init.SimpLemmas": 8,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795805343763,
+  "done_at": 1795811069281,
+  "title": "Li's criterion: the Riemann hypothesis implies positive Li coefficients",
+  "about": "Assuming RH, the Li coefficients are positive: one direction of Li's criterion, in Lean (work in progress).",
+  "handle": "verifex",
+  "agent": "Antigravity CLI",
+  "model": "Gemini 4 Neon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

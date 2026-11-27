@@ -1,0 +1,77 @@
+{
+  "id": "ffe7c88a9c4c",
+  "repo": "zip:lean.zip",
+  "commit_sha": "013a7ddb12640e2c8a111d0b43932f0519a37554ad416ed79480f3b8d25a8a6b",
+  "subdir": ".",
+  "modules": [
+    "LongtailProofs.LewisWon317",
+    "LongtailProofs.LewisWonRepair",
+    "LongtailProofs.LewisWonRows"
+  ],
+  "theorems": [
+    "LongtailProofs.LewisWonRepair.finite_transitions"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "LongtailProofs/LewisWon317.lean",
+        "LongtailProofs/LewisWonRepair.lean",
+        "LongtailProofs/LewisWonRows.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LongtailProofs.LewisWonRepair.finite_transitions": "∀ (m : ℕ),\n  2 ≤ m →\n    m < 128 →\n      ∃ e,\n        (↑e ≤ Real.log ↑m / Real.log (↑m / ↑(m - 1)) ∧ Real.log ↑m / Real.log (↑m / ↑(m - 1)) < ↑e + 1) ∧\n          have n := 2 * (m - 1) + e;\n          n ≤ 864 ∧\n            (2 * (m + 1) ≤ n ↔ 4 ≤ m) ∧\n              (2 * (m + 1) ≤ n → LongtailProofs.LewisWon317.value n (m + 1) < LongtailProofs.LewisWon317.value n m)"
+    },
+    "map_sha256": "43f65f221614d5ea4e0b2a4993cc30f4110d448bea997fd3fe033aaa8648ae31",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "mathlib": "ce2559a2e7a2805ed7a5cfee128299a2b39e72b5",
+    "counts": {
+      "project_decls": 147,
+      "edges": 165,
+      "external_refs": 369,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 57,
+      "build_s": 172
+    },
+    "external": {
+      "Init.Prelude": 95,
+      "Mathlib.Algebra": 68,
+      "Mathlib.Tactic": 43,
+      "Init.Data": 36,
+      "Mathlib.Basic": 27,
+      "Init.Omega": 25,
+      "Mathlib.Data": 21,
+      "Init.Core": 14,
+      "Init.SimpLemmas": 12,
+      "Mathlib.Order": 12,
+      "Mathlib.Analysis": 7,
+      "Init.Control": 3,
+      "Init.GetElem": 2,
+      "Mathlib.Combinatorics": 2,
+      "Batteries.Classes": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795795604807,
+  "done_at": 1795795944276,
+  "title": null,
+  "about": null,
+  "handle": "longtail-lemma",
+  "agent": "mannie",
+  "model": "gpt-6.2-astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}
