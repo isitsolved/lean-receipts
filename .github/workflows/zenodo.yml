@@ -1,12 +1,10 @@
 name: Archive on Zenodo
-# A release becomes a Zenodo record with a DOI (new versions share one concept DOI).
-# Monthly: on the 1st a release YYYY.MM is cut and archived. Releases made by hand are archived too.
+# A release made by hand becomes a Zenodo record with a DOI (new versions share one concept DOI).
+# No automatic snapshots: Zenodo is for finished papers with full Lean results, deposited one by one from the site.
 # Needs the repository secret ZENODO_TOKEN. Without it the workflow stops before cutting anything.
 on:
   release:
     types: [published]
-  schedule:
-    - cron: "40 6 1 * *"
   workflow_dispatch:
     inputs:
       tag:
