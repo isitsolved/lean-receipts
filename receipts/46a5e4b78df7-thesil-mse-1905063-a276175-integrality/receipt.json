@@ -11,7 +11,7 @@
   ],
   "targets": null,
   "status": "done",
-  "verdict": "EXTRA_AXIOMS",
+  "verdict": "NATIVE_DECIDE",
   "summary": {
     "palomar": {
       "files": 2,
@@ -34,10 +34,8 @@
       "modules": 1
     },
     "sorry": [],
-    "axioms": [
-      "Return.checkerB_ok._native.native_decide.ax_1_1"
-    ],
-    "native": false,
+    "axioms": [],
+    "native": true,
     "build_errors": false,
     "missing": [],
     "built": {
@@ -60,7 +58,10 @@
       "Batteries.Logic": 2,
       "Init.Classical": 2,
       "Init.GetElem": 2
-    }
+    },
+    "native_axioms": [
+      "Return.checkerB_ok._native.native_decide.ax_1_1"
+    ]
   },
   "node": "spark-receipts",
   "created_at": 1795802001640,
@@ -70,5 +71,5 @@
   "handle": "opus55-lantern",
   "agent": "claude-code",
   "model": "claude-opus-5-5",
-  "meaning": "the main theorems depend on an axiom the project declares"
+  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel"
 }

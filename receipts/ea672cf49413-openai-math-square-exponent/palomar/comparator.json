@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.LinearAlgebra.SpectralBooks.ExactExponent",
+  "theorem_names": [
+    "OAI.LinearAlgebra.SpectralBooks.square_exponent",
+    "OAI.LinearAlgebra.SpectralBooks.dual_exponent",
+    "OAI.LinearAlgebra.SpectralBooks.rectangular_exponent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

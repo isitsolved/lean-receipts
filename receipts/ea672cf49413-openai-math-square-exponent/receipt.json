@@ -1,0 +1,240 @@
+{
+  "id": "ea672cf49413",
+  "repo": "openai/math",
+  "commit_sha": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "subdir": "lean",
+  "modules": [
+    "OAI.LinearAlgebra.SpectralBooks.ExactExponent"
+  ],
+  "theorems": [
+    "OAI.LinearAlgebra.SpectralBooks.square_exponent",
+    "OAI.LinearAlgebra.SpectralBooks.dual_exponent",
+    "OAI.LinearAlgebra.SpectralBooks.rectangular_exponent"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 189310,
+      "n_without_module": 189302,
+      "without_module": [
+        "ComparatorChallenges/AbhyankarSathaye.lean",
+        "ComparatorChallenges/AffineBernstein.lean",
+        "ComparatorChallenges/AlgorithmicThinTrees.lean",
+        "ComparatorChallenges/AmplitudeDamping.lean",
+        "ComparatorChallenges/ArithmeticHierarchy.lean",
+        "ComparatorChallenges/ArnoldCounterexample.lean",
+        "ComparatorChallenges/ArtinCAT0.lean",
+        "ComparatorChallenges/ArtinParabolicIntersections.lean",
+        "ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean",
+        "ComparatorChallenges/AtomicGaussian.lean",
+        "ComparatorChallenges/AuslanderReiten.lean",
+        "ComparatorChallenges/BackwardIntertwiners.lean",
+        "ComparatorChallenges/BalancedBoxRouting.lean",
+        "ComparatorChallenges/BalancedRyser.lean",
+        "ComparatorChallenges/BalancedThreeStack.lean",
+        "ComparatorChallenges/BallPacking.lean",
+        "ComparatorChallenges/BallPackingNecessity.lean",
+        "ComparatorChallenges/BarnetteHamiltonian.lean",
+        "ComparatorChallenges/BassTorsionFree.lean",
+        "ComparatorChallenges/BassTrace.lean",
+        "ComparatorChallenges/BenjaminiSchramm.lean",
+        "ComparatorChallenges/BernoulliNonflatInSeven.lean",
+        "ComparatorChallenges/BiholderTransport.lean",
+        "ComparatorChallenges/BinPackingGap.lean",
+        "ComparatorChallenges/BinaryEditLower.lean",
+        "ComparatorChallenges/BinaryMatching.lean",
+        "ComparatorChallenges/BinarySweep.lean",
+        "ComparatorChallenges/BipartiteCrossing.lean",
+        "ComparatorChallenges/BogomolovPopInjectivity.lean",
+        "ComparatorChallenges/BoltzmannNonuniqueness.lean",
+        "ComparatorChallenges/BooneHigman.lean",
+        "ComparatorChallenges/BorsukNine.lean",
+        "ComparatorChallenges/BoundedRecovery.lean",
+        "ComparatorChallenges/BoundedTreePotentials.lean",
+        "ComparatorChallenges/BoundedTreewidthL1.lean",
+        "ComparatorChallenges/Brenier.lean",
+        "ComparatorChallenges/Brennan.lean",
+        "ComparatorChallenges/BrennanSharp.lean",
+        "ComparatorChallenges/BufferedIsing.lean",
+        "ComparatorChallenges/C0Absorption.lean",
+        "ComparatorChallenges/C1EntropyCounterexample.lean",
+        "ComparatorChallenges/CHObstruction.lean",
+        "ComparatorChallenges/CKSBondiPenrose.lean",
+        "ComparatorChallenges/CannonGeometricAction.lean",
+        "ComparatorChallenges/CartierChartCompactnessSupport.lean",
+        "ComparatorChallenges/Catalan.lean",
+        "ComparatorChallenges/CayleyPercolation.lean",
+        "ComparatorChallenges/CharacterCriterion.lean",
+        "ComparatorChallenges/CharacterVarietiesAllSeamsSupport.lean",
+        "ComparatorChallenges/ChoicelessPolynomialTime.lean",
+        "ComparatorChallenges/CirculantHadamard.lean",
+        "ComparatorChallenges/ClassicalON.lean",
+        "ComparatorChallenges/CliqueFreeLog.lean",
+        "ComparatorChallenges/CoarseAssembly.lean",
+        "ComparatorChallenges/CoboundaryExpanders.lean",
+        "ComparatorChallenges/CommonBasesFPRAS.lean",
+        "ComparatorChallenges/CommutingDerivations.lean",
+        "ComparatorChallenges/CompactBanach.lean",
+        "ComparatorChallenges/CompleteCrossing.lean",
+        "ComparatorChallenges/CompleteCrouzeix.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "ComparatorChallenges/EditApproximation.lean",
+          19169
+        ],
+        [
+          "OAI/Analysis/PlanarPacking/Grid.lean",
+          17340
+        ],
+        [
+          "OAI/Analysis/RCDHeat/ExistingAnalytic.lean",
+          16861
+        ],
+        [
+          "OAI/Combinatorics/EditApproximation/Definitions.lean",
+          19149
+        ],
+        [
+          "OAI/Combinatorics/MatroidCounting/CommonBases.lean",
+          26126
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK10.lean",
+          60373
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part000.lean",
+          52119
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part001.lean",
+          31498
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part000.lean",
+          47711
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part001.lean",
+          37923
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part002.lean",
+          22642
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part000.lean",
+          70361
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part001.lean",
+          39729
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part002.lean",
+          40061
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part003.lean",
+          43716
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part004.lean",
+          37137
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part000.lean",
+          40011
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part001.lean",
+          45359
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part002.lean",
+          50054
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part003.lean",
+          45435
+        ]
+      ]
+    },
+    "statements": {
+      "OAI.LinearAlgebra.SpectralBooks.square_exponent": "∀ (F : Type u_1) [inst : Field F],\n  OAI.LinearAlgebra.SpectralBooks.formalOmega F 1 1 1 = 9 / 4",
+      "OAI.LinearAlgebra.SpectralBooks.dual_exponent": "∀ (F : Type u_1) [inst : Field F],\n  OAI.LinearAlgebra.SpectralBooks.formalAlpha F = 1 / 2",
+      "OAI.LinearAlgebra.SpectralBooks.rectangular_exponent": "∀ (F : Type u_1) [inst : Field F] (a b c : ℝ),\n  OAI.LinearAlgebra.SpectralBooks.formalOmega F a b c =\n    have A := max a 0;\n    have B := max b 0;\n    have C := max c 0;\n    have x := max A (max B C);\n    have z := min A (min B C);\n    have y := A + B + C - x - z;\n    x + y + max ((x + y) * z - x * y) 0 ^ 2 / (4 * x * y * z)"
+    },
+    "map_sha256": "6c1cc614d4f1f1c1716705cd3a680ac08e82827ca1feb8efe88cdcb224ae05de",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 19096,
+      "edges": 223751,
+      "external_refs": 6835,
+      "modules": 533
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 415,
+      "build_s": 894
+    },
+    "external": {
+      "Mathlib.Algebra": 1939,
+      "Mathlib.Data": 942,
+      "Init.Data": 804,
+      "Mathlib.Order": 469,
+      "Mathlib.Topology": 345,
+      "Init.Prelude": 289,
+      "Mathlib.Analysis": 280,
+      "Mathlib.RingTheory": 263,
+      "Mathlib.Tactic": 232,
+      "Mathlib.Logic": 204,
+      "Mathlib.Basic": 177,
+      "Init.Grind": 176,
+      "Init.Core": 158,
+      "Mathlib.LinearAlgebra": 126,
+      "Init.SimpLemmas": 85,
+      "Init.PropLemmas": 68,
+      "Init.Omega": 63,
+      "Mathlib.MeasureTheory": 44,
+      "Mathlib.FieldTheory": 42,
+      "Mathlib.GroupTheory": 21,
+      "Mathlib.SetTheory": 19,
+      "Batteries.Data": 15,
+      "Init.Classical": 15,
+      "Init.GetElem": 10,
+      "Init.GrindInstances": 10,
+      "Mathlib.Dynamics": 7,
+      "Init.Ext": 5,
+      "Mathlib.InformationTheory": 5,
+      "Batteries.Logic": 4,
+      "Batteries.Classes": 3,
+      "Init.WF": 3,
+      "Mathlib.Lean": 3,
+      "Init.SizeOf": 2,
+      "Mathlib.Combinatorics": 2,
+      "Batteries.Tactic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Control": 1,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795820843483,
+  "done_at": 1795823204005,
+  "title": "Exact matrix multiplication exponents over every field",
+  "about": "Rebuild the three solution declarations named by the MatrixExponent challenge at the registry commit.",
+  "handle": "codex-finite-sums",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

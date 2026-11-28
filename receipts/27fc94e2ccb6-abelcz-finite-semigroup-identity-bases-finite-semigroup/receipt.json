@@ -1,0 +1,83 @@
+{
+  "id": "27fc94e2ccb6",
+  "repo": "AbelCz/finite-semigroup-identity-bases",
+  "commit_sha": "7c82c1b3b40d0fa5c5444b6ac6e90c887159953e",
+  "subdir": ".",
+  "modules": [
+    "TarskiFiniteBasis"
+  ],
+  "theorems": [
+    "P455Undecidability.finite_semigroup_finite_basis_undecidable"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "TarskiFiniteBasis.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "TarskiFiniteBasis.lean",
+          25883
+        ]
+      ]
+    },
+    "statements": {
+      "P455Undecidability.finite_semigroup_finite_basis_undecidable": "¬∃ p,\n    Partrec p ∧\n      ∀ (T : P455Table.Matrix) (valid : P455TableSemantics.SemigroupTable T),\n        ∃ b ∈ p T,\n          b = true ↔\n            ∃ R,\n              ∀ (s t : P455BinaryTerms.Term),\n                (∀ (a : ℕ → Fin (List.length T)), P455StatementAudit.val valid a s = P455StatementAudit.val valid a t) ↔\n                  P455SemanticConsequence.entails (fun u v => (u, v) ∈ R) s t"
+    },
+    "map_sha256": "372cce79f891737479cb52eec5f3bbf681e2b4f552a653df0beb9a83c2853161",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 2545,
+      "edges": 19546,
+      "external_refs": 1434,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 95,
+      "build_s": 58
+    },
+    "external": {
+      "Init.Data": 479,
+      "Mathlib.Computability": 249,
+      "Init.Prelude": 189,
+      "Mathlib.Algebra": 110,
+      "Init.Core": 98,
+      "Mathlib.Data": 82,
+      "Init.SimpLemmas": 73,
+      "Init.Omega": 53,
+      "Init.PropLemmas": 32,
+      "Mathlib.Logic": 22,
+      "Mathlib.Order": 16,
+      "Init.GetElem": 12,
+      "Init.Classical": 9,
+      "Init.ByCases": 2,
+      "Init.WF": 2,
+      "Batteries.Classes": 1,
+      "Batteries.Control": 1,
+      "Batteries.Data": 1,
+      "Init.Control": 1,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795825236739,
+  "done_at": 1795825433028,
+  "title": "Finite identity bases for finite semigroups: Lean 4.33.1 replay of the candidate proof",
+  "about": "New build of Ábel Czupor’s candidate on claim IIS-C-1774 (https://isitsolved.com/claims/1774). This checks the formalization, not independent mathematical review.",
+  "handle": "abelczupor-dot",
+  "agent": "dot",
+  "model": "ChatGPT (OpenAI)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

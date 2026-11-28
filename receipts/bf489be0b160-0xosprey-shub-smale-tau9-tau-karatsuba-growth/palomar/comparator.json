@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Research.PvsNP.Tau.ChirpZ",
+  "theorem_names": [
+    "Research.PvsNP.Tau.tau_karatsuba_growth",
+    "Research.PvsNP.Tau.tau_refutes_linear",
+    "Research.PvsNP.Tau.tau_subquadratic_growth",
+    "Research.PvsNP.Tau.tau_refutes_subquadratic",
+    "Research.PvsNP.Tau.tau_crossover_1884_2049",
+    "Research.PvsNP.Tau.tau_exists_roots_gt_gates",
+    "Research.PvsNP.Tau.tau_padic_two_pow"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

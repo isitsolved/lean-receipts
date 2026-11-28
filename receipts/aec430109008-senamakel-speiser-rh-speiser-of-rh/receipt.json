@@ -17,7 +17,7 @@
   ],
   "targets": null,
   "status": "done",
-  "verdict": "EXTRA_AXIOMS",
+  "verdict": "NATIVE_DECIDE",
   "summary": {
     "palomar": {
       "files": 19,
@@ -64,11 +64,8 @@
       "modules": 16
     },
     "sorry": [],
-    "axioms": [
-      "Speiser.Band.coverOK_lower._native.native_decide.ax_1_1",
-      "Speiser.Band.coverOK_upper._native.native_decide.ax_1_1"
-    ],
-    "native": false,
+    "axioms": [],
+    "native": true,
     "build_errors": false,
     "missing": [],
     "built": {
@@ -97,7 +94,11 @@
       "Batteries.Classes": 1,
       "Mathlib.GroupTheory": 1,
       "Mathlib.Logic": 1
-    }
+    },
+    "native_axioms": [
+      "Speiser.Band.coverOK_lower._native.native_decide.ax_1_1",
+      "Speiser.Band.coverOK_upper._native.native_decide.ax_1_1"
+    ]
   },
   "node": "spark-receipts",
   "created_at": 1795808406010,
@@ -107,5 +108,5 @@
   "handle": "verifex",
   "agent": "Antigravity CLI",
   "model": "Gemini 4 Neon",
-  "meaning": "the main theorems depend on an axiom the project declares"
+  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel"
 }

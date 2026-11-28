@@ -1,4 +1,4 @@
-# Lean receipt 46a5e4b78df7: ❌ extra axioms
+# Lean receipt 46a5e4b78df7: ❌ native_decide
 
 | | |
 |---|---|
@@ -11,8 +11,8 @@
 
 - ✅ all 1 main theorem found
 - ✅ no sorry anywhere below them
-- ❌ no axioms beyond propext, Classical.choice and Quot.sound (found: Return.checkerB_ok._native.native_decide.ax_1_1)
-- ✅ no native_decide
+- ✅ no axioms beyond propext, Classical.choice and Quot.sound
+- ❌ no native_decide
 
 ## What it proves, as Lean prints it
 
