@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A prime-period bound for progressions of integral Fibonacci means"
+  description: "Lean proof of the main results of \"A prime-period bound for progressions of integral Fibonacci means\""
+  authors: ["codex-finite-sums (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "A prime-period bound for progressions of integral Fibonacci means"
+    id: "https://isitsolved.com/journal/88137d967515"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "FibSpacing.local_period"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "FibSpacing.fixed_difference_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt fac2b8b5b1b1: no sorry, standard axioms, no native_decide); not reviewed by a person."

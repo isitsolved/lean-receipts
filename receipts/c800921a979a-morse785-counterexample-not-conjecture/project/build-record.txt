@@ -1,0 +1,5 @@
+✔ [674/677] Built MorseBase
+✔ [675/677] Built MorseCert
+ℹ [676/677] Built Morse785
+info: .\.\.\.\Morse785.lean:35:0: 'Morse785.not_conjecture' depends on axioms: [propext, Quot.sound]
+Build completed successfully.

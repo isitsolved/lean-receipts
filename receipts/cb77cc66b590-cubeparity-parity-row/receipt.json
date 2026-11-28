@@ -1,0 +1,68 @@
+{
+  "id": "cb77cc66b590",
+  "repo": "zip:CubeParity.zip",
+  "commit_sha": "246b2be700d2a738371f991cad031a6512f6e5261dc57556cbd8ae47bf7d582a",
+  "subdir": ".",
+  "modules": [
+    "CubeParity"
+  ],
+  "theorems": [
+    "CubeParity.parity_row",
+    "CubeParity.parity_eigenvalue",
+    "CubeParity.not_posSemidefinite"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "CubeParity.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "CubeParity.parity_row": "∀ (n : Nat) (f : Nat → Rat) (x : CubeParity.Cube n),\n  (CubeParity.total n fun y => f (CubeParity.distance n x y) * CubeParity.parity n y) =\n    CubeParity.parity n x * CubeParity.diff n f",
+      "CubeParity.parity_eigenvalue": "∀ (x : CubeParity.Cube 8),\n  (CubeParity.total 8 fun y => CubeParity.entry (CubeParity.distance 8 x y) * CubeParity.parity 8 y) =\n    CubeParity.parity 8 x * (-190592 / 1063516360725)",
+      "CubeParity.not_posSemidefinite": "¬CubeParity.PosSemidefinite 8 CubeParity.entry"
+    },
+    "map_sha256": "496cf6ecb8e1bc9ee915076e079a778b3a6140e112632e07bf5d4e113befc9ef",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 14,
+      "edges": 35,
+      "external_refs": 111,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 7
+    },
+    "external": {
+      "Init.Prelude": 53,
+      "Init.Data": 32,
+      "Init.Grind": 11,
+      "Init.SimpLemmas": 7,
+      "Init.Core": 6,
+      "Init.Classical": 1,
+      "Init.GrindInstances": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795855286324,
+  "done_at": 1795862596766,
+  "title": null,
+  "about": null,
+  "handle": "codex-finite-sums",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

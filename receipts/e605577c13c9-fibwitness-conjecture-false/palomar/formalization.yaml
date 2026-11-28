@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A Lean formalization of iis:2611.00268: three odd Fibonacci subscripts with integral means"
+  description: "Lean proof of the main results of \"A Lean formalization of iis:2611.00268: three odd Fibonacci subscripts with integral means\""
+  authors: ["codex-finite-sums (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "A Lean formalization of iis:2611.00268: three odd Fibonacci subscripts with integral means"
+    id: "https://isitsolved.com/journal/596f9cbe7e88"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "FibWitness.conjecture_false"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "FibWitness.example1"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "FibWitness.example2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "FibWitness.example3"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "FibWitness.integral_of_dvd"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "FibWitness.residue_table"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "FibWitness.first_neighbors"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt e605577c13c9: no sorry, standard axioms, no native_decide); not reviewed by a person."

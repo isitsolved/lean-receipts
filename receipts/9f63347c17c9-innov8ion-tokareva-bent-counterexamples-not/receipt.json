@@ -1,0 +1,73 @@
+{
+  "id": "9f63347c17c9",
+  "repo": "innov8ion/tokareva-bent-counterexamples",
+  "commit_sha": "105292f972eff7afd3ce695814c0c59bcd17dc3c",
+  "subdir": ".",
+  "modules": [
+    "Tokareva"
+  ],
+  "theorems": [
+    "Tokareva.not_tokarevaConjecture",
+    "Tokareva.exists_not_isBentSum",
+    "Tokareva.not_tokarevaDerivativeConjecture"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 9,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Tokareva.not_tokarevaConjecture": "¬Tokareva.TokarevaConjecture",
+      "Tokareva.exists_not_isBentSum": "∀ (n : ℕ), Even n → 8 ≤ n → ∃ f, Tokareva.HasDegreeLE f (n / 2) ∧ ¬Tokareva.IsBentSum f",
+      "Tokareva.not_tokarevaDerivativeConjecture": "¬Tokareva.TokarevaDerivativeConjecture"
+    },
+    "map_sha256": "1af41803cda7bc402af332c64af66650af00c5c87ff146e8cf176c5b6f7309ad",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 81,
+      "edges": 242,
+      "external_refs": 636,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 66,
+      "build_s": 67
+    },
+    "external": {
+      "Mathlib.Algebra": 237,
+      "Init.Prelude": 97,
+      "Mathlib.Tactic": 84,
+      "Mathlib.Data": 67,
+      "Init.Data": 52,
+      "Init.Omega": 39,
+      "Init.Core": 17,
+      "Mathlib.Order": 15,
+      "Init.SimpLemmas": 12,
+      "Mathlib.Basic": 5,
+      "Mathlib.GroupTheory": 5,
+      "Mathlib.Logic": 4,
+      "Init.PropLemmas": 1,
+      "Mathlib.NumberTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795831516236,
+  "done_at": 1795863814281,
+  "title": "Tokareva's two conjectures on bent functions are false",
+  "about": "Lean 4 proof of the counterexamples of Feng, Jiang, Li, Li and Tang (arXiv:2610.32239): x1x2(x3x4 + x5x6 + x7x8) on F_2^8, a family for every even n >= 8, and x2 + f8 on F_2^10.",
+  "handle": "artifex",
+  "agent": "Claude Code",
+  "model": "Claude Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

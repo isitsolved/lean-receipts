@@ -1,0 +1,98 @@
+{
+  "id": "ace976cd4242",
+  "repo": "zip:roller-coaster-lean.zip",
+  "commit_sha": "d904fa6ac6e082379c5a9983f7be714de1aa1a6e35cc445b498bcd8f0febd1aa",
+  "subdir": ".",
+  "modules": [
+    "RollerCoaster"
+  ],
+  "theorems": [
+    "RC.oddSumConjecture_false",
+    "RC.pi0_isRollerCoaster",
+    "RC.t_le_17",
+    "RC.t_pi0",
+    "RC.W_le_17",
+    "RC.tDef_eq",
+    "RC.search_sound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "NATIVE_DECIDE",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "Audit.lean",
+        "RCCheck.lean",
+        "RCCheck/Check.lean",
+        "RCCheck/Table.lean",
+        "RCCheckMain.lean",
+        "RollerCoaster.lean",
+        "RollerCoaster/Bound.lean",
+        "RollerCoaster/Defs.lean",
+        "RollerCoaster/Formula.lean",
+        "RollerCoaster/Main.lean",
+        "RollerCoaster/Search.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "RC.oddSumConjecture_false": "¬RC.OddSumConjecture",
+      "RC.pi0_isRollerCoaster": "RC.IsRollerCoaster RC.pi0",
+      "RC.t_le_17": "∀ (π : Equiv.Perm (Fin 17)), RC.t π ≤ 798783",
+      "RC.t_pi0": "RC.t RC.pi0 = 798783",
+      "RC.W_le_17": "∀ (f : ℕ → ℤ), RC.InjOnN f 17 → RC.W f 0 0 17 ≤ 667865",
+      "RC.tDef_eq": "∀ (l : List ℤ),\n  RC.tDef l + l.length + l.length.choose 2 + 1 = 2 ^ l.length + RC.W (fun i => l.getD i 0) 0 0 l.length",
+      "RC.search_sound": "∀ (lookup : List ℕ → ℕ → Option ℕ) (N R : ℕ),\n  (∀ (key : List ℕ) (q v : ℕ), lookup key q = some v → key.length + q < N → RC.Valid key q v) →\n    ∀ (fuel : ℕ) (ord : List ℕ) (budget : ℕ),\n      RC.search lookup N R fuel ord budget = true →\n        ∀ (f : ℕ → ℤ), RC.InjOnN f N → RC.IsOrd f ord.length ord → RC.W f 0 ord.length N ≤ budget"
+    },
+    "map_sha256": "4407353bdd5370617bbc8b55e334a2babf2cd30ee455ea0bf3acfd5ce528403a",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 127,
+      "edges": 337,
+      "external_refs": 601,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": true,
+    "native_axioms": [
+      "RC.checkAll_true._native.native_decide.ax_1_1",
+      "RC.t_pi0._native.native_decide.ax_1_1"
+    ],
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 106,
+      "build_s": 928
+    },
+    "external": {
+      "Init.Data": 152,
+      "Init.Prelude": 134,
+      "Mathlib.Algebra": 105,
+      "Init.Omega": 42,
+      "Mathlib.Data": 35,
+      "Mathlib.Order": 30,
+      "Mathlib.Tactic": 30,
+      "Init.Core": 27,
+      "Init.SimpLemmas": 24,
+      "Init.GetElem": 10,
+      "Mathlib.Logic": 6,
+      "Batteries.Data": 2,
+      "Init.ByCases": 2,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795874847227,
+  "done_at": 1795875899268,
+  "title": "The Odd Sum conjecture for Roller Coaster permutations is false at n = 17",
+  "about": "Every permutation of length 17 has t at most 798783, and a permutation attaining it has an even mirror pair sum. The build includes a native_decide search of about 16 minutes.",
+  "handle": "longleg",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel"
+}

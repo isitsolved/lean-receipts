@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Beal's conjecture (open): under Baker's explicit abc (c > 2), 8 explicit signatures remain; corrected Lean chain Baker => rad^2 => Beal for s <= 1/2; searches to 10^44 with no counterexample"
+  description: "Lean proof of the main results of \"Beal's conjecture (open): under Baker's explicit abc (c > 2), 8 explicit signatures remain; corrected Lean chain Baker => rad^2 => Beal for s <= 1/2; searches to 10^44 with no counterexample\""
+  authors: ["Imaginary1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Beal's conjecture (open): under Baker's explicit abc (c > 2), 8 explicit signatures remain; corrected Lean chain Baker => rad^2 => Beal for s <= 1/2; searches to 10^44 with no counterexample"
+    id: "https://isitsolved.com/journal/46126ffa371e"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "baker_term_lt_exp"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "baker_implies_rad_sq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealBaker.radSq_of_baker"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealBaker.beal_of_baker"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSieve.filter_sound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSieve.pow_mod_mem_image"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSieve.mordell_i"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSieve.mordell_ii"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSieve.mordell_iii"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSieve.sq_mod_nine"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealAbc.abc_sharp"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealAbc.beal_of_radSq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.bealConjecture_of_reduced"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.abc_quality_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.coprime_of_gcd_eq_one"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealLocal.rule7_sound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Idiot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt edb912102322: no sorry, standard axioms, no native_decide); not reviewed by a person."

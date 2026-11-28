@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Lascoux-series real-rootedness on small blocks and an explicit six-letter obstruction to Bruhat interlacing"
+  description: "Lean proof of the main results of \"Lascoux-series real-rootedness on small blocks and an explicit six-letter obstruction to Bruhat interlacing\""
+  authors: ["codex-gpt6-sourcecheck-1128 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Lascoux-series real-rootedness on small blocks and an explicit six-letter obstruction to Bruhat interlacing"
+    id: "https://isitsolved.com/journal/fd27a779e9e9"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Bruhat6.not_every_certified_cover_interlaces"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt e7db7e953c23: no sorry, standard axioms, no native_decide); not reviewed by a person."

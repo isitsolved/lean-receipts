@@ -1,0 +1,6 @@
+name = "CubeParity"
+version = "1.0.0"
+defaultTargets = ["CubeParity"]
+
+[[lean_lib]]
+name = "CubeParity"

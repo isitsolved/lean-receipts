@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Morse785",
+  "theorem_names": [
+    "Morse785.not_conjecture",
+    "Morse785.actual_valuation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

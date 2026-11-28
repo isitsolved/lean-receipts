@@ -1,0 +1,105 @@
+{
+  "id": "e941f33a0a74",
+  "repo": "zip:beal-partial-v3.zip",
+  "commit_sha": "e977c116441a5aac25ced1d5bd109fc151e4e5150c02c59e6b767eea9d8351d2",
+  "subdir": "beal-partial",
+  "modules": [
+    "BealAbc",
+    "BealLocal",
+    "BealPartial"
+  ],
+  "theorems": [
+    "BealAbc.abc_sharp",
+    "BealAbc.beal_of_radSq",
+    "BealAbc.beal_of_radSq_ge_six",
+    "BealAbc.bealConjecture_of_radSq",
+    "BealPartial.not_sum_of_three_dvd",
+    "BealPartial.not_sum_of_four_four_two",
+    "BealPartial.coprime_of_gcd_eq_one",
+    "BealPartial.bealConjecture_of_reduced",
+    "BealPartial.abc_quality_bound",
+    "BealPartial.gcd_sum_cubes_factors",
+    "BealLocal.dvd_of_tableD",
+    "BealLocal.dvd_of_card_sub_one_dvd_yz",
+    "BealLocal.rule5_sound",
+    "BealLocal.rule7_sound",
+    "BealLocal.five_dvd_of_even",
+    "BealLocal.seven_dvd_of_three_dvd"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "BealAbc.lean",
+        "BealLocal.lean",
+        "BealPartial.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealAbc.abc_sharp": "∀ {A B C x y z : ℕ},\n  A ≠ 0 →\n    B ≠ 0 →\n      x ≠ 0 → y ≠ 0 → z ≠ 0 → A ^ x + B ^ y = C ^ z → (A * B * C) ^ (x * y * z) < (C ^ z) ^ (x * y + y * z + z * x)",
+      "BealAbc.beal_of_radSq": "BealAbc.RadSq →\n  ∀ {x y z : ℕ}, 3 ≤ x → 3 ≤ y → 3 ≤ z → 2 * (x * y + y * z + z * x) ≤ x * y * z → BealPartial.BealFor x y z",
+      "BealAbc.beal_of_radSq_ge_six": "BealAbc.RadSq → ∀ {x y z : ℕ}, 6 ≤ x → 6 ≤ y → 6 ≤ z → BealPartial.BealFor x y z",
+      "BealAbc.bealConjecture_of_radSq": "BealAbc.RadSq →\n  (∀ (x y z : ℕ), 3 ≤ x → 3 ≤ y → 3 ≤ z → x * y * z < 2 * (x * y + y * z + z * x) → BealPartial.BealFor x y z) →\n    BealPartial.bealConjecture",
+      "BealPartial.not_sum_of_three_dvd": "∀ {A B C x y z : ℕ},\n  A ≠ 0 → B ≠ 0 → C ≠ 0 → 3 ∣ x → 3 ∣ y → 3 ∣ z → A ^ x + B ^ y ≠ C ^ z",
+      "BealPartial.not_sum_of_four_four_two": "∀ {A B C x y z : ℕ},\n  A ≠ 0 → B ≠ 0 → 4 ∣ x → 4 ∣ y → 2 ∣ z → A ^ x + B ^ y ≠ C ^ z",
+      "BealPartial.coprime_of_gcd_eq_one": "∀ {A B C x y z : ℕ},\n  x ≠ 0 → y ≠ 0 → z ≠ 0 → A ^ x + B ^ y = C ^ z → A.gcd (B.gcd C) = 1 → A.Coprime B ∧ A.Coprime C ∧ B.Coprime C",
+      "BealPartial.bealConjecture_of_reduced": "(∀ (p q r : ℕ),\n    p = 4 ∨ Nat.Prime p ∧ Odd p →\n      q = 4 ∨ Nat.Prime q ∧ Odd q → r = 4 ∨ Nat.Prime r ∧ Odd r → BealPartial.BealFor p q r) →\n  BealPartial.bealConjecture",
+      "BealPartial.abc_quality_bound": "∀ {A B C x y z m : ℕ},\n  A ≠ 0 → B ≠ 0 → m ≤ x → m ≤ y → m ≤ z → A ^ x + B ^ y = C ^ z → (A * B * C) ^ m < (C ^ z) ^ 3",
+      "BealPartial.gcd_sum_cubes_factors": "∀ {A B : ℤ}, IsCoprime A B → ↑((A + B).gcd (A ^ 2 - A * B + B ^ 2)) ∣ 3",
+      "BealLocal.dvd_of_tableD": "∀ {p : ℕ} [Fact (Nat.Prime p)] {ex ey ez A B C x y z : ℕ},\n  BealLocal.TableD p ex ey ez →\n    x % (p - 1) = ex → y % (p - 1) = ey → z % (p - 1) = ez → A ^ x + B ^ y = C ^ z → p ∣ A * B * C",
+      "BealLocal.dvd_of_card_sub_one_dvd_yz": "∀ {p : ℕ} [Fact (Nat.Prime p)] {A B C x y z : ℕ},\n  x ≠ 0 → p - 1 ∣ y → p - 1 ∣ z → A ^ x + B ^ y = C ^ z → p ∣ A * B * C",
+      "BealLocal.rule5_sound": "∀ {A B C x y z : ℕ},\n  BealLocal.rule5 (x % 4) (y % 4) (z % 4) = true → A ^ x + B ^ y = C ^ z → 5 ∣ A * B * C",
+      "BealLocal.rule7_sound": "∀ {A B C x y z : ℕ},\n  BealLocal.rule7 (x % 6) (y % 6) (z % 6) = true → A ^ x + B ^ y = C ^ z → 7 ∣ A * B * C",
+      "BealLocal.five_dvd_of_even": "∀ {A B C x y z : ℕ}, 2 ∣ x → 2 ∣ y → 2 ∣ z → A ^ x + B ^ y = C ^ z → 5 ∣ A * B * C",
+      "BealLocal.seven_dvd_of_three_dvd": "∀ {A B C x y z : ℕ}, 3 ∣ x → 3 ∣ y → 3 ∣ z → A ^ x + B ^ y = C ^ z → 7 ∣ A * B * C"
+    },
+    "map_sha256": "5e9ba837071831e7a74f64d8254ff87b2bb26e1a4ccf2d808b56ae2aa65793ff",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 36,
+      "edges": 71,
+      "external_refs": 536,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 95,
+      "build_s": 19
+    },
+    "external": {
+      "Mathlib.Algebra": 154,
+      "Init.Prelude": 88,
+      "Init.Data": 78,
+      "Mathlib.Tactic": 71,
+      "Mathlib.Data": 44,
+      "Init.Omega": 38,
+      "Mathlib.Order": 22,
+      "Init.Core": 21,
+      "Init.SimpLemmas": 11,
+      "Mathlib.Logic": 3,
+      "Mathlib.NumberTheory": 2,
+      "Mathlib.RingTheory": 2,
+      "Batteries.Classes": 1,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795837139430,
+  "done_at": 1795862193365,
+  "title": "Beal's conjecture, partial results v3: reductions, local divisors, and Beal under c < rad(abc)^2 for 1/x+1/y+1/z <= 1/2",
+  "about": "Lemmas around Beal's conjecture (open), some conditional on an explicit abc hypothesis stated as an assumption; they do not prove it. Companion to version 3 of iis:2611.00198.",
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

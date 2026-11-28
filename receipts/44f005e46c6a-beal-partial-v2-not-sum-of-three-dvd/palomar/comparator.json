@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealLocal",
+  "theorem_names": [
+    "BealPartial.not_sum_of_three_dvd",
+    "BealPartial.not_sum_of_four_four_two",
+    "BealPartial.not_sum_of_common_dvd",
+    "BealPartial.coprime_of_gcd_eq_one",
+    "BealPartial.bealConjecture_of_reduced",
+    "BealPartial.abc_quality_bound",
+    "BealPartial.gcd_sum_cubes_factors",
+    "BealLocal.dvd_of_tableD",
+    "BealLocal.dvd_of_card_sub_one_dvd_yz",
+    "BealLocal.rule5_exact",
+    "BealLocal.rule7_exact",
+    "BealLocal.rule5_sound",
+    "BealLocal.rule7_sound",
+    "BealLocal.five_dvd_of_even",
+    "BealLocal.seven_dvd_of_three_dvd",
+    "BealLocal.fifteen_dvd_of_four_y_four"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

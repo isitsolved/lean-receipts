@@ -1,0 +1,12 @@
+name = "FibDen"
+version = "1.0.0"
+defaultTargets = ["FibDen"]
+
+[[lean_lib]]
+name = "FibDen"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+

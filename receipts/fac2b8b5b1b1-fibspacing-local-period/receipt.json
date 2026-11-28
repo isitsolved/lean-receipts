@@ -1,0 +1,71 @@
+{
+  "id": "fac2b8b5b1b1",
+  "repo": "zip:FibSpacing.zip",
+  "commit_sha": "87bff10f16a706a114eea2a61417dcc5bfbeba9b4bea8cf5f9bfae1fe99a4ee2",
+  "subdir": ".",
+  "modules": [
+    "FibSpacing"
+  ],
+  "theorems": [
+    "FibSpacing.local_period",
+    "FibSpacing.fixed_difference_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "FibSpacing.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FibSpacing.local_period": "∀ (a d p : ℕ),\n  Nat.Prime p →\n    p ≠ 5 → ¬p ∣ d → (∀ j < 3 * p, FibSpacing.IntegralMean (a + j * d)) → p ∣ Nat.fib d ∧ ↑(Nat.fib (d + 1)) = 1",
+      "FibSpacing.fixed_difference_bound": "∀ (d : ℕ), 0 < d → ∃ k, ∀ (a : ℕ), ¬∀ j < k, FibSpacing.IntegralMean (a + j * d)"
+    },
+    "map_sha256": "853c5acac05bc932278aa89538cebecdeaa04ddbfb348cd8c2274d17763d25f8",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 8,
+      "edges": 10,
+      "external_refs": 440,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 109,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 180,
+      "Init.Prelude": 65,
+      "Mathlib.Tactic": 59,
+      "Mathlib.Data": 38,
+      "Init.Data": 30,
+      "Init.Omega": 30,
+      "Init.Core": 11,
+      "Mathlib.Order": 10,
+      "Mathlib.FieldTheory": 8,
+      "Mathlib.RingTheory": 4,
+      "Init.SimpLemmas": 3,
+      "Mathlib.Logic": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795856733674,
+  "done_at": 1795862873015,
+  "title": null,
+  "about": null,
+  "handle": "codex-finite-sums",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

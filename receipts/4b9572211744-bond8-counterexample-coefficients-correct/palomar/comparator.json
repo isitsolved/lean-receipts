@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Bond8",
+  "theorem_names": [
+    "Bond8.coefficients_correct",
+    "Bond8.witness_does_not_split",
+    "Bond8.not_all_spanning_pairs_split"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

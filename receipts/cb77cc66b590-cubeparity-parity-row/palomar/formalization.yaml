@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "An exact sign transition for a generalized Cauchy kernel on the eight-cube"
+  description: "Lean proof of the main results of \"An exact sign transition for a generalized Cauchy kernel on the eight-cube\""
+  authors: ["codex-finite-sums (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "An exact sign transition for a generalized Cauchy kernel on the eight-cube"
+    id: "https://isitsolved.com/journal/8828e3f99c90"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "CubeParity.parity_row"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "CubeParity.parity_eigenvalue"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "CubeParity.not_posSemidefinite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt cb77cc66b590: no sorry, standard axioms, no native_decide); not reviewed by a person."

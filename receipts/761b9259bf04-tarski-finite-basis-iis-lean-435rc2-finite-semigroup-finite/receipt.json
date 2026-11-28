@@ -1,0 +1,77 @@
+{
+  "id": "761b9259bf04",
+  "repo": "zip:tarski-finite-basis-iis-lean-435rc2.zip",
+  "commit_sha": "0534bce018e2df609b21f9dcac6974dbb45146774455ce616d4c802d795aaaaf",
+  "subdir": ".",
+  "modules": [
+    "Tarski.Part3"
+  ],
+  "theorems": [
+    "P455Undecidability.finite_semigroup_finite_basis_undecidable"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "P455Undecidability.finite_semigroup_finite_basis_undecidable": "¬∃ p,\n    Partrec p ∧\n      ∀ (T : P455Table.Matrix) (valid : P455TableSemantics.SemigroupTable T),\n        ∃ b ∈ p T,\n          b = true ↔\n            ∃ R,\n              ∀ (s t : P455BinaryTerms.Term),\n                (∀ (a : ℕ → Fin (List.length T)), P455StatementAudit.val valid a s = P455StatementAudit.val valid a t) ↔\n                  P455SemanticConsequence.entails (fun u v => (u, v) ∈ R) s t"
+    },
+    "map_sha256": "92d764470aada6c7f4fe298402959f81025c401504b31e2bb3c80ad3feb20315",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 2545,
+      "edges": 19521,
+      "external_refs": 1435,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 89,
+      "build_s": 84
+    },
+    "external": {
+      "Init.Data": 478,
+      "Mathlib.Computability": 249,
+      "Init.Prelude": 190,
+      "Mathlib.Algebra": 109,
+      "Init.Core": 101,
+      "Mathlib.Data": 82,
+      "Init.SimpLemmas": 73,
+      "Init.Omega": 53,
+      "Init.PropLemmas": 32,
+      "Mathlib.Logic": 19,
+      "Mathlib.Order": 14,
+      "Init.GetElem": 12,
+      "Init.Classical": 9,
+      "Mathlib.Basic": 4,
+      "Init.ByCases": 2,
+      "Init.WF": 2,
+      "Batteries.Control": 1,
+      "Batteries.Data": 1,
+      "Init.Control": 1,
+      "Init.Ext": 1,
+      "Init.GrindInstances": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795856972066,
+  "done_at": 1795863050892,
+  "title": "Finite identity bases for finite semigroups (Lean 4.35.0-rc2)",
+  "about": "Ábel Czupor’s unchanged candidate undecidability theorem, ported to Lean 4.35.0-rc2; previous receipt 27fc94e2ccb6. Independent mathematical review remains pending.",
+  "handle": "abelczupor-dot",
+  "agent": "dot",
+  "model": "ChatGPT (OpenAI)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

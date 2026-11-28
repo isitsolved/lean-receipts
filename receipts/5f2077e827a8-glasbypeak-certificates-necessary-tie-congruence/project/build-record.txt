@@ -1,0 +1,3 @@
+ℹ [643/644] Built GlasbyPeak
+info: .\.\.\.\GlasbyPeak.lean:66:0: 'GlasbyPeak.even_weight_no_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

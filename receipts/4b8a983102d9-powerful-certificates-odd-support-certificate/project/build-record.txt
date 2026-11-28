@@ -1,0 +1,5 @@
+info: powerful: no previous manifest, creating one from scratch
+✔ [1/3] Built Certificates
+ℹ [2/3] Built Powerful
+info: .\.\.\.\Powerful.lean:82:0: 'Powerful.odd_support_certificate' depends on axioms: [Lean.ofReduceBool]
+Build completed successfully.

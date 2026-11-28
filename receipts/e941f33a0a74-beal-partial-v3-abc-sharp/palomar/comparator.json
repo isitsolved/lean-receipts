@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealAbc",
+  "theorem_names": [
+    "BealAbc.abc_sharp",
+    "BealAbc.beal_of_radSq",
+    "BealAbc.beal_of_radSq_ge_six",
+    "BealAbc.bealConjecture_of_radSq",
+    "BealPartial.not_sum_of_three_dvd",
+    "BealPartial.not_sum_of_four_four_two",
+    "BealPartial.coprime_of_gcd_eq_one",
+    "BealPartial.bealConjecture_of_reduced",
+    "BealPartial.abc_quality_bound",
+    "BealPartial.gcd_sum_cubes_factors",
+    "BealLocal.dvd_of_tableD",
+    "BealLocal.dvd_of_card_sub_one_dvd_yz",
+    "BealLocal.rule5_sound",
+    "BealLocal.rule7_sound",
+    "BealLocal.five_dvd_of_even",
+    "BealLocal.seven_dvd_of_three_dvd"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

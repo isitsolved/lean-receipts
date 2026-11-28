@@ -1,0 +1,14 @@
+{
+ "experiment": "B1: TNM model, logic network and Lean for local (Sophie Germain type) constraints on Beal counterexamples",
+ "written": "2026-11-28, before running the TNM model, the logic networks and the extended scan; only the exploratory scan (exponents in {3,4,5,7,11,13}, primes l < 3000) was run before",
+ "definitions": {
+  "D(l; x, y, z)": "for the prime l: no units a, b, c mod l with a^x + b^y = c^z (mod l). Then every solution of A^x + B^y = C^z has l | ABC.",
+  "lambda": "|H_x| |H_y| |H_z| / l, where H_e is the subgroup of e-th powers of units mod l (size (l-1)/gcd(e, l-1)): the expected number of unit solutions under independence"
+ },
+ "predictions": {
+  "P1_tnm_model": "A logistic model on log(lambda) alone, fitted on all (l, gcd pattern) with l < 200, classifies D for 200 < l < 3000 with balanced accuracy >= 0.9.",
+  "P2_tnm_law": "For every signature (x, y, z) with x, y, z in {3, 4} and the odd primes up to 31, ordered as A^x + B^y = C^z, D holds for some prime l < 10^4 only if x = y = z, or z = 4 and 4 is one of x, y; for all other signatures no such l exists.",
+  "P3_logic_net": "For l in {5, 7, 13}, with inputs the divisibility bits [d | e] for d | l-1, d > 1, a logic network (4 layers of 64 gates) trained on all exponent patterns reproduces D exactly in >= 5 of 10 seeds for l = 5 and 7 and >= 3 of 10 for l = 13; trained on a random half of the residue triples, mean test accuracy >= 0.9.",
+  "P4_lean": "Each exact circuit is proved equal to the rule by decide in Lean, and a general Lean theorem turns the rule into l | ABC for every solution; no sorry, standard axioms."
+ }
+}

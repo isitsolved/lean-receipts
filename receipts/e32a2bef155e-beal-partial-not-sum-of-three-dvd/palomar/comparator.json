@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealPartial",
+  "theorem_names": [
+    "BealPartial.not_sum_of_three_dvd",
+    "BealPartial.not_sum_of_four_four_two",
+    "BealPartial.not_sum_of_common_dvd",
+    "BealPartial.coprime_of_gcd_eq_one",
+    "BealPartial.bealConjecture_of_reduced",
+    "BealPartial.abc_quality_bound",
+    "BealPartial.gcd_sum_cubes_factors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

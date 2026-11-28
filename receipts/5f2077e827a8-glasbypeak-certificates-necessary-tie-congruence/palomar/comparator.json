@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GlasbyPeak",
+  "theorem_names": [
+    "GlasbyPeak.necessary_tie_congruence",
+    "GlasbyPeak.even_weight_no_tie"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

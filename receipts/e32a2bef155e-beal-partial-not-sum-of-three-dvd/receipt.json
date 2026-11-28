@@ -1,0 +1,81 @@
+{
+  "id": "e32a2bef155e",
+  "repo": "zip:beal-partial.zip",
+  "commit_sha": "6382f6ace9fe05c74cb3eaf4ad6f37128681f70d5f2bd78054625cb096ca3af6",
+  "subdir": "beal-partial",
+  "modules": [
+    "BealPartial"
+  ],
+  "theorems": [
+    "BealPartial.not_sum_of_three_dvd",
+    "BealPartial.not_sum_of_four_four_two",
+    "BealPartial.not_sum_of_common_dvd",
+    "BealPartial.coprime_of_gcd_eq_one",
+    "BealPartial.bealConjecture_of_reduced",
+    "BealPartial.abc_quality_bound",
+    "BealPartial.gcd_sum_cubes_factors"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "BealPartial.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealPartial.not_sum_of_three_dvd": "∀ {A B C x y z : ℕ},\n  A ≠ 0 → B ≠ 0 → C ≠ 0 → 3 ∣ x → 3 ∣ y → 3 ∣ z → A ^ x + B ^ y ≠ C ^ z",
+      "BealPartial.not_sum_of_four_four_two": "∀ {A B C x y z : ℕ},\n  A ≠ 0 → B ≠ 0 → 4 ∣ x → 4 ∣ y → 2 ∣ z → A ^ x + B ^ y ≠ C ^ z",
+      "BealPartial.not_sum_of_common_dvd": "FermatLastTheorem →\n  ∀ {A B C x y z g : ℕ}, A ≠ 0 → B ≠ 0 → C ≠ 0 → 3 ≤ g → g ∣ x → g ∣ y → g ∣ z → A ^ x + B ^ y ≠ C ^ z",
+      "BealPartial.coprime_of_gcd_eq_one": "∀ {A B C x y z : ℕ},\n  x ≠ 0 → y ≠ 0 → z ≠ 0 → A ^ x + B ^ y = C ^ z → A.gcd (B.gcd C) = 1 → A.Coprime B ∧ A.Coprime C ∧ B.Coprime C",
+      "BealPartial.bealConjecture_of_reduced": "(∀ (p q r : ℕ),\n    p = 4 ∨ Nat.Prime p ∧ Odd p →\n      q = 4 ∨ Nat.Prime q ∧ Odd q → r = 4 ∨ Nat.Prime r ∧ Odd r → BealPartial.BealFor p q r) →\n  BealPartial.bealConjecture",
+      "BealPartial.abc_quality_bound": "∀ {A B C x y z m : ℕ},\n  A ≠ 0 → B ≠ 0 → m ≤ x → m ≤ y → m ≤ z → A ^ x + B ^ y = C ^ z → (A * B * C) ^ m < (C ^ z) ^ 3",
+      "BealPartial.gcd_sum_cubes_factors": "∀ {A B : ℤ}, IsCoprime A B → ↑((A + B).gcd (A ^ 2 - A * B + B ^ 2)) ∣ 3"
+    },
+    "map_sha256": "c6caee9aa0646ee918658f9848c8a735a3585e443a44d0bc3c6cd0aa53c84e4f",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 14,
+      "edges": 16,
+      "external_refs": 372,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 106,
+      "build_s": 21
+    },
+    "external": {
+      "Mathlib.Algebra": 113,
+      "Init.Prelude": 72,
+      "Mathlib.Tactic": 57,
+      "Init.Data": 42,
+      "Init.Omega": 31,
+      "Mathlib.Data": 24,
+      "Init.Core": 14,
+      "Mathlib.Order": 12,
+      "Mathlib.NumberTheory": 3,
+      "Mathlib.RingTheory": 2,
+      "Init.SimpLemmas": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795829728784,
+  "done_at": 1795861746793,
+  "title": "Beal's conjecture, partial results: exponent reduction, pairwise coprimality, cases from FLT for exponents 3 and 4, an abc-quality bound, and the first step for",
+  "about": "Seven lemmas around Beal's conjecture (open); they do not prove it. Companion to iis:2611.00198.",
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

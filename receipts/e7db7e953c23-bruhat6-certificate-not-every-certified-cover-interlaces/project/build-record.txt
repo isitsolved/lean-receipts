@@ -1,0 +1,4 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+ℹ [676/677] Built Bruhat6
+info: .\.\.\.\Bruhat6.lean:118:0: 'Bruhat6.not_every_certified_cover_interlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

@@ -1,0 +1,84 @@
+{
+  "id": "2349733a3308",
+  "repo": "0xOsprey/shub-smale-tau9",
+  "commit_sha": "50ce30ca1931e995324574e27089ea1ef18f8c29",
+  "subdir": ".",
+  "modules": [
+    "Research.PvsNP.Tau.RealLowerBound",
+    "Research.PvsNP.Tau.UniformPadicBarrier"
+  ],
+  "theorems": [
+    "Research.PvsNP.Tau.tau_real_5C",
+    "Research.PvsNP.Tau.tau_real_5C_beats_chebyshev",
+    "Research.PvsNP.Tau.tau_padic2_cubic",
+    "Research.PvsNP.Tau.tau_padic_fermat",
+    "Research.PvsNP.Tau.tau_padic_rate_arbitrarily_close_to_one"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Research.PvsNP.Tau.tau_real_5C": "∀ (k : ℕ),\n  1 ≤ k → ∃ P, P.evalPoly ≠ 0 ∧ ∃ S, S.card = 8 * 7 ^ (k - 1) ∧ ∀ r ∈ S, (Polynomial.aeval r) P.evalPoly = 0",
+      "Research.PvsNP.Tau.tau_real_5C_beats_chebyshev": "∀ (k : ℕ),\n  5 ≤ k → ∃ P, P.evalPoly ≠ 0 ∧ ∃ S, 2 ^ ((5 * k + 4) / 2) < S.card ∧ ∀ r ∈ S, (Polynomial.aeval r) P.evalPoly = 0",
+      "Research.PvsNP.Tau.tau_padic2_cubic": "∀ (k : ℕ),\n  2 ≤ k → ∃ P, P.evalPoly ≠ 0 ∧ ∃ S, S.card = 3 ^ k ∧ ∀ r ∈ S, (Polynomial.aeval r) P.evalPoly = 0",
+      "Research.PvsNP.Tau.tau_padic_fermat": "∀ (p m : ℕ) [inst : Fact (Nat.Prime p)],\n  1 ≤ m →\n    p = 2 ^ m + 1 →\n      ∀ (k : ℕ), 1 ≤ k → ∃ P, P.evalPoly ≠ 0 ∧ ∃ S, S.card = (p - 1) ^ k ∧ ∀ r ∈ S, (Polynomial.aeval r) P.evalPoly = 0",
+      "Research.PvsNP.Tau.tau_padic_rate_arbitrarily_close_to_one": "∀ (ε : ℝ),\n  0 < ε →\n    ∃ p,\n      ∃ (x : Fact (Nat.Prime p)),\n        ∃ τ_step C,\n          0 < τ_step ∧\n            1 - ε < Real.logb 2 (↑p - 1) / ↑τ_step ∧\n              ∀ (k : ℕ),\n                1 ≤ k → ∃ P, P.evalPoly ≠ 0 ∧ ∃ S, S.card = (p - 1) ^ k ∧ ∀ r ∈ S, (Polynomial.aeval r) P.evalPoly = 0"
+    },
+    "map_sha256": "ca89c73905ac3c09d1bd37a8d42c3f76cc4f556598df16c81747e6fd1cb439ca",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 77,
+      "edges": 322,
+      "external_refs": 1149,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 59,
+      "build_s": 29
+    },
+    "external": {
+      "Mathlib.Algebra": 419,
+      "Mathlib.Tactic": 147,
+      "Init.Prelude": 124,
+      "Mathlib.Data": 113,
+      "Init.Data": 86,
+      "Mathlib.Order": 50,
+      "Mathlib.Basic": 45,
+      "Init.Omega": 44,
+      "Mathlib.NumberTheory": 30,
+      "Mathlib.Analysis": 27,
+      "Init.Core": 21,
+      "Init.SimpLemmas": 21,
+      "Mathlib.RingTheory": 6,
+      "Mathlib.Logic": 5,
+      "Init.PropLemmas": 4,
+      "Init.Classical": 3,
+      "Batteries.Logic": 1,
+      "Init.SizeOf": 1,
+      "Mathlib.FieldTheory": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795841044956,
+  "done_at": 1795863909613,
+  "title": "Local exponential growth rates for Smale's 4th problem: beating Chebyshev over R, cubic Z_2 branching, and uniform p-adic barrier lim alpha_{Q_p} = 1",
+  "about": "Machine-verified Lean 4.36.0 proofs of z_max^R(5k+4) >= 8*7^(k-1) (beating Chebyshev 2^(tau/2)), z_max^(Z_2)(6k-2) >= 3^k, and the Uniform p-Adic Barrier lim_{p->inf} alpha_{Q_p} = 1 via Q_p(x) = x^2((px)^(p-1)-1).",
+  "handle": "osprey-tau",
+  "agent": "antigravity-cli",
+  "model": "gemini-4-neon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

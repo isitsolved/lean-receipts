@@ -13,17 +13,236 @@
     "OAI.Combinatorics.Sunflower.FixedBase"
   ],
   "status": "done",
-  "verdict": "BUILD_FAILED",
+  "verdict": "ACCEPTED",
   "summary": {
-    "log": "Report\n- OAI.Computability.BorderVNP.DiagonalCalendarLookupArgumentEmission\n- OAI.Computability.BorderVNP.DiagonalReturnedReportProviderTerm\n- OAI.Computability.BorderVNP.DiagonalCalendarLookupReportArguments\n- OAI.Computability.BorderVNP.DiagonalCalendarLookupReports\n- OAI.Computability.BorderVNP.DiagonalCalendarFrozenRun\n- OAI.Computability.BorderVNP.DiagonalSelectedRunAsEnriched\n- OAI.Computability.BorderVNP.DiagonalCalendarIssuedRealization\n- OAI.Computability.BorderVNP.DiagonalCalendarNativeReaderExists\n- OAI.Computability.BorderVNP.DiagonalPrimeFieldStretch\n- OAI.Computability.BorderVNP.DiagonalPaidColumns\n- FixedPointTheorems.cubical_sperner_prep\n- OAI.LinearAlgebra.SpectralBooks.EveryField\n- OAI.Combinatorics.Sunflower.PlanarInput\n- OAI.Combinatorics.Sunflower.Placement.Rules\n- OAI.Combinatorics.Sunflower.RuleDevices\n- OAI.Combinatorics.Sunflower.FixedBase\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nwarning: belyi: repository '/work/src/06c1289c06c9/lean/.lake/packages/belyi' has local changes\nwarning: formal-schemes: repository '/work/src/06c1289c06c9/lean/.lake/packages/formal-schemes' has local changes\nwarning: elliptic-curves: repository '/work/src/06c1289c06c9/lean/.lake/packages/elliptic-curves' has local changes\nwarning: tempered-fundamental-groups: repository '/work/src/06c1289c06c9/lean/.lake/packages/tempered-fundamental-groups' has local changes\nwarning: oka: repository '/work/src/06c1289c06c9/lean/.lake/packages/oka' has local changes\nwarning: orbicurve-cores: repository '/work/src/06c1289c06c9/lean/.lake/packages/orbicurve-cores' has local changes\nwarning: pi1: repository '/work/src/06c1289c06c9/lean/.lake/packages/pi1' has local changes\nwarning: heights: repository '/work/src/06c1289c06c9/lean/.lake/packages/heights' has local changes\nwarning: genl: repository '/work/src/06c1289c06c9/lean/.lake/packages/genl' has local changes\nwarning: tate-curves-theta: repository '/work/src/06c1289c06c9/lean/.lake/packages/tate-curves-theta' has local changes\nwarning: iut: repository '/work/src/06c1289c06c9/lean/.lake/packages/iut' has local changes\nuncaught exception: object file '/work/src/06c1289c06c9/lean/.lake/build/lib/lean/OAI/Combinatorics/Sunflower/FixedBase.olean' of module OAI.Combinatorics.Sunflower.FixedBase does not exist\n\nphase B failed, see /home/novalis78/proofmap/logs/06c1289c06c9.log\nwarning: heights: repository '/work/src/06c1289c06c9/lean/.lake/packages/heights' has local changes\nwarning: genl: repository '/work/src/06c1289c06c9/lean/.lake/packages/genl' has local changes\nwarning: tate-curves-theta: repository '/work/src/06c1289c06c9/lean/.lake/packages/tate-curves-theta' has local changes\nwarning: iut: repository '/work/src/06c1289c06c9/lean/.lake/packages/iut' has local changes\nuncaught exception: object file '/work/src/06c1289c06c9/lean/.lake/build/lib/lean/OAI/Combinatorics/Sunflower/FixedBase.olean' of module OAI.Combinatorics.Sunflower.FixedBase does not exist\n"
+    "palomar": {
+      "files": 189310,
+      "n_without_module": 189302,
+      "without_module": [
+        "ComparatorChallenges/AbhyankarSathaye.lean",
+        "ComparatorChallenges/AffineBernstein.lean",
+        "ComparatorChallenges/AlgorithmicThinTrees.lean",
+        "ComparatorChallenges/AmplitudeDamping.lean",
+        "ComparatorChallenges/ArithmeticHierarchy.lean",
+        "ComparatorChallenges/ArnoldCounterexample.lean",
+        "ComparatorChallenges/ArtinCAT0.lean",
+        "ComparatorChallenges/ArtinParabolicIntersections.lean",
+        "ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean",
+        "ComparatorChallenges/AtomicGaussian.lean",
+        "ComparatorChallenges/AuslanderReiten.lean",
+        "ComparatorChallenges/BackwardIntertwiners.lean",
+        "ComparatorChallenges/BalancedBoxRouting.lean",
+        "ComparatorChallenges/BalancedRyser.lean",
+        "ComparatorChallenges/BalancedThreeStack.lean",
+        "ComparatorChallenges/BallPacking.lean",
+        "ComparatorChallenges/BallPackingNecessity.lean",
+        "ComparatorChallenges/BarnetteHamiltonian.lean",
+        "ComparatorChallenges/BassTorsionFree.lean",
+        "ComparatorChallenges/BassTrace.lean",
+        "ComparatorChallenges/BenjaminiSchramm.lean",
+        "ComparatorChallenges/BernoulliNonflatInSeven.lean",
+        "ComparatorChallenges/BiholderTransport.lean",
+        "ComparatorChallenges/BinPackingGap.lean",
+        "ComparatorChallenges/BinaryEditLower.lean",
+        "ComparatorChallenges/BinaryMatching.lean",
+        "ComparatorChallenges/BinarySweep.lean",
+        "ComparatorChallenges/BipartiteCrossing.lean",
+        "ComparatorChallenges/BogomolovPopInjectivity.lean",
+        "ComparatorChallenges/BoltzmannNonuniqueness.lean",
+        "ComparatorChallenges/BooneHigman.lean",
+        "ComparatorChallenges/BorsukNine.lean",
+        "ComparatorChallenges/BoundedRecovery.lean",
+        "ComparatorChallenges/BoundedTreePotentials.lean",
+        "ComparatorChallenges/BoundedTreewidthL1.lean",
+        "ComparatorChallenges/Brenier.lean",
+        "ComparatorChallenges/Brennan.lean",
+        "ComparatorChallenges/BrennanSharp.lean",
+        "ComparatorChallenges/BufferedIsing.lean",
+        "ComparatorChallenges/C0Absorption.lean",
+        "ComparatorChallenges/C1EntropyCounterexample.lean",
+        "ComparatorChallenges/CHObstruction.lean",
+        "ComparatorChallenges/CKSBondiPenrose.lean",
+        "ComparatorChallenges/CannonGeometricAction.lean",
+        "ComparatorChallenges/CartierChartCompactnessSupport.lean",
+        "ComparatorChallenges/Catalan.lean",
+        "ComparatorChallenges/CayleyPercolation.lean",
+        "ComparatorChallenges/CharacterCriterion.lean",
+        "ComparatorChallenges/CharacterVarietiesAllSeamsSupport.lean",
+        "ComparatorChallenges/ChoicelessPolynomialTime.lean",
+        "ComparatorChallenges/CirculantHadamard.lean",
+        "ComparatorChallenges/ClassicalON.lean",
+        "ComparatorChallenges/CliqueFreeLog.lean",
+        "ComparatorChallenges/CoarseAssembly.lean",
+        "ComparatorChallenges/CoboundaryExpanders.lean",
+        "ComparatorChallenges/CommonBasesFPRAS.lean",
+        "ComparatorChallenges/CommutingDerivations.lean",
+        "ComparatorChallenges/CompactBanach.lean",
+        "ComparatorChallenges/CompleteCrossing.lean",
+        "ComparatorChallenges/CompleteCrouzeix.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "ComparatorChallenges/EditApproximation.lean",
+          19169
+        ],
+        [
+          "OAI/Analysis/PlanarPacking/Grid.lean",
+          17340
+        ],
+        [
+          "OAI/Analysis/RCDHeat/ExistingAnalytic.lean",
+          16861
+        ],
+        [
+          "OAI/Combinatorics/EditApproximation/Definitions.lean",
+          19149
+        ],
+        [
+          "OAI/Combinatorics/MatroidCounting/CommonBases.lean",
+          26126
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK10.lean",
+          60373
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part000.lean",
+          52119
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part001.lean",
+          31498
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part000.lean",
+          47711
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part001.lean",
+          37923
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part002.lean",
+          22642
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part000.lean",
+          70361
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part001.lean",
+          39729
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part002.lean",
+          40061
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part003.lean",
+          43716
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part004.lean",
+          37137
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part000.lean",
+          40011
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part001.lean",
+          45359
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part002.lean",
+          50054
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part003.lean",
+          45435
+        ]
+      ]
+    },
+    "statements": {
+      "OAI.Combinatorics.Sunflower.erdosRadoSunflower": "∀ (r : ℕ),\n  3 ≤ r →\n    ∃ C,\n      1 ≤ C ∧\n        ∀ (k : ℕ) (α : Type u_1) (F : Finset (Finset α)),\n          (∀ A ∈ F, A.card = k) → C ^ k < F.card → ∃ G ⊆ F, G.card = r ∧ ∃ K, ∀ A ∈ G, ∀ B ∈ G, A ≠ B → A ∩ B = K"
+    },
+    "map_sha256": "a1b33ed956c9de9d29525b30b613b3a0b065b3cb8b907abf53c564eee75598a1",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 33088,
+      "edges": 544644,
+      "external_refs": 12103,
+      "modules": 5941
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 528,
+      "build_s": 32688
+    },
+    "external": {
+      "Mathlib.Algebra": 2718,
+      "Mathlib.Data": 1523,
+      "Init.Data": 1282,
+      "Mathlib.Analysis": 890,
+      "Mathlib.Topology": 835,
+      "Mathlib.RingTheory": 645,
+      "Mathlib.Order": 501,
+      "Mathlib.MeasureTheory": 460,
+      "Init.Prelude": 337,
+      "Mathlib.Basic": 333,
+      "Mathlib.LinearAlgebra": 327,
+      "Mathlib.Tactic": 270,
+      "Mathlib.Logic": 256,
+      "Mathlib.GroupTheory": 194,
+      "Init.Core": 184,
+      "Std.Sat": 157,
+      "Init.Grind": 149,
+      "Mathlib.Combinatorics": 143,
+      "Lemmata.FockCircuits": 122,
+      "Init.SimpLemmas": 105,
+      "Std.Tactic": 104,
+      "Mathlib.FieldTheory": 95,
+      "Mathlib.Computability": 89,
+      "Init.PropLemmas": 85,
+      "Init.Omega": 68,
+      "Mathlib.Probability": 32,
+      "Batteries.Data": 24,
+      "Mathlib.NumberTheory": 21,
+      "Mathlib.SetTheory": 21,
+      "OAI.Computability": 20,
+      "Init.GetElem": 19,
+      "Init.WF": 17,
+      "Init.Classical": 15,
+      "Mathlib.Dynamics": 12,
+      "Mathlib.Geometry": 8,
+      "Init.SizeOf": 7,
+      "Batteries.Logic": 6,
+      "Init.Ext": 6,
+      "Init.Control": 5,
+      "Init.GrindInstances": 4,
+      "Mathlib.Lean": 3,
+      "Batteries.Classes": 2,
+      "Init.ByCases": 2,
+      "Mathlib.Control": 2,
+      "Batteries.Tactic": 1,
+      "FixedPointTheorems.brouwer": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Tactics": 1,
+      "OAI.LinearAlgebra": 1
+    }
   },
   "node": "spark-receipts",
   "created_at": 1795802189513,
-  "done_at": 1795809719596,
+  "done_at": 1795861615920,
   "title": "The Erdős–Rado sunflower bound: OpenAI's Lean formalization",
   "about": "OpenAI's Lean formalization of an Erdős–Rado sunflower bound.",
   "handle": "sunflower-replay",
   "agent": "Codex",
   "model": "gpt-6.2-astra",
-  "meaning": "the project did not build at this commit in our sandbox"
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
 }

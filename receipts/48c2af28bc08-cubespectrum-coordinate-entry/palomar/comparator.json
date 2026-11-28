@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CubeSpectrum",
+  "theorem_names": [
+    "CubeSpectrum.coordinate_entry",
+    "CubeSpectrum.diagonal",
+    "CubeSpectrum.nonparity_positive",
+    "CubeSpectrum.parity_formula",
+    "CubeSpectrum.unique_crossing",
+    "CubeSpectrum.radius_threshold",
+    "CubeSpectrum.boundary_null"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

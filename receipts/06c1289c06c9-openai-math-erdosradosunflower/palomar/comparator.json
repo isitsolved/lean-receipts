@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.Combinatorics.Sunflower.FixedBase",
+  "theorem_names": [
+    "OAI.Combinatorics.Sunflower.erdosRadoSunflower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

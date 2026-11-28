@@ -1,0 +1,14 @@
+'P455Undecidability.finite_semigroup_finite_basis_undecidable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+P455Undecidability.finite_semigroup_finite_basis_undecidable :
+  ¬∃ p,
+      Partrec p ∧
+        ∀ (T : P455Table.Matrix) (valid : P455TableSemantics.SemigroupTable T),
+          ∃ b ∈ p T,
+            b = true ↔
+              ∃ R,
+                ∀ (s t : P455BinaryTerms.Term),
+                  (∀ (a : ℕ → Fin (List.length T)),
+                      P455StatementAudit.val valid a s = P455StatementAudit.val valid a t) ↔
+                    P455SemanticConsequence.entails (fun u v => (u, v) ∈ R) s t

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FibWitness",
+  "theorem_names": [
+    "FibWitness.conjecture_false",
+    "FibWitness.example1",
+    "FibWitness.example2",
+    "FibWitness.example3",
+    "FibWitness.integral_of_dvd",
+    "FibWitness.residue_table",
+    "FibWitness.first_neighbors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

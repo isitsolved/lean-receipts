@@ -1,0 +1,108 @@
+{
+  "id": "edb912102322",
+  "repo": "zip:beal-partial-v6.zip",
+  "commit_sha": "63b079d7e5eaa909e96ad6ce9eeabad438597359f83f96febb41a79d1db6e87e",
+  "subdir": "beal-partial",
+  "modules": [
+    "BealAbc",
+    "BealBaker",
+    "BealLocal",
+    "BealPartial",
+    "BealSieve"
+  ],
+  "theorems": [
+    "baker_term_lt_exp",
+    "baker_implies_rad_sq",
+    "BealBaker.radSq_of_baker",
+    "BealBaker.beal_of_baker",
+    "BealSieve.filter_sound",
+    "BealSieve.pow_mod_mem_image",
+    "BealSieve.mordell_i",
+    "BealSieve.mordell_ii",
+    "BealSieve.mordell_iii",
+    "BealSieve.sq_mod_nine",
+    "BealAbc.abc_sharp",
+    "BealAbc.beal_of_radSq",
+    "BealPartial.bealConjecture_of_reduced",
+    "BealPartial.abc_quality_bound",
+    "BealPartial.coprime_of_gcd_eq_one",
+    "BealLocal.rule7_sound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "BealAbc.lean",
+        "BealBaker.lean",
+        "BealLocal.lean",
+        "BealPartial.lean",
+        "BealSieve.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "baker_term_lt_exp": "∀ {L : ℝ}, 0 ≤ L → ∀ {ω : ℕ}, 1 ≤ ω → 6 / 5 * (L ^ ω / ↑ω.factorial) < Real.exp L",
+      "baker_implies_rad_sq": "∀ {c N : ℝ},\n  1 ≤ N → ∀ {ω : ℕ}, 1 ≤ ω → c < 6 / 5 * N * Real.log N ^ ω / ↑ω.factorial → c < N ^ 2",
+      "BealBaker.radSq_of_baker": "BealBaker.BakerAbc → BealAbc.RadSq",
+      "BealBaker.beal_of_baker": "BealBaker.BakerAbc →\n  ∀ {x y z : ℕ}, 3 ≤ x → 3 ≤ y → 3 ≤ z → 2 * (x * y + y * z + z * x) ≤ x * y * z → BealPartial.BealFor x y z",
+      "BealSieve.filter_sound": "∀ {S P Q sp sq : ℤ} {es ep eq : ℕ},\n  S ^ es = sp * P ^ ep + sq * Q ^ eq → ∀ (m : ℕ), ∃ t, t ^ es = ↑sp * ↑P ^ ep + ↑sq * ↑Q ^ eq",
+      "BealSieve.pow_mod_mem_image": "∀ (s e m : ℕ), 0 < m → s ^ e % m ∈ Finset.image (fun t => t ^ e % m) (Finset.range m)",
+      "BealSieve.mordell_i": "∀ {A B C : ℤ} {m r : ℕ},\n  C ≠ 0 → A ^ 3 + B ^ 4 = C ^ (6 * m + r) → (↑B ^ 2 / ↑C ^ (3 * m)) ^ 2 = (-↑A / ↑C ^ (2 * m)) ^ 3 + ↑C ^ r",
+      "BealSieve.mordell_ii": "∀ {A B C : ℤ} {m r : ℕ},\n  B ≠ 0 → A ^ 3 + B ^ (6 * m + r) = C ^ 4 → (↑C ^ 2 / ↑B ^ (3 * m)) ^ 2 = (↑A / ↑B ^ (2 * m)) ^ 3 + ↑B ^ r",
+      "BealSieve.mordell_iii": "∀ {A B C : ℤ} {m r : ℕ},\n  B ≠ 0 → A ^ 4 + B ^ (6 * m + r) = C ^ 3 → (↑A ^ 2 / ↑B ^ (3 * m)) ^ 2 = (↑C / ↑B ^ (2 * m)) ^ 3 - ↑B ^ r",
+      "BealSieve.sq_mod_nine": "∀ (u : ℤ), u ^ 2 % 9 = 0 ∨ u ^ 2 % 9 = 1 ∨ u ^ 2 % 9 = 4 ∨ u ^ 2 % 9 = 7",
+      "BealAbc.abc_sharp": "∀ {A B C x y z : ℕ},\n  A ≠ 0 →\n    B ≠ 0 →\n      x ≠ 0 → y ≠ 0 → z ≠ 0 → A ^ x + B ^ y = C ^ z → (A * B * C) ^ (x * y * z) < (C ^ z) ^ (x * y + y * z + z * x)",
+      "BealAbc.beal_of_radSq": "BealAbc.RadSq →\n  ∀ {x y z : ℕ}, 3 ≤ x → 3 ≤ y → 3 ≤ z → 2 * (x * y + y * z + z * x) ≤ x * y * z → BealPartial.BealFor x y z",
+      "BealPartial.bealConjecture_of_reduced": "(∀ (p q r : ℕ),\n    p = 4 ∨ Nat.Prime p ∧ Odd p →\n      q = 4 ∨ Nat.Prime q ∧ Odd q → r = 4 ∨ Nat.Prime r ∧ Odd r → BealPartial.BealFor p q r) →\n  BealPartial.bealConjecture",
+      "BealPartial.abc_quality_bound": "∀ {A B C x y z m : ℕ},\n  A ≠ 0 → B ≠ 0 → m ≤ x → m ≤ y → m ≤ z → A ^ x + B ^ y = C ^ z → (A * B * C) ^ m < (C ^ z) ^ 3",
+      "BealPartial.coprime_of_gcd_eq_one": "∀ {A B C x y z : ℕ},\n  x ≠ 0 → y ≠ 0 → z ≠ 0 → A ^ x + B ^ y = C ^ z → A.gcd (B.gcd C) = 1 → A.Coprime B ∧ A.Coprime C ∧ B.Coprime C",
+      "BealLocal.rule7_sound": "∀ {A B C x y z : ℕ},\n  BealLocal.rule7 (x % 6) (y % 6) (z % 6) = true → A ^ x + B ^ y = C ^ z → 7 ∣ A * B * C"
+    },
+    "map_sha256": "037166d2737ebd2f381ffa1652c34b167607ef4b2f514246344440cbd03baf82",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 39,
+      "edges": 64,
+      "external_refs": 745,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 105,
+      "build_s": 45
+    },
+    "external": {
+      "Mathlib.Algebra": 225,
+      "Mathlib.Tactic": 127,
+      "Mathlib.Data": 108,
+      "Init.Prelude": 98,
+      "Init.Data": 85,
+      "Init.Omega": 38,
+      "Init.Core": 20,
+      "Mathlib.Order": 20,
+      "Init.SimpLemmas": 12,
+      "Mathlib.Analysis": 6,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795877385968,
+  "done_at": 1795877561260,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

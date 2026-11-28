@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FibSpacing",
+  "theorem_names": [
+    "FibSpacing.local_period",
+    "FibSpacing.fixed_difference_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

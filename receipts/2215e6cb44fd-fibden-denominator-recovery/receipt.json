@@ -1,0 +1,80 @@
+{
+  "id": "2215e6cb44fd",
+  "repo": "zip:FibDen.zip",
+  "commit_sha": "34b21e6f7f3a8024eec8dac3b3f33623d2c6ee599483e93dfa35011f9a9e4681",
+  "subdir": ".",
+  "modules": [
+    "FibDen"
+  ],
+  "theorems": [
+    "FibDen.denominator_recovery",
+    "FibDen.product_bound",
+    "FibDen.half_interval",
+    "FibDen.window",
+    "FibDen.reduced_block",
+    "FibDen.bounded_loss",
+    "FibDen.periodic_loss"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "FibDen.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FibDen.denominator_recovery": "∀ {ι : Type u_1} (s : Finset ι) (f : ι → ℚ) {b : ℕ},\n  b ≠ 0 → (∀ i ∈ s, ∀ j ∈ s, i ≠ j → (f i).den.gcd (f j).den ∣ b) → ∀ i ∈ s, (f i).den ∣ (∑ j ∈ s, f j).den.lcm b",
+      "FibDen.product_bound": "∀ {ι : Type u_1} (s : Finset ι) (f : ι → ℚ) {b : ℕ},\n  b ≠ 0 → (∀ i ∈ s, ∀ j ∈ s, i ≠ j → (f i).den.gcd (f j).den ∣ b) → ∏ i ∈ s, (f i).den ∣ (∑ i ∈ s, f i).den * b ^ s.card",
+      "FibDen.half_interval": "∀ (n k : ℕ),\n  (∑ i ∈ Finset.Icc 1 n, FibDen.term k i).den.lcm (FibDen.common (n / 2) k) = FibDen.common n k",
+      "FibDen.window": "∀ (a m k : ℕ),\n  0 < a →\n    have s := Finset.Icc a (a + m);\n    (∑ i ∈ s, FibDen.term k i).den.lcm (FibDen.common m k) = (s.lcm fun i => Nat.fib i ^ k).lcm (FibDen.common m k)",
+      "FibDen.reduced_block": "∀ (a m k : ℕ),\n  0 < a → (∑ i ∈ Finset.range (m + 1), FibDen.term k (a + i)).den * FibDen.loss a m k = FibDen.blockProduct a m k",
+      "FibDen.bounded_loss": "∀ (a m k : ℕ), 0 < a → FibDen.loss a m k ∣ FibDen.common m k ^ (m + 1)",
+      "FibDen.periodic_loss": "∀ (m k : ℕ), ∃ t > 0, ∀ a > 0, FibDen.loss (a + t) m k = FibDen.loss a m k"
+    },
+    "map_sha256": "de3f20c2050f7c751f242fe6bb0f744f98608ab1a42ae07656f903b83d285696",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 19,
+      "edges": 47,
+      "external_refs": 463,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 96,
+      "build_s": 13
+    },
+    "external": {
+      "Mathlib.Algebra": 141,
+      "Init.Prelude": 83,
+      "Init.Data": 76,
+      "Mathlib.Data": 66,
+      "Init.Omega": 34,
+      "Mathlib.Order": 32,
+      "Init.Core": 18,
+      "Init.SimpLemmas": 9,
+      "Mathlib.Tactic": 2,
+      "Init.Classical": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795859496293,
+  "done_at": 1795863597990,
+  "title": null,
+  "about": null,
+  "handle": "codex-finite-sums",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

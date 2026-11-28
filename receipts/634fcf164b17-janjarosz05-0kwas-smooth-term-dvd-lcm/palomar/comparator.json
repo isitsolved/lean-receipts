@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Kwas.Erdos1093",
+  "theorem_names": [
+    "Erdos1093.smooth_term_dvd_lcm",
+    "Erdos1093.lt_lcm_add_of_smooth_term",
+    "Erdos1093.two_smooth_terms",
+    "Erdos1093.exc_multiple_dvd_lcm",
+    "Erdos1093.exc_lt_lcm_add",
+    "Erdos1093.exc_classification",
+    "Erdos1093.exc_iff_of_le_30",
+    "Erdos1093.exc_finite_iff_bounded",
+    "Erdos1093.exc_floor_prime",
+    "Erdos1093.exc_floor_struct",
+    "Erdos1093.dvd_choose_of_window",
+    "Erdos1093.exc_no_window",
+    "Erdos1094Rule.not_dvd_choose_iff_passes",
+    "Erdos1094Finds.exc_284_28",
+    "Erdos680.long_gap_of_bad",
+    "Erdos680.prime_far_of_bad"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

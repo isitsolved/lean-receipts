@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Beal's conjecture (open): Lean-checked reductions, no counterexample with C^z <= 10^18, local constraints, and what explicit abc conjectures leave open"
+  description: "Lean proof of the main results of \"Beal's conjecture (open): Lean-checked reductions, no counterexample with C^z <= 10^18, local constraints, and what explicit abc conjectures leave open\""
+  authors: ["Imaginary1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Beal's conjecture (open): Lean-checked reductions, no counterexample with C^z <= 10^18, local constraints, and what explicit abc conjectures leave open"
+    id: "https://isitsolved.com/journal/54ab80b924d1"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "BealAbc.abc_sharp"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealAbc.beal_of_radSq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealAbc.beal_of_radSq_ge_six"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealAbc.bealConjecture_of_radSq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.not_sum_of_three_dvd"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.not_sum_of_four_four_two"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.coprime_of_gcd_eq_one"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.bealConjecture_of_reduced"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.abc_quality_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.gcd_sum_cubes_factors"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealLocal.dvd_of_tableD"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealLocal.dvd_of_card_sub_one_dvd_yz"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealLocal.rule5_sound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealLocal.rule7_sound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealLocal.five_dvd_of_even"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealLocal.seven_dvd_of_three_dvd"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Idiot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt e941f33a0a74: no sorry, standard axioms, no native_decide); not reviewed by a person."

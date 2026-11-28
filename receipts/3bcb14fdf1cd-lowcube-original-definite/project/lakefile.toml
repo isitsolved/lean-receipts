@@ -1,0 +1,14 @@
+name = "CubeSpectrum"
+version = "1.0.0"
+defaultTargets = ["CubeSpectrum", "LowCube"]
+
+[[lean_lib]]
+name = "CubeSpectrum"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "LowCube"

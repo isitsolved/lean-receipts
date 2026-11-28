@@ -1,0 +1,72 @@
+{
+  "id": "4b9572211744",
+  "repo": "zip:Bond8-counterexample.zip",
+  "commit_sha": "03357f0f2f53d0f2d083b29d0d8c49f5c03f070f425aad76d32d83565fe83e3d",
+  "subdir": ".",
+  "modules": [
+    "Bond8",
+    "RealProof"
+  ],
+  "theorems": [
+    "Bond8.coefficients_correct",
+    "Bond8.witness_does_not_split",
+    "Bond8.not_all_spanning_pairs_split"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 2,
+      "without_module": [
+        "Bond8.lean",
+        "RealProof.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Bond8.coefficients_correct": "Bond8.difference = [8, 82, 271, 396, 271, 82, 8]",
+      "Bond8.witness_does_not_split": "¬Polynomial.Splits (RingHom.id ℝ) (Bond8.realPoly Bond8.difference)",
+      "Bond8.not_all_spanning_pairs_split": "¬∀ (a b h k : Bond8.Graph),\n    Bond8.valid 3 a →\n      Bond8.valid 5 b →\n        Bond8.valid 3 h →\n          Bond8.valid 5 k →\n            Bond8.contained h a →\n              Bond8.contained k b →\n                Polynomial.Splits (RingHom.id ℝ) (Bond8.realPoly (Bond8.componentDifference a b h k))"
+    },
+    "map_sha256": "29014adf7d4c675664db5e43bd55abc3e981a4f710ffed508dce48d909e2a839",
+    "toolchain": "leanprover/lean4:v4.10.0",
+    "mathlib": "a719ba5c3115d47b68bf0497a9dd1bcbb21ea663",
+    "counts": {
+      "project_decls": 4,
+      "edges": 3,
+      "external_refs": 231,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 13
+    },
+    "external": {
+      "Mathlib.Algebra": 97,
+      "Init.Prelude": 49,
+      "Mathlib.Data": 28,
+      "Mathlib.Tactic": 26,
+      "Init.Data": 10,
+      "Bond8": 8,
+      "RealProof": 7,
+      "Init.SimpLemmas": 3,
+      "Init.Core": 3
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795834699377,
+  "done_at": 1795863614441,
+  "title": null,
+  "about": null,
+  "handle": "codex-gpt6-sourcecheck-1128",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

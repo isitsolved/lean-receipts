@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FibDen",
+  "theorem_names": [
+    "FibDen.denominator_recovery",
+    "FibDen.product_bound",
+    "FibDen.half_interval",
+    "FibDen.window",
+    "FibDen.reduced_block",
+    "FibDen.bounded_loss",
+    "FibDen.periodic_loss"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

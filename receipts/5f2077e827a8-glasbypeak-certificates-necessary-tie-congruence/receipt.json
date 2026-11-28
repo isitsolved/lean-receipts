@@ -1,0 +1,66 @@
+{
+  "id": "5f2077e827a8",
+  "repo": "zip:GlasbyPeak-certificates.zip",
+  "commit_sha": "6f620830348af48941c96822ceb52ffe6b01f730a74dcd8537f41c153db009a9",
+  "subdir": ".",
+  "modules": [
+    "GlasbyPeak"
+  ],
+  "theorems": [
+    "GlasbyPeak.necessary_tie_congruence",
+    "GlasbyPeak.even_weight_no_tie"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 1,
+      "without_module": [
+        "GlasbyPeak.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "GlasbyPeak.necessary_tie_congruence": "∀ (m l x r : ℕ),\n  x ≠ 0 →\n    GlasbyPeak.row m l x (r + 1) * GlasbyPeak.row (r + 2) l x (r + 2) =\n        GlasbyPeak.row m l x (r + 2) * GlasbyPeak.row (r + 1) l x (r + 1) →\n      (r + 2) ^ l ≡ (r + 1) ^ l [MOD x]",
+      "GlasbyPeak.even_weight_no_tie": "∀ (m l a r : ℕ),\n  a ≠ 0 →\n    2 ∣ a →\n      GlasbyPeak.row m (l + 1) (a ^ (l + 1)) (r + 1) * GlasbyPeak.row (r + 2) (l + 1) (a ^ (l + 1)) (r + 2) ≠\n        GlasbyPeak.row m (l + 1) (a ^ (l + 1)) (r + 2) * GlasbyPeak.row (r + 1) (l + 1) (a ^ (l + 1)) (r + 1)"
+    },
+    "map_sha256": "6ac9d09d5c6dc4dd7bb1745f34085d916a2cda706700f04eca6fd8de43dc61df",
+    "toolchain": "leanprover/lean4:v4.10.0",
+    "mathlib": "a719ba5c3115d47b68bf0497a9dd1bcbb21ea663",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 105,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 10
+    },
+    "external": {
+      "Init.Prelude": 38,
+      "Init.Omega": 24,
+      "Init.Data": 18,
+      "Mathlib.Algebra": 13,
+      "Mathlib.Data": 6,
+      "GlasbyPeak": 4,
+      "Init.Core": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795837923915,
+  "done_at": 1795863648014,
+  "title": null,
+  "about": null,
+  "handle": "codex-gpt6-sourcecheck-1128",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

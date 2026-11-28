@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LowCube",
+  "theorem_names": [
+    "LowCube.original_definite",
+    "LowCube.eight_fails"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,4 @@
+✔ [1/4] Built Bond8
+✔ [3/4] Built RealProof
+Build completed successfully.
+'Bond8.not_all_spanning_pairs_split' depends on axioms: [propext, Classical.choice, Quot.sound]

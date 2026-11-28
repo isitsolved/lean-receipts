@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FiveGrid",
+  "theorem_names": [
+    "FiveGrid.grid_negative",
+    "FiveGrid.grid_form",
+    "FiveGrid.compress"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

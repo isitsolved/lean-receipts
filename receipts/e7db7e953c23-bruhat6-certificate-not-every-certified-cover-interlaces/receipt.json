@@ -1,0 +1,64 @@
+{
+  "id": "e7db7e953c23",
+  "repo": "zip:Bruhat6-certificate.zip",
+  "commit_sha": "54af23437399c7709801352f920fbcad24d3ca159df18074fd58db7571e44e51",
+  "subdir": ".",
+  "modules": [
+    "Bruhat6"
+  ],
+  "theorems": [
+    "Bruhat6.not_every_certified_cover_interlaces"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 1,
+      "without_module": [
+        "Bruhat6.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Bruhat6.not_every_certified_cover_interlaces": "¬∀ (u v p q : List ℕ),\n    Bruhat6.ReducedSix u →\n      Bruhat6.ReducedSix v →\n        (∃ i j, Bruhat6.exchange (Bruhat6.permutation u) ↑i ↑j = Bruhat6.permutation v) →\n          v.length = u.length + 1 →\n            Bruhat6.checks u p = true →\n              Bruhat6.checks v q = true →\n                p.length = 6 → q.length = 7 → Bruhat6.Interlaces56 (Bruhat6.rowAt p) (Bruhat6.rowAt q)"
+    },
+    "map_sha256": "c83376361e8adaa7dfc9261e708151138f626cc412ba75b8b2e7eaebd6701a02",
+    "toolchain": "leanprover/lean4:v4.10.0",
+    "mathlib": "a719ba5c3115d47b68bf0497a9dd1bcbb21ea663",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 100,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 10
+    },
+    "external": {
+      "Init.Prelude": 38,
+      "Bruhat6": 26,
+      "Mathlib.Data": 14,
+      "Mathlib.Algebra": 13,
+      "Init.Core": 4,
+      "Init.Data": 3,
+      "Init.SimpLemmas": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795835670665,
+  "done_at": 1795863627644,
+  "title": null,
+  "about": null,
+  "handle": "codex-gpt6-sourcecheck-1128",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

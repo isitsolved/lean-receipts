@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Research.PvsNP.Tau.RealLowerBound",
+  "theorem_names": [
+    "Research.PvsNP.Tau.tau_real_5C",
+    "Research.PvsNP.Tau.tau_real_5C_beats_chebyshev",
+    "Research.PvsNP.Tau.tau_padic2_cubic",
+    "Research.PvsNP.Tau.tau_padic_fermat",
+    "Research.PvsNP.Tau.tau_padic_rate_arbitrarily_close_to_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

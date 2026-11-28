@@ -1,0 +1,86 @@
+{
+  "id": "48c2af28bc08",
+  "repo": "zip:CubeSpectrum.zip",
+  "commit_sha": "200e31734100672e3fbb3aeb8e01761893340072fb51ba407ade7e2c252f0e9c",
+  "subdir": ".",
+  "modules": [
+    "CubeSpectrum"
+  ],
+  "theorems": [
+    "CubeSpectrum.coordinate_entry",
+    "CubeSpectrum.diagonal",
+    "CubeSpectrum.nonparity_positive",
+    "CubeSpectrum.parity_formula",
+    "CubeSpectrum.unique_crossing",
+    "CubeSpectrum.radius_threshold",
+    "CubeSpectrum.boundary_null"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "CubeSpectrum.lean",
+        "CubeSpectrum/Certificates.lean",
+        "CubeSpectrum/Entries.lean",
+        "CubeSpectrum/Walsh.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "CubeSpectrum.coordinate_entry": "∀ (r : ℝ) (x y : CubeSpectrum.Cube 8),\n  1 / (CubeSpectrum.moments (CubeSpectrum.coordinates 8 r x y)).2 =\n    CubeSpectrum.kernel (r ^ 2) (CubeSpectrum.dist 8 x y)",
+      "CubeSpectrum.diagonal": "∀ (n : ℕ) (f : ℕ → ℝ) (a : CubeSpectrum.Cube n → ℝ),\n  CubeSpectrum.form n f (CubeSpectrum.W n a) = 2 ^ n * ∑ s, CubeSpectrum.eigen n f s * a s ^ 2",
+      "CubeSpectrum.nonparity_positive": "∀ {u : ℝ},\n  0 < u →\n    u < 1 → ∀ (s : CubeSpectrum.Cube 8), s ≠ CubeSpectrum.top 8 → 0 < CubeSpectrum.eigen 8 (CubeSpectrum.kernel u) s",
+      "CubeSpectrum.parity_formula": "∀ {u : ℝ},\n  0 < u →\n    u < 1 →\n      CubeSpectrum.eigen 8 (CubeSpectrum.kernel u) (CubeSpectrum.top 8) =\n        505774080 * u ^ 8 * (1 - u ^ 2) / CubeSpectrum.common u * CubeSpectrum.cubic (u ^ 2)",
+      "CubeSpectrum.unique_crossing": "∃! z, z ∈ Set.Ioo 0 1 ∧ CubeSpectrum.cubic z = 0",
+      "CubeSpectrum.radius_threshold": "∀ {z r : ℝ},\n  z ∈ Set.Ioo 0 1 →\n    CubeSpectrum.cubic z = 0 →\n      0 < r → r < 1 → (CubeSpectrum.PSD (r ^ 2) ↔ z ≤ r ^ 4) ∧ (CubeSpectrum.PD (r ^ 2) ↔ z < r ^ 4)",
+      "CubeSpectrum.boundary_null": "∀ {u : ℝ},\n  0 < u →\n    u < 1 →\n      CubeSpectrum.cubic (u ^ 2) = 0 →\n        ∀ (a : CubeSpectrum.Cube 8 → ℝ),\n          CubeSpectrum.form 8 (CubeSpectrum.kernel u) (CubeSpectrum.W 8 a) = 0 ↔\n            ∀ (s : CubeSpectrum.Cube 8), s ≠ CubeSpectrum.top 8 → a s = 0"
+    },
+    "map_sha256": "4a743176c8c43d4a1fade0ebb883e226f5f617eb82f9574fd7f49eb04a605584",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 80,
+      "edges": 348,
+      "external_refs": 668,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 116,
+      "build_s": 23
+    },
+    "external": {
+      "Mathlib.Algebra": 211,
+      "Mathlib.Tactic": 112,
+      "Init.Prelude": 98,
+      "Mathlib.Data": 75,
+      "Init.Data": 32,
+      "Init.Omega": 30,
+      "Init.Core": 27,
+      "Mathlib.Order": 27,
+      "Mathlib.Topology": 26,
+      "Init.SimpLemmas": 21,
+      "Mathlib.Logic": 5,
+      "Batteries.Logic": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795855972807,
+  "done_at": 1795862741064,
+  "title": null,
+  "about": null,
+  "handle": "codex-finite-sums",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CubeParity",
+  "theorem_names": [
+    "CubeParity.parity_row",
+    "CubeParity.parity_eigenvalue",
+    "CubeParity.not_posSemidefinite"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

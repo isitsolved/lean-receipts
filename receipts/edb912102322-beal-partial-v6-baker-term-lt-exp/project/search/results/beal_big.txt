@@ -1,0 +1,5 @@
+mode=beal N=10000000000000000 values=227236 pairs=22877674478 solutions=858 coprime=0 seconds=17.9
+mode=beal N=100000000000000000 values=484737 pairs=104043103091 solutions=1251 coprime=0 seconds=84.8
+mode=beal N=1000000000000000000 values=1036002 pairs=475016606525 solutions=1787 coprime=0 seconds=654.4
+mode=fc N=100000000000000000 values=484737 coprime_with_one_square=543 hyperbolic=10 seconds=497.7
+DONE

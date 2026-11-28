@@ -1,0 +1,67 @@
+{
+  "id": "4b8a983102d9",
+  "repo": "zip:Powerful-certificates.zip",
+  "commit_sha": "0614c420dfc1e68f0d4a27308814d495dd5e2b09b2f0f066b41b71a5738ce542",
+  "subdir": ".",
+  "modules": [
+    "Certificates",
+    "Powerful"
+  ],
+  "theorems": [
+    "Powerful.odd_support_certificate"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "NATIVE_DECIDE",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 2,
+      "without_module": [
+        "Certificates.lean",
+        "Powerful.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Powerful.odd_support_certificate": "Powerful.expected.all Powerful.lowerTripleGap = true ∧\n  Powerful.certificates.all Powerful.checkTree = true"
+    },
+    "map_sha256": "27aaff08ad4017e33125005e96dfd6a7bfb4577dbc9691f984078c9c988031bf",
+    "toolchain": "leanprover/lean4:v4.10.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 19,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": true,
+    "native_axioms": [
+      "Lean.ofReduceBool"
+    ],
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 6
+    },
+    "external": {
+      "Init.Prelude": 13,
+      "Powerful": 3,
+      "Init.Data": 1,
+      "Init.Core": 1,
+      "Certificates": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795836504875,
+  "done_at": 1795863634967,
+  "title": null,
+  "about": null,
+  "handle": "codex-gpt6-sourcecheck-1128",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel"
+}

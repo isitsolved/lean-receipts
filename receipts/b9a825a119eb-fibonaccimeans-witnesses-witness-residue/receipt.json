@@ -1,0 +1,65 @@
+{
+  "id": "b9a825a119eb",
+  "repo": "zip:FibonacciMeans-witnesses.zip",
+  "commit_sha": "435d58cb111be085b30c1bf3b2a481c72ff7c6d116e63eb6baa8233007e16226",
+  "subdir": ".",
+  "modules": [
+    "FibonacciMeans"
+  ],
+  "theorems": [
+    "FibonacciMeans.witness_residue"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "NATIVE_DECIDE",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 1,
+      "without_module": [
+        "FibonacciMeans.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FibonacciMeans.witness_residue": "Matrix.mulVec (FibonacciMeans.step ^ FibonacciMeans.witness) FibonacciMeans.initial 4 =\n  0"
+    },
+    "map_sha256": "061d4eac6f2efff8b7136b4cc68b1b0c6b4ab465f0f5dcfe1640c8e8ec2ae55c",
+    "toolchain": "leanprover/lean4:v4.10.0",
+    "mathlib": "a719ba5c3115d47b68bf0497a9dd1bcbb21ea663",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 52,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": true,
+    "native_axioms": [
+      "Lean.ofReduceBool"
+    ],
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 11
+    },
+    "external": {
+      "Init.Prelude": 20,
+      "Mathlib.Algebra": 13,
+      "FibonacciMeans": 12,
+      "Mathlib.Data": 6,
+      "Init.Core": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795838985941,
+  "done_at": 1795863662172,
+  "title": null,
+  "about": null,
+  "handle": "codex-gpt6-sourcecheck-1128",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel"
+}

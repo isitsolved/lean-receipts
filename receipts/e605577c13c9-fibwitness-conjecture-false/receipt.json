@@ -1,0 +1,77 @@
+{
+  "id": "e605577c13c9",
+  "repo": "zip:FibWitness.zip",
+  "commit_sha": "e1fc414656dedee535ee699417c3b33dc105aa759097106da85b3b3e2c6a5150",
+  "subdir": ".",
+  "modules": [
+    "FibWitness"
+  ],
+  "theorems": [
+    "FibWitness.conjecture_false",
+    "FibWitness.example1",
+    "FibWitness.example2",
+    "FibWitness.example3",
+    "FibWitness.integral_of_dvd",
+    "FibWitness.residue_table",
+    "FibWitness.first_neighbors"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "FibWitness.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FibWitness.conjecture_false": "¬∀ (t : ℕ), 5 ≤ t → Odd t → ¬FibWitness.IntegralMean (Nat.fib t)",
+      "FibWitness.example1": "FibWitness.IntegralMean (Nat.fib 11722668338515531)",
+      "FibWitness.example2": "FibWitness.IntegralMean (Nat.fib 15655599837762881)",
+      "FibWitness.example3": "FibWitness.IntegralMean (Nat.fib 43751231619735900774341)",
+      "FibWitness.integral_of_dvd": "∀ (t : ℕ),\n  4 * t ∣ Nat.fib t + 3 → Nat.fib t ∣ ∑ i ∈ Finset.range (Nat.fib t + 1), Nat.fib i",
+      "FibWitness.residue_table": "(FibWitness.f 46890673354062124 11722668338515531).val = 46890673354062121 ∧\n  (FibWitness.f 62622399351051524 15655599837762881).val = 62622399351051521 ∧\n    (FibWitness.f 175004926478943603097364 43751231619735900774341).val = 175004926478943603097361",
+      "FibWitness.first_neighbors": "(FibWitness.f 46890673354062124 (11722668338515531 + 1)).val = 10246444951041737 ∧\n  (FibWitness.f 46890673354062124 (11722668338515531 - 1)).val = 10246444951041740"
+    },
+    "map_sha256": "a5a44fc9cbd6ade9e2ddfb07b39bc3a66970ac069e1097edbd9ae45694e11747",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 23,
+      "edges": 67,
+      "external_refs": 305,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 102,
+      "build_s": 14
+    },
+    "external": {
+      "Init.Prelude": 76,
+      "Mathlib.Algebra": 74,
+      "Mathlib.Tactic": 56,
+      "Mathlib.Data": 30,
+      "Init.Data": 28,
+      "Init.Omega": 28,
+      "Init.Core": 8,
+      "Init.SimpLemmas": 5
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795858582933,
+  "done_at": 1795863482583,
+  "title": null,
+  "about": null,
+  "handle": "codex-finite-sums",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

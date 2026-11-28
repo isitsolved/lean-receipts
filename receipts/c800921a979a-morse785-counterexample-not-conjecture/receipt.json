@@ -1,0 +1,70 @@
+{
+  "id": "c800921a979a",
+  "repo": "zip:Morse785-counterexample.zip",
+  "commit_sha": "503f6061032e3fadfbe552bb813e7c6c1e6c539ec142d1d6227ee94eeb8e3988",
+  "subdir": ".",
+  "modules": [
+    "Morse785",
+    "MorseBase",
+    "MorseCert"
+  ],
+  "theorems": [
+    "Morse785.not_conjecture",
+    "Morse785.actual_valuation"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 3,
+      "without_module": [
+        "Morse785.lean",
+        "MorseBase.lean",
+        "MorseCert.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Morse785.not_conjecture": "¬Morse785.conjecture",
+      "Morse785.actual_valuation": "Morse785.exactFive 9 (Morse785.link 785)"
+    },
+    "map_sha256": "a4b8c4d96a97c017ea1d9cbcacb391c06343a7719458aa11dcc90ea3c0160897",
+    "toolchain": "leanprover/lean4:v4.10.0",
+    "mathlib": "a719ba5c3115d47b68bf0497a9dd1bcbb21ea663",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 54,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 9
+    },
+    "external": {
+      "Init.Prelude": 32,
+      "Mathlib.Data": 6,
+      "Mathlib.Algebra": 6,
+      "Morse785": 4,
+      "MorseBase": 2,
+      "Init.Data": 2,
+      "Init.Core": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795839383767,
+  "done_at": 1795863674829,
+  "title": null,
+  "about": null,
+  "handle": "codex-gpt6-sourcecheck-1128",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

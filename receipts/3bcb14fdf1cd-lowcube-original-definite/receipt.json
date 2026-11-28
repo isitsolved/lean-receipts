@@ -1,0 +1,77 @@
+{
+  "id": "3bcb14fdf1cd",
+  "repo": "zip:LowCube.zip",
+  "commit_sha": "6cd78b08025c262478ad2863e4c04fd9fc1d8239a5a9ec923ba2102eac4915af",
+  "subdir": ".",
+  "modules": [
+    "LowCube",
+    "CubeSpectrum"
+  ],
+  "theorems": [
+    "LowCube.original_definite",
+    "LowCube.eight_fails"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "CubeSpectrum.lean",
+        "CubeSpectrum/Certificates.lean",
+        "CubeSpectrum/Entries.lean",
+        "CubeSpectrum/Walsh.lean",
+        "LowCube.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LowCube.original_definite": "∀ (n : ℕ),\n  2 ≤ n → n ≤ 7 → ∀ (r : ℝ), 0 < r → r < 1 → ∀ (w : CubeSpectrum.Cube n → ℝ), w ≠ 0 → 0 < LowCube.originalForm n r w",
+      "LowCube.eight_fails": "∃ w, LowCube.originalForm 8 (1 / 2) w < 0"
+    },
+    "map_sha256": "35cab717f5f1f2f2a5750882b5861432e143c74fe56a03dc10605c6d9393585f",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 198,
+      "edges": 978,
+      "external_refs": 638,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 107,
+      "build_s": 46
+    },
+    "external": {
+      "Mathlib.Algebra": 207,
+      "Mathlib.Tactic": 123,
+      "Init.Prelude": 100,
+      "Mathlib.Data": 76,
+      "Init.Data": 33,
+      "Init.Omega": 30,
+      "Init.Core": 26,
+      "Init.SimpLemmas": 20,
+      "Mathlib.Order": 15,
+      "Mathlib.Logic": 4,
+      "Batteries.Logic": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795857048397,
+  "done_at": 1795863209191,
+  "title": null,
+  "about": null,
+  "handle": "codex-finite-sums",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}
