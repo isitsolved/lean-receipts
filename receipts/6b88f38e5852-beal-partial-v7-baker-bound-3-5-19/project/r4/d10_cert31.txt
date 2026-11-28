@@ -1,0 +1,132 @@
+31 2 1 rank 1 gens ellrank reg 0.75500000000000000000000000000000000000 lam 7.397087571622657234 E-5 H 41 ratpoints 4 saturated Hmax 53 lattice_points 16 solutions 0
+31 2 -1 rank 1 gens ellrank reg 1.3500000000000000000000000000000000000 lam 0.00013229848403883129551 H 41 ratpoints 2 saturated Hmax 53 lattice_points 12 solutions 0
+31 3 1 rank 1 gens ellrank reg 0.92200000000000000000000000000000000000 lam 9.037536762356730580 E-5 H 47 ratpoints 4 saturated Hmax 53 lattice_points 14 solutions 0
+31 4 -1 rank 1 gens ellrank reg 0.45000000000000000000000000000000000000 lam 4.414475890989853873 E-5 H 52 ratpoints 4 saturated Hmax 53 lattice_points 20 solutions 0
+31 5 1 rank 1 gens ellrank reg 1.0360000000000000000000000000000000000 lam 0.00010156911789555928928 H 56 ratpoints 4 saturated Hmax 53 lattice_points 14 solutions 0
+31 7 -1 rank 1 gens ellrank reg 0.76000000000000000000000000000000000000 lam 7.451170848652725020 E-5 H 62 ratpoints 4 saturated Hmax 53 lattice_points 16 solutions 0
+31 8 1 rank 1 gens ellrank reg 0.65300000000000000000000000000000000000 lam 6.403633737309840766 E-5 H 65 ratpoints 9 saturated Hmax 53 lattice_points 18 solutions 0
+31 9 1 rank 1 gens ellrank reg 0.81500000000000000000000000000000000000 lam 7.986427218574904239 E-5 H 68 ratpoints 14 saturated Hmax 53 lattice_points 16 solutions 0
+31 10 1 rank 1 gens ellrank reg 0.70600000000000000000000000000000000000 lam 6.917708564890978740 E-5 H 70 ratpoints 4 saturated Hmax 53 lattice_points 16 solutions 0
+31 11 1 rank 1 gens ellrank reg 2.7080000000000000000000000000000000000 lam 0.0002654933661922495801 H 72 ratpoints 2 saturated Hmax 53 lattice_points 8 solutions 0
+31 11 -1 rank 2 gens ellrank reg 3.6370000000000000000000000000000000000 lam 0.021803646616392361350 H 74 ratpoints 6 saturated Hmax 53 lattice_points 90 solutions 0
+31 12 1 rank 1 gens ellrank reg 0.66800000000000000000000000000000000000 lam 6.553041238984653242 E-5 H 74 ratpoints 4 saturated Hmax 53 lattice_points 16 solutions 0
+31 13 -1 rank 1 gens ellrank reg 2.9180000000000000000000000000000000000 lam 0.0002860462826767850485 H 76 ratpoints 2 saturated Hmax 53 lattice_points 8 solutions 0
+31 15 1 rank 2 gens ellrank reg 3.7630000000000000000000000000000000000 lam 0.022176509320798971933 H 82 ratpoints 6 saturated Hmax 53 lattice_points 86 solutions 0
+31 15 -1 rank 1 gens ellrank reg 1.2830000000000000000000000000000000000 lam 0.00012580031159786132597 H 80 ratpoints 2 saturated Hmax 53 lattice_points 12 solutions 0
+31 17 1 rank 2 gens ellrank reg 0.35100000000000000000000000000000000000 lam 0.006769017108725282525 H 84 ratpoints 22 saturated Hmax 53 lattice_points 282 solutions 0
+31 18 1 rank 1 gens ellrank reg 2.1810000000000000000000000000000000000 lam 0.00021383669539734639821 H 85 ratpoints 2 saturated Hmax 53 lattice_points 8 solutions 0
+31 18 -1 rank 1 gens ellrank reg 0.85600000000000000000000000000000000000 lam 8.388937146447375237 E-5 H 85 ratpoints 4 saturated Hmax 53 lattice_points 14 solutions 0
+31 19 1 rank 1 gens ellrank reg 1.4010000000000000000000000000000000000 lam 0.00013732944711377047923 H 86 ratpoints 4 saturated Hmax 53 lattice_points 12 solutions 0
+31 19 -1 rank 1 gens ellrank reg 1.6250000000000000000000000000000000000 lam 0.00015933853595294447655 H 86 ratpoints 2 saturated Hmax 53 lattice_points 10 solutions 0
+31 20 -1 rank 1 gens ellrank reg 1.3680000000000000000000000000000000000 lam 0.00013409510087990714657 H 88 ratpoints 2 saturated Hmax 53 lattice_points 12 solutions 0
+31 21 -1 rank 1 gens ellrank reg 3.9990000000000000000000000000000000000 lam 0.0003919934257518865460 H 89 ratpoints 2 saturated Hmax 53 lattice_points 6 solutions 0
+31 22 1 rank 1 gens ellrank reg 1.7090000000000000000000000000000000000 lam 0.00016749437921688135702 H 90 ratpoints 2 saturated Hmax 53 lattice_points 10 solutions 0
+31 22 -1 rank 1 gens ellrank reg 4.8060000000000000000000000000000000000 lam 0.0004711106713763311018 H 90 ratpoints 2 saturated Hmax 53 lattice_points 6 solutions 0
+31 23 -1 rank 1 gens ellrank reg 1.6240000000000000000000000000000000000 lam 0.00015916656811672557421 H 92 ratpoints 2 saturated Hmax 53 lattice_points 10 solutions 0
+31 24 1 rank 2 gens ellrank reg 1.2550000000000000000000000000000000000 lam 0.012807580337428838298 H 94 ratpoints 12 saturated Hmax 53 lattice_points 150 solutions 0
+31 25 -1 rank 1 gens ellrank reg 0.87900000000000000000000000000000000000 lam 8.612847805701880845 E-5 H 94 ratpoints 4 saturated Hmax 53 lattice_points 14 solutions 0
+31 26 1 rank 1 gens ellrank reg 1.5630000000000000000000000000000000000 lam 0.00015317831478385700944 H 96 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 26 -1 rank 2 gens ellrank reg 4.0070000000000000000000000000000000000 lam 0.022884381959554430919 H 98 ratpoints 6 saturated Hmax 54 lattice_points 82 solutions 0
+31 28 1 rank 1 gens ellrank reg 0.41500000000000000000000000000000000000 lam 4.064544182221627845 E-5 H 98 ratpoints 6 saturated Hmax 54 lattice_points 22 solutions 0
+31 28 -1 rank 1 gens ellrank reg 0.34600000000000000000000000000000000000 lam 3.389664084945088878 E-5 H 98 ratpoints 6 saturated Hmax 54 lattice_points 24 solutions 0
+31 29 -1 rank 1 gens ellrank reg 8.0550000000000000000000000000000000000 lam 0.0007896455413767894768 H 99 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 30 1 rank 1 gens ellrank reg 3.0460000000000000000000000000000000000 lam 0.0002985528834267701122 H 100 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 30 -1 rank 1 gens ellrank reg 3.9370000000000000000000000000000000000 lam 0.0003859685539035706455 H 100 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 31 1 rank 1 gens ellrank reg 1.6880000000000000000000000000000000000 lam 0.00016549557980918572713 H 101 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 33 1 rank 1 gens ellrank reg 1.2070000000000000000000000000000000000 lam 0.00011834421811527728893 H 103 ratpoints 2 saturated Hmax 54 lattice_points 12 solutions 0
+31 35 1 rank 1 gens ellrank reg 1.1150000000000000000000000000000000000 lam 0.00010925733420418533734 H 105 ratpoints 4 saturated Hmax 54 lattice_points 12 solutions 0
+31 35 -1 rank 1 gens ellrank reg 2.0290000000000000000000000000000000000 lam 0.00019886602543807980477 H 105 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 36 1 rank 1 gens ellrank reg 1.0000000000000000000000000000000000000 lam 9.800895249277459902 E-5 H 106 ratpoints 12 saturated Hmax 54 lattice_points 14 solutions 0
+31 37 1 rank 2 gens ellrank reg 2.0130000000000000000000000000000000000 lam 0.016220176771374993824 H 109 ratpoints 10 saturated Hmax 54 lattice_points 116 solutions 0
+31 38 1 rank 1 gens ellrank reg 2.5890000000000000000000000000000000000 lam 0.0002537865790942843047 H 108 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 38 -1 rank 1 gens ellrank reg 8.6010000000000000000000000000000000000 lam 0.0008431651032902234738 H 108 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 39 1 rank 1 gens ellrank reg 5.4180000000000000000000000000000000000 lam 0.0005311610595347040639 H 109 ratpoints 0 saturated Hmax 54 lattice_points 6 solutions 0
+31 39 -1 rank 2 gens ellrank reg 2.7350000000000000000000000000000000000 lam 0.018906464084197265841 H 111 ratpoints 8 saturated Hmax 54 lattice_points 104 solutions 0
+31 40 1 rank 1 gens ellrank reg 1.4640000000000000000000000000000000000 lam 0.00014349141770164921683 H 110 ratpoints 4 saturated Hmax 54 lattice_points 12 solutions 0
+31 40 -1 rank 1 gens ellrank reg 2.0950000000000000000000000000000000000 lam 0.00020532393601331475892 H 110 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 41 1 rank 1 gens ellrank reg 1.3030000000000000000000000000000000000 lam 0.00012768642518382060267 H 111 ratpoints 2 saturated Hmax 54 lattice_points 12 solutions 0
+31 43 1 rank 2 gens ellrank reg 5.5710000000000000000000000000000000000 lam 0.026983819104910156774 H 116 ratpoints 8 saturated Hmax 54 lattice_points 74 solutions 0
+31 43 -1 rank 1 gens ellrank reg 7.1360000000000000000000000000000000000 lam 0.0006995857751400201326 H 113 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 44 1 rank 1 gens ellrank reg 0.51700000000000000000000000000000000000 lam 5.064534158856849340 E-5 H 114 ratpoints 4 saturated Hmax 54 lattice_points 20 solutions 0
+31 44 -1 rank 1 gens ellrank reg 1.4660000000000000000000000000000000000 lam 0.00014371734755072399130 H 114 ratpoints 2 saturated Hmax 54 lattice_points 12 solutions 0
+31 45 -1 rank 1 gens ellrank reg 2.4160000000000000000000000000000000000 lam 0.00023681082346337541790 H 114 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 46 1 rank 1 gens ellrank reg 2.6030000000000000000000000000000000000 lam 0.0002551690927910937188 H 115 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 47 1 rank 1 gens ellrank reg 3.3870000000000000000000000000000000000 lam 0.0003320033427894965740 H 116 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 47 -1 rank 2 gens ellrank reg 3.6840000000000000000000000000000000000 lam 0.021944365928750953721 H 119 ratpoints 8 saturated Hmax 54 lattice_points 82 solutions 0
+31 48 1 rank 1 gens ellrank reg 1.7660000000000000000000000000000000000 lam 0.00017310100340753439820 H 117 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 48 -1 rank 1 gens ellrank reg 0.50600000000000000000000000000000000000 lam 4.963899180277413584 E-5 H 117 ratpoints 6 saturated Hmax 54 lattice_points 20 solutions 0
+31 49 -1 rank 1 gens ellrank reg 4.2090000000000000000000000000000000000 lam 0.0004126054446777085231 H 118 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 50 1 rank 1 gens ellrank reg 1.7760000000000000000000000000000000000 lam 0.00017408227599306935658 H 118 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 50 -1 rank 1 gens ellrank reg 5.4480000000000000000000000000000000000 lam 0.0005340689327461980083 H 118 ratpoints 0 saturated Hmax 54 lattice_points 6 solutions 0
+31 51 -1 rank 1 gens ellrank reg 7.2410000000000000000000000000000000000 lam 0.0007098456750730053324 H 119 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 52 1 rank 1 gens ellrank reg 1.8420000000000000000000000000000000000 lam 0.00018055337430460833288 H 120 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 53 -1 rank 2 gens ellrank reg 5.4430000000000000000000000000000000000 lam 0.026673621307643525463 H 124 ratpoints 6 saturated Hmax 54 lattice_points 72 solutions 0
+31 54 1 rank 1 gens ellrank reg 0.45000000000000000000000000000000000000 lam 4.409949467961043184 E-5 H 121 ratpoints 6 saturated Hmax 54 lattice_points 20 solutions 0
+31 54 -1 rank 1 gens ellrank reg 2.2640000000000000000000000000000000000 lam 0.00022191262714867971702 H 121 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 55 1 rank 1 gens ellrank reg 2.4640000000000000000000000000000000000 lam 0.00024156296073837337458 H 122 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 55 -1 rank 1 gens ellrank reg 0.90100000000000000000000000000000000000 lam 8.834868133366890449 E-5 H 122 ratpoints 4 saturated Hmax 54 lattice_points 14 solutions 0
+31 56 1 rank 1 gens ellrank reg 1.1630000000000000000000000000000000000 lam 0.00011397904722787979712 H 123 ratpoints 4 saturated Hmax 54 lattice_points 12 solutions 0
+31 56 -1 rank 1 gens ellrank reg 2.3270000000000000000000000000000000000 lam 0.00022809930933341596503 H 123 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 57 1 rank 2 gens ellrank reg 2.0400000000000000000000000000000000000 lam 0.016328864848253048137 H 126 ratpoints 8 saturated Hmax 54 lattice_points 116 solutions 0
+31 57 -1 rank 1 gens ellrank reg 8.5090000000000000000000000000000000000 lam 0.0008341288001325256853 H 124 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 58 1 rank 1 gens ellrank reg 5.8550000000000000000000000000000000000 lam 0.0005740103473158579371 H 124 ratpoints 0 saturated Hmax 54 lattice_points 6 solutions 0
+31 58 -1 rank 1 gens ellrank reg 8.8020000000000000000000000000000000000 lam 0.0008628701949309590841 H 124 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 59 -1 rank 1 gens ellrank reg 8.9670000000000000000000000000000000000 lam 0.0008790781618666196816 H 125 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 60 -1 rank 1 gens ellrank reg 1.0020000000000000000000000000000000000 lam 9.818055481377173668 E-5 H 126 ratpoints 2 saturated Hmax 54 lattice_points 14 solutions 0
+31 61 1 rank 1 gens ellrank reg 3.3000000000000000000000000000000000000 lam 0.0003234822561125990737 H 126 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 61 -1 rank 2 gens ellrank reg 14.548000000000000000000000000000000000 lam 0.04360638400269132394 H 132 ratpoints 2 saturated Hmax 54 lattice_points 42 solutions 0
+31 62 1 rank 1 gens ellrank reg 2.6750000000000000000000000000000000000 lam 0.0002622715628669836858 H 127 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 63 1 rank 2 gens ellrank reg 2.1110000000000000000000000000000000000 lam 0.016610406538789341555 H 130 ratpoints 8 saturated Hmax 54 lattice_points 114 solutions 0
+31 63 -1 rank 1 gens ellrank reg 1.4710000000000000000000000000000000000 lam 0.00014420967802380406430 H 128 ratpoints 2 saturated Hmax 54 lattice_points 12 solutions 0
+31 65 1 rank 2 gens ellrank reg 2.5100000000000000000000000000000000000 lam 0.018112301235813899902 H 131 ratpoints 8 saturated Hmax 54 lattice_points 108 solutions 0
+31 65 -1 rank 1 gens ellrank reg 10.891000000000000000000000000000000000 lam 0.0010675990445697155605 H 129 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 66 1 rank 1 gens ellrank reg 3.2460000000000000000000000000000000000 lam 0.0003181601964539189468 H 130 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 66 -1 rank 1 gens ellrank reg 12.836000000000000000000000000000000000 lam 0.0012582601695192802700 H 130 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 67 1 rank 1 gens ellrank reg 5.4670000000000000000000000000000000000 lam 0.0005359656143641982404 H 130 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 67 -1 rank 2 gens ellrank reg 10.489000000000000000000000000000000000 lam 0.03702605846321403863 H 135 ratpoints 6 saturated Hmax 54 lattice_points 54 solutions 0
+31 68 1 rank 1 gens ellrank reg 1.0290000000000000000000000000000000000 lam 0.00010087741253408802474 H 131 ratpoints 2 saturated Hmax 54 lattice_points 14 solutions 0
+31 69 1 rank 1 gens ellrank reg 4.0730000000000000000000000000000000000 lam 0.0003993046663157211722 H 132 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 71 1 rank 1 gens ellrank reg 2.1490000000000000000000000000000000000 lam 0.00021065873762804098142 H 133 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 71 -1 rank 1 gens ellrank reg 1.3740000000000000000000000000000000000 lam 0.00013465329748710451595 H 133 ratpoints 2 saturated Hmax 54 lattice_points 12 solutions 0
+31 72 1 rank 1 gens ellrank reg 1.2210000000000000000000000000000000000 lam 0.00011973772158657671324 H 134 ratpoints 4 saturated Hmax 54 lattice_points 12 solutions 0
+31 72 -1 rank 1 gens ellrank reg 0.76600000000000000000000000000000000000 lam 7.504910224908714007 E-5 H 134 ratpoints 4 saturated Hmax 54 lattice_points 16 solutions 0
+31 73 1 rank 2 gens ellrank reg 0.88700000000000000000000000000000000000 lam 0.010764601763984191939 H 136 ratpoints 14 saturated Hmax 54 lattice_points 180 solutions 0
+31 74 1 rank 1 gens ellrank reg 4.1000000000000000000000000000000000000 lam 0.0004019025938060409926 H 135 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 74 -1 rank 1 gens ellrank reg 4.6210000000000000000000000000000000000 lam 0.0004530135656128372040 H 135 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 75 -1 rank 1 gens ellrank reg 4.7600000000000000000000000000000000000 lam 0.0004666386420204741301 H 135 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 76 1 rank 1 gens ellrank reg 1.9570000000000000000000000000000000000 lam 0.00019184220756795441766 H 136 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 76 -1 rank 2 gens ellrank reg 6.8830000000000000000000000000000000000 lam 0.029993193160855869189 H 140 ratpoints 6 saturated Hmax 54 lattice_points 62 solutions 0
+31 77 1 rank 1 gens ellrank reg 5.1650000000000000000000000000000000000 lam 0.0005063465196881760450 H 137 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 79 1 rank 2 gens ellrank reg 11.961000000000000000000000000000000000 lam 0.03953901406548222607 H 143 ratpoints 6 saturated Hmax 54 lattice_points 46 solutions 0
+31 79 -1 rank 1 gens ellrank reg 2.6640000000000000000000000000000000000 lam 0.0002611947153589324589 H 138 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 80 1 rank 1 gens ellrank reg 0.15400000000000000000000000000000000000 lam 1.5061271935427357916 E-5 H 138 ratpoints 10 saturated Hmax 54 lattice_points 36 solutions 0
+31 81 -1 rank 1 gens ellrank reg 2.7660000000000000000000000000000000000 lam 0.0002711261028707019174 H 139 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 82 1 rank 1 gens ellrank reg 1.3890000000000000000000000000000000000 lam 0.00013614831062962946739 H 139 ratpoints 4 saturated Hmax 54 lattice_points 12 solutions 0
+31 83 1 rank 1 gens ellrank reg 7.9160000000000000000000000000000000000 lam 0.0007759542282544553500 H 140 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 83 -1 rank 2 gens ellrank reg 11.975000000000000000000000000000000000 lam 0.03956248444588721752 H 146 ratpoints 6 saturated Hmax 54 lattice_points 44 solutions 0
+31 84 -1 rank 1 gens ellrank reg 3.6170000000000000000000000000000000000 lam 0.0003545663247372494087 H 141 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 85 -1 rank 1 gens ellrank reg 14.304000000000000000000000000000000000 lam 0.0014022109248328926968 H 141 ratpoints 0 saturated Hmax 54 lattice_points 2 solutions 0
+31 87 -1 rank 1 gens ellrank reg 2.3140000000000000000000000000000000000 lam 0.00022681357281558797178 H 142 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 89 1 rank 2 gens ellrank reg 1.2900000000000000000000000000000000000 lam 0.012987469644302570003 H 145 ratpoints 16 saturated Hmax 54 lattice_points 152 solutions 0
+31 89 -1 rank 2 gens ellrank reg 7.5710000000000000000000000000000000000 lam 0.03145688180461642504 H 148 ratpoints 2 saturated Hmax 54 lattice_points 62 solutions 0
+31 91 1 rank 1 gens ellrank reg 2.0120000000000000000000000000000000000 lam 0.00019726436309688427871 H 144 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 91 -1 rank 1 gens ellrank reg 3.0820000000000000000000000000000000000 lam 0.0003021745493306056698 H 144 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 92 1 rank 1 gens ellrank reg 1.3130000000000000000000000000000000000 lam 0.00012869311676060040176 H 145 ratpoints 4 saturated Hmax 54 lattice_points 12 solutions 0
+31 93 -1 rank 1 gens ellrank reg 7.5920000000000000000000000000000000000 lam 0.0007441988692871146377 H 145 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 94 1 rank 1 gens ellrank reg 2.0610000000000000000000000000000000000 lam 0.00020204704454802340495 H 146 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 94 -1 rank 1 gens ellrank reg 16.748000000000000000000000000000000000 lam 0.0016417797406779293894 H 146 ratpoints 0 saturated Hmax 54 lattice_points 2 solutions 0
+31 95 -1 rank 1 gens ellrank reg 1.7630000000000000000000000000000000000 lam 0.00017285791313038624881 H 146 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 97 1 rank 1 gens ellrank reg 2.5870000000000000000000000000000000000 lam 0.0002536122305190096337 H 147 ratpoints 2 saturated Hmax 54 lattice_points 8 solutions 0
+31 98 1 rank 1 gens ellrank reg 0.52400000000000000000000000000000000000 lam 5.139834445708064808 E-5 H 148 ratpoints 6 saturated Hmax 54 lattice_points 20 solutions 0
+31 99 1 rank 1 gens ellrank reg 2.0020000000000000000000000000000000000 lam 0.00019623665580172376460 H 148 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 100 1 rank 1 gens ellrank reg 0.59300000000000000000000000000000000000 lam 5.817178700432221777 E-5 H 149 ratpoints 16 saturated Hmax 54 lattice_points 18 solutions 0
+31 100 -1 rank 1 gens ellrank reg 0.26300000000000000000000000000000000000 lam 2.5787875522514276537 E-5 H 149 ratpoints 6 saturated Hmax 54 lattice_points 28 solutions 0
+31 101 1 rank 2 gens ellrank reg 8.3810000000000000000000000000000000000 lam 0.03309779065510518851 H 154 ratpoints 6 saturated Hmax 54 lattice_points 60 solutions 0
+31 101 -1 rank 1 gens ellrank reg 16.110000000000000000000000000000000000 lam 0.0015792899096854438912 H 150 ratpoints 0 saturated Hmax 54 lattice_points 2 solutions 0
+31 102 1 rank 1 gens ellrank reg 8.2920000000000000000000000000000000000 lam 0.0008128337077044934478 H 150 ratpoints 0 saturated Hmax 54 lattice_points 4 solutions 0
+31 102 -1 rank 1 gens ellrank reg 5.0440000000000000000000000000000000000 lam 0.0004944607599968824944 H 150 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 103 1 rank 1 gens ellrank reg 4.2210000000000000000000000000000000000 lam 0.0004137967181270953549 H 150 ratpoints 2 saturated Hmax 54 lattice_points 6 solutions 0
+31 104 -1 rank 2 gens ellrank reg 5.8190000000000000000000000000000000000 lam 0.027579729842188518238 H 155 ratpoints 6 saturated Hmax 54 lattice_points 68 solutions 0
+31 105 1 rank 1 gens ellrank reg 1.6910000000000000000000000000000000000 lam 0.00016579280263546511772 H 151 ratpoints 2 saturated Hmax 54 lattice_points 10 solutions 0
+31 106 1 rank 2 gens ellrank reg 11.046000000000000000000000000000000000 lam 0.03799726219717096171 H 158 ratpoints 6 saturated Hmax 54 lattice_points 48 solutions 0
+31 106 -1 rank 2 gens ellrank reg 24.859000000000000000000000000000000000 lam 0.05700166280769424193 H 160 ratpoints 2 saturated Hmax 54 lattice_points 36 solutions 0

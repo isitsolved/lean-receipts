@@ -1,0 +1,36 @@
+PASS  (5) Phi'(T) = 105 T^4 (T-1)^2
+PASS  (5) Phi(0) = 0, Phi(1) = 1
+PASS  (3) Phi(T) - 1 = (T-1)^3 (15T^4 + 10T^3 + 6T^2 + 3T + 1)
+PASS  (6) disc(f_eta) = -3^6 5^6 7^7 eta^4 (eta-1)^2   [-9380669484375*eta**4*(eta - 1)**2]
+PASS  (6) squareclass of disc is -7
+PASS  (8) <=> (9) given X^5 = Z^7 - Y^3
+PASS  (11) A^2 - AB + 9B^2 = Z^4 + 3Z^3w + 6Z^2w^2 + 10Zw^3 + 15w^4
+PASS  (11) omega^2 + omega + 9 has discriminant -35
+PASS  (11) class group of Q(sqrt(-35)) has order 2   [h = 2]
+PASS  3.1 Phi(-1/4) = -491/2^14
+PASS  3.1 -491/2^14 is not a reduced X^5/Z^7: 491 is not a 5th power (2^14 = 4^7 is a 7th power)
+PASS  (13) (1/2, +-245/8), (3, +-65) lie on C1
+PASS  (13) leading coefficient 1, so two rational points at infinity
+PASS  (13) no other affine point on C1 with height <= 150   [x-coordinates found: [Fraction(1, 2), Fraction(3, 1)]]
+PASS  3.2 x^2 + 3y^2 = 0 mod 5 forces x = y = 0 mod 5
+PASS  (16) (35/9, 782/81, 1/9) lies on D
+PASS  (16) (0, 3, 0) lies on D
+PASS  4 x = 4 would need beta^2 = 105, not a square
+PASS  4 3/35 is not a square in Q_7 (odd 7-adic valuation)
+PASS  4 Chabauty index = 2^10 3^5 5^2 7^4 11 17 19 29 31 37 43 47 53 61 71 83 97   [{2: 10, 3: 5, 5: 2, 7: 4, 11: 1, 17: 1, 19: 1, 29: 1, 31: 1, 37: 1, 43: 1, 47: 1, 53: 1, 61: 1, 71: 1, 83: 1, 97: 1}]
+PASS  4 Phi(delta/5) = 7^4/5^2
+PASS  4 v/u = (17 +- delta)/18
+PASS  4 Phi(T) - 495535757310206240323260222/432344158742282808792052775 has a quadratic factor with alpha = 35/9   [quadratic factors: [81244805*T**2 - 152795055*T + 73892007]]
+PASS  4 numerator = 2 3^16 7^4 17 19^10 23, denominator = 5^2 29^7 139^7   [{2: 1, 3: 16, 7: 4, 17: 1, 19: 10, 23: 1} / {5: 2, 29: 7, 139: 7}]
+PASS  (18) Q[a]/(a^4 - a^3 + 3a^2 + 3a + 9) contains a root of s^4 - 7s^2 + 21 (so M = k(sqrt kappa))   [root = -a**3/3 + a**2/3 - 1]
+PASS  5 N(kappa) = 21 is not a square in k
+PASS  6 T^7 - 483T^2 + 3955T - 3945 is irreducible over Q
+PASS  6 polynomial discriminant = -2^12 3^6 5^6 7^11 107^2 433^2   [{2: 12, 3: 6, 5: 6, 7: 11, 107: 2, 433: 2, -1: 1}]
+PASS  6 107 and 433 are index divisors, not ramified (Dedekind)
+PASS  6 2 is unramified (Newton polygon slope -2, residual polynomial y^3 + 1 separable)   [v2 of f(S+7) coefficients S^0..S^3: [6, 9, 4, 0]]
+PASS  D: 28 bitangents and 315 syzygetic tetrads (four odd thetas summing to 0)   [28 bitangents, 315 tetrads]
+PASS  D: the tetrads span a subspace of dimension 21   [dim = 21]
+PASS  D: dual code has weight enumerator 1 + 63T^12 + 63T^16 + T^28   [{0: 1, 12: 63, 16: 63, 28: 1}]
+PASS  D: dim E (even subsets) = 27 and R is inside E
+
+34 of 34 checks passed

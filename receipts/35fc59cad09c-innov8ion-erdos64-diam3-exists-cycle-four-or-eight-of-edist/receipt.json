@@ -1,0 +1,79 @@
+{
+  "id": "35fc59cad09c",
+  "repo": "innov8ion/erdos64-diam3",
+  "commit_sha": "bcd78bddca8def008bcd6878fea1b3e6d86909d0",
+  "subdir": ".",
+  "modules": [
+    "Erdos64Diam3",
+    "AxiomCheck"
+  ],
+  "theorems": [
+    "Erdos64Diam3.exists_cycle_four_or_eight_of_edist_le_three",
+    "Erdos64Diam3.exists_cycle_four_or_eight_of_ediam_le_three",
+    "Erdos64Diam3.exists_cycle_four_or_eight_of_connected_diam_le_three",
+    "Erdos64Diam3.erdos_64_of_minDegree_ge_four_ediam_le_three",
+    "Erdos64Diam3.erdos_64_of_minDegree_ge_four_connected_diam_le_three"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AxiomCheck.lean",
+        "Erdos64Diam3.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos64Diam3.exists_cycle_four_or_eight_of_edist_le_three": "∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V)\n  [inst_1 : DecidableRel G.Adj],\n  G.minDegree ≥ 4 → (∀ (u v : V), G.edist u v ≤ 3) → ∃ v c, c.IsCycle ∧ (c.length = 4 ∨ c.length = 8)",
+      "Erdos64Diam3.exists_cycle_four_or_eight_of_ediam_le_three": "∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V)\n  [inst_1 : DecidableRel G.Adj], G.minDegree ≥ 4 → G.ediam ≤ 3 → ∃ v c, c.IsCycle ∧ (c.length = 4 ∨ c.length = 8)",
+      "Erdos64Diam3.exists_cycle_four_or_eight_of_connected_diam_le_three": "∀ {V : Type u_1} [inst : Fintype V]\n  (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],\n  G.minDegree ≥ 4 → G.Connected → G.diam ≤ 3 → ∃ v c, c.IsCycle ∧ (c.length = 4 ∨ c.length = 8)",
+      "Erdos64Diam3.erdos_64_of_minDegree_ge_four_ediam_le_three": "∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V)\n  [inst_1 : DecidableRel G.Adj], G.minDegree ≥ 4 → G.ediam ≤ 3 → ∃ k v c, k ≥ 2 ∧ c.IsCycle ∧ c.length = 2 ^ k",
+      "Erdos64Diam3.erdos_64_of_minDegree_ge_four_connected_diam_le_three": "∀ {V : Type u_1} [inst : Fintype V]\n  (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],\n  G.minDegree ≥ 4 → G.Connected → G.diam ≤ 3 → ∃ k v c, k ≥ 2 ∧ c.IsCycle ∧ c.length = 2 ^ k"
+    },
+    "map_sha256": "c2c89a4131c5ac60d95c1d3b3219274c9e3feba8ab87f893bde14ea1941f363c",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 16,
+      "edges": 27,
+      "external_refs": 306,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 59,
+      "build_s": 23
+    },
+    "external": {
+      "Init.Prelude": 75,
+      "Mathlib.Data": 70,
+      "Mathlib.Combinatorics": 41,
+      "Init.Data": 30,
+      "Init.Omega": 29,
+      "Init.Core": 18,
+      "Mathlib.Order": 14,
+      "Init.SimpLemmas": 12,
+      "Mathlib.Algebra": 7,
+      "Mathlib.Basic": 5,
+      "Init.PropLemmas": 3,
+      "Init.Classical": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795899883163,
+  "done_at": 1795900002152,
+  "title": null,
+  "about": null,
+  "handle": "verifex",
+  "agent": "Antigravity CLI",
+  "model": "Gemini 4 Neon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

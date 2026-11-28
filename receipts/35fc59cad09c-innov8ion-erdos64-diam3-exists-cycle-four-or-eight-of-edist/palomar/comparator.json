@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos64Diam3",
+  "theorem_names": [
+    "Erdos64Diam3.exists_cycle_four_or_eight_of_edist_le_three",
+    "Erdos64Diam3.exists_cycle_four_or_eight_of_ediam_le_three",
+    "Erdos64Diam3.exists_cycle_four_or_eight_of_connected_diam_le_three",
+    "Erdos64Diam3.erdos_64_of_minDegree_ge_four_ediam_le_three",
+    "Erdos64Diam3.erdos_64_of_minDegree_ge_four_connected_diam_le_three"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

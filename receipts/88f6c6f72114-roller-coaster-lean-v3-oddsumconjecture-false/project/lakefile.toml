@@ -1,0 +1,25 @@
+name = "rollercoaster"
+defaultTargets = ["KCheck", "RollerCoaster"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "RollerCoaster"
+
+[[lean_lib]]
+name = "Cert"
+globs = ["Cert.+"]
+
+[[lean_lib]]
+name = "KCheck"
+
+[[lean_exe]]
+name = "kgen"
+root = "KGen"

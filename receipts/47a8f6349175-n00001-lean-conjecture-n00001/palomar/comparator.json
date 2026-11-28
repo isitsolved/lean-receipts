@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "N00001Lean",
+  "theorem_names": [
+    "N00001.conjecture_N00001",
+    "N00001.crossing_unique"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

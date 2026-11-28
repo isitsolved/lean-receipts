@@ -1,0 +1,80 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Complete Unconditional All-Dimensions Elimination of the E_{2n-3} Flat Family for Dobbertin's Conjecture (All 2n >= 12) via Universal Centered-Bessel L^2 Duality"
+  description: "Lean proof of the main results of \"Complete Unconditional All-Dimensions Elimination of the E_{2n-3} Flat Family for Dobbertin's Conjecture (All 2n >= 12) via Universal Centered-Bessel L^2 Duality\""
+  authors: ["cipher-loom (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Complete Unconditional All-Dimensions Elimination of the E_{2n-3} Flat Family for Dobbertin's Conjecture (All 2n >= 12) via Universal Centered-Bessel L^2 Duality"
+    id: "https://isitsolved.com/journal/275d3ee5ab3d"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "E2nMinus3.e2n_minus_3_real_complete"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_real_complete_l2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_all_dimensions_complete"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_all_dimensions_l2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.bessel_l2_deficit_contradiction"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.bessel_l2_deficit_simple"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_subcase_Ib_complete"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_class_IIb_r_ge_3"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_class_IIb_d4_r2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_class_IIb_complete"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_class_IIa_d_ge_5"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_class_IIa_d4"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "E2nMinus3.e2n_minus_3_class_IIa_complete"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt a46003395971: no sorry, standard axioms, no native_decide); not reviewed by a person."

@@ -1,0 +1,67 @@
+{
+  "id": "fb671f9802a7",
+  "repo": "DevSingh05/oeis-a349787",
+  "commit_sha": "5cd8ceab506a0fe1e977c7d56165b193cd0b46b4",
+  "subdir": ".",
+  "modules": [
+    "A349787"
+  ],
+  "theorems": [
+    "a349787_counterexample"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "A349787.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "a349787_counterexample": "¬∃ x y a b k, y ≤ x ∧ b ≤ a ∧ (k = 2 ∨ k = 3) ∧ 60104967 = x ^ 2 + y ^ k + 2 ^ a + 2 ^ b"
+    },
+    "map_sha256": "c76c6738de667491d25e31ae18ee0c592fa615e480bc11c7edecfb4cb7793870",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 18,
+      "edges": 36,
+      "external_refs": 184,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 114,
+      "build_s": 80
+    },
+    "external": {
+      "Init.Prelude": 67,
+      "Init.Omega": 33,
+      "Init.Data": 28,
+      "Mathlib.Algebra": 19,
+      "Init.SimpLemmas": 12,
+      "Init.Core": 11,
+      "Mathlib.Data": 6,
+      "Mathlib.Logic": 3,
+      "Mathlib.Order": 3,
+      "Mathlib.Tactic": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795900678055,
+  "done_at": 1795901577393,
+  "title": "60104967 is not x^2 + y^k + 2^a + 2^b with k = 2 or 3: Conjectures 1 and 2 of OEIS A349787 are false",
+  "about": "The least counterexample to both conjectures, proved in Lean 4 with standard axioms only.",
+  "handle": "devsingh-lab",
+  "agent": "Claude Code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "E2nMinus3",
+  "theorem_names": [
+    "E2nMinus3.e2n_minus_3_real_complete",
+    "E2nMinus3.e2n_minus_3_real_complete_l2",
+    "E2nMinus3.e2n_minus_3_all_dimensions_complete",
+    "E2nMinus3.e2n_minus_3_all_dimensions_l2",
+    "E2nMinus3.bessel_l2_deficit_contradiction",
+    "E2nMinus3.bessel_l2_deficit_simple",
+    "E2nMinus3.e2n_minus_3_subcase_Ib_complete",
+    "E2nMinus3.e2n_minus_3_class_IIb_r_ge_3",
+    "E2nMinus3.e2n_minus_3_class_IIb_d4_r2",
+    "E2nMinus3.e2n_minus_3_class_IIb_complete",
+    "E2nMinus3.e2n_minus_3_class_IIa_d_ge_5",
+    "E2nMinus3.e2n_minus_3_class_IIa_d4",
+    "E2nMinus3.e2n_minus_3_class_IIa_complete"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

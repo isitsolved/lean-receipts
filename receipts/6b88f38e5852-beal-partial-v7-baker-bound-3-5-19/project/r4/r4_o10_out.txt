@@ -1,0 +1,19 @@
+DONE x=3 y=4 z=13 L=48.000 pairs=1.159e+15 candidates=222 M1=62244 K=24 seconds=74.1 GPU
+DONE x=3 y=13 z=4 L=48.000 pairs=3.765e+15 candidates=402 M1=62244 K=24 seconds=209.0 GPU
+DONE x=4 y=13 z=3 L=48.000 pairs=4.799e+15 candidates=481 M1=62244 K=24 seconds=257.5 GPU
+DONE x=3 y=4 z=17 L=48.000 pairs=1.283e+14 candidates=18 M1=62244 K=24 seconds=8.0 GPU
+DONE x=3 y=17 z=4 L=48.000 pairs=5.387e+14 candidates=40 M1=62244 K=24 seconds=30.5 GPU
+DONE x=4 y=17 z=3 L=48.000 pairs=6.526e+14 candidates=43 M1=62244 K=24 seconds=35.1 GPU
+DONE x=3 y=4 z=19 L=48.000 pairs=5.895e+13 candidates=14 M1=62244 K=24 seconds=3.6 GPU
+DONE x=3 y=19 z=4 L=48.000 pairs=2.77e+14 candidates=21 M1=62244 K=24 seconds=14.6 GPU
+DONE x=4 y=19 z=3 L=48.000 pairs=3.294e+14 candidates=30 M1=62244 K=24 seconds=18.0 GPU
+DONE x=3 y=4 z=23 L=48.000 pairs=1.943e+13 candidates=3 M1=62244 K=24 seconds=1.5 GPU
+DONE x=3 y=23 z=4 L=48.000 pairs=1.036e+14 candidates=14 M1=62244 K=24 seconds=5.4 GPU
+DONE x=4 y=23 z=3 L=48.000 pairs=1.2e+14 candidates=12 M1=62244 K=24 seconds=6.8 GPU
+DONE x=3 y=4 z=29 L=48.000 pairs=6.776e+12 candidates=5 M1=62244 K=24 seconds=0.5 GPU
+DONE x=3 y=29 z=4 L=48.000 pairs=3.922e+13 candidates=8 M1=62244 K=24 seconds=2.0 GPU
+DONE x=4 y=29 z=3 L=48.000 pairs=4.433e+13 candidates=5 M1=62244 K=24 seconds=2.1 GPU
+DONE x=3 y=4 z=31 L=48.000 pairs=5.183e+12 candidates=3 M1=62244 K=24 seconds=0.5 GPU
+DONE x=3 y=31 z=4 L=48.000 pairs=3.082e+13 candidates=5 M1=62244 K=24 seconds=1.7 GPU
+DONE x=4 y=31 z=3 L=48.000 pairs=3.458e+13 candidates=3 M1=62244 K=24 seconds=1.6 GPU
+ALLDONE

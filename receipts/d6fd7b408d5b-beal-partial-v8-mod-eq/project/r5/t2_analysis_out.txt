@@ -1,0 +1,54 @@
+local tables: 24 classes at 2, 36 classes at 3, inconsistencies 0
+curves: 27566
+parity: {'determined, agree': 24639, 'interval, same parity as w': 2927}
+closed formula vs ellrootno: 27566 agree, 0 disagree
+eta(s=+1, r=1): minimal period 36; eta = +1 for b mod 36 in [1, 7, 13, 17, 23, 29]
+eta(s=+1, r=5): minimal period 36; eta = +1 for b mod 36 in [1, 5, 11, 17, 25, 31]
+eta(s=-1, r=1): minimal period 36; eta = +1 for b mod 36 in [1, 5, 11, 17, 25, 31]
+eta(s=-1, r=5): minimal period 36; eta = +1 for b mod 36 in [1, 7, 13, 17, 23, 29]
+eta(b mod 72) * chi(b) on the 9186 curves with b coprime to 6: 9186 agree
+  witness b=289, b=361 (both = 1 mod 72), s=+1, r=5: w = -1, 1
+  witness b=289, b=361 (both = 1 mod 72), s=-1, r=5: w = -1, 1
+  witness b=25, b=9409 (both = 25 mod 72), s=+1, r=5: w = -1, -1
+  witness b=25, b=9409 (both = 25 mod 72), s=-1, r=5: w = 1, 1
+fraction of b <= 20000 with w = +1: {'1,1': 0.4661, '1,5': 0.4545, '-1,1': 0.5337, '-1,5': 0.5465}
+
+p=23 family: H(w) = 0.6931 nats
+  b coprime to 6: H(w) = 0.6931, MI(w; b mod 72, s) = 0.4997, MI(w; b mod 72, s, chi) = 0.6931
+  w = +1 with determined rank: 10644 curves, rank 2 in 186; H = 0.08804 nats
+    MI(rank; b mod 8           ) = 0.00315  null mean 0.00037 max 0.00103  z =  14.3
+    MI(rank; b mod 9           ) = 0.00088  null mean 0.00039 max 0.00088  z =   2.7
+    MI(rank; b mod 72          ) = 0.00854  null mean 0.00344 max 0.00518  z =   8.1
+    MI(rank; chi               ) = 0.00047  null mean 0.00004 max 0.00033  z =   7.3
+    MI(rank; sign              ) = 0.00001  null mean 0.00005 max 0.00025  z =  -0.7
+    MI(rank; b mod 5           ) = 0.00027  null mean 0.00019 max 0.00073  z =   0.5
+    MI(rank; b mod 7           ) = 0.00009  null mean 0.00032 max 0.00075  z =  -1.1
+    MI(rank; b mod 11          ) = 0.00034  null mean 0.00048 max 0.00119  z =  -0.7
+    MI(rank; b mod 13          ) = 0.00111  null mean 0.00065 max 0.00114  z =   2.5
+    MI(rank; b mod 17          ) = 0.00049  null mean 0.00075 max 0.00188  z =  -0.9
+    MI(rank; b mod 19          ) = 0.00105  null mean 0.00086 max 0.00151  z =   0.7
+    MI(rank; b mod 23          ) = 0.00093  null mean 0.00113 max 0.00196  z =  -0.6
+    MI(rank; b mod 29          ) = 0.00130  null mean 0.00128 max 0.00201  z =   0.1
+    MI(rank; b mod 31          ) = 0.00160  null mean 0.00137 max 0.00215  z =   0.7
+    MI(rank; b mod 37          ) = 0.00199  null mean 0.00183 max 0.00308  z =   0.4
+    MI(rank; b mod 41          ) = 0.00152  null mean 0.00202 max 0.00300  z =  -1.1
+    MI(rank; b mod 43          ) = 0.00129  null mean 0.00219 max 0.00355  z =  -2.0
+    MI(rank; omega(b)          ) = 0.00033  null mean 0.00021 max 0.00074  z =   0.8
+    MI(rank; #p|b, p=1 mod 3   ) = 0.00013  null mean 0.00012 max 0.00041  z =   0.1
+    b square: rank-2 rate 3/114 vs 183/10530
+    b cube: rank-2 rate 0/27 vs 186/10617
+  local classes (s, b mod 72, chi) with w = +1: 48; containing both rank 0 and rank 2: 18
+  logic net seed 0: balanced accuracy train 0.866, test 0.530 (rank-2 recall 0.222, rank-0 recall 0.838)
+  logic net seed 1: balanced accuracy train 0.856, test 0.526 (rank-2 recall 0.278, rank-0 recall 0.774)
+  logic net seed 2: balanced accuracy train 0.862, test 0.540 (rank-2 recall 0.264, rank-0 recall 0.816)
+  logic net seed 3: balanced accuracy train 0.826, test 0.595 (rank-2 recall 0.417, rank-0 recall 0.773)
+  logic net seed 4: balanced accuracy train 0.851, test 0.585 (rank-2 recall 0.375, rank-0 recall 0.794)
+saved t2_analysis.json
+
+Follow-up checks (same data, run separately):
+compact formula w = (-1/b) phi(k mod 9) chi(b), b coprime to 6: 9186 of 9186
+local tables: W2(k) = -1 on all 48 classes of k odd and prime to 3; W3(k) = -1 exactly for k = 5, 7 mod 9 (3 not dividing k)
+chi=+1 classes (s, b mod 72), b coprime to 6, w = +1: 24 classes, 3323 curves, 40 of rank 2 (rate 0.0120);
+  classes containing both ranks 18, expected under independence 19.4
+rank-2 rate by v2(b): 0: 72/5308 = 0.014, 1: 27/2690 = 0.010, 2: 23/1208 = 0.019, 3: 41/683 = 0.060,
+  4: 13/356 = 0.037, 5: 7/191 = 0.037, >=6: 3/208 = 0.014

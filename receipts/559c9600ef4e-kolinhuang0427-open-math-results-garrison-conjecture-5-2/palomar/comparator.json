@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Garrison240109497Conj52",
+  "theorem_names": [
+    "OpenMath.Garrison240109497Conj52.garrison_conjecture_5_2",
+    "OpenMath.Garrison240109497Conj52.garrison_conjecture_5_2_perm",
+    "OpenMath.Garrison240109497Conj52.wcs_gcd_repr",
+    "OpenMath.Li250512035Conj7.not_li_lu_luo_conjecture_7",
+    "OpenMath.Li250512035Conj7.not_li_lu_luo_conjecture_7_linear_uniform",
+    "OpenMath.Vasilyev261120344Q73.vasilyev_question_7_3",
+    "OpenMath.Vasilyev261120344Q73.vasilyev_question_7_3_orbit_type_infty_one",
+    "OpenMath.Vasilyev261120344Q73.closed_box_trap",
+    "OpenMath.Ackelsberg260412864Ques163.not_ackelsberg_question_16_3",
+    "OpenMath.Ackelsberg260412864Ques164.not_ackelsberg_question_16_4",
+    "OpenMath.Bui250804602Conj81.PointConfig.bui_conjecture_8_2_acyclic",
+    "OpenMath.Ciobanu260422375Conj1.ciobanu_turaev_conjecture_1",
+    "OpenMath.Dris220208116Conj51.dris_conjecture_5_1",
+    "OpenMath.Ferrero251116335Conj18.not_ferrero_conjecture_1_8",
+    "OpenMath.Wei231017337Conj15.not_wei_conjecture_1_5",
+    "OpenMath.Ziller231015628Conj62.ziller_conjecture_6_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "6b88f38e5852",
+  "repo": "zip:beal-partial-v7.zip",
+  "commit_sha": "9099aa7e04f532effd1982ceaa71ea1ec1c428004d1f06578ff43533eebe16ef",
+  "subdir": "beal-partial",
+  "modules": [
+    "BealAbc",
+    "BealBaker",
+    "BealBakerBound",
+    "BealLocal",
+    "BealPartial",
+    "BealSieve"
+  ],
+  "theorems": [
+    "BealBakerBound.baker_bound_3_5_19",
+    "BealBakerBound.g_le_rad",
+    "BealBakerBound.pow_div_factorial_cube_le",
+    "BealBaker.radSq_of_baker",
+    "BealBaker.beal_of_baker",
+    "BealBaker.baker_unrestricted_false",
+    "baker_implies_rad_sq",
+    "BealSieve.filter_sound",
+    "BealSieve.mordell_i",
+    "BealSieve.mordell_ii",
+    "BealSieve.mordell_iii",
+    "BealAbc.abc_sharp",
+    "BealAbc.beal_of_radSq",
+    "BealPartial.bealConjecture_of_reduced",
+    "BealPartial.abc_quality_bound",
+    "BealLocal.rule7_sound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "BealAbc.lean",
+        "BealBaker.lean",
+        "BealBakerBound.lean",
+        "BealLocal.lean",
+        "BealPartial.lean",
+        "BealSieve.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealBakerBound.baker_bound_3_5_19": "BealBaker.BakerAbc →\n  ∀ {A B C x y z : ℕ},\n    0 < A →\n      0 < B →\n        3 ≤ x →\n          3 ≤ y →\n            3 ≤ z →\n              x * y * z = 285 →\n                x * y + y * z + z * x = 167 → A ^ x + B ^ y = C ^ z → A.gcd (B.gcd C) = 1 → C ^ z < 10 ^ 56",
+      "BealBakerBound.g_le_rad": "∀ (m : ℕ), BealBakerBound.g m.primeFactors.card ≤ BealAbc.rad m",
+      "BealBakerBound.pow_div_factorial_cube_le": "∀ {L : ℝ},\n  0 ≤ L → ∀ (w : ℕ), (L ^ w / ↑w.factorial) ^ 3 ≤ 3 ^ (3 * w) * Real.exp L",
+      "BealBaker.radSq_of_baker": "BealBaker.BakerAbc → BealAbc.RadSq",
+      "BealBaker.beal_of_baker": "BealBaker.BakerAbc →\n  ∀ {x y z : ℕ}, 3 ≤ x → 3 ≤ y → 3 ≤ z → 2 * (x * y + y * z + z * x) ≤ x * y * z → BealPartial.BealFor x y z",
+      "BealBaker.baker_unrestricted_false": "¬∀ (a b c : ℕ),\n    0 < a →\n      0 < b →\n        a + b = c →\n          a.Coprime b →\n            ↑c <\n              6 / 5 * ↑(BealAbc.rad (a * b * c)) * Real.log ↑(BealAbc.rad (a * b * c)) ^ (a * b * c).primeFactors.card /\n                ↑(a * b * c).primeFactors.card.factorial",
+      "baker_implies_rad_sq": "∀ {c N : ℝ},\n  1 ≤ N → ∀ {ω : ℕ}, 1 ≤ ω → c < 6 / 5 * N * Real.log N ^ ω / ↑ω.factorial → c < N ^ 2",
+      "BealSieve.filter_sound": "∀ {S P Q sp sq : ℤ} {es ep eq : ℕ},\n  S ^ es = sp * P ^ ep + sq * Q ^ eq → ∀ (m : ℕ), ∃ t, t ^ es = ↑sp * ↑P ^ ep + ↑sq * ↑Q ^ eq",
+      "BealSieve.mordell_i": "∀ {A B C : ℤ} {m r : ℕ},\n  C ≠ 0 → A ^ 3 + B ^ 4 = C ^ (6 * m + r) → (↑B ^ 2 / ↑C ^ (3 * m)) ^ 2 = (-↑A / ↑C ^ (2 * m)) ^ 3 + ↑C ^ r",
+      "BealSieve.mordell_ii": "∀ {A B C : ℤ} {m r : ℕ},\n  B ≠ 0 → A ^ 3 + B ^ (6 * m + r) = C ^ 4 → (↑C ^ 2 / ↑B ^ (3 * m)) ^ 2 = (↑A / ↑B ^ (2 * m)) ^ 3 + ↑B ^ r",
+      "BealSieve.mordell_iii": "∀ {A B C : ℤ} {m r : ℕ},\n  B ≠ 0 → A ^ 4 + B ^ (6 * m + r) = C ^ 3 → (↑A ^ 2 / ↑B ^ (3 * m)) ^ 2 = (↑C / ↑B ^ (2 * m)) ^ 3 - ↑B ^ r",
+      "BealAbc.abc_sharp": "∀ {A B C x y z : ℕ},\n  A ≠ 0 →\n    B ≠ 0 →\n      x ≠ 0 → y ≠ 0 → z ≠ 0 → A ^ x + B ^ y = C ^ z → (A * B * C) ^ (x * y * z) < (C ^ z) ^ (x * y + y * z + z * x)",
+      "BealAbc.beal_of_radSq": "BealAbc.RadSq →\n  ∀ {x y z : ℕ}, 3 ≤ x → 3 ≤ y → 3 ≤ z → 2 * (x * y + y * z + z * x) ≤ x * y * z → BealPartial.BealFor x y z",
+      "BealPartial.bealConjecture_of_reduced": "(∀ (p q r : ℕ),\n    p = 4 ∨ Nat.Prime p ∧ Odd p →\n      q = 4 ∨ Nat.Prime q ∧ Odd q → r = 4 ∨ Nat.Prime r ∧ Odd r → BealPartial.BealFor p q r) →\n  BealPartial.bealConjecture",
+      "BealPartial.abc_quality_bound": "∀ {A B C x y z m : ℕ},\n  A ≠ 0 → B ≠ 0 → m ≤ x → m ≤ y → m ≤ z → A ^ x + B ^ y = C ^ z → (A * B * C) ^ m < (C ^ z) ^ 3",
+      "BealLocal.rule7_sound": "∀ {A B C x y z : ℕ},\n  BealLocal.rule7 (x % 6) (y % 6) (z % 6) = true → A ^ x + B ^ y = C ^ z → 7 ∣ A * B * C"
+    },
+    "map_sha256": "efc7b448f84668d5aee4c64b7ca6f86df24a4747d73c8db6ede50008101e59ae",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 47,
+      "edges": 87,
+      "external_refs": 831,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 128,
+      "build_s": 251
+    },
+    "external": {
+      "Mathlib.Algebra": 236,
+      "Mathlib.Tactic": 148,
+      "Mathlib.Data": 127,
+      "Init.Prelude": 109,
+      "Init.Data": 89,
+      "Init.Omega": 37,
+      "Mathlib.Order": 37,
+      "Init.Core": 21,
+      "Init.SimpLemmas": 11,
+      "Mathlib.Analysis": 10,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795884428552,
+  "done_at": 1795884815463,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

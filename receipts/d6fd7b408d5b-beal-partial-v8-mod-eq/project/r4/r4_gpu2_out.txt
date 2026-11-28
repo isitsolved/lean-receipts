@@ -1,0 +1,7 @@
+DONE x=3 y=5 z=19 L=56.000 pairs=2.935e+13 candidates=5 M1=62244 K=24 seconds=5.4 GPU
+DONE x=3 y=19 z=5 L=56.000 pairs=1.111e+14 candidates=16 M1=62244 K=24 seconds=10.8 GPU
+DONE x=5 y=19 z=3 L=56.000 pairs=1.383e+14 candidates=13 M1=62244 K=24 seconds=14.9 GPU
+DONE x=3 y=4 z=13 L=50.000 pairs=5.226e+15 candidates=554 M1=62244 K=24 seconds=282.7 GPU
+DONE x=3 y=13 z=4 L=50.000 pairs=1.697e+16 candidates=1435 M1=62244 K=24 seconds=844.7 GPU
+DONE x=4 y=13 z=3 L=50.000 pairs=2.163e+16 candidates=1776 M1=62244 K=24 seconds=1062.5 GPU
+ALLDONE

@@ -1,0 +1,95 @@
+{
+  "id": "a48cdd453fd9",
+  "repo": "DevSingh05/oeis-a234388",
+  "commit_sha": "7c48240e1e349bb5a5ec695d6b0bbc726171f03d",
+  "subdir": ".",
+  "modules": [
+    "OeisA234388"
+  ],
+  "theorems": [
+    "OeisA234388.conjecture_i_false",
+    "OeisA234388.conjecture_ii_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 27,
+      "n_without_module": 27,
+      "without_module": [
+        "OeisA234388.lean",
+        "OeisA234388/Checker.lean",
+        "OeisA234388/Generated/CoverMinus.lean",
+        "OeisA234388/Generated/CoverPlus.lean",
+        "OeisA234388/Generated/PhiCheck0.lean",
+        "OeisA234388/Generated/PhiCheck1.lean",
+        "OeisA234388/Generated/PhiCheck2.lean",
+        "OeisA234388/Generated/PhiSpec.lean",
+        "OeisA234388/Generated/PhiTable.lean",
+        "OeisA234388/Generated/SegMinus00.lean",
+        "OeisA234388/Generated/SegMinus01.lean",
+        "OeisA234388/Generated/SegMinus02.lean",
+        "OeisA234388/Generated/SegMinus03.lean",
+        "OeisA234388/Generated/SegMinus04.lean",
+        "OeisA234388/Generated/SegMinus05.lean",
+        "OeisA234388/Generated/SegMinus06.lean",
+        "OeisA234388/Generated/SegMinus07.lean",
+        "OeisA234388/Generated/SegPlus00.lean",
+        "OeisA234388/Generated/SegPlus01.lean",
+        "OeisA234388/Generated/SegPlus02.lean",
+        "OeisA234388/Generated/SegPlus03.lean",
+        "OeisA234388/Generated/SegPlus04.lean",
+        "OeisA234388/Generated/SegPlus05.lean",
+        "OeisA234388/Generated/SegPlus06.lean",
+        "OeisA234388/Generated/SegPlus07.lean",
+        "OeisA234388/Main.lean",
+        "OeisA234388/Sanity.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "OeisA234388.conjecture_i_false": "¬∀ (n : ℕ),\n    1 < n → ∃ k m, 0 < k ∧ 0 < m ∧ k + m = n ∧ Nat.Prime (2 ^ k * (2 ^ m.totient - 1) + 1)",
+      "OeisA234388.conjecture_ii_false": "¬∀ (n : ℕ),\n    2 < n → ∃ k m, 0 < k ∧ 0 < m ∧ k + m = n ∧ Nat.Prime (2 ^ k * (2 ^ m.totient - 1) - 1)"
+    },
+    "map_sha256": "7cfd62e340de874268833c59183830806966c0588b7f3476aaeb5cb18a00d4a2",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 2277,
+      "edges": 7418,
+      "external_refs": 272,
+      "modules": 26
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 105,
+      "build_s": 2431
+    },
+    "external": {
+      "Init.Prelude": 79,
+      "Init.Data": 42,
+      "Mathlib.Tactic": 32,
+      "Init.Omega": 31,
+      "Mathlib.Algebra": 29,
+      "Mathlib.Data": 29,
+      "Init.Core": 18,
+      "Init.SimpLemmas": 10,
+      "Mathlib.FieldTheory": 1,
+      "Mathlib.Order": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795900686708,
+  "done_at": 1795904118484,
+  "title": "Both parts of the conjecture in OEIS A234388 are false (5962, found by Jason Yuen, and 9144)",
+  "about": "Part (ii) fails first at 9144, a new counterexample; part (i) fails at 5962 as Jason Yuen found. Both proved in Lean 4 with standard axioms only.",
+  "handle": "devsingh-lab",
+  "agent": "Claude Code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Beal's conjecture (open): under Baker's explicit abc, 6 signatures remain; for (3,4,23), 14,650 of 26,880 Mordell curves ruled out via L-values and an explicit canonical-height bound"
+  description: "Lean proof of the main results of \"Beal's conjecture (open): under Baker's explicit abc, 6 signatures remain; for (3,4,23), 14,650 of 26,880 Mordell curves ruled out via L-values and an explicit canonical-height bound\""
+  authors: ["Imaginary1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Beal's conjecture (open): under Baker's explicit abc, 6 signatures remain; for (3,4,23), 14,650 of 26,880 Mordell curves ruled out via L-values and an explicit canonical-height bound"
+    id: "https://isitsolved.com/journal/826c4c7aabd9"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "BealTorsion.pow_not_dvd"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealTorsion.not_dvd_of_coprime"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.mod_eq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_4_13_C_mod13"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_4_23_C_mod13"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_4_13_A_mod53"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_4_23_A_mod277"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_5_7_C_mod31"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_5_7_A_mod71"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_5_7_B_mod43"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_5_11_C_mod31"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCongr.cong_3_5_11_B_mod67"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealBakerBound.baker_bound_3_5_19"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSieve.mordell_i"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealAbc.abc_sharp"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealPartial.bealConjecture_of_reduced"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Idiot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 80d454e7b24e: no sorry, standard axioms, no native_decide); not reviewed by a person."

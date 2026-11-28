@@ -1,0 +1,7 @@
+CHECKED x=3 y=4 z=157 L=24.62 candidates=1 solutions=0 coprime=0 complete=yes
+CHECKED x=3 y=157 z=4 L=24.62 candidates=1 solutions=0 coprime=0 complete=yes
+CHECKED x=4 y=157 z=3 L=24.62 candidates=0 solutions=0 coprime=0 complete=yes
+SOL 45753584909922^3 + 10460353203^4 = 9^43 gcd=9
+CHECKED x=3 y=4 z=43 L=47.22 candidates=2 solutions=1 coprime=0 complete=yes
+CHECKED x=3 y=43 z=4 L=47.22 candidates=2 solutions=0 coprime=0 complete=yes
+CHECKED x=4 y=43 z=3 L=47.22 candidates=1 solutions=0 coprime=0 complete=yes

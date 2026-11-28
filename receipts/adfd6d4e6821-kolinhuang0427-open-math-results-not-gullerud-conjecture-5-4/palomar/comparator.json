@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Gullerud220108490Conj54",
+  "theorem_names": [
+    "OpenMath.Gullerud220108490Conj54.not_gullerud_conjecture_5_4",
+    "OpenMath.Guo231015207Conj64.guo_conjecture_6_4",
+    "OpenMath.Guo231015207Conj64.guo_conjecture_6_3",
+    "OpenMath.Ivanov260708944Conj6.not_ivanov_conjecture_6",
+    "OpenMath.Kallat261040342Ques148.not_kallat_question_14_8",
+    "OpenMath.Kaul211205316Ques3.kaul_question_3_false",
+    "OpenMath.Kaul211205316Ques3.kaul_question_2_false",
+    "OpenMath.Lau220814707Conj22.not_lau_conjecture_2_2",
+    "OpenMath.Minac241101768Rem514.not_minac_remark_5_14",
+    "OpenMath.Petyuk221014762Conj1.not_petyuk_conjecture_1",
+    "OpenMath.Reyes231016929Conj32.not_reyes_conjecture_3_2",
+    "OpenMath.Bilardi261124099NonlinearMirror.bilardi_interactive_mirror_separation",
+    "OpenMath.Dobson261113347IsingClifford.synthesize_H_CZ_CNOT"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

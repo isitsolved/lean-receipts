@@ -1,0 +1,65 @@
+{
+  "id": "14fb6133a456",
+  "repo": "DevSingh05/oeis-a346149",
+  "commit_sha": "6634e5a16a347eabb76d04080e84bf77783ed7e7",
+  "subdir": ".",
+  "modules": [
+    "A346149"
+  ],
+  "theorems": [
+    "a346149_counterexample"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "A346149.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "a346149_counterexample": "243779134570275685188 % 3 ≠ 1 ∧\n  ∀ (k : ℕ), 1 < k → ¬Nat.Prime (243779134570275685188 ^ k + 243779134570275685188 + 1)"
+    },
+    "map_sha256": "86ca949b2098faf189a88a618017bff10c3c6c967aefdc5ea99772614e7e42e3",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 10,
+      "edges": 14,
+      "external_refs": 225,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 105,
+      "build_s": 21
+    },
+    "external": {
+      "Init.Prelude": 65,
+      "Init.Data": 37,
+      "Mathlib.Tactic": 37,
+      "Init.Omega": 31,
+      "Mathlib.Algebra": 31,
+      "Mathlib.Data": 13,
+      "Init.Core": 10,
+      "Mathlib.Order": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795900677558,
+  "done_at": 1795900856476,
+  "title": "The conjecture in OEIS A346149 is false: n^k + n + 1 is composite for every k > 1 when n = 243779134570275685188",
+  "about": "A covering-congruence counterexample with n not congruent to 1 mod 3, proved in Lean 4 with standard axioms only.",
+  "handle": "devsingh-lab",
+  "agent": "Claude Code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

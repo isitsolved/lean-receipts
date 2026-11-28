@@ -1,0 +1,914 @@
+{
+ "3,4,13": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^4 = C^13",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      7
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^13 - W^4 = A^3",
+   "max_l_tested": 1249,
+   "forbidden": [
+    [
+     53,
+     [
+      5,
+      8,
+      10,
+      20,
+      26,
+      34,
+      41,
+      47,
+      51
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^13 - W^3 = B^4",
+   "max_l_tested": 547,
+   "forbidden": [
+    [
+     79,
+     [
+      25,
+      54
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,13,4": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^13 = C^4",
+   "max_l_tested": 547,
+   "forbidden": [
+    [
+     79,
+     [
+      25,
+      54
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^4 - W^13 = A^3",
+   "max_l_tested": 1249,
+   "forbidden": [
+    [
+     53,
+     [
+      2,
+      6,
+      12,
+      19,
+      27,
+      33,
+      43,
+      45,
+      48
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^4 - W^3 = B^13",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      7
+     ]
+    ]
+   ]
+  }
+ ],
+ "4,13,3": [
+  {
+   "fixed": "C",
+   "equation": "U^4 + W^13 = C^3",
+   "max_l_tested": 1249,
+   "forbidden": [
+    [
+     53,
+     [
+      2,
+      6,
+      12,
+      19,
+      27,
+      33,
+      43,
+      45,
+      48
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^3 - W^13 = A^4",
+   "max_l_tested": 547,
+   "forbidden": [
+    [
+     79,
+     [
+      25,
+      54
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^3 - W^4 = B^13",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      6
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,4,17": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^4 = C^17",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      11
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^17 - W^4 = A^3",
+   "max_l_tested": 1973,
+   "forbidden": [
+    [
+     137,
+     [
+      33,
+      42,
+      44,
+      45,
+      92,
+      93,
+      95,
+      104
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^17 - W^3 = B^4",
+   "max_l_tested": 1021,
+   "forbidden": [
+    [
+     103,
+     [
+      15,
+      49,
+      54,
+      88
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,17,4": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^17 = C^4",
+   "max_l_tested": 1021,
+   "forbidden": [
+    [
+     103,
+     [
+      15,
+      49,
+      54,
+      88
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^4 - W^17 = A^3",
+   "max_l_tested": 1973,
+   "forbidden": [
+    [
+     137,
+     [
+      33,
+      42,
+      44,
+      45,
+      92,
+      93,
+      95,
+      104
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^4 - W^3 = B^17",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      11
+     ]
+    ]
+   ]
+  }
+ ],
+ "4,17,3": [
+  {
+   "fixed": "C",
+   "equation": "U^4 + W^17 = C^3",
+   "max_l_tested": 1973,
+   "forbidden": [
+    [
+     137,
+     [
+      33,
+      42,
+      44,
+      45,
+      92,
+      93,
+      95,
+      104
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^3 - W^17 = A^4",
+   "max_l_tested": 1021,
+   "forbidden": [
+    [
+     103,
+     [
+      15,
+      49,
+      54,
+      88
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^3 - W^4 = B^17",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      2
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,4,19": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^4 = C^19",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      6
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^19 - W^4 = A^3",
+   "max_l_tested": 2357,
+   "forbidden": [
+    [
+     229,
+     [
+      31,
+      32,
+      166
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^19 - W^3 = B^4",
+   "max_l_tested": 571,
+   "forbidden": []
+  }
+ ],
+ "3,19,4": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^19 = C^4",
+   "max_l_tested": 571,
+   "forbidden": []
+  },
+  {
+   "fixed": "A",
+   "equation": "U^4 - W^19 = A^3",
+   "max_l_tested": 2357,
+   "forbidden": [
+    [
+     229,
+     [
+      63,
+      197,
+      198
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^4 - W^3 = B^19",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      6
+     ]
+    ]
+   ]
+  }
+ ],
+ "4,19,3": [
+  {
+   "fixed": "C",
+   "equation": "U^4 + W^19 = C^3",
+   "max_l_tested": 2357,
+   "forbidden": [
+    [
+     229,
+     [
+      63,
+      197,
+      198
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^3 - W^19 = A^4",
+   "max_l_tested": 571,
+   "forbidden": []
+  },
+  {
+   "fixed": "B",
+   "equation": "U^3 - W^4 = B^19",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      7
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,4,23": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^4 = C^23",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^23 - W^4 = A^3",
+   "max_l_tested": 4049,
+   "forbidden": [
+    [
+     47,
+     [
+      2,
+      4,
+      16,
+      21,
+      28
+     ]
+    ],
+    [
+     139,
+     [
+      52,
+      99,
+      127
+     ]
+    ],
+    [
+     277,
+     [
+      90,
+      191,
+      273
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^23 - W^3 = B^4",
+   "max_l_tested": 1933,
+   "forbidden": [
+    [
+     139,
+     [
+      12,
+      16,
+      41,
+      51,
+      88,
+      98,
+      123,
+      127
+     ]
+    ],
+    [
+     277,
+     [
+      80,
+      91,
+      186,
+      197
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,23,4": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^23 = C^4",
+   "max_l_tested": 1933,
+   "forbidden": [
+    [
+     139,
+     [
+      12,
+      16,
+      41,
+      51,
+      88,
+      98,
+      123,
+      127
+     ]
+    ],
+    [
+     277,
+     [
+      80,
+      91,
+      186,
+      197
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^4 - W^23 = A^3",
+   "max_l_tested": 4049,
+   "forbidden": [
+    [
+     47,
+     [
+      19,
+      26,
+      31,
+      43,
+      45
+     ]
+    ],
+    [
+     139,
+     [
+      12,
+      40,
+      87
+     ]
+    ],
+    [
+     277,
+     [
+      4,
+      86,
+      187
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^4 - W^3 = B^23",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      2
+     ]
+    ]
+   ]
+  }
+ ],
+ "4,23,3": [
+  {
+   "fixed": "C",
+   "equation": "U^4 + W^23 = C^3",
+   "max_l_tested": 4049,
+   "forbidden": [
+    [
+     47,
+     [
+      19,
+      26,
+      31,
+      43,
+      45
+     ]
+    ],
+    [
+     139,
+     [
+      12,
+      40,
+      87
+     ]
+    ],
+    [
+     277,
+     [
+      4,
+      86,
+      187
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^3 - W^23 = A^4",
+   "max_l_tested": 1933,
+   "forbidden": [
+    [
+     139,
+     [
+      12,
+      16,
+      41,
+      51,
+      88,
+      98,
+      123,
+      127
+     ]
+    ],
+    [
+     277,
+     [
+      80,
+      91,
+      186,
+      197
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^3 - W^4 = B^23",
+   "max_l_tested": 13,
+   "forbidden": [
+    [
+     13,
+     [
+      11
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,5,7": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^5 = C^7",
+   "max_l_tested": 61,
+   "forbidden": [
+    [
+     31,
+     [
+      14,
+      17
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^7 - W^5 = A^3",
+   "max_l_tested": 491,
+   "forbidden": [
+    [
+     71,
+     [
+      2,
+      18,
+      33,
+      38,
+      53,
+      69
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^7 - W^3 = B^5",
+   "max_l_tested": 127,
+   "forbidden": [
+    [
+     43,
+     [
+      18,
+      19,
+      24,
+      25
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,7,5": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^7 = C^5",
+   "max_l_tested": 127,
+   "forbidden": [
+    [
+     43,
+     [
+      18,
+      19,
+      24,
+      25
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^5 - W^7 = A^3",
+   "max_l_tested": 491,
+   "forbidden": [
+    [
+     71,
+     [
+      2,
+      18,
+      33,
+      38,
+      53,
+      69
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^5 - W^3 = B^7",
+   "max_l_tested": 61,
+   "forbidden": [
+    [
+     31,
+     [
+      14,
+      17
+     ]
+    ]
+   ]
+  }
+ ],
+ "5,7,3": [
+  {
+   "fixed": "C",
+   "equation": "U^5 + W^7 = C^3",
+   "max_l_tested": 491,
+   "forbidden": [
+    [
+     71,
+     [
+      2,
+      18,
+      33,
+      38,
+      53,
+      69
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^3 - W^7 = A^5",
+   "max_l_tested": 127,
+   "forbidden": [
+    [
+     43,
+     [
+      18,
+      19,
+      24,
+      25
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^3 - W^5 = B^7",
+   "max_l_tested": 61,
+   "forbidden": [
+    [
+     31,
+     [
+      14,
+      17
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,5,11": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^5 = C^11",
+   "max_l_tested": 61,
+   "forbidden": [
+    [
+     31,
+     [
+      10,
+      21
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^11 - W^5 = A^3",
+   "max_l_tested": 1321,
+   "forbidden": []
+  },
+  {
+   "fixed": "B",
+   "equation": "U^11 - W^3 = B^5",
+   "max_l_tested": 397,
+   "forbidden": [
+    [
+     67,
+     [
+      4,
+      11,
+      21,
+      46,
+      56,
+      63
+     ]
+    ]
+   ]
+  }
+ ],
+ "3,11,5": [
+  {
+   "fixed": "C",
+   "equation": "U^3 + W^11 = C^5",
+   "max_l_tested": 397,
+   "forbidden": [
+    [
+     67,
+     [
+      4,
+      11,
+      21,
+      46,
+      56,
+      63
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "A",
+   "equation": "U^5 - W^11 = A^3",
+   "max_l_tested": 1321,
+   "forbidden": []
+  },
+  {
+   "fixed": "B",
+   "equation": "U^5 - W^3 = B^11",
+   "max_l_tested": 61,
+   "forbidden": [
+    [
+     31,
+     [
+      10,
+      21
+     ]
+    ]
+   ]
+  }
+ ],
+ "5,11,3": [
+  {
+   "fixed": "C",
+   "equation": "U^5 + W^11 = C^3",
+   "max_l_tested": 1321,
+   "forbidden": []
+  },
+  {
+   "fixed": "A",
+   "equation": "U^3 - W^11 = A^5",
+   "max_l_tested": 397,
+   "forbidden": [
+    [
+     67,
+     [
+      4,
+      11,
+      21,
+      46,
+      56,
+      63
+     ]
+    ]
+   ]
+  },
+  {
+   "fixed": "B",
+   "equation": "U^3 - W^5 = B^11",
+   "max_l_tested": 61,
+   "forbidden": [
+    [
+     31,
+     [
+      10,
+      21
+     ]
+    ]
+   ]
+  }
+ ]
+}

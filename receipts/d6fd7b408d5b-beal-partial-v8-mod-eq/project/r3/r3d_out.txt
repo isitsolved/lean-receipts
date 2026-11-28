@@ -1,0 +1,7 @@
+DONE x=3 y=4 z=157 L=24.620 pairs=1.429e+06 candidates=1 M1=62244 K=24 seconds=0.0
+DONE x=3 y=157 z=4 L=24.620 pairs=1.429e+06 candidates=1 M1=62244 K=24 seconds=0.0
+DONE x=4 y=157 z=3 L=24.620 pairs=1.429e+06 candidates=0 M1=62244 K=24 seconds=0.0
+DONE x=3 y=4 z=43 L=47.220 pairs=1.275e+12 candidates=2 M1=62244 K=24 seconds=1.8
+DONE x=3 y=43 z=4 L=47.220 pairs=7.022e+12 candidates=2 M1=62244 K=24 seconds=29.7
+DONE x=4 y=43 z=3 L=47.220 pairs=7.633e+12 candidates=1 M1=62244 K=24 seconds=27.2
+ALLDONE

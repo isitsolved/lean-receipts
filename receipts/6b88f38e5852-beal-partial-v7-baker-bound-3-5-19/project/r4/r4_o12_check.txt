@@ -1,0 +1,10 @@
+SOL 1099511627776^3 + 16777216^5 = 2048^11 gcd=2048
+SOL 1694577218886^3 + 14348907^5 = 2187^11 gcd=2187
+CHECKED x=3 y=5 z=11 L=50 candidates=18 solutions=2 coprime=0 complete=yes
+SOL 8589934592^3 + 512^11 = 1048576^5 gcd=512
+SOL 354294^3 + 27^11 = 2187^5 gcd=27
+SOL 181398528^3 + 216^11 = 139968^5 gcd=216
+CHECKED x=3 y=11 z=5 L=50 candidates=28 solutions=3 coprime=0 complete=yes
+SOL 4194304^5 + 1024^11 = 137438953472^3 gcd=1024
+SOL 11337408^5 + 1944^11 = 1190155742208^3 gcd=1944
+CHECKED x=5 y=11 z=3 L=50 candidates=19 solutions=2 coprime=0 complete=yes

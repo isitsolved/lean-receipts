@@ -1,0 +1,13 @@
+DONE x=3 y=4 z=7 L=26.000 pairs=5.959e+09 candidates=13 M1=62244 K=24 seconds=0.3
+DONE x=3 y=7 z=4 L=26.000 pairs=1.042e+10 candidates=11 M1=62244 K=24 seconds=0.4
+DONE x=4 y=7 z=3 L=26.000 pairs=1.564e+10 candidates=3 M1=62244 K=24 seconds=0.6
+DONE x=3 y=5 z=7 L=28.000 pairs=1.659e+09 candidates=7 M1=62244 K=24 seconds=0.2
+DONE x=3 y=7 z=5 L=28.000 pairs=2.322e+09 candidates=7 M1=62244 K=24 seconds=0.2
+DONE x=5 y=7 z=3 L=28.000 pairs=3.834e+09 candidates=1 M1=62244 K=24 seconds=0.3
+DONE x=3 y=4 z=11 L=28.000 pairs=9.501e+08 candidates=4 M1=62244 K=24 seconds=0.5
+DONE x=3 y=11 z=4 L=28.000 pairs=2.57e+09 candidates=4 M1=62244 K=24 seconds=0.5
+DONE x=4 y=11 z=3 L=28.000 pairs=3.403e+09 candidates=1 M1=62244 K=24 seconds=0.4
+DONE x=3 y=4 z=13 L=29.000 pairs=7.363e+08 candidates=17 M1=62244 K=24 seconds=0.4
+DONE x=3 y=13 z=4 L=29.000 pairs=2.305e+09 candidates=13 M1=62244 K=24 seconds=0.2
+DONE x=4 y=13 z=3 L=29.000 pairs=2.941e+09 candidates=13 M1=62244 K=24 seconds=0.2
+ALLDONE

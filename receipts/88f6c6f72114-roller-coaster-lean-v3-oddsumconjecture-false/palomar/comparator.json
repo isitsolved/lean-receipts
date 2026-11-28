@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RollerCoaster",
+  "theorem_names": [
+    "RC.oddSumConjecture_false",
+    "RC.oddSumConjectureOdd_false",
+    "RC.pi0_isRollerCoaster",
+    "RC.t_le_17",
+    "RC.t_pi0",
+    "RC.W_le_17",
+    "RC.cert",
+    "RC.tDef_eq",
+    "RC.ksearch_sound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

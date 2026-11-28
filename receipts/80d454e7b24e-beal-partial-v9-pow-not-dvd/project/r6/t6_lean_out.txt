@@ -1,0 +1,1 @@
+'BealTorsion.pow_not_dvd' depends on axioms: [propext, Quot.sound]

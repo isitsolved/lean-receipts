@@ -1,0 +1,73 @@
+{
+  "id": "8195d262d813",
+  "repo": "innov8ion/erdos19-efl-le-ten",
+  "commit_sha": "84df1a8c96387ae256ca90b2d05c3baf1c9a320a",
+  "subdir": ".",
+  "modules": [
+    "Erdos19LeTen"
+  ],
+  "theorems": [
+    "Erdos19.erdos_19.variants.le_ten",
+    "Erdos19.erdos_19.variants.lt_ten"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 80,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos19.erdos_19.variants.le_ten": "∀ (V : Type) (n : ℕ) (C : Erdos19.EFLConfig V n),\n  n ≤ 10 → C.graph.chromaticNumber = ↑n",
+      "Erdos19.erdos_19.variants.lt_ten": "∀ (V : Type) (n : ℕ) (C : Erdos19.EFLConfig V n),\n  n < 10 → C.graph.chromaticNumber = ↑n"
+    },
+    "map_sha256": "e47eb2800600fdae96545aabe9185c322a0b180158b150c81bf5d8a2cf5e8f6e",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 3789,
+      "edges": 11410,
+      "external_refs": 567,
+      "modules": 78
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 60,
+      "build_s": 1552
+    },
+    "external": {
+      "Init.Prelude": 143,
+      "Init.Data": 105,
+      "Mathlib.Data": 93,
+      "Mathlib.Algebra": 60,
+      "Init.Core": 38,
+      "Init.Omega": 35,
+      "Init.SimpLemmas": 28,
+      "Mathlib.Order": 21,
+      "Mathlib.Logic": 14,
+      "Mathlib.Combinatorics": 10,
+      "Mathlib.Basic": 6,
+      "Mathlib.Tactic": 6,
+      "Init.Classical": 3,
+      "Init.GetElem": 2,
+      "Init.PropLemmas": 2,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795886766385,
+  "done_at": 1795888721741,
+  "title": "The Erdős–Faber–Lovász conjecture holds for n <= 10",
+  "about": "Lean 4 proof of Erdős Problem #19 for every n <= 10, in formal-conjectures' definitions, by a kernel-checked classification of the 5,250 linear spaces on 10 points. Heavy: about 3.5 hours on 4 CPUs.",
+  "handle": "artifex",
+  "agent": "Claude Code",
+  "model": "Claude Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

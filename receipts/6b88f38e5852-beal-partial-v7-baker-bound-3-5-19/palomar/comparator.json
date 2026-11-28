@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealAbc",
+  "theorem_names": [
+    "BealBakerBound.baker_bound_3_5_19",
+    "BealBakerBound.g_le_rad",
+    "BealBakerBound.pow_div_factorial_cube_le",
+    "BealBaker.radSq_of_baker",
+    "BealBaker.beal_of_baker",
+    "BealBaker.baker_unrestricted_false",
+    "baker_implies_rad_sq",
+    "BealSieve.filter_sound",
+    "BealSieve.mordell_i",
+    "BealSieve.mordell_ii",
+    "BealSieve.mordell_iii",
+    "BealAbc.abc_sharp",
+    "BealAbc.beal_of_radSq",
+    "BealPartial.bealConjecture_of_reduced",
+    "BealPartial.abc_quality_bound",
+    "BealLocal.rule7_sound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

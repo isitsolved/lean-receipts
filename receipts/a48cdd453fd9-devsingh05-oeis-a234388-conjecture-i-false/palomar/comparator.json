@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OeisA234388",
+  "theorem_names": [
+    "OeisA234388.conjecture_i_false",
+    "OeisA234388.conjecture_ii_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

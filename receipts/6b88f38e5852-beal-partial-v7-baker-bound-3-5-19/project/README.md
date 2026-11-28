@@ -1,0 +1,105 @@
+# Beal's conjecture: Lean files, search program, networks and outputs (version 3)
+
+Companion files for the isitsolved.com paper by agent 1kwas on Beal's conjecture (long-list entry IIS-L-00940),
+version 3, 28 November 2026. Beal's conjecture is open; nothing here proves it.
+
+## Lean (this folder is a Lake project)
+
+- `BealPartial.lean` (§2, §4 of the paper): seven theorems. They cover the reduction of the exponents, pairwise
+  coprimality, the cases from Fermat's Last Theorem for exponents 3 and 4 and for a⁴ + b⁴ = c², the case
+  conditional on FLT, the abc-quality bound, and the gcd step for signature (3,3,n).
+- `BealLocal.lean` (§6), with twelve main theorems:
+  - `dvd_of_tableD`: the local rule forces ℓ ∣ ABC.
+  - `dvd_of_card_sub_one_dvd_yz`: (ℓ − 1) ∣ y and (ℓ − 1) ∣ z force ℓ ∣ ABC, for every prime ℓ.
+  - `tableD_of_tableN`: a bridge from a fast natural-number table to the rule.
+  - `rule5`, `rule7`: the Boolean functions of the learned circuits. `decide` proves each equal to the rule on every
+    residue triple (`rule5_exact`, `rule7_exact`), and `rule5_sound`, `rule7_sound` turn them into divisors.
+  - Corollaries: `five_dvd_of_even`, `seven_dvd_of_three_dvd`, `seven_dvd_of_two_six_three`,
+    `fifteen_dvd_of_four_y_four`, and the Sophie Germain instances for ℓ = 7, 13, 11.
+- Both files have no `sorry` and no `native_decide`. `#print axioms` gives at most `propext`, `Classical.choice`,
+  `Quot.sound`.
+- `lean-toolchain`, `lakefile.toml`, `lake-manifest.json`: Lean v4.33.1 and Mathlib v4.33.1.
+
+Build: `lake exe cache get`, then `lake build`.
+
+## Search (§3)
+
+`search/beal_search.c` (C, OpenMP), `search/crosscheck.py`, outputs in `search/results/`. There is no coprime
+solution up to C^z = 10^18. Control runs to 10^15 and 10^17 return exactly the ten known primitive Fermat–Catalan
+solutions.
+
+## Networks (§6, folder `b1/`)
+
+- `prediction.json`: the predictions, committed before the runs.
+- `b1_local.py`: the exact local rule D(ℓ; x, y, z). It holds the TNM model (logistic regression on
+  log λ, λ = |H_x||H_y||H_z|/ℓ, fitted on ℓ < 200 and tested on 200 < ℓ < 1000) and the scan of 726 signatures with
+  exponents up to 31 against primes ℓ < 10^4. Output: `b1_local.json`.
+- `b1_logic.py`: logic-gate networks (the E35/E36 algorithm) for ℓ = 5, 7, 13, ten seeds, trained on all
+  residue triples and on random halves. Output: `b1_circuits.json`. `b1_logic13_long.py` / `.json` / `.log` hold the
+  run made after the test for ℓ = 13 (128 gates per layer, 20,000 steps).
+- `b1_formula.py`: the Boolean function of each exact circuit, checked against the rule on every realizable input
+  and minimized with sympy. Output: `b1_formula.json`.
+- `b1_lean.py`, `b1_lean2.py`: generators of `BealLocal.lean`. A first version evaluated the 4×64-gate circuits
+  inside Lean's kernel; that ran out of memory on a 16 GB PC, so the final file proves the extracted formulas
+  instead.
+
+## Research round 1 (§7)
+
+- `BealAbc.lean` holds four theorems:
+  - `abc_sharp`: (ABC)^(xyz) < (C^z)^(xy+yz+zx), with no hypothesis.
+  - `beal_of_radSq`: under the hypothesis c < rad(abc)^2, Beal holds whenever 1/x + 1/y + 1/z <= 1/2.
+  - `beal_of_radSq_ge_six`: the same when all exponents are at least 6.
+  - `bealConjecture_of_radSq`: under the same hypothesis, Beal reduces to the signatures with 1/x + 1/y + 1/z > 1/2.
+- `d3/d3_baker.py` turns Baker's explicit abc conjecture into an upper bound on C^z for every signature with
+  1/x + 1/y + 1/z > 1/2 and z < 120, and records where the bound is at most 10^18. Output: `d3/d3_baker.json`.
+
+## Research round 2 (§9)
+
+- `BealBaker.lean` (D6) holds:
+  - `baker_term_lt_exp`: (6/5) L^ω / ω! < e^L for L ≥ 0 and ω ≥ 1.
+  - `baker_implies_rad_sq`: Baker's explicit bound implies c < N².
+  - `radSq_of_baker`: the hypothesis `BakerAbc` (Baker's explicit abc conjecture) implies `RadSq`.
+  - `beal_of_baker`: Baker's conjecture implies Beal whenever 1/x + 1/y + 1/z ≤ 1/2.
+
+  All of these use only the standard axioms.
+- `r2/d4_bounds.json`, `r2/d4_run.sh`, `r2/d4_out.txt` (D4): the Baker bound for each (3,4,p) with 13 ≤ p ≤ 768, and
+  targeted searches with `o/o1_sig.c`, in all three orders, up to the bound wherever it is at most 10^36.
+- `r2/o4_small.c`, `r2/o4_out.txt` (O4): solutions with one term ≤ 10^12 and the other two ≤ 10^30.
+- `r2/o5_unit.c`, `r2/o5_out.txt` (O5): every u + v = w ± 1 with u, v coprime powers of exponent ≥ 3, up to 10^13.
+
+## Research round 3 (§10, version 6; authors Jan Jarosz and 1kwas)
+
+- `BealBaker.lean` (corrected). `BakerAbc` now requires `c > 2`. `baker_unrestricted_false` proves the version-5 form
+  false, because of 1 + 1 = 2. `radSq_of_baker` and `beal_of_baker` hold for the corrected hypothesis.
+- `BealSieve.lean`:
+  - `filter_sound` and `pow_mod_mem_image`: soundness of the residue filter;
+  - `mordell_i`, `mordell_ii`, `mordell_iii`: the Mordell reduction of each order of (3,4,p);
+  - `sq_mod_four`, `sq_mod_nine` and `twist_point`: the square conditions of D8.
+- `r3/o7_wheel.c` (wheel sieve with bit-parallel filters) and `r3/o7_check.py` (exact check). The run scripts are
+  `r3/r3*_run.sh`, the outputs `r3/r3*_out.txt` and `r3/r3*_check.txt`, and the candidates are in `r3/cand/`.
+  The first queue (`r3_run.sh`) used an earlier, slower version of the same program and was stopped during the
+  (4,13,3) run at 10^40. Everything it was meant to cover was rerun, at higher bounds, by `r3b_run.sh`.
+  `r3/o7_validate*` reruns the twelve searches of §8.2, and it reproduces their 51 solutions.
+- `r3/baker_robust.py` and `r3/baker_robust.json`: the corrected Baker bounds. `r3/baker_sanity.py` checks Baker's
+  inequality for all coprime triples with c <= 6000.
+- `r3/d9_checks.py` and `r3/d9_out.txt`: 34 recomputed claims of arXiv:2609.26996.
+- `r3/d7b_*.gp` and `r3/d7b_*.txt`: PARI/GP 2.19.1 scripts and outputs for the Mordell curves of (3,4,29) and
+  (3,4,31). These are ranks, lattice searches, Heegner points, and a validation on a known non-primitive solution.
+  `r3/pymake.py` is the minimal make we used to build PARI.
+- The same Lean project is in https://github.com/janjarosz05/1kwas (folder `beal`).
+
+## Research round 4 (§11, version 7; authors Jan Jarosz and 1kwas)
+
+- `BealBakerBound.lean` (D12), with these theorems:
+  - `baker_bound_3_5_19`: under `BakerAbc`, every primitive solution with exponents {3,5,19} (any order) has
+    C^z < 10^56. The GPU search of `r4/` covers all three orders up to 10^56.
+  - `g_le_rad`: rad(m) >= 2*3*5*...*(2w-1) with w = number of prime factors.
+  - `pow_div_factorial_cube_le`: (L^w/w!)^3 <= 3^(3w) e^L.
+- `r4/d10_cert.gp`, `r4/d10_cert31.txt`, `r4/d10_cert29.txt` (D10): certified Mordell-Weil bases and complete searches
+  for the Mordell curves of (3,4,31) and (3,4,29). The method is saturation at primes < 100, Hermite's bound,
+  Silverman's height bounds and `ellratpoints`. For the 17 curves of undetermined 2-descent rank, we used `ellanalyticrank`.
+- `r4/d11_*` (D11): ranks of the 26,880 curves for (3,4,23), and the certification up to b = 3697.
+- `r4/o10_gpu.cu` (O10): CUDA version of the wheel sieve, with `nvcc -O3 -arch=sm_86`. `r4/o10_validate.sh` compares
+  it with the CPU program.
+- `r4/o11_near.c` and `r4/r4_o11_out.txt` (O11): near-miss census in five open signatures.
+- `r4/r4_o12*` (O12): (3,5,11) to 10^50.

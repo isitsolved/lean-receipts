@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.OeisA158960",
+  "theorem_names": [
+    "OpenMath.OeisA158960.hasler_conjecture_A158960",
+    "OpenMath.OeisA158960.hermiteEval_eq_div",
+    "OpenMath.OeisA158960.a158960_mod_five"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
