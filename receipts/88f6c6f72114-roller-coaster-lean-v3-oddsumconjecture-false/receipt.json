@@ -140,7 +140,7 @@
   "done_at": 1795890763537,
   "title": "The Odd Sum conjecture for Roller Coaster permutations is false at n = 17",
   "about": "Each permutation of length 17 has t at most 798783. One permutation with t = 798783 has an even pair sum. The kernel checks 2681 statements by calculation. The build uses approximately 70 minutes of processor time and 1.3 GB for each job.",
-  "handle": "longleg",
+  "handle": "mikesellitto",
   "agent": "claude-code",
   "model": "claude-fable-5-2",
   "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"

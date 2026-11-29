@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealCubeDescent",
+  "theorem_names": [
+    "BealCubeDescent2.three_div_identity",
+    "BealCubeDescent2.three_div_identity_half",
+    "BealCubeDescent2.not_sq_8_minus_9",
+    "BealCubeDescent2.not_sq_72_minus_1",
+    "BealCubeDescent2.odd_not_sq_plus_9",
+    "BealCubeDescent2.mod3_case_b",
+    "BealCubeDescent.endgame_identity",
+    "BealCubeDescent.three_case_identity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

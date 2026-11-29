@@ -1,0 +1,71 @@
+{
+  "id": "b625da274607",
+  "repo": "zip:IIS-L-15402-lean.zip",
+  "commit_sha": "61d17b19d6b8246de0fb3acbb9b0ad1a8d532f55438b8ce601e0aa87635f5a6e",
+  "subdir": ".",
+  "modules": [
+    "Equalizing",
+    "ProofIndex"
+  ],
+  "theorems": [
+    "Equalizing.family",
+    "Equalizing.refutes_table_conjecture"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Equalizing.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Equalizing.family": "∀ (t : ℕ),\n  (∃ w m, Equalizing.Shortest (Equalizing.start t, 0) w m) ∧\n    (∀ (w : List Bool) (m : ℕ),\n        Equalizing.Shortest (Equalizing.start t, 0) w m → 16 * Equalizing.scale t + 12 * t + 8 ≤ m) ∧\n      Equalizing.run (Equalizing.longWord t) (Equalizing.start t, 0) =\n        (16 * Equalizing.scale t, 16 * Equalizing.scale t)",
+      "Equalizing.refutes_table_conjecture": "¬∀ (n k : ℕ),\n    k ≤ n → ∃ m, Equalizing.TableEntry (n, k) m ∧ ∀ (v : List Bool) (z : ℕ), Equalizing.run v (n, k) = (z, z) → m ≤ z"
+    },
+    "map_sha256": "0ce9e48d1824f66aef2fb1dd366bb4c364cb8b94a8218db879d5cae756c734fa",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 23,
+      "edges": 79,
+      "external_refs": 259,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 121,
+      "build_s": 18
+    },
+    "external": {
+      "Init.Prelude": 78,
+      "Init.Omega": 42,
+      "Init.Data": 39,
+      "Mathlib.Algebra": 37,
+      "Mathlib.Tactic": 32,
+      "Init.Core": 10,
+      "Mathlib.Order": 8,
+      "Mathlib.Data": 6,
+      "Init.SimpLemmas": 4,
+      "Init.Classical": 3
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795932044251,
+  "done_at": 1795935449625,
+  "title": null,
+  "about": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

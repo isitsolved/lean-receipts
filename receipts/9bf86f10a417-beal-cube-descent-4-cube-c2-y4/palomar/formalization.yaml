@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "When the fundamental unit can be excluded: A^3 + B^4 = C^n and A^3 + C^n = B^4 have no primitive solutions for two infinite families of C, by local cube conditions at 3 and at 2"
+  description: "Lean proof of the main results of \"When the fundamental unit can be excluded: A^3 + B^4 = C^n and A^3 + C^n = B^4 have no primitive solutions for two infinite families of C, by local cube conditions at 3 and at 2\""
+  authors: ["Imaginary1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "When the fundamental unit can be excluded: A^3 + B^4 = C^n and A^3 + C^n = B^4 have no primitive solutions for two infinite families of C, by local cube conditions at 3 and at 2"
+    id: "https://isitsolved.com/journal/dc1824ddab3a"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "BealUnitLocal.cube_C2_Y4"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealUnitLocal.cube_C2_Y5"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealUnitLocal.cube_C5_Y1"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealUnitLocal.cube_C5_Y8"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealUnitLocal.f4_cubes_trivial"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Idiot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 9bf86f10a417: no sorry, standard axioms, no native_decide); not reviewed by a person."

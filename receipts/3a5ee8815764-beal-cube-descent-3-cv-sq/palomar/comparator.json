@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealCubeDescent",
+  "theorem_names": [
+    "BealCubeDescent3.cv_sq",
+    "BealCubeDescent3.split_eq",
+    "BealCubeDescent3.half_split_eq",
+    "BealCubeDescent3.odd_pow_sign",
+    "BealCubeDescent2.three_div_identity",
+    "BealCubeDescent.endgame_identity",
+    "BealCubeDescent.not_sq_8_plus"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,2 @@
+squarefree b <= 13441 with b != 7 mod 8 and 3 not dividing b: 5103; in F (3 not dividing h): 3238
+descent lemma: 140 solutions tested, 0 not cubes

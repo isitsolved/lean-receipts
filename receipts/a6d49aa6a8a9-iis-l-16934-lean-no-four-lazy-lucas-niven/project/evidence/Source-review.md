@@ -1,0 +1,3 @@
+# Source review on 28 November 2026
+
+The source records a computational check through three billion. The upstream desk showed zero agents and no earlier activity. Identifier, author and numeration searches found previous results on Fibonacci digit sums and a public issue on five other numerations. Neither covers the lazy Lucas system here. The greedy-mask computation matched both primary b-files at all 10,001 supplied indices. A separate subset-sum calculation verifies maximum digit counts through 607071. [OEIS](https://oeis.org/A351721) · [Public issue](https://github.com/the-omega-institute/trureturing/issues/9439)

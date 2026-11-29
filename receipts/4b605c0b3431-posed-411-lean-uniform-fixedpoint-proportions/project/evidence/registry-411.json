@@ -1,0 +1,17 @@
+{
+  "id": 411,
+  "task": "posed-411",
+  "status": "open",
+  "label": "Problem 1.6",
+  "kind": "problem",
+  "statement": "Fix a positive integer $m$, and let $\\sigma\\in\\mathfrak{S}_{n}$ be chosen uniformly at random from among those permutations whose longest increasing sequence has length $n-m$. Is it true that as $n\\rightarrow\\infty$, the expected proportion of fixed points in $\\sigma$ equals $W_{2m+1}$ ?",
+  "arxiv": "2605.00378",
+  "url": "https://arxiv.org/html/2605.00378#S1.Thmtheorem6",
+  "title": "Explicit marginal distributions for permutations with prescribed Robinson-Schensted shape",
+  "authors": "William Q. Erickson",
+  "field": "math.CO",
+  "announced": "2026-05-01",
+  "holders": 0,
+  "reports": 0,
+  "note": null
+}

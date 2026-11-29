@@ -1,0 +1,73 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Pell convergents among the records of a sum of square roots}}
+\title{Pell convergents among the records of a sum of square roots}
+\author{Research note on OEIS A309815}
+\date{28 November 2026}
+\newcommand{\al}{\alpha}
+\begin{document}
+\maketitle
+
+Let $\al=\sqrt2$. Call a positive integer $n$ a \emph{record} if the distance of $\al+\sqrt n$ to the nearest integer is strictly smaller than for every positive integer below $n$. For such $n$, let $b$ be the nearest integer and set
+\[
+R(n)=\frac{b^2+2-n}{2b}.
+\]
+\textbf{Theorem.} Every continued-fraction convergent of $\sqrt2$ after its initial convergent $1$ is $R(n)$ for some record $n$. The initial convergent $1$ never occurs.
+
+This proves Robert Israel's 2019 conjecture for Ben Paul Thurston's record sequence. For instance, $n=2,13,21$ give $R(n)=3/2,7/5,17/12$, respectively. [\href{https://oeis.org/A309815}{OEIS A309815}; \href{https://isitsolved.com/longlist/IIS-L-15375}{Is It Solved? IIS-L-15375}.]
+
+\section*{Isolation of Pell approximants}
+Suppose $p,q$ are positive integers, $q\ge5$, with
+\[
+|p^2-2q^2|=1,\qquad \tfrac75\le p/q\le\tfrac32.
+\]
+Let $h,j$ be integers with $0<j\le 2q$, where either $j\le q$ or $h$ is odd and $j$ is even. We claim that
+\begin{equation}
+\left|h/j-\al\right|\le\frac1{2q^2}\quad\Longrightarrow\quad hq=pj.
+\label{iso}
+\end{equation}
+
+First $4/3\le h/j\le 3/2$, since $1/(2q^2)\le1/50$. The nonzero integer $L=h^2-2j^2$ satisfies
+\[
+0<|L|=j^2|h/j-\al|(h/j+\al)<\frac{3j^2}{2q^2}.
+\]
+If $j\le q$, this forces $|L|=1$. In the parity case it gives $|L|<6$. Odd squares are $1$ modulo $8$, and $2j^2=0$ modulo $8$, so $L=1$. In both cases $|L|=1$ and $j>q/2$.
+
+Write $S=h+j\al$, $T=p+q\al$ and $K=p^2-2q^2$. The above bounds give
+\[
+(41/15)j<S<3j,\qquad (14/5)q<T<3q.
+\]
+It follows that $4T/9<S<9T/4$. Multiplying the two positive differences from these endpoints gives $S^2+T^2<(97/36)ST<2\al ST$. We may now bound the integer determinant directly by rationalizing:
+\[
+2\al ST\,|hq-pj|=|LT^2-KS^2|\le S^2+T^2 < 2\al ST .
+\]
+Thus the determinant vanishes. This proves \eqref{iso}.
+
+\section*{An integer close enough to force the convergent}
+The expansion $\sqrt2=[1;2,2,\ldots]$ gives convergents $p/q$ starting from $(p,q)=(1,1)$ and advancing to $(p+2q,p+q)$. The norm $p^2-2q^2$ alternates between $-1$ and $1$. After the initial term the ratio lies in $[7/5,3/2]$, since this interval contains $3/2$ and the map $t\mapsto(t+2)/(t+1)$ preserves it. The first denominators are $1,2,5,12$ and they strictly increase.
+
+For $q\ge12$, take $X=q^2+2-2p>0$ and put $E=1/(2q^2)$. As $2p\le3q$, we have $\sqrt X\ge q-2$. Hence $H=\sqrt X+q-\al>2q-4$, while $T=p+q\al>14q/5$. These bounds give $HT>4q^2$. Rationalizing first $\sqrt X$ and then $\sqrt2$ yields
+\[
+|\al+\sqrt X-q|\,HT=2|q\al-p|T=2.
+\]
+In particular the leftmost absolute value is at most $E$. For $p/q=7/5$, the same conclusion holds with $X=13$, as $1.4<\sqrt2<1.4143$ and $3.6<\sqrt{13}<3.6056$.
+
+Take the least positive $n$ for which $|\al+\sqrt n-b|\le E$ for some integer $b$. The preceding paragraph shows that $n\le X$. Every earlier positive integer misses every integer by more than $E$, so $n$ is a record. Since $E\le1/50$, $b$ is its unique nearest integer. Also $b\ge2$ and
+\[
+b\le\al+\sqrt n+E\le\al+\sqrt X+E\le q+2E<q+1,
+\]
+so $b\le q$.
+
+Let $a=b^2+2-n$. Another rationalization gives
+\[
+\left|\frac a{2b}-\al\right|
+=|\al+\sqrt n-b|\,\frac{\sqrt n+b-\al}{2b}
+\le E.
+\]
+Indeed $b\ge2$ makes the factor nonnegative, and $\sqrt n\le b-\al+E$ makes it at most one. If $a$ is even, apply \eqref{iso} with $(h,j)=(a/2,b)$. If $a$ is odd, apply it with $(h,j)=(a,2b)$. It follows in both cases that $R(n)=p/q$.
+
+The only remaining positive-index convergent is $3/2$. It is attained at $n=2$ with $b=3$, since $|2\sqrt2-3|<\sqrt2-1$, the record distance at $n=1$. Finally $R(n)=1$ would give $n=(b-1)^2+1$, so $\al+\sqrt n-b>\al-1$. This exceeds the distance already attained by $n=1$, whose own approximation is $5/4$. This proves the theorem.
+\end{document}

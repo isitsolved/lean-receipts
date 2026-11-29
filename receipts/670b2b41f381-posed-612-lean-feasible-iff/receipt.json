@@ -1,0 +1,70 @@
+{
+  "id": "670b2b41f381",
+  "repo": "zip:posed-612-lean.zip",
+  "commit_sha": "8608bb91895f522a6903698811033851f6ccb5751e94f202f1103784cd2dedf6",
+  "subdir": ".",
+  "modules": [
+    "HouseSpectrum",
+    "ProofIndex"
+  ],
+  "theorems": [
+    "HouseSpectrum.feasible_iff",
+    "HouseSpectrum.not_an_interval"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "HouseSpectrum.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HouseSpectrum.feasible_iff": "∀ (k : ℕ), HouseSpectrum.Feasible k ↔ k = 5 ∨ k = 7",
+      "HouseSpectrum.not_an_interval": "¬∀ (a b k : ℕ),\n    HouseSpectrum.Feasible a → HouseSpectrum.Feasible b → a ≤ k → k ≤ b → HouseSpectrum.Feasible k"
+    },
+    "map_sha256": "64fa8c597c363e7514631f3f889c0b3fc1d16770baf689b804d930b3a1c7a979",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 65,
+      "edges": 215,
+      "external_refs": 211,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 122,
+      "build_s": 41
+    },
+    "external": {
+      "Init.Prelude": 98,
+      "Init.Data": 38,
+      "Mathlib.Data": 31,
+      "Init.Core": 19,
+      "Init.SimpLemmas": 12,
+      "Mathlib.Order": 9,
+      "Init.GetElem": 2,
+      "Batteries.Classes": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795931759720,
+  "done_at": 1795934985471,
+  "title": null,
+  "about": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

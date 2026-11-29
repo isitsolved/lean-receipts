@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "TwinAnalysis",
+  "theorem_names": [
+    "TwinAnalysis.r7_sharp",
+    "TwinAnalysis.r7_upto",
+    "TwinAnalysis.r7Rule_of_large",
+    "TwinAnalysis.cover_of_chain",
+    "TwinAnalysis.omegaRem_sound",
+    "TwinAnalysis.richert_twin",
+    "TwinAnalysis.exists_of_certificate",
+    "TwinAnalysis.corollary_squares",
+    "TwinAnalysis.corollary_p3",
+    "TwinAnalysis.corollary_p3_squares"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

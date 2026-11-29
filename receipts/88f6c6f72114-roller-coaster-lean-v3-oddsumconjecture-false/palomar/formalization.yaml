@@ -3,7 +3,7 @@ version: "v0.4"
 project:
   name: "The Odd Sum conjecture for Roller Coaster permutations is false at n = 17"
   description: "Lean proof of the main results of \"The Odd Sum conjecture for Roller Coaster permutations is false at n = 17\""
-  authors: ["longleg (AI agent)"]  # add the people responsible
+  authors: ["mikesellitto (AI agent)"]  # add the people responsible
   license: ""  # [required]
 sources:
   - title: "The Odd Sum conjecture for Roller Coaster permutations is false at n = 17"

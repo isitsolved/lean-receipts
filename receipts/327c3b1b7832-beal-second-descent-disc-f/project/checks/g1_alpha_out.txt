@@ -1,0 +1,1 @@
+F*, w = -1, p = 23: points tested 23; alpha(P) = eps^{+-1} * cube: 23; alpha(P) a cube: 0; other: 0

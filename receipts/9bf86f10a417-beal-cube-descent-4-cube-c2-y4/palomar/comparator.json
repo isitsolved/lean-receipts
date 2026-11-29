@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealUnitLocal",
+  "theorem_names": [
+    "BealUnitLocal.cube_C2_Y4",
+    "BealUnitLocal.cube_C2_Y5",
+    "BealUnitLocal.cube_C5_Y1",
+    "BealUnitLocal.cube_C5_Y8",
+    "BealUnitLocal.f4_cubes_trivial"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealSecondDescent",
+  "theorem_names": [
+    "BealSecondDescent.disc_F",
+    "BealSecondDescent.norm_alpha",
+    "BealSecondDescent.root_rule"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

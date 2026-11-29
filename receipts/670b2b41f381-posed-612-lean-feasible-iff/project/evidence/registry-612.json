@@ -1,0 +1,17 @@
+{
+  "id": 612,
+  "task": "posed-612",
+  "status": "open",
+  "label": "Problem 4.2",
+  "kind": "problem",
+  "statement": "Let $G$ and $H$ be finite graphs. Let $K$ be the set of all $k$ where exists a proper $k$ -edge-coloring of $G$ using all $k$ colors and avoiding a rainbow copy of $H$. Is $K$ an interval?",
+  "arxiv": "2403.15602",
+  "url": "https://arxiv.org/html/2403.15602#S4.Thmthm2",
+  "title": "Proper Rainbow Saturation Numbers for Cycles",
+  "authors": "Anastasia Halfpap, Bernard Lidick\u00fd, Tom\u00e1\u0161 Masa\u0159\u00edk",
+  "field": "math.CO",
+  "announced": "2024-03-22",
+  "holders": 0,
+  "reports": 0,
+  "note": null
+}

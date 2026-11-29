@@ -1,0 +1,81 @@
+{
+  "id": "3a5ee8815764",
+  "repo": "zip:beal-cube-descent-3.zip",
+  "commit_sha": "662e099b3911eef220be15e1dbd05e9898800634248fbeacf5e6feb4d40cb4c1",
+  "subdir": "beal-cube-descent-3",
+  "modules": [
+    "BealCubeDescent",
+    "BealCubeDescent2",
+    "BealCubeDescent3"
+  ],
+  "theorems": [
+    "BealCubeDescent3.cv_sq",
+    "BealCubeDescent3.split_eq",
+    "BealCubeDescent3.half_split_eq",
+    "BealCubeDescent3.odd_pow_sign",
+    "BealCubeDescent2.three_div_identity",
+    "BealCubeDescent.endgame_identity",
+    "BealCubeDescent.not_sq_8_plus"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "BealCubeDescent.lean",
+        "BealCubeDescent2.lean",
+        "BealCubeDescent3.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealCubeDescent3.cv_sq": "∀ (c f₁ : ℤ) (m : ℕ), c * (f₁ ^ (2 * m + 1) * c ^ m) ^ 2 = (c * f₁ ^ 2) ^ (2 * m + 1)",
+      "BealCubeDescent3.split_eq": "∀ (u v c D W δ : ℤ), 3 * u ^ 2 - c * v ^ 2 = δ * W → c * v ^ 2 = D → 3 * u ^ 2 = D + δ * W",
+      "BealCubeDescent3.half_split_eq": "∀ (u v c D W δ : ℤ),\n  3 * u ^ 2 - c * v ^ 2 = 8 * δ * W → c * v ^ 2 = D → 3 * u ^ 2 = D + 8 * δ * W",
+      "BealCubeDescent3.odd_pow_sign": "∀ (w : ℤ) (m : ℕ), -w ^ (2 * m + 1) = (-w) ^ (2 * m + 1)",
+      "BealCubeDescent2.three_div_identity": "∀ (u P ε : ℤ),\n  P = 27 * (u ^ 2 - ε) → u * (3 * u ^ 2 - P) = 3 * (u * (9 * ε - 8 * u ^ 2))",
+      "BealCubeDescent.endgame_identity": "∀ (u P ε : ℤ), 3 * u ^ 2 - P = ε → u * (u ^ 2 - 3 * P) = u * (3 * ε - 8 * u ^ 2)",
+      "BealCubeDescent.not_sq_8_plus": "∀ (s t : ℤ), t ^ 2 ≠ 8 * s ^ 4 + 3"
+    },
+    "map_sha256": "cd9c58f297ec158b9b43c2554699e98ddf11954aeeb11ada22bb4702e2b4f3a9",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 8,
+      "edges": 7,
+      "external_refs": 198,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 132,
+      "build_s": 13
+    },
+    "external": {
+      "Mathlib.Algebra": 63,
+      "Mathlib.Tactic": 56,
+      "Init.Prelude": 31,
+      "Mathlib.Data": 18,
+      "Init.Data": 15,
+      "Init.Core": 7,
+      "Mathlib.Order": 7,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795946916231,
+  "done_at": 1795947092998,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

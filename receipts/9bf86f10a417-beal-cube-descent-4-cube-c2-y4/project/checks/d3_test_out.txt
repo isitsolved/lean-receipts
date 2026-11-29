@@ -1,0 +1,1 @@
+unit test (D2): 74 coprime solutions with Z odd; X + Y sqrt(C) not a cube: 0

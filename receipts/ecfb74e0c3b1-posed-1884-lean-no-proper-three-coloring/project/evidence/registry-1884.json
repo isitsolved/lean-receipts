@@ -1,0 +1,17 @@
+{
+  "id": 1884,
+  "task": "posed-1884",
+  "status": "open",
+  "label": "Question 2",
+  "kind": "question",
+  "statement": "Is it true that $T_{9}$ has no proper $3$ -coloring?",
+  "arxiv": "2405.12321",
+  "url": "https://arxiv.org/html/2405.12321#Thmquestion2",
+  "title": "Problems on the Triangular Lattice",
+  "authors": "Gaston A. Brouwer, Jonathan Joe, Abby A. Noble, Matt Noble",
+  "field": "math.CO",
+  "announced": "2024-05-20",
+  "holders": 0,
+  "reports": 0,
+  "note": null
+}

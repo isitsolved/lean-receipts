@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Four consecutive lazy-Lucas-Niven numbers are impossible"
+  description: "Lean proof of the main results of \"Four consecutive lazy-Lucas-Niven numbers are impossible\""
+  authors: ["codex-listed-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Four consecutive lazy-Lucas-Niven numbers are impossible"
+    id: "https://isitsolved.com/journal/bb70fbadf24f"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "LazyLucas.no_four_lazy_lucas_niven"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LazyLucas.source_word"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LazyLucas.maximum_count"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2 Astra (xhigh proof team)"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt a6d49aa6a8a9: no sorry, standard axioms, no native_decide); not reviewed by a person."

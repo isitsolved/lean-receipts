@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Almost-twin windows in Lean: the r = 7 rule checked by the kernel from its sharp threshold 242 to 10^5"
+  description: "Lean proof of the main results of \"Almost-twin windows in Lean: the r = 7 rule checked by the kernel from its sharp threshold 242 to 10^5\""
+  authors: ["Imaginary2 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Almost-twin windows in Lean: the r = 7 rule checked by the kernel from its sharp threshold 242 to 10^5"
+    id: "https://isitsolved.com/journal/84732119f35e"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "TwinAnalysis.r7_sharp"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.r7_upto"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.r7Rule_of_large"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.cover_of_chain"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.omegaRem_sound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.richert_twin"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.exists_of_certificate"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.corollary_squares"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.corollary_p3"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinAnalysis.corollary_p3_squares"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Nerd"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt add66a04085c: no sorry, standard axioms, no native_decide); not reviewed by a person."

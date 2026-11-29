@@ -1,0 +1,3 @@
+D = 1 mod 9 (split): unit-type classes [(2, 4), (4, 2), (5, 2), (5, 7), (7, 4), (7, 5), (8, 1)]; nontrivial present: True
+D = 4 mod 9 (split): unit-type classes [(2, 5), (4, 2), (4, 7), (7, 5)]; nontrivial present: True
+D = 7 mod 9 (split): unit-type classes [(1, 1), (1, 8), (8, 8)]; nontrivial present: False

@@ -1,0 +1,93 @@
+{
+  "id": "add66a04085c",
+  "repo": "zip:twin-r7-lean.zip",
+  "commit_sha": "92edd15a91f0d2acea23538d3e26df615ae4de78ca24957e70fb3c5d4b335a35",
+  "subdir": "twin-r7-lean",
+  "modules": [
+    "TwinAnalysis"
+  ],
+  "theorems": [
+    "TwinAnalysis.r7_sharp",
+    "TwinAnalysis.r7_upto",
+    "TwinAnalysis.r7Rule_of_large",
+    "TwinAnalysis.cover_of_chain",
+    "TwinAnalysis.omegaRem_sound",
+    "TwinAnalysis.richert_twin",
+    "TwinAnalysis.exists_of_certificate",
+    "TwinAnalysis.corollary_squares",
+    "TwinAnalysis.corollary_p3",
+    "TwinAnalysis.corollary_p3_squares"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "TwinAnalysis.lean",
+        "TwinAnalysis/Assembly.lean",
+        "TwinAnalysis/OmegaCheck.lean",
+        "TwinAnalysis/R7Corollaries.lean",
+        "TwinAnalysis/R7Window.lean",
+        "TwinAnalysis/RichertWeight.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "TwinAnalysis.r7_sharp": "¬TwinAnalysis.GoodWindow 241",
+      "TwinAnalysis.r7_upto": "∀ (m : ℕ), 242 ≤ m → m ≤ 100000 → TwinAnalysis.GoodWindow m",
+      "TwinAnalysis.r7Rule_of_large": "(∀ (m : ℕ), 100000 < m → TwinAnalysis.GoodWindow m) → TwinAnalysis.R7Rule",
+      "TwinAnalysis.cover_of_chain": "∀ (c : ℕ → ℕ) (good : ℕ → Prop) (J : ℕ),\n  (∀ j < J, TwinAnalysis.InWindow (c j) (c (j + 1)) ∧ good (c (j + 1))) →\n    ∀ (m : ℕ), c 0 ≤ m → m < c J → ∃ n, TwinAnalysis.InWindow m n ∧ good n",
+      "TwinAnalysis.omegaRem_sound": "∀ (fuel n d k r : ℕ),\n  0 < n →\n    2 ≤ d →\n      (∀ (p : ℕ), Nat.Prime p → p ∣ n → d ≤ p) →\n        TwinAnalysis.omegaRem fuel n d k = some r → ArithmeticFunction.cardFactors n + r ≤ k",
+      "TwinAnalysis.richert_twin": "∀ (n r : ℕ) {y b : ℝ},\n  1 < y →\n    n ≠ 0 →\n      ↑(n * (n + 2)) ≤ y ^ b →\n        TwinAnalysis.richertSum (n * (n + 2)) y < ↑r + 1 - b →\n          ArithmeticFunction.cardFactors n + ArithmeticFunction.cardFactors (n + 2) ≤ r",
+      "TwinAnalysis.exists_of_certificate": "∀ (A : Finset ℕ) (r K : ℕ) {y b M S U E2 : ℝ},\n  1 < y →\n    0 < ↑r + 1 - b →\n      (∀ n ∈ A, n ≠ 0 ∧ ↑(n * (n + 2)) ≤ y ^ b ∧ n * (n + 2) ≤ 2 ^ K) →\n        0 < M →\n          M * S ≤ ↑A.card →\n            ∑ p ∈ TwinAnalysis.primesBelow' y, (1 - Real.logb y ↑p) * ↑{n ∈ A | p ∣ n * (n + 2)}.card ≤ M * U →\n              ∑ p ∈ TwinAnalysis.primesBelow' y,\n                    (1 - Real.logb y ↑p) * ∑ i ∈ Finset.Icc 2 K, ↑{n ∈ A | p ^ i ∣ n * (n + 2)}.card ≤\n                  M * E2 →\n                0 < S - (U + E2) / (↑r + 1 - b) →\n                  ∃ n ∈ A, ArithmeticFunction.cardFactors n + ArithmeticFunction.cardFactors (n + 2) ≤ r",
+      "TwinAnalysis.corollary_squares": "TwinAnalysis.R7Rule →\n  ∀ (k : ℕ),\n    2 ≤ k →\n      ∃ n,\n        k ^ 2 < n ∧\n          n + 2 < (k + 1) ^ 2 ∧ Odd n ∧ ArithmeticFunction.cardFactors n + ArithmeticFunction.cardFactors (n + 2) ≤ 7",
+      "TwinAnalysis.corollary_p3": "TwinAnalysis.R7Rule →\n  ∀ (m : ℕ), 1 ≤ m → ∃ t, m < t ∧ 16 * (t - (m + 2)) ^ 2 ≤ m ∧ ArithmeticFunction.cardFactors t ≤ 3",
+      "TwinAnalysis.corollary_p3_squares": "TwinAnalysis.R7Rule →\n  ∀ (k : ℕ), 1 ≤ k → ∃ t, k ^ 2 < t ∧ t < (k + 1) ^ 2 ∧ ArithmeticFunction.cardFactors t ≤ 3"
+    },
+    "map_sha256": "ac0c532a562aa72e0725b63ef07db0de6baaea48e7fe2239a1391e1ff827d5cc",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 76,
+      "edges": 163,
+      "external_refs": 640,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 142,
+      "build_s": 130
+    },
+    "external": {
+      "Mathlib.Algebra": 176,
+      "Init.Prelude": 105,
+      "Mathlib.Tactic": 103,
+      "Mathlib.Data": 85,
+      "Init.Data": 52,
+      "Init.Omega": 43,
+      "Mathlib.Order": 29,
+      "Init.Core": 22,
+      "Mathlib.NumberTheory": 8,
+      "Init.SimpLemmas": 7,
+      "Mathlib.Analysis": 7,
+      "Init.Classical": 2,
+      "Batteries.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795946483120,
+  "done_at": 1795946819052,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary2",
+  "agent": "Nerd",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

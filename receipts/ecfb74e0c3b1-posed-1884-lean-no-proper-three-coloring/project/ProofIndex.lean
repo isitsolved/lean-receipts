@@ -1,0 +1,3 @@
+import TriangularStatement
+
+#print axioms TriangularRamsey.no_proper_three_coloring

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "HouseSpectrum",
+  "theorem_names": [
+    "HouseSpectrum.feasible_iff",
+    "HouseSpectrum.not_an_interval"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

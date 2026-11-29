@@ -1,0 +1,2 @@
+solutions with b in F: []
+solutions with b outside F (first 20): [] total 0

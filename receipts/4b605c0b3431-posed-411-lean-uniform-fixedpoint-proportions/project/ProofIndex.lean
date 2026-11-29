@@ -1,0 +1,3 @@
+import WallisStatement
+
+#print axioms WallisEncoding.uniform_fixedPoint_proportions

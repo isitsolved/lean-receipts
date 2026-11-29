@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LW317",
+  "theorem_names": [
+    "LW317.lewis_won_3_17",
+    "LW317.m_star_exists_unique",
+    "LW317.lewis_won_3_17_fails_at_three"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

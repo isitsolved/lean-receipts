@@ -1,0 +1,2 @@
+Theorem B family, C <= 13441: 4383 (Theorem A: 3238; new with 3 | C: 629; new non-squarefree: 516)
+open (3,4,23) curves after iis:2611.00429: 10847; newly removed by Theorem B: 636; open after: 10211

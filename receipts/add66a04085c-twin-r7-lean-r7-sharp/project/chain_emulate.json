@@ -1,0 +1,322 @@
+{
+ "segments": [
+  {
+   "theorem": "chain_seg_00",
+   "segment": [
+    242,
+    4241
+   ],
+   "s0": 3,
+   "steps": 452,
+   "first": 245,
+   "last": 4243,
+   "trial_division_steps": 21571
+  },
+  {
+   "theorem": "chain_seg_01",
+   "segment": [
+    4242,
+    8241
+   ],
+   "s0": 16,
+   "steps": 217,
+   "first": 4257,
+   "last": 8255,
+   "trial_division_steps": 17756
+  },
+  {
+   "theorem": "chain_seg_02",
+   "segment": [
+    8242,
+    12241
+   ],
+   "s0": 22,
+   "steps": 167,
+   "first": 8263,
+   "last": 12251,
+   "trial_division_steps": 16205
+  },
+  {
+   "theorem": "chain_seg_03",
+   "segment": [
+    12242,
+    16241
+   ],
+   "s0": 27,
+   "steps": 140,
+   "first": 12269,
+   "last": 16249,
+   "trial_division_steps": 16262
+  },
+  {
+   "theorem": "chain_seg_04",
+   "segment": [
+    16242,
+    20241
+   ],
+   "s0": 31,
+   "steps": 123,
+   "first": 16273,
+   "last": 20265,
+   "trial_division_steps": 15924
+  },
+  {
+   "theorem": "chain_seg_05",
+   "segment": [
+    20242,
+    24241
+   ],
+   "s0": 35,
+   "steps": 111,
+   "first": 20277,
+   "last": 24267,
+   "trial_division_steps": 15846
+  },
+  {
+   "theorem": "chain_seg_06",
+   "segment": [
+    24242,
+    28241
+   ],
+   "s0": 38,
+   "steps": 103,
+   "first": 24279,
+   "last": 28283,
+   "trial_division_steps": 16356
+  },
+  {
+   "theorem": "chain_seg_07",
+   "segment": [
+    28242,
+    32241
+   ],
+   "s0": 42,
+   "steps": 94,
+   "first": 28283,
+   "last": 32245,
+   "trial_division_steps": 17362
+  },
+  {
+   "theorem": "chain_seg_08",
+   "segment": [
+    32242,
+    36241
+   ],
+   "s0": 44,
+   "steps": 89,
+   "first": 32285,
+   "last": 36249,
+   "trial_division_steps": 13814
+  },
+  {
+   "theorem": "chain_seg_09",
+   "segment": [
+    36242,
+    40241
+   ],
+   "s0": 47,
+   "steps": 84,
+   "first": 36289,
+   "last": 40253,
+   "trial_division_steps": 15723
+  },
+  {
+   "theorem": "chain_seg_10",
+   "segment": [
+    40242,
+    44241
+   ],
+   "s0": 50,
+   "steps": 80,
+   "first": 40291,
+   "last": 44265,
+   "trial_division_steps": 14636
+  },
+  {
+   "theorem": "chain_seg_11",
+   "segment": [
+    44242,
+    48241
+   ],
+   "s0": 52,
+   "steps": 76,
+   "first": 44293,
+   "last": 48245,
+   "trial_division_steps": 14004
+  },
+  {
+   "theorem": "chain_seg_12",
+   "segment": [
+    48242,
+    52241
+   ],
+   "s0": 54,
+   "steps": 73,
+   "first": 48295,
+   "last": 52249,
+   "trial_division_steps": 14035
+  },
+  {
+   "theorem": "chain_seg_13",
+   "segment": [
+    52242,
+    56241
+   ],
+   "s0": 57,
+   "steps": 71,
+   "first": 52299,
+   "last": 56291,
+   "trial_division_steps": 14401
+  },
+  {
+   "theorem": "chain_seg_14",
+   "segment": [
+    56242,
+    60241
+   ],
+   "s0": 59,
+   "steps": 68,
+   "first": 56301,
+   "last": 60275,
+   "trial_division_steps": 13604
+  },
+  {
+   "theorem": "chain_seg_15",
+   "segment": [
+    60242,
+    64241
+   ],
+   "s0": 61,
+   "steps": 66,
+   "first": 60303,
+   "last": 64281,
+   "trial_division_steps": 14121
+  },
+  {
+   "theorem": "chain_seg_16",
+   "segment": [
+    64242,
+    68241
+   ],
+   "s0": 63,
+   "steps": 64,
+   "first": 64305,
+   "last": 68291,
+   "trial_division_steps": 14085
+  },
+  {
+   "theorem": "chain_seg_17",
+   "segment": [
+    68242,
+    72241
+   ],
+   "s0": 65,
+   "steps": 62,
+   "first": 68307,
+   "last": 72281,
+   "trial_division_steps": 15281
+  },
+  {
+   "theorem": "chain_seg_18",
+   "segment": [
+    72242,
+    76241
+   ],
+   "s0": 67,
+   "steps": 60,
+   "first": 72309,
+   "last": 76249,
+   "trial_division_steps": 13293
+  },
+  {
+   "theorem": "chain_seg_19",
+   "segment": [
+    76242,
+    80241
+   ],
+   "s0": 69,
+   "steps": 59,
+   "first": 76311,
+   "last": 80291,
+   "trial_division_steps": 13481
+  },
+  {
+   "theorem": "chain_seg_20",
+   "segment": [
+    80242,
+    84241
+   ],
+   "s0": 70,
+   "steps": 57,
+   "first": 80311,
+   "last": 84263,
+   "trial_division_steps": 15009
+  },
+  {
+   "theorem": "chain_seg_21",
+   "segment": [
+    84242,
+    88241
+   ],
+   "s0": 72,
+   "steps": 56,
+   "first": 84313,
+   "last": 88291,
+   "trial_division_steps": 11527
+  },
+  {
+   "theorem": "chain_seg_22",
+   "segment": [
+    88242,
+    92241
+   ],
+   "s0": 74,
+   "steps": 55,
+   "first": 88315,
+   "last": 92301,
+   "trial_division_steps": 13851
+  },
+  {
+   "theorem": "chain_seg_23",
+   "segment": [
+    92242,
+    96241
+   ],
+   "s0": 75,
+   "steps": 53,
+   "first": 92317,
+   "last": 96251,
+   "trial_division_steps": 14737
+  },
+  {
+   "theorem": "chain_seg_24",
+   "segment": [
+    96242,
+    100000
+   ],
+   "s0": 77,
+   "steps": 49,
+   "first": 96319,
+   "last": 100031,
+   "trial_division_steps": 14691
+  }
+ ],
+ "segment_steps_total": 2529,
+ "segment_trial_division_steps_total": 377575,
+ "single_chain_from_242": {
+  "steps": 2519,
+  "first": [
+   245,
+   247,
+   249,
+   251,
+   253
+  ],
+  "last": [
+   99887,
+   99965,
+   100043
+  ],
+  "trial_division_steps": 381139
+ }
+}

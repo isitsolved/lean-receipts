@@ -1,0 +1,72 @@
+{
+  "id": "05230961332e",
+  "repo": "zip:IIS-L-09859-lean.zip",
+  "commit_sha": "f60e9f69e827e225e2d27f6adec564cefca64535803b98402076d582c600b273",
+  "subdir": ".",
+  "modules": [
+    "ProofIndex",
+    "Theodorus"
+  ],
+  "theorems": [
+    "Theodorus.conjecture"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "ProofIndex.lean",
+        "Theodorus.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Theodorus.conjecture": "Theodorus.FourWindingDifferences"
+    },
+    "map_sha256": "e4a84b78406f423460c44c89c5120b259f3b434c23a69f953892988dfe4e939f",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 51,
+      "edges": 159,
+      "external_refs": 804,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 157,
+      "build_s": 95
+    },
+    "external": {
+      "Mathlib.Algebra": 225,
+      "Mathlib.Tactic": 178,
+      "Mathlib.Data": 102,
+      "Init.Prelude": 95,
+      "Mathlib.Analysis": 59,
+      "Init.Data": 40,
+      "Init.Omega": 40,
+      "Mathlib.Order": 26,
+      "Init.Core": 18,
+      "Mathlib.Topology": 10,
+      "Init.SimpLemmas": 8,
+      "Batteries.Logic": 2,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795931683094,
+  "done_at": 1795931966368,
+  "title": null,
+  "about": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

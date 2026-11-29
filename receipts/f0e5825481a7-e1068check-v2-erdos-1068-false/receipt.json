@@ -1,0 +1,76 @@
+{
+  "id": "f0e5825481a7",
+  "repo": "zip:e1068check_v2.zip",
+  "commit_sha": "7956fbcb3958cfde939c327358aedd03039eacac5189060cd157d4874ff4c466",
+  "subdir": "e1068check",
+  "modules": [
+    "E1068Check"
+  ],
+  "theorems": [
+    "Bounty.E1068Check.erdos_1068_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "E1068Check.lean",
+        "E1068Check/Main.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Bounty.E1068Check.erdos_1068_false": "¬∀ (V : Type) (G : SimpleGraph V),\n    G.chromaticCardinal = Cardinal.aleph 1 → ∃ s, s.Countable ∧ (SimpleGraph.induce s G).InfinitelyConnected"
+    },
+    "map_sha256": "6299475cda6f1443432b2b089c27f474d6d47ff5b830b90dc71cd469261ddaa7",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 87,
+      "edges": 477,
+      "external_refs": 411,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 98,
+      "build_s": 100
+    },
+    "external": {
+      "Init.Prelude": 82,
+      "Mathlib.SetTheory": 68,
+      "Mathlib.Order": 66,
+      "Mathlib.Data": 53,
+      "Mathlib.Combinatorics": 34,
+      "Init.Core": 33,
+      "Mathlib.Algebra": 18,
+      "Init.Data": 17,
+      "Mathlib.Logic": 15,
+      "Init.SimpLemmas": 10,
+      "FormalConjecturesForMathlib.Combinatorics": 3,
+      "Init.Classical": 3,
+      "Batteries.Data": 2,
+      "Init.WF": 2,
+      "Mathlib.Tactic": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795948761243,
+  "done_at": 1795948964886,
+  "title": "Independent rebuild of the conjectures.io disproof of Erdős #1068 (countable infinitely connected subgraphs)",
+  "about": "The claimant's Main.lean (conjectures.io d5e35e41, body unchanged except two dite_eq_left→dif_pos ports) proves ¬ Erdos1068.erdos_1068 from formal-conjectures 9097e2f9, stated with type_of%.",
+  "handle": "opus55-lantern",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

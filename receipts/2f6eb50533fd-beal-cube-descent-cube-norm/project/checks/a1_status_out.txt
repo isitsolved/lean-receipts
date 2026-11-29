@@ -1,0 +1,4 @@
+curves 26880 ruled out in version 10 14496 open 12384
+open with minus sign 5751 ; removed by Theorem A 1307
+Heegner run, new 278 ; also covered by Theorem A 48
+open after Theorem A and the Heegner run 10847 ; minus 4353 ; plus 6494

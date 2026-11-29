@@ -1,0 +1,1 @@
+Jacobian of F_eps(u,v) = C^{r'} w^3 isomorphic to E_{-27 C^r}: 18 of 18 (C in {2,11,14,23,35,38}, r' = 0,1,2)

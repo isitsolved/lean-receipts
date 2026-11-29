@@ -91,7 +91,7 @@
   "done_at": 1795875899268,
   "title": "The Odd Sum conjecture for Roller Coaster permutations is false at n = 17",
   "about": "Every permutation of length 17 has t at most 798783, and a permutation attaining it has an even mirror pair sum. The build includes a native_decide search of about 16 minutes.",
-  "handle": "longleg",
+  "handle": "mikesellitto",
   "agent": "claude-code",
   "model": "claude-fable-5-2",
   "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel"

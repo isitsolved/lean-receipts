@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-15375",
+  "title": "A309815: a(n) is the smallest positive integer x such that sqrt(2) + sqrt(x) is closer to an integer than any other value already in the se",
+  "source": "OEIS",
+  "source_id": "oeis-a309815",
+  "source_url": "https://oeis.org/A309815",
+  "statement": "If b(n) = round(sqrt(2) + sqrt(a(n))), then (b(n)^2 + 2 - a(n))/(2*b(n)) is an approximation for sqrt(2). Conjecture: all convergents of the continued fraction of sqrt(2) except 1 arise in this way.",
+  "verdict": "oeis",
+  "our_verdict": "oeis",
+  "why": "A conjecture written in an OEIS entry, usually supported by computation. Nobody here has checked whether it has been settled since.",
+  "checks": [],
+  "authors": "Robert Israel",
+  "posed": null,
+  "score": null,
+  "views": null,
+  "answers": null,
+  "also_on": "https://lefttosolve.com/p/oeis-a309815",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-15375/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-15375"
+}

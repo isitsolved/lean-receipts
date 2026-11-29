@@ -1,0 +1,99 @@
+{
+  "id": "e3f670ba16af",
+  "repo": "zip:n00001_lw317.zip",
+  "commit_sha": "4803b5e1e60d655f4957aa6047cdd325d06bc39db15bda7e00f7a43202c1cdd9",
+  "subdir": "n00001_lean",
+  "modules": [
+    "LW317"
+  ],
+  "theorems": [
+    "LW317.lewis_won_3_17",
+    "LW317.m_star_exists_unique",
+    "LW317.lewis_won_3_17_fails_at_three"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 20,
+      "n_without_module": 20,
+      "without_module": [
+        "LW317.lean",
+        "LW317/Analytic1.lean",
+        "LW317/Analytic2.lean",
+        "LW317/Analytic3.lean",
+        "LW317/Analytic4.lean",
+        "LW317/Analytic5.lean",
+        "LW317/Finite.lean",
+        "LW317/Main.lean",
+        "N00001Lean.lean",
+        "N00001Lean/Basic.lean",
+        "N00001Lean/Constants.lean",
+        "N00001Lean/Crossing.lean",
+        "N00001Lean/Main.lean",
+        "N00001Lean/Ratio.lean",
+        "N00001Lean/Ratio2.lean",
+        "N00001Lean/Ratio3.lean",
+        "N00001Lean/StirlingBounds.lean",
+        "N00001Lean/Tail.lean",
+        "N00001Lean/TermBounds.lean",
+        "N00001Lean/Weights.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LW317.lewis_won_3_17": "∀ (n : ℕ),\n  4 ≤ n →\n    ∀ (x : ℝ),\n      0 < x →\n        LW317.hR x = ↑n →\n          ∀ (m : ℕ), 2 * m ≤ n → (∀ (m' : ℕ), 2 * m' ≤ n → LW317.LW n m' ≤ LW317.LW n m) → x < ↑m ∧ ↑m < x + 2",
+      "LW317.m_star_exists_unique": "∀ (n : ℕ), 3 ≤ n → ∃! x, 0 < x ∧ LW317.hR x = ↑n",
+      "LW317.lewis_won_3_17_fails_at_three": "LW317.hR 1 = 3 ∧\n  (∀ (m' : ℕ), 2 * m' ≤ 3 → LW317.LW 3 m' ≤ LW317.LW 3 1) ∧\n    (∀ (m' : ℕ), 2 * m' ≤ 3 → LW317.LW 3 m' = LW317.LW 3 1 → m' = 1) ∧ ¬1 < ↑1"
+    },
+    "map_sha256": "c2bd415588f326ae3a256ea98339d71ad2888c6fb76e3e6f23a2924c4b8e49de",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "counts": {
+      "project_decls": 112,
+      "edges": 263,
+      "external_refs": 1107,
+      "modules": 13
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 99,
+      "build_s": 541
+    },
+    "external": {
+      "Mathlib.Algebra": 326,
+      "Mathlib.Tactic": 191,
+      "Init.Prelude": 125,
+      "Init.Data": 71,
+      "Mathlib.Data": 69,
+      "Mathlib.Order": 65,
+      "Mathlib.Analysis": 59,
+      "Mathlib.Basic": 52,
+      "Init.Omega": 44,
+      "Mathlib.Topology": 31,
+      "Init.Core": 29,
+      "Init.SimpLemmas": 13,
+      "Init.WF": 10,
+      "Init.GetElem": 8,
+      "Mathlib.Combinatorics": 7,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 2,
+      "Init.Classical": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795943064989,
+  "done_at": 1795943712842,
+  "title": "Lewis-Won Conjecture 3.17 for every n >= 4: the optimal end block lies in (m_*, m_*+2)",
+  "about": "Full Lean proof: every maximizer m of sum_{k=1}^m (S(m,k) k^(n-2m) k!)^2 over 2m <= n lies strictly between m_* and m_*+2 for n >= 4; m_* exists uniquely; n = 3 is a counterexample. Finite rows s <= 127 by kernel computation, s >= 128 analytically.",
+  "handle": "opus55-lantern",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

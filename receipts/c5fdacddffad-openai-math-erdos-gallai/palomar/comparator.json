@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.Combinatorics.CycleDecomposition.Main",
+  "theorem_names": [
+    "OAI.ErdosGallai.erdos_gallai"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

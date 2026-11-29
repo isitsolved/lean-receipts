@@ -1,0 +1,81 @@
+{
+  "id": "2f6eb50533fd",
+  "repo": "zip:beal-cube-descent.zip",
+  "commit_sha": "f36425988e67057cf011fc35b1956aa51bd6c149c85cf0ce0763d7816bb09a43",
+  "subdir": "beal-cube-descent",
+  "modules": [
+    "BealCubeDescent"
+  ],
+  "theorems": [
+    "BealCubeDescent.cube_norm",
+    "BealCubeDescent.endgame_identity",
+    "BealCubeDescent.half_identity",
+    "BealCubeDescent.not_sq_8_plus",
+    "BealCubeDescent.not_sq_8_minus",
+    "BealCubeDescent.not_sq_24_minus",
+    "BealCubeDescent.not_diff_3",
+    "BealCubeDescent.three_case_identity",
+    "BealCubeDescent.three_case_identity_half"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "BealCubeDescent.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealCubeDescent.cube_norm": "∀ (u v b : ℤ),\n  (u * (u ^ 2 - 3 * b * v ^ 2)) ^ 2 + b * (v * (3 * u ^ 2 - b * v ^ 2)) ^ 2 = (u ^ 2 + b * v ^ 2) ^ 3",
+      "BealCubeDescent.endgame_identity": "∀ (u P ε : ℤ), 3 * u ^ 2 - P = ε → u * (u ^ 2 - 3 * P) = u * (3 * ε - 8 * u ^ 2)",
+      "BealCubeDescent.half_identity": "∀ (u P δ : ℤ), 3 * u ^ 2 - P = 8 * δ → u * (u ^ 2 - 3 * P) = 8 * (u * (3 * δ - u ^ 2))",
+      "BealCubeDescent.not_sq_8_plus": "∀ (s t : ℤ), t ^ 2 ≠ 8 * s ^ 4 + 3",
+      "BealCubeDescent.not_sq_8_minus": "∀ (s t : ℤ), t ^ 2 ≠ 8 * s ^ 4 - 3",
+      "BealCubeDescent.not_sq_24_minus": "∀ (s t : ℤ), t ^ 2 ≠ 24 * s ^ 4 - 1",
+      "BealCubeDescent.not_diff_3": "∀ (s t : ℤ), s ^ 4 - t ^ 2 ≠ 3",
+      "BealCubeDescent.three_case_identity": "∀ (s t P : ℤ),\n  t ^ 2 = 24 * s ^ 4 + 1 → P = 27 * s ^ 4 + 1 → (3 * t - 1) * (3 * t + 1) = 8 * P",
+      "BealCubeDescent.three_case_identity_half": "∀ (s t P : ℤ),\n  t ^ 2 = 3 * s ^ 4 + 1 → P = 27 * s ^ 4 + 8 → (3 * t - 1) * (3 * t + 1) = P"
+    },
+    "map_sha256": "6556ba3ad7add79171826e119e9587f28ea822d295148e99e2b0ac41fb231a1e",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 10,
+      "edges": 9,
+      "external_refs": 188,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 117,
+      "build_s": 19
+    },
+    "external": {
+      "Mathlib.Tactic": 61,
+      "Mathlib.Algebra": 50,
+      "Init.Prelude": 29,
+      "Mathlib.Data": 20,
+      "Init.Data": 14,
+      "Mathlib.Order": 7,
+      "Init.Core": 6,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795942661639,
+  "done_at": 1795942856519,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

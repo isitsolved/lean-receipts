@@ -1,0 +1,67 @@
+{
+  "id": "4d7b03dd92f2",
+  "repo": "zip:beal-thue.zip",
+  "commit_sha": "3e6c30e9a464d36a2cf27a6441677bfc4094e3795c31c691909c5c97124eb00b",
+  "subdir": "beal-thue",
+  "modules": [
+    "BealThueReduction"
+  ],
+  "theorems": [
+    "BealThueReduction.unit_times_cube",
+    "BealThueReduction.cube",
+    "BealThueReduction.norm_mul"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "BealThueReduction.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealThueReduction.unit_times_cube": "∀ (d e f u v : ℤ),\n  BealThueReduction.mul d (e, f) (BealThueReduction.mul d (u, v) (BealThueReduction.mul d (u, v) (u, v))) =\n    (e * u ^ 3 + 3 * f * d * u ^ 2 * v + 3 * e * d * u * v ^ 2 + f * d ^ 2 * v ^ 3,\n      f * u ^ 3 + 3 * e * u ^ 2 * v + 3 * f * d * u * v ^ 2 + e * d * v ^ 3)",
+      "BealThueReduction.cube": "∀ (d u v : ℤ),\n  BealThueReduction.mul d (u, v) (BealThueReduction.mul d (u, v) (u, v)) =\n    (u ^ 3 + 3 * d * u * v ^ 2, 3 * u ^ 2 * v + d * v ^ 3)",
+      "BealThueReduction.norm_mul": "∀ (d : ℤ) (x y : ℤ × ℤ),\n  (BealThueReduction.mul d x y).1 ^ 2 - d * (BealThueReduction.mul d x y).2 ^ 2 =\n    (x.1 ^ 2 - d * x.2 ^ 2) * (y.1 ^ 2 - d * y.2 ^ 2)"
+    },
+    "map_sha256": "93db27302d767344a599284f662f0886286cc09536a507d0f637d6f0b0f8bc59",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 5,
+      "edges": 6,
+      "external_refs": 116,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 94,
+      "build_s": 6
+    },
+    "external": {
+      "Mathlib.Tactic": 52,
+      "Mathlib.Algebra": 27,
+      "Init.Prelude": 25,
+      "Init.Data": 8,
+      "Init.Core": 2,
+      "Mathlib.Data": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795952712268,
+  "done_at": 1795952842116,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

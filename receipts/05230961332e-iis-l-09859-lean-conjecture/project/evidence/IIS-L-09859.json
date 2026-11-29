@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-09859",
+  "title": "A172164: Differences between numbers of triangles entirely contained in two consecutive turns of Pythagoras's snail (Theodorus spiral).",
+  "source": "OEIS",
+  "source_id": "oeis-a172164",
+  "source_url": "https://oeis.org/A172164",
+  "statement": "Conjecture : The terms are only 18,19,20,21 (From the first thousand turns, there are 2,3% of 18, 36,5% of 19, 46,2% of 20 and 15% of 21). No period found. Probably due to Pi transcendence.",
+  "verdict": "oeis",
+  "our_verdict": "oeis",
+  "why": "A conjecture written in an OEIS entry, usually supported by computation. Nobody here has checked whether it has been settled since.",
+  "checks": [],
+  "authors": null,
+  "posed": null,
+  "score": null,
+  "views": null,
+  "answers": null,
+  "also_on": "https://lefttosolve.com/p/oeis-a172164",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-09859/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-09859"
+}

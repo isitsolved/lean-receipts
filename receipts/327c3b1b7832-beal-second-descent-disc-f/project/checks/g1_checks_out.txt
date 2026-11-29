@@ -1,0 +1,1 @@
+see the paper, section 6: disc check true; 463 predicted rank-0 curves all rank 0; no rank >= 2 among 1320 F* curves; 849/857 w=-1 curves rank 1 proven, 8 undetermined

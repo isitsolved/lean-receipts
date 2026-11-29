@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealCubeDescent",
+  "theorem_names": [
+    "BealCubeDescent.cube_norm",
+    "BealCubeDescent.endgame_identity",
+    "BealCubeDescent.half_identity",
+    "BealCubeDescent.not_sq_8_plus",
+    "BealCubeDescent.not_sq_8_minus",
+    "BealCubeDescent.not_sq_24_minus",
+    "BealCubeDescent.not_diff_3",
+    "BealCubeDescent.three_case_identity",
+    "BealCubeDescent.three_case_identity_half"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

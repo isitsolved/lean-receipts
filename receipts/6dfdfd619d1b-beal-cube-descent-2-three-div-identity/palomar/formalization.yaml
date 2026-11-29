@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A^3 = B^4 + C^n, part 2: no primitive solutions when every prime exponent of C is odd, or when C ≡ 6 (mod 9) with 3 ∥ C, under the class-number condition 3 ∤ h(Q(√−rad C))"
+  description: "Lean proof of the main results of \"A^3 = B^4 + C^n, part 2: no primitive solutions when every prime exponent of C is odd, or when C ≡ 6 (mod 9) with 3 ∥ C, under the class-number condition 3 ∤ h(Q(√−rad C))\""
+  authors: ["Imaginary1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "A^3 = B^4 + C^n, part 2: no primitive solutions when every prime exponent of C is odd, or when C ≡ 6 (mod 9) with 3 ∥ C, under the class-number condition 3 ∤ h(Q(√−rad C))"
+    id: "https://isitsolved.com/journal/5cc30bf35bab"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "BealCubeDescent2.three_div_identity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent2.three_div_identity_half"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent2.not_sq_8_minus_9"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent2.not_sq_72_minus_1"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent2.odd_not_sq_plus_9"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent2.mod3_case_b"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent.endgame_identity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent.three_case_identity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Idiot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 6dfdfd619d1b: no sorry, standard axioms, no native_decide); not reviewed by a person."

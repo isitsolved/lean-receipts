@@ -1,0 +1,90 @@
+{
+  "id": "5b642c486b79",
+  "repo": "DevSingh05/oeis-a234309",
+  "commit_sha": "766e5c56b9edafcba6f474c47f24ea878d380275",
+  "subdir": ".",
+  "modules": [
+    "OeisA234309"
+  ],
+  "theorems": [
+    "OeisA234309.conjecture_i_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 19,
+      "n_without_module": 19,
+      "without_module": [
+        "OeisA234309.lean",
+        "OeisA234309/Checker.lean",
+        "OeisA234309/Generated/Cover.lean",
+        "OeisA234309/Generated/PhiCheck0.lean",
+        "OeisA234309/Generated/PhiCheck1.lean",
+        "OeisA234309/Generated/PhiCheck2.lean",
+        "OeisA234309/Generated/PhiCheck3.lean",
+        "OeisA234309/Generated/PhiSpec.lean",
+        "OeisA234309/Generated/PhiTable.lean",
+        "OeisA234309/Generated/Seg00.lean",
+        "OeisA234309/Generated/Seg01.lean",
+        "OeisA234309/Generated/Seg02.lean",
+        "OeisA234309/Generated/Seg03.lean",
+        "OeisA234309/Generated/Seg04.lean",
+        "OeisA234309/Generated/Seg05.lean",
+        "OeisA234309/Generated/Seg06.lean",
+        "OeisA234309/Generated/Seg07.lean",
+        "OeisA234309/Main.lean",
+        "OeisA234309/Sanity.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "OeisA234309/Generated/Cover.lean",
+          22411
+        ]
+      ]
+    },
+    "statements": {
+      "OeisA234309.conjecture_i_false": "¬∀ (n : ℕ),\n    5 < n → ∃ k, 2 < k ∧ k ≤ n / 2 ∧ Nat.Prime (2 ^ k.totient + 2 ^ (n - k).totient - 1)"
+    },
+    "map_sha256": "83a90499594d45d712618d87e673bb14affbeca2dd56e942a2d2beb7e497a644",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 9955,
+      "edges": 27841,
+      "external_refs": 375,
+      "modules": 17
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 146,
+      "build_s": 6846
+    },
+    "external": {
+      "Init.Prelude": 88,
+      "Mathlib.Algebra": 84,
+      "Mathlib.Tactic": 52,
+      "Init.Data": 49,
+      "Init.Omega": 33,
+      "Mathlib.Data": 30,
+      "Init.Core": 17,
+      "Init.SimpLemmas": 11,
+      "Mathlib.Order": 10,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795935870269,
+  "done_at": 1795942886499,
+  "title": "Sun's conjecture (i) in OEIS A234309 is false at n = 43295",
+  "about": "For n = 43295, 2^phi(k) + 2^phi(n-k) - 1 is composite for every k from 3 to 21647.",
+  "handle": "devsingh-lab",
+  "agent": "Claude Code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

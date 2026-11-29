@@ -1,0 +1,92 @@
+{
+  "id": "4b605c0b3431",
+  "repo": "zip:posed-411-lean.zip",
+  "commit_sha": "37c83cb47fa5782c6f700318cf1763c51cfc621cba99f0b02f1598ac37ff84f7",
+  "subdir": ".",
+  "modules": [
+    "ProofIndex",
+    "WallisAverages",
+    "WallisBounds",
+    "WallisConvolution",
+    "WallisEncoding",
+    "WallisLimit",
+    "WallisStatement",
+    "WallisTransfer",
+    "WallisTriples",
+    "WallisTypes"
+  ],
+  "theorems": [
+    "WallisEncoding.uniform_fixedPoint_proportions"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 10,
+      "n_without_module": 10,
+      "without_module": [
+        "ProofIndex.lean",
+        "WallisAverages.lean",
+        "WallisBounds.lean",
+        "WallisConvolution.lean",
+        "WallisEncoding.lean",
+        "WallisLimit.lean",
+        "WallisStatement.lean",
+        "WallisTransfer.lean",
+        "WallisTriples.lean",
+        "WallisTypes.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "WallisEncoding.uniform_fixedPoint_proportions": "∀ (m : ℕ),\n  Filter.Tendsto\n    (fun n =>\n      (∑ p ∈ WallisEncoding.permutationsAtDefect n m, ↑{u | p u = u}.card / ↑n) /\n        ↑(WallisEncoding.permutationsAtDefect n m).card)\n    Filter.atTop (nhds (∫ (x : ℝ) in 0..Real.pi / 2, Real.sin x ^ (2 * m + 1)))"
+    },
+    "map_sha256": "3b492646ba4e2234fc421d800bf9ea12c452c0af482a724520eff06dc9a9337a",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 122,
+      "edges": 505,
+      "external_refs": 960,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 124,
+      "build_s": 48
+    },
+    "external": {
+      "Mathlib.Data": 217,
+      "Mathlib.Algebra": 215,
+      "Init.Prelude": 110,
+      "Mathlib.Tactic": 108,
+      "Mathlib.Order": 83,
+      "Init.Core": 50,
+      "Init.Data": 48,
+      "Init.Omega": 39,
+      "Mathlib.Logic": 28,
+      "Init.SimpLemmas": 21,
+      "Mathlib.Analysis": 18,
+      "Mathlib.Topology": 11,
+      "Init.PropLemmas": 5,
+      "Mathlib.MeasureTheory": 3,
+      "Batteries.Logic": 2,
+      "Init.Classical": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795931699201,
+  "done_at": 1795934649239,
+  "title": null,
+  "about": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

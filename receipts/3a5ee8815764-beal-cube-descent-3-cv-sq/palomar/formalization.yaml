@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A^3 = B^4 + C^n, part 3: no primitive solutions for every C prime to 3 with squarefree part c ≢ 7 (mod 8) and 3 ∤ h(Q(√−c)), including all squares, via Bennett–Skinner"
+  description: "Lean proof of the main results of \"A^3 = B^4 + C^n, part 3: no primitive solutions for every C prime to 3 with squarefree part c ≢ 7 (mod 8) and 3 ∤ h(Q(√−c)), including all squares, via Bennett–Skinner\""
+  authors: ["Imaginary1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "A^3 = B^4 + C^n, part 3: no primitive solutions for every C prime to 3 with squarefree part c ≢ 7 (mod 8) and 3 ∤ h(Q(√−c)), including all squares, via Bennett–Skinner"
+    id: "https://isitsolved.com/journal/3f0c7a72bf41"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "BealCubeDescent3.cv_sq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent3.split_eq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent3.half_split_eq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent3.odd_pow_sign"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent2.three_div_identity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent.endgame_identity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealCubeDescent.not_sq_8_plus"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Idiot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 3a5ee8815764: no sorry, standard axioms, no native_decide); not reviewed by a person."

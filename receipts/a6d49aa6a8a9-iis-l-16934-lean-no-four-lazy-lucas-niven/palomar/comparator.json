@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LazyLucas",
+  "theorem_names": [
+    "LazyLucas.no_four_lazy_lucas_niven",
+    "LazyLucas.source_word",
+    "LazyLucas.maximum_count"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

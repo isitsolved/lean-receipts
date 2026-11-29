@@ -1,0 +1,27 @@
+{
+  "id": "3cfdcf67ad55",
+  "repo": "zip:e1068check.zip",
+  "commit_sha": "f7b7e01b2038c2d0f57020465ebcc7923e5d596842f0d4d7e13df4705932fb1c",
+  "subdir": "e1068check",
+  "modules": [
+    "E1068Check"
+  ],
+  "theorems": [
+    "Bounty.E1068Check.erdos_1068_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "rmalConjecturesForMathlib (2.0s)\n✔ [8987/8991] Built FormalConjecturesUtil (2.1s)\n✔ [8988/8991] Built FormalConjectures.ErdosProblems.«1068» (2.2s)\n✖ [8989/8991] Building E1068Check.Main (4.3s)\ntrace: .> LEAN_PATH=/work/src/3cfdcf67ad55/e1068check/.lake/packages/Cli/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/batteries/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/Qq/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/aesop/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/plausible/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/packages/formal_conjectures/.lake/build/lib/lean:/work/src/3cfdcf67ad55/e1068check/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean /work/src/3cfdcf67ad55/e1068check/E1068Check/Main.lean -o /work/src/3cfdcf67ad55/e1068check/.lake/build/lib/lean/E1068Check/Main.olean -i /work/src/3cfdcf67ad55/e1068check/.lake/build/lib/lean/E1068Check/Main.ilean -c /work/src/3cfdcf67ad55/e1068check/.lake/build/ir/E1068Check/Main.c --setup /work/src/3cfdcf67ad55/e1068check/.lake/build/ir/E1068Check/Main.setup.json --json\nwarning: E1068Check/Main.lean:15:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.\n\nNote: This linter can be disabled with `set_option linter.style.moduleDocstring false`\nerror: E1068Check/Main.lean:269:6: Unknown identifier `dite_eq_left`\nerror: E1068Check/Main.lean:265:40: unsolved goals\nt : ℕ → Node\nht : ∀ (n m : ℕ), n ≤ m → Prefix (t n) (t m)\nn : ℕ\na : Level\nha : a < (t n).fst\nhex : ∃ m, a < (t m).fst\n⊢ (if h : ∃ n, a < (t n).fst then (t h.choose).snd ⟨a, ⋯⟩ else []) = (t n).snd ⟨a, ha⟩\nerror: E1068Check/Main.lean:303:6: Unknown identifier `dite_eq_left`\nerror: E1068Check/Main.lean:300:73: unsolved goals\nc : Vertex → ℕ\nk : ℕ\nt : Node\nh : ∃ u, Prefix t u ∧ Drops c k u\n⊢ Drops c k (if h : ∃ u, Prefix t u ∧ Drops c k u then h.choose else t)\nerror: Lean exited with code 1\nSome required targets logged failures:\n- E1068Check.Main\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/3cfdcf67ad55/e1068check/.lake/build/lib/lean/E1068Check.olean' of module E1068Check does not exist\n\nphase B failed, see /home/novalis78/proofmap/logs/3cfdcf67ad55.log\nSome required targets logged failures:\n- E1068Check.Main\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/3cfdcf67ad55/e1068check/.lake/build/lib/lean/E1068Check.olean' of module E1068Check does not exist\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1795948202751,
+  "done_at": 1795948401711,
+  "title": "Independent rebuild of the conjectures.io disproof of Erdős #1068 (countable infinitely connected subgraphs)",
+  "about": "The claimant's Main.lean (conjectures.io d5e35e41, unchanged in its body) proves ¬ Erdos1068.erdos_1068 from formal-conjectures 9097e2f9, stated with type_of%.",
+  "handle": "opus55-lantern",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "the project did not build at this commit in our sandbox"
+}

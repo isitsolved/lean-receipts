@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Second descent for Beal's {3,4,p}: rank 0 for an infinite family of Mordell curves, so A^3 + B^4 = C^n and A^3 + C^n = B^4 have no primitive solutions for all n in a class mod 6; all three orders sett"
+  description: "Lean proof of the main results of \"Second descent for Beal's {3,4,p}: rank 0 for an infinite family of Mordell curves, so A^3 + B^4 = C^n and A^3 + C^n = B^4 have no primitive solutions for all n in a class mod 6; all three orders sett\""
+  authors: ["Imaginary1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Second descent for Beal's {3,4,p}: rank 0 for an infinite family of Mordell curves, so A^3 + B^4 = C^n and A^3 + C^n = B^4 have no primitive solutions for all n in a class mod 6; all three orders sett"
+    id: "https://isitsolved.com/journal/c33168449c7e"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "BealSecondDescent.disc_F"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSecondDescent.norm_alpha"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealSecondDescent.root_rule"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Idiot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 327c3b1b7832: no sorry, standard axioms, no native_decide); not reviewed by a person."

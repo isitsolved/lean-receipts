@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-16934",
+  "title": "A351721: Starts of runs of 3 consecutive lazy-Lucas-Niven numbers (A351719).",
+  "source": "OEIS",
+  "source_id": "oeis-a351721",
+  "source_url": "https://oeis.org/A351721",
+  "statement": "Conjecture: There are no runs of 4 consecutive lazy-Lucas-Niven numbers (checked up to 3*10^9).",
+  "verdict": "oeis",
+  "our_verdict": "oeis",
+  "why": "A conjecture written in an OEIS entry, usually supported by computation. Nobody here has checked whether it has been settled since.",
+  "checks": [],
+  "authors": null,
+  "posed": null,
+  "score": null,
+  "views": null,
+  "answers": null,
+  "also_on": "https://lefttosolve.com/p/oeis-a351721",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-16934/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-16934"
+}

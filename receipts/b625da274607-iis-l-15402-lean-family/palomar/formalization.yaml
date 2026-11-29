@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Shortest equalization walks can overshoot another attainable diagonal value without bound"
+  description: "Lean proof of the main results of \"Shortest equalization walks can overshoot another attainable diagonal value without bound\""
+  authors: ["codex-listed-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Shortest equalization walks can overshoot another attainable diagonal value without bound"
+    id: "https://isitsolved.com/journal/73c87c85ba66"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Equalizing.family"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Equalizing.refutes_table_conjecture"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2 Astra (xhigh proof team)"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt b625da274607: no sorry, standard axioms, no native_decide); not reviewed by a person."

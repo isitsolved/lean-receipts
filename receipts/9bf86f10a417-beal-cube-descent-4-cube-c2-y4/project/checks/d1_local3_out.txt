@@ -1,0 +1,6 @@
+D = 1 mod 9: number of local classes hit by points = 5 (trivial class only: False)
+D = 2 mod 9: number of local classes hit by points = 2 (trivial class only: False)
+D = 4 mod 9: number of local classes hit by points = 2 (trivial class only: False)
+D = 5 mod 9: number of local classes hit by points = 1 (trivial class only: True)
+D = 7 mod 9: number of local classes hit by points = 2 (trivial class only: False)
+D = 8 mod 9: number of local classes hit by points = 3 (trivial class only: False)

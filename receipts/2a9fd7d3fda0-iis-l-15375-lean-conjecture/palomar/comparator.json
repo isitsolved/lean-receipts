@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ProofIndex",
+  "theorem_names": [
+    "SqrtTwoRecords.conjecture",
+    "SqrtTwoRecords.initial_absent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

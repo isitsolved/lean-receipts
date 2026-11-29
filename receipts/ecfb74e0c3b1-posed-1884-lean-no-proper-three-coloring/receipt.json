@@ -1,0 +1,68 @@
+{
+  "id": "ecfb74e0c3b1",
+  "repo": "zip:posed-1884-lean.zip",
+  "commit_sha": "11941f922491785cefc2e01230d439f00ecd0023756744d3ceec8baaa4518d80",
+  "subdir": ".",
+  "modules": [
+    "TriangularStatement"
+  ],
+  "theorems": [
+    "TriangularRamsey.no_proper_three_coloring"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "ProofIndex.lean",
+        "TriangularCertificate.lean",
+        "TriangularChecker.lean",
+        "TriangularStatement.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "TriangularRamsey.no_proper_three_coloring": "∀ (color : TriangularRamsey.T9 → Fin 3),\n  ∃ p q r, TriangularRamsey.equilateral ↑p ↑q ↑r ∧ color p = color q ∧ color p = color r"
+    },
+    "map_sha256": "2757019aaef355903df692989d1a55c8345d8fce40f37be92de8b24c2cb55bfc",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 780,
+      "edges": 11966,
+      "external_refs": 137,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 108,
+      "build_s": 59
+    },
+    "external": {
+      "Init.Prelude": 78,
+      "Init.Data": 24,
+      "Init.SimpLemmas": 11,
+      "Init.Core": 7,
+      "Mathlib.Data": 7,
+      "Mathlib.Logic": 7,
+      "Mathlib.Algebra": 2,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795931880566,
+  "done_at": 1795935306348,
+  "title": "Every three-coloring of the nine-row triangular grid has a monochromatic equilateral triangle",
+  "about": "Every 3-coloring of the 45 lattice points in the nine-row triangle contains a monochromatic equilateral triangle. Color the 45 points of a triangular grid using three colors. Some three points of one color always form an equilateral triangle, even if",
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

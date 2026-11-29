@@ -1,0 +1,75 @@
+{
+  "id": "2a9fd7d3fda0",
+  "repo": "zip:IIS-L-15375-lean.zip",
+  "commit_sha": "7231db687a6ec5df8d9d46c752a0cb0045d8edd378b693542c1f4f9aaf0a65d5",
+  "subdir": ".",
+  "modules": [
+    "ProofIndex",
+    "SqrtTwoRecords"
+  ],
+  "theorems": [
+    "SqrtTwoRecords.conjecture",
+    "SqrtTwoRecords.initial_absent"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "ProofIndex.lean",
+        "SqrtTwoRecords.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SqrtTwoRecords.conjecture": "∀ (i : ℕ),\n  ∃ n,\n    SqrtTwoRecords.IsRecord n (round (SqrtTwoRecords.alpha + √↑n)) ∧\n      SqrtTwoRecords.approximation n = (GenContFract.of √2).convs (i + 1)",
+      "SqrtTwoRecords.initial_absent": "∀ {n : ℕ} {b : ℤ}, SqrtTwoRecords.IsRecord n b → SqrtTwoRecords.approximation n ≠ 1"
+    },
+    "map_sha256": "413f35a71543af91d9bc11cb10bac01dd036a750932832465bdbf94960a428d4",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 25,
+      "edges": 72,
+      "external_refs": 687,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 122,
+      "build_s": 44
+    },
+    "external": {
+      "Mathlib.Algebra": 223,
+      "Mathlib.Tactic": 150,
+      "Init.Prelude": 86,
+      "Mathlib.Data": 85,
+      "Init.Data": 42,
+      "Init.Omega": 41,
+      "Mathlib.Order": 22,
+      "Init.Core": 13,
+      "Mathlib.Analysis": 12,
+      "Init.SimpLemmas": 6,
+      "Batteries.Logic": 2,
+      "Init.Classical": 2,
+      "Mathlib.RingTheory": 2,
+      "Batteries.Classes": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795931721676,
+  "done_at": 1795934818083,
+  "title": null,
+  "about": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

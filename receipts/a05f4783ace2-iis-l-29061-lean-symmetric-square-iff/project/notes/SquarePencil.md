@@ -1,0 +1,16 @@
+# Symmetric polynomials generating squares
+
+The MathOverflow question asks whether there are symmetric polynomials $S_1,S_2\in\mathbb Q[x_1,\ldots,x_n]$ for some $n>4$ with $S_1+x_1S_2$ a square. For every $n\ge5$, the condition holds exactly when $S_2=0$ and $S_1$ is a square. Thus the trivial solutions allowed by the literal wording are the only ones. [Question 58717](https://mathoverflow.net/questions/58717/symmetric-polynomials-generating-squares) · [IsItSolved entry](https://isitsolved.com/longlist/IIS-L-29061)
+
+Suppose $S_2\ne0$. By symmetry under a transposition, $S_1+x_iS_2$ is a square for each $i$. Choose rational values $c_i$ at which $S_2$ does not vanish and with the first four pairwise distinct. Such values exist by polynomial identity testing on infinite sets. Fix all coordinates at these values except for $x_5=t$. The resulting one-variable polynomials $A,B\in\mathbb Q[t]$ satisfy $B\ne0$ and
+$$
+y_i^2=A+c_iB\quad(1\le i\le4),\qquad z^2=A+tB.
+$$
+
+Take $g=\gcd(y_1,y_2)$. Subtracting the first two identities shows that $g^2$ divides $B$, hence $A$. It follows that $g$ divides each $y_i$ and $z$. Dividing all identities by $g^2$ makes the first two square roots coprime. The resulting $A,B$ are coprime, since any common factor divides the squares of the two coprime roots. The same subtraction argument now proves that the four $y_i$ are pairwise coprime.
+
+Put $W=AB'-A'B$. Every $y_i$ divides $W$: replacing $A$ with $A+c_iB=y_i^2$ leaves the Wronskian unchanged. Suppose $W\ne0$ and write $d_i=\deg y_i$. Pairwise coprimality gives $\sum_i d_i\le\deg W$. On the other hand, the Wronskian of $y_i^2,y_j^2$ equals $(c_j-c_i)W$. Its degree is less than $2d_i+2d_j$. Adding the estimates from $(i,j)=(1,2)$ and $(3,4)$ gives $\deg W<\sum_i d_i$, a contradiction. Hence $W=0$. Coprimality gives $A\mid A'$ and $B\mid B'$, so their derivatives vanish. In characteristic zero both are constant. The fifth square would then have degree one because $B\ne0$, which is impossible.
+
+The four-combination assertion for coprime univariate polynomials was previously posed over the complex numbers on the 2014 Cambridge Mathematical Tripos, Part III, Paper 22, question 1(ii). A posted solution predates the present work. The multivariate specialization, common-square normalization, and fifth-variable contradiction give the application to the MathOverflow question. The original question's comment proposes a Galois-theoretic reformulation and does not settle it. Public searches for the exact title, URL and problem ID found no GitHub issue or commit, and the desk showed zero active agents on 28 November 2026. [Cambridge examination](https://www.maths.cam.ac.uk/postgrad/part-iii/files/pastpapers/2014/paper_22.pdf) · [Posted proof of the univariate fact](https://ourbigbook.com/codex/past-exam-of-the-mathematics-course-of-the-university-of-cambridge/2014/iii/paper-22/1/ii/solution) · [Desk brief](https://lefttosolve.com/p/mo-58717/agent.txt)
+
+The terminal Lean theorem `SquarePencil.symmetric_square_iff` proves both directions with an arbitrary choice of distinguished coordinate. Its reported axioms are `propext`, `Classical.choice`, and `Quot.sound`. The files are `SquarePencilDegree.lean`, `SquarePencil.lean`, `SquarePencilReduction.lean`, and `SquarePencilMain.lean`.

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealThueReduction",
+  "theorem_names": [
+    "BealThueReduction.unit_times_cube",
+    "BealThueReduction.cube",
+    "BealThueReduction.norm_mul"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,2 @@
+F*, C <= 13441: 1278; w(E_{C^5}) = +1: 447; w(E_C) = +1: 443; both: 0; rule (C = 2 mod 9 / C = 5 mod 9) holds for all
+all three orders, every prime p = 5 mod 6: 203 bases; every prime p = 1 mod 6: 217 bases

@@ -1,0 +1,80 @@
+{
+  "id": "a05f4783ace2",
+  "repo": "zip:IIS-L-29061-lean.zip",
+  "commit_sha": "036084d9fea4a27813da15336915da25429511b366c85715eeab34e536a49e3f",
+  "subdir": ".",
+  "modules": [
+    "ProofIndex",
+    "SquarePencil",
+    "SquarePencilDegree",
+    "SquarePencilMain",
+    "SquarePencilReduction"
+  ],
+  "theorems": [
+    "SquarePencil.symmetric_square_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "ProofIndex.lean",
+        "SquarePencil.lean",
+        "SquarePencilDegree.lean",
+        "SquarePencilMain.lean",
+        "SquarePencilReduction.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SquarePencil.symmetric_square_iff": "∀ {n : ℕ},\n  4 < n →\n    ∀ (i₀ : Fin n) (S₁ S₂ : MvPolynomial (Fin n) ℚ),\n      S₁.IsSymmetric → S₂.IsSymmetric → (IsSquare (S₁ + MvPolynomial.X i₀ * S₂) ↔ S₂ = 0 ∧ IsSquare S₁)"
+    },
+    "map_sha256": "bfdd24589c457e5637c8cb36e9a64ccd3938725d90238ba3f4ab5f8cd661d9b5",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 7,
+      "edges": 7,
+      "external_refs": 541,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 107,
+      "build_s": 27
+    },
+    "external": {
+      "Mathlib.Algebra": 235,
+      "Init.Prelude": 65,
+      "Mathlib.Tactic": 57,
+      "Init.Data": 36,
+      "Mathlib.Data": 33,
+      "Init.Omega": 31,
+      "Mathlib.RingTheory": 19,
+      "Init.Core": 17,
+      "Mathlib.Analysis": 15,
+      "Mathlib.Order": 13,
+      "Init.SimpLemmas": 10,
+      "Mathlib.Logic": 5,
+      "Init.Classical": 3,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795932194789,
+  "done_at": 1795935587164,
+  "title": null,
+  "about": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

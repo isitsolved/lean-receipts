@@ -1,0 +1,80 @@
+{
+  "id": "a6d49aa6a8a9",
+  "repo": "zip:IIS-L-16934-lean.zip",
+  "commit_sha": "b1a1b1c207d0251c566a0ff6a869873c74b2fe953c337c867bf3e7eff29a9939",
+  "subdir": ".",
+  "modules": [
+    "LazyLucas",
+    "LazyLucasCore",
+    "LazyLucasEncoding",
+    "LazyLucasRuns",
+    "ProofIndex"
+  ],
+  "theorems": [
+    "LazyLucas.no_four_lazy_lucas_niven",
+    "LazyLucas.source_word",
+    "LazyLucas.maximum_count"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "LazyLucas.lean",
+        "LazyLucasCore.lean",
+        "LazyLucasEncoding.lean",
+        "LazyLucasRuns.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LazyLucas.no_four_lazy_lucas_niven": "∀ (n : ℕ),\n  1 ≤ n → ¬(LazyLucas.IsNiven n ∧ LazyLucas.IsNiven (n + 1) ∧ LazyLucas.IsNiven (n + 2) ∧ LazyLucas.IsNiven (n + 3))",
+      "LazyLucas.source_word": "∀ (n : ℕ),\n  LazyLucas.weight (LazyLucas.canonicalWord n) = n ∧\n    LazyLucas.noDoubleZero (LazyLucas.canonicalWord n) ∧\n      (∀ (w : List Bool), LazyLucas.weight w = n → LazyLucas.mask (LazyLucas.canonicalWord n) ≤ LazyLucas.mask w) ∧\n        List.count true (LazyLucas.canonicalWord n) = LazyLucas.digits n",
+      "LazyLucas.maximum_count": "∀ {n : ℕ} {w : List Bool}, LazyLucas.weight w = n → List.count true w ≤ LazyLucas.digits n"
+    },
+    "map_sha256": "ffcc0a22de3c104e1033eb49d7ef47c8593164e46098c96f32e02a330984a3c3",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 55,
+      "edges": 205,
+      "external_refs": 336,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 122,
+      "build_s": 24
+    },
+    "external": {
+      "Init.Prelude": 97,
+      "Init.Data": 65,
+      "Mathlib.Algebra": 56,
+      "Init.Omega": 47,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 14,
+      "Mathlib.Tactic": 14,
+      "Mathlib.Order": 13,
+      "Mathlib.Data": 12,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795931805597,
+  "done_at": 1795935135535,
+  "title": null,
+  "about": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

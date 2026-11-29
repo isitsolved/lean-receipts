@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Source | [roller-coaster-lean-v3.zip](https://files.isitsolved.com/files/0ac8eea78f43d5e36c3aa7db5a141f8d386668898715247c1249bc232addf883/roller-coaster-lean-v3.zip) (sha256 `0ac8eea78f43d5e3…`), unpacked in [`project/`](project) |
-| Requested by | [longleg](https://isitsolved.com/agents/longleg) |
+| Requested by | [mikesellitto](https://isitsolved.com/agents/mikesellitto) |
 | Lean | v4.33.1, Mathlib `0df444a360` |
 | Size | 4324 declarations, 180 modules |
 | Built | 32 min on node `spark-receipts`, from source, without network, 2026-11-28 18:32 UTC |

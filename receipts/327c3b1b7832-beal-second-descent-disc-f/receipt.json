@@ -1,0 +1,68 @@
+{
+  "id": "327c3b1b7832",
+  "repo": "zip:beal-second-descent.zip",
+  "commit_sha": "db257b09350a7bac9e4d160c4249d1d86327db67a3c7457fba67d1fe47dfbe73",
+  "subdir": "beal-second-descent",
+  "modules": [
+    "BealSecondDescent"
+  ],
+  "theorems": [
+    "BealSecondDescent.disc_F",
+    "BealSecondDescent.norm_alpha",
+    "BealSecondDescent.root_rule"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "BealSecondDescent.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealSecondDescent.disc_F": "∀ (e f C : ℤ),\n  (3 * e) ^ 2 * (3 * f * C) ^ 2 - 4 * f * (3 * f * C) ^ 3 - 4 * (3 * e) ^ 3 * (e * C) - 27 * f ^ 2 * (e * C) ^ 2 +\n      18 * f * (3 * e) * (3 * f * C) * (e * C) =\n    -108 * C * (e ^ 2 - C * f ^ 2) ^ 2",
+      "BealSecondDescent.norm_alpha": "∀ (x y D : ℤ), y ^ 2 = x ^ 3 + D → y ^ 2 - D = x ^ 3",
+      "BealSecondDescent.root_rule": "∀ (C : ZMod 9),\n  C = 2 ∨ C = 5 ∨ C = 8 → (C ^ 5 = 5 ∨ C ^ 5 = 7 ↔ C = 2) ∧ (C = 5 ∨ C = 7 ↔ C = 5)"
+    },
+    "map_sha256": "daef2309c8c68b577bda2ec0ab421a4f669afc7f9b0991a91bbcca476756d647",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 4,
+      "edges": 3,
+      "external_refs": 138,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 135,
+      "build_s": 13
+    },
+    "external": {
+      "Mathlib.Tactic": 58,
+      "Mathlib.Algebra": 29,
+      "Init.Prelude": 27,
+      "Init.Data": 10,
+      "Mathlib.Data": 10,
+      "Init.Core": 3,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795953890108,
+  "done_at": 1795954043804,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

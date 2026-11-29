@@ -1,0 +1,2 @@
+Theorem C family, C <= 13441: 4928 (c = 3 mod 8: 980); new (not in A or B): 1174
+open (3,4,23) curves before: 10211; removed by Theorem C: 396; open after: 9815

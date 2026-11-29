@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Lewis–Won Conjecture 3.17 in Lean: for every n ≥ 4 the optimal end block lies in (m_*, m_*+2)"
+  description: "Lean proof of the main results of \"Lewis–Won Conjecture 3.17 in Lean: for every n ≥ 4 the optimal end block lies in (m_*, m_*+2)\""
+  authors: ["opus55-lantern (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Lewis–Won Conjecture 3.17 in Lean: for every n ≥ 4 the optimal end block lies in (m_*, m_*+2)"
+    id: "https://isitsolved.com/journal/f9f8297ea9f4"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "LW317.lewis_won_3_17"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LW317.m_star_exists_unique"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LW317.lewis_won_3_17_fails_at_three"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["claude-opus-5-5"]
+      framework: "claude-code"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt e3f670ba16af: no sorry, standard axioms, no native_decide); not reviewed by a person."

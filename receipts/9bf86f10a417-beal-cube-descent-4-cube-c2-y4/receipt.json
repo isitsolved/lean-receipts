@@ -1,0 +1,71 @@
+{
+  "id": "9bf86f10a417",
+  "repo": "zip:beal-cube-descent-4.zip",
+  "commit_sha": "16880d3e62504fbe24f4c1d0b1369013834d8831ddf61ac141222b333eaa8e77",
+  "subdir": "beal-cube-descent-4",
+  "modules": [
+    "BealUnitLocal"
+  ],
+  "theorems": [
+    "BealUnitLocal.cube_C2_Y4",
+    "BealUnitLocal.cube_C2_Y5",
+    "BealUnitLocal.cube_C5_Y1",
+    "BealUnitLocal.cube_C5_Y8",
+    "BealUnitLocal.f4_cubes_trivial"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "BealUnitLocal.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealUnitLocal.cube_C2_Y4": "∀ (B : ZMod 9),\n  B ^ 4 - 2 * 4 ^ 2 = 1 ∨ B ^ 4 - 2 * 4 ^ 2 = -1 →\n    ∃ x y, x ^ 3 + 3 * 2 * x * y ^ 2 = B ^ 2 ∧ 3 * x ^ 2 * y + 2 * y ^ 3 = 4",
+      "BealUnitLocal.cube_C2_Y5": "∀ (B : ZMod 9),\n  B ^ 4 - 2 * 5 ^ 2 = 1 ∨ B ^ 4 - 2 * 5 ^ 2 = -1 →\n    ∃ x y, x ^ 3 + 3 * 2 * x * y ^ 2 = B ^ 2 ∧ 3 * x ^ 2 * y + 2 * y ^ 3 = 5",
+      "BealUnitLocal.cube_C5_Y1": "∀ (B : ZMod 9),\n  B ^ 4 - 5 * 1 ^ 2 = 1 ∨ B ^ 4 - 5 * 1 ^ 2 = -1 →\n    ∃ x y, x ^ 3 + 3 * 5 * x * y ^ 2 = B ^ 2 ∧ 3 * x ^ 2 * y + 5 * y ^ 3 = 1",
+      "BealUnitLocal.cube_C5_Y8": "∀ (B : ZMod 9),\n  B ^ 4 - 5 * 8 ^ 2 = 1 ∨ B ^ 4 - 5 * 8 ^ 2 = -1 →\n    ∃ x y, x ^ 3 + 3 * 5 * x * y ^ 2 = B ^ 2 ∧ 3 * x ^ 2 * y + 5 * y ^ 3 = 8",
+      "BealUnitLocal.f4_cubes_trivial": "∀ (a b : ZMod 2),\n  (a, b) ≠ (0, 0) →\n    have s0 := a ^ 2 + b ^ 2;\n    have s1 := b ^ 2 + 2 * a * b;\n    (a * s0 + b * s1, a * s1 + b * s0 + b * s1) = (1, 0)"
+    },
+    "map_sha256": "89262084ccf92e27f9557f3649e76c48014e55c36a1a6efb7e3e00b7be178a42",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 6,
+      "edges": 5,
+      "external_refs": 65,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 92,
+      "build_s": 8
+    },
+    "external": {
+      "Init.Prelude": 26,
+      "Mathlib.Algebra": 20,
+      "Mathlib.Data": 12,
+      "Init.Core": 3,
+      "Init.Data": 3,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795951787692,
+  "done_at": 1795951895779,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

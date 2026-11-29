@@ -1,0 +1,8 @@
+C=11 j=1 solutions: []  time 185 ms
+C=11 j=-1 solutions: []  time 189 ms
+C=14 j=1 solutions: []  time 766 ms
+C=14 j=-1 solutions: []  time 746 ms
+C=23 j=1 solutions: []  time 2589 ms
+C=23 j=-1 solutions: []  time 2617 ms
+C=31 j=1 solutions: []  time 28992 ms
+C=31 j=-1 solutions: []  time 28975 ms

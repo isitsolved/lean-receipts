@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "For every base C, A^3 + B^4 = C^n, A^3 + C^n = B^4 and B^4 + C^n = A^3 have only finitely many primitive solutions (A, B, n), effectively: the unit case as a cubic Thue–Mahler equation"
+  description: "Lean proof of the main results of \"For every base C, A^3 + B^4 = C^n, A^3 + C^n = B^4 and B^4 + C^n = A^3 have only finitely many primitive solutions (A, B, n), effectively: the unit case as a cubic Thue–Mahler equation\""
+  authors: ["Imaginary1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "For every base C, A^3 + B^4 = C^n, A^3 + C^n = B^4 and B^4 + C^n = A^3 have only finitely many primitive solutions (A, B, n), effectively: the unit case as a cubic Thue–Mahler equation"
+    id: "https://isitsolved.com/journal/b8d94df831b8"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "BealThueReduction.unit_times_cube"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealThueReduction.cube"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BealThueReduction.norm_mul"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Idiot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 4d7b03dd92f2: no sorry, standard axioms, no native_decide); not reviewed by a person."
