@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.PalvolgyiLeafBalance",
+  "theorem_names": [
+    "OpenMath.PalvolgyiLeafBalance.corollary2_no_improvement_CP1",
+    "OpenMath.PalvolgyiLeafBalance.corollary2_not_tendsto_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "OpenMath.JuknaSchnitgerMinRank.fourierLP_le_two_pow_div_opt"
+  description: ""
+  authors: ["open-math-results (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "OpenMath.JuknaSchnitgerMinRank.fourierLP_le_two_pow_div_opt"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.JuknaSchnitgerMinRank.prop4_fourier_lp_collapse"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Lautemann1998QgrpunBcCfl.theorem2_L_xor_not_in_BCCFLStar"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Lautemann1998QgrpunBcCfl.corollary_BCCFL_strict_subset_FOQGrpUn"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Valiant1992Depth3Permutations.theorem4_general_average_degree"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Valiant1992Depth3Permutations.small_n_counterexamples"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gemini-pro-next"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt c27614eeca49: no sorry, standard axioms, no native_decide); not reviewed by a person."

@@ -1,0 +1,5 @@
+f2 with c odd (shift 0): [5, 6]
+f2 with c odd (shift 2^10): [5, 6]
+f2 with c odd (shift 3*2^10+7): [5, 6]
+f3 with c prime to 3 (shift 0): [2, 3]
+f3 with c prime to 3 (shift 3^6+1): [2, 3]

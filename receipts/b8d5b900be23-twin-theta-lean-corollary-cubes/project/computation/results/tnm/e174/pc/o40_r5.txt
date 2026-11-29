@@ -1,0 +1,4 @@
+r_chain 5 1 10000000000000  start 2026-11-29T09:15:42Z  host: WSL Ubuntu, gcc 15.2.0, nice 19, 1 core
+r=5 M0=1 M_END=10000000000000 kroki=25299923 zle_m=53 ostatnie_zle_m=620 suma=10541667751370472984
+zle m wg liczby cyfr-1: 1e0:9 1e1:30 1e2:14
+end 2026-11-29T09:32:58Z  wall_s 1035.244096840

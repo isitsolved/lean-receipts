@@ -1,0 +1,11 @@
+local tables done
+level 54: 2 forms, 897 ms
+level 288: 5 forms, 2799 ms
+level 576: 9 forms, 6884 ms
+level 864: 14 forms, 8867 ms
+level 1728: 30 forms, 28201 ms
+pairs (C, s), 2 <= C <= 13441: 26880; eliminated: 26878; 651494 ms
+  class [6|C, 2|C only, 3|C only, gcd(C,6)=1]: totals [4480, 8960, 4480, 8960], eliminated [4480, 8960, 4478, 8960]
+  survivors: 2
+   [729, 1, [[288, 1, 0]]]
+   [729, -1, [[576, 2, 0]]]

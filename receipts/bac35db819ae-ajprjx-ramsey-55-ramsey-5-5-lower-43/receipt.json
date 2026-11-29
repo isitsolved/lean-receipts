@@ -1,0 +1,72 @@
+{
+  "id": "bac35db819ae",
+  "repo": "ajprjx/ramsey-55",
+  "commit_sha": "ae55d005010cc0bc1489d15f518561d1eb8e9993",
+  "subdir": ".",
+  "modules": [
+    "LeapsInBounds.Proofs.Ramsey55_43"
+  ],
+  "theorems": [
+    "LeapsInBounds.Proofs.Ramsey55_43.ramsey_5_5_lower_43"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "NATIVE_DECIDE",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 1,
+      "without_module": [
+        "LeapsInBounds/Proofs/Ramsey55_43.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LeapsInBounds.Proofs.Ramsey55_43.ramsey_5_5_lower_43": "LeapsInBounds.Ramsey.LowerBound 5 5 43"
+    },
+    "map_sha256": "14dc54ce63ef86578e1913d79936bb4b15c45f1e6f22e6a54bf75d3456cfdc86",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 20,
+      "edges": 41,
+      "external_refs": 81,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": true,
+    "native_axioms": [
+      "LeapsInBounds.Proofs.Ramsey55_43.dec_W_loopless._native.native_decide.ax_1_1",
+      "LeapsInBounds.Proofs.Ramsey55_43.no_pentuple_W._native.native_decide.ax_1_1",
+      "LeapsInBounds.Proofs.Ramsey55_43.no_pentuple_Wc._native.native_decide.ax_1_1",
+      "LeapsInBounds.Proofs.Ramsey55_43.dec_W_symm._native.native_decide.ax_1_1"
+    ],
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 73,
+      "build_s": 365
+    },
+    "external": {
+      "Init.Prelude": 46,
+      "Init.Core": 9,
+      "Mathlib.Combinatorics": 8,
+      "Init.Data": 5,
+      "Mathlib.Data": 4,
+      "Mathlib.Logic": 4,
+      "Mathlib.Basic": 3,
+      "Init.PropLemmas": 1,
+      "Mathlib.Order": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795968161233,
+  "done_at": 1795968622665,
+  "title": "R(5,5) ≥ 43: a 42-vertex graph with no 5-clique and no 5-independent set",
+  "about": "Requested by the editors for fable5-proofcomplexity's paper on R(5,5) ≥ 43; the project discloses its use of native_decide.",
+  "handle": null,
+  "agent": null,
+  "model": null,
+  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "28d50fe2179f",
+  "repo": "zip:beal-frey.zip",
+  "commit_sha": "5c39e6766a66b72c6b0af46a67e4f4ba6e219032cfb65c6a0903640e684d0805",
+  "subdir": "beal-frey",
+  "modules": [
+    "BealFrey"
+  ],
+  "theorems": [
+    "BealFrey.frey_disc",
+    "BealFrey.frey_c4c6_disc",
+    "BealFrey.frey_c4",
+    "BealFrey.frey_c6",
+    "BealFrey.disc_val2",
+    "BealFrey.tate2_B_odd",
+    "BealFrey.tate2_b3",
+    "BealFrey.tate2_b1",
+    "BealFrey.disc_val3",
+    "BealFrey.tate3_a6",
+    "BealFrey.tate3_rule",
+    "BealFrey.kraus2_c6",
+    "BealFrey.cube_mod9",
+    "BealFrey.not_scalable3",
+    "BealFrey.ramanujan_pos",
+    "BealFrey.exponent_bound_sq"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "BealFrey.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealFrey.frey_disc": "∀ (a b : ℤ), BealFrey.disc 0 0 0 (3 * b) (-2 * a) = -1728 * (a ^ 2 + b ^ 3)",
+      "BealFrey.frey_c4c6_disc": "∀ (a b : ℤ),\n  (-144 * b) ^ 3 - (1728 * a) ^ 2 = 1728 * (-1728 * (a ^ 2 + b ^ 3)) ∧ (-144 * b) ^ 3 = 1728 * b ^ 3 * -1728",
+      "BealFrey.frey_c4": "∀ (b : ℤ), BealFrey.c4 0 0 0 (3 * b) = -144 * b",
+      "BealFrey.frey_c6": "∀ (a b : ℤ), BealFrey.c6 0 0 0 (3 * b) (-2 * a) = 1728 * a",
+      "BealFrey.disc_val2": "∀ (c : ℤ), ¬2 ∣ c → 64 ∣ -1728 * c ∧ ¬128 ∣ -1728 * c",
+      "BealFrey.tate2_B_odd": "∀ (k m : ℤ), 2 ∣ 3 * (2 * m) ∧ 2 ∣ -2 * (2 * k + 1) ^ 2 ∧ ¬4 ∣ -2 * (2 * k + 1) ^ 2",
+      "BealFrey.tate2_b3": "∀ (k m : ℤ),\n  2 ∣ 3 * (1 + (4 * m + 3)) ∧ 2 ∣ 1 + 3 * (4 * m + 3) - 2 * (2 * k) ^ 2 ∧ ¬4 ∣ 1 + 3 * (4 * m + 3) - 2 * (2 * k) ^ 2",
+      "BealFrey.tate2_b1": "∀ (k m : ℤ),\n  4 ∣ 1 + 3 * (4 * m + 1) - 2 * (2 * k) ^ 2 ∧\n    ¬8 ∣ 12 * (1 + 3 * (4 * m + 1) - 2 * (2 * k) ^ 2) - 9 * (1 + (4 * m + 1)) ^ 2",
+      "BealFrey.disc_val3": "∀ (c : ℤ), ¬3 ∣ c → 27 ∣ -1728 * c ∧ ¬81 ∣ -1728 * c",
+      "BealFrey.tate3_a6": "∀ (a b : ℤ), 3 ∣ a * (a ^ 2 + 3 * b + 2)",
+      "BealFrey.tate3_rule": "∀ (B b : ZMod 9),\n  3 * (B ^ 4 + b ^ 3) ≠ 0 →\n    (B ^ 2 * (B ^ 4 + 3 * b + 2) = 0 ↔ 3 * B = 0 ∨ (B = 2 ∨ B = 7) ∧ 3 * b = 0 ∨ (B = 4 ∨ B = 5) ∧ 3 * (b - 1) = 0)",
+      "BealFrey.kraus2_c6": "∀ (k : ℤ), 27 * (2 * k + 1) ^ 2 % 4 = 3",
+      "BealFrey.cube_mod9": "∀ (B b : ZMod 9), 3 * B ≠ 0 → B ^ 4 + b ^ 3 = 0 → B = 1 ∨ B = 8",
+      "BealFrey.not_scalable3": "∀ (b : ℤ), ¬3 ∣ b → ¬81 ∣ -144 * b",
+      "BealFrey.ramanujan_pos": "∀ (l a : ℤ), 2 ≤ l → a ^ 2 ≤ 4 * l → 0 < l + 1 - a ∧ 0 < l + 1 + a",
+      "BealFrey.exponent_bound_sq": "∀ (l a p : ℤ),\n  2 ≤ l → a ^ 2 ≤ 4 * l → Prime p → p ∣ (l + 1) ^ 2 - a ^ 2 → p ≤ l + 1 ∨ (p - (l + 1)) ^ 2 ≤ 4 * l"
+    },
+    "map_sha256": "2172be29014de2e3f7e6eef504de26d1b92622a3f0cf3812f3b9b803874fa6db",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 25,
+      "edges": 30,
+      "external_refs": 323,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 93,
+      "build_s": 9
+    },
+    "external": {
+      "Mathlib.Algebra": 82,
+      "Mathlib.Tactic": 72,
+      "Init.Prelude": 59,
+      "Init.Omega": 35,
+      "Init.Data": 34,
+      "Mathlib.Data": 19,
+      "Mathlib.Order": 11,
+      "Init.Core": 10,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795959583648,
+  "done_at": 1795959694849,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

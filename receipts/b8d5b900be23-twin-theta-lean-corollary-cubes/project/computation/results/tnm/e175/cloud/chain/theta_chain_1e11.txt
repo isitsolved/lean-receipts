@@ -1,0 +1,5 @@
+# theta_chain.c (gcc -O2), 2026-11-29T11:08:11Z
+r=6 theta=3/5 M0=1 M_END=100000000000 kroki=62809 zle_m=2 ostatnie_zle_m=3 suma=1794344519649575
+zle m wg liczby cyfr-1: 1e0:2
+r=5 theta=4/5 M0=1 M_END=100000000000 kroki=800 zle_m=1 ostatnie_zle_m=1 suma=13388462366201
+zle m wg liczby cyfr-1: 1e0:1

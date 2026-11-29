@@ -1,0 +1,4 @@
+forms per class: [2, 14, 58]
+bases with a bound: 13419; pairs (C, p), p in S(C), p != 23: 39745; settled: 39745; 6482 ms
+bases settled for every prime p >= 11, p != 13 (p = 23 by m10): 13419 of 13419
+surviving pairs: 0

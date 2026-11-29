@@ -1,0 +1,183 @@
+{
+ "chain6": {
+  "r": 6,
+  "theta": [
+   3,
+   5
+  ],
+  "F": 2000,
+  "ks": [
+   3,
+   2,
+   4,
+   1,
+   5
+  ],
+  "segments": [
+   {
+    "theorem": "chain6_00",
+    "a": 4,
+    "b": 224396,
+    "chain_steps": 349,
+    "lean_fuel": 359,
+    "trial_division_steps": 25013,
+    "first": [
+     5,
+     7,
+     9
+    ],
+    "last": [
+     221171,
+     222781,
+     224397
+    ]
+   },
+   {
+    "theorem": "chain6_01",
+    "a": 224397,
+    "b": 524400,
+    "chain_steps": 140,
+    "lean_fuel": 150,
+    "trial_division_steps": 25006,
+    "first": [
+     226019,
+     227649,
+     229287
+    ],
+    "last": [
+     519027,
+     521713,
+     524401
+    ]
+   },
+   {
+    "theorem": "chain6_02",
+    "a": 524401,
+    "b": 788058,
+    "chain_steps": 86,
+    "lean_fuel": 96,
+    "trial_division_steps": 25480,
+    "first": [
+     527103,
+     529811,
+     532529
+    ],
+    "last": [
+     781195,
+     784627,
+     788059
+    ]
+   },
+   {
+    "theorem": "chain6_03",
+    "a": 788059,
+    "b": 1000000,
+    "chain_steps": 58,
+    "lean_fuel": 68,
+    "trial_division_steps": 16869,
+    "first": [
+     791509,
+     794967,
+     798431
+    ],
+    "last": [
+     995369,
+     999337,
+     1003315
+    ]
+   }
+  ],
+  "chain_steps": 633,
+  "trial_division_steps": 92368
+ },
+ "chain5": {
+  "r": 5,
+  "theta": [
+   4,
+   5
+  ],
+  "F": 2000,
+  "ks": [
+   2,
+   3,
+   1,
+   4
+  ],
+  "segments": [
+   {
+    "theorem": "chain5_00",
+    "a": 2,
+    "b": 1573600,
+    "chain_steps": 88,
+    "lean_fuel": 98,
+    "trial_division_steps": 26364,
+    "first": [
+     3,
+     5,
+     7
+    ],
+    "last": [
+     1404161,
+     1486941,
+     1573601
+    ]
+   },
+   {
+    "theorem": "chain5_01",
+    "a": 1573601,
+    "b": 5221460,
+    "chain_steps": 24,
+    "lean_fuel": 34,
+    "trial_division_steps": 25147,
+    "first": [
+     1664281,
+     1759117,
+     1858249
+    ],
+    "last": [
+     4772769,
+     4993069,
+     5221461
+    ]
+   },
+   {
+    "theorem": "chain5_02",
+    "a": 5221461,
+    "b": 9034456,
+    "chain_steps": 13,
+    "lean_fuel": 23,
+    "trial_division_steps": 25823,
+    "first": [
+     5458179,
+     5703443,
+     5957477
+    ],
+    "last": [
+     8334889,
+     8679011,
+     9034457
+    ]
+   },
+   {
+    "theorem": "chain5_03",
+    "a": 9034457,
+    "b": 10000000,
+    "chain_steps": 3,
+    "lean_fuel": 13,
+    "trial_division_steps": 2862,
+    "first": [
+     9401501,
+     9780429,
+     10171527
+    ],
+    "last": [
+     9401501,
+     9780429,
+     10171527
+    ]
+   }
+  ],
+  "chain_steps": 128,
+  "trial_division_steps": 80196
+ }
+}

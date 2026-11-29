@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Jaffe72",
+  "theorem_names": [
+    "Jaffe.conjecture_7_2",
+    "Jaffe.conjecture_7_2_witness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

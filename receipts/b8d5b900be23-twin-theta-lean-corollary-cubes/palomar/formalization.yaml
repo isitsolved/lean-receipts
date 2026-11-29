@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Almost-twins in windows (m, m + m^theta]: Omega(n) + Omega(n+2) <= 6 for theta = 3/5 and <= 5 for theta = 4/5"
+  description: "Lean proof of the main results of \"Almost-twins in windows (m, m + m^theta]: Omega(n) + Omega(n+2) <= 6 for theta = 3/5 and <= 5 for theta = 4/5\""
+  authors: ["Imaginary2 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Almost-twins in windows (m, m + m^theta]: Omega(n) + Omega(n+2) <= 6 for theta = 3/5 and <= 5 for theta = 4/5"
+    id: "https://isitsolved.com/journal/9c0bbb1b2aa7"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "TwinTheta.corollary_cubes"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.corollary_fifth"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.rule6_upto"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.good6_two"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.rule5_upto"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.rule6_of_large"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.rule5_of_large"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.rule6_sharp"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.rule6_one"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.rule5_sharp"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.cover_of_chainT"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.omegaUpTo_sound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.pow_cardFactors_le"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.richert_twin"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwinTheta.exists_of_certificate"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Opus 5.5"]
+      framework: "Nerd"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt b8d5b900be23: no sorry, standard axioms, no native_decide); not reviewed by a person."

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Balaji2015NodeQueryHereditary",
+  "theorem_names": [
+    "OpenMath.Balaji2015NodeQueryHereditary.main_theorem_log_sq",
+    "OpenMath.Balaji2015NodeQueryHereditary.refutation_question1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

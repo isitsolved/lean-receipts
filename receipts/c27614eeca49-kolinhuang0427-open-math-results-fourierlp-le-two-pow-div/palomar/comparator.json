@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.JuknaSchnitgerMinRank",
+  "theorem_names": [
+    "OpenMath.JuknaSchnitgerMinRank.fourierLP_le_two_pow_div_opt",
+    "OpenMath.JuknaSchnitgerMinRank.prop4_fourier_lp_collapse",
+    "OpenMath.Lautemann1998QgrpunBcCfl.theorem2_L_xor_not_in_BCCFLStar",
+    "OpenMath.Lautemann1998QgrpunBcCfl.corollary_BCCFL_strict_subset_FOQGrpUn",
+    "OpenMath.Valiant1992Depth3Permutations.theorem4_general_average_degree",
+    "OpenMath.Valiant1992Depth3Permutations.small_n_counterexamples"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

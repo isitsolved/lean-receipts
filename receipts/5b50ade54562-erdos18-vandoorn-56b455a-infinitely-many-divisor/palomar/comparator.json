@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Woett18.Main",
+  "theorem_names": [
+    "SDS.infinitely_many_divisor_representable",
+    "FCcopy.erdos_18a"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

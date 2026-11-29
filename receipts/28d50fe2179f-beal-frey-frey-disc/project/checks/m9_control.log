@@ -1,0 +1,3 @@
+C = 65 (p = 7): 2 of 58 forms survive: [[1728, 21, 0], [1728, 24, 0]]; matching form [1728, 21] survives: 1
+C = 113 (p = 7): 1 of 58 forms survive: [[576, 1, 0]]; matching form [576, 1] survives: 1
+C = 17 (p = 7): 2 of 58 forms survive: [[864, 7, 0], [864, 8, 0]]; matching form [864, 8] survives: 1

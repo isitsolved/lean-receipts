@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealFrey",
+  "theorem_names": [
+    "BealFrey.frey_disc",
+    "BealFrey.frey_c4c6_disc",
+    "BealFrey.frey_c4",
+    "BealFrey.frey_c6",
+    "BealFrey.disc_val2",
+    "BealFrey.tate2_B_odd",
+    "BealFrey.tate2_b3",
+    "BealFrey.tate2_b1",
+    "BealFrey.disc_val3",
+    "BealFrey.tate3_a6",
+    "BealFrey.tate3_rule",
+    "BealFrey.kraus2_c6",
+    "BealFrey.cube_mod9",
+    "BealFrey.not_scalable3",
+    "BealFrey.ramanujan_pos",
+    "BealFrey.exponent_bound_sq"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

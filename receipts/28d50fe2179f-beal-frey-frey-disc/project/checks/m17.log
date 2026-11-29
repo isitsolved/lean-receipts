@@ -1,0 +1,4 @@
+y^2 = x^3 + 1: rank bounds [0, 0], torsion 6, torsion points [[2, 3]], analytic rank 0
+y^2 = x^3 + -1: rank bounds [0, 0], torsion 2, torsion points [[1, 0]], analytic rank 0
+y^2 = x^3 + 27: rank bounds [0, 0], torsion 2, torsion points [[-3, 0]], analytic rank 0
+y^2 = x^3 + -27: rank bounds [0, 0], torsion 2, torsion points [[3, 0]], analytic rank 0

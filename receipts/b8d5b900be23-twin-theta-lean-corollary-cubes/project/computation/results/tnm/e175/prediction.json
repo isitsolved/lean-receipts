@@ -1,0 +1,10 @@
+{
+ "opis": "E175 = D37 (plan 3+3 po E173, operator 29.11 'kontynuuj'): drabina r = 6 / r = 5 w dluzszych oknach (m, m + m^theta]. Rachunek jak dla r = 7 (E145/E173: S z Selberga z tablica DP, U z wielkiego sita, wagi Richerta, E2), z dlugoscia okna m^theta zamiast sqrt(m)/4: X = #nieparzystych n w oknie >= m^theta/2 - 1, L = ln((m+l)(m+l+2)), l = m^theta. Najpierw float (asymptotyka i siatka log10 m), potem przedzialy dla theta, przy ktorych float daje zapas, i lancuch okien (r_chain z oknem m^theta) dla malych m.",
+ "zapisano": "2026-11-29T10:26:32+00:00",
+ "prognoza": {
+  "D37a": "float, m -> nieskonczonosc (najlepsze a, b): prog theta*(6) (najmniejsze theta z W > 0 dla r = 6) lezy w [0,58; 0,64]; przy theta = 0,6 W(6) w [-0,03; 0,03] (granica; E161 z sitem DHR dawalo 0,575, nasze sito jest slabsze)",
+  "D37b": "float, m -> nieskonczonosc: prog theta*(5) lezy w [0,76; 0,84]; przy theta = 0,8 W(5) w [-0,03; 0,03]",
+  "D37c": "lancuch okien dla malych m: ostatnie zle m dla (r = 6, okno m^0,6) i (r = 5, okno m^0,8) ponizej 100 (przy oknie sqrt(m)/4 bylo 401 i 620)",
+  "D37d": "jesli theta*(r) < theta_r, przedzialy daja W > 0 od pewnego M0 <= 1e40 do ogona, a lancuch do M0 domyka twierdzenie dla kazdego m >= 1; jesli nie, twierdzenie wyjdzie dla najmniejszego theta z siatki 0,05 powyzej theta*"
+ }
+}

@@ -1,0 +1,4 @@
+forms per class: [2, 14, 58]
+C = 65 (p = 7): 2 of 58 forms pass: [[1728, 21], [1728, 24]]; matching form [1728, 21] passes: 1
+C = 113 (p = 7): 1 of 58 forms pass: [[576, 1]]; matching form [576, 1] passes: 1
+C = 17 (p = 7): 2 of 58 forms pass: [[864, 7], [864, 8]]; matching form [864, 8] passes: 1

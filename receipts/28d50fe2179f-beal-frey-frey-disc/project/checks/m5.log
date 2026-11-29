@@ -1,0 +1,10 @@
+local tables done
+level 54: 2 forms, 810 ms
+level 288: 5 forms, 2623 ms
+level 576: 9 forms, 5346 ms
+level 864: 14 forms, 7132 ms
+level 1728: 30 forms, 24205 ms
+open curves: 9530; eliminated by the modular method: 9530
+  class  [6|C, 2|C only, 3|C only, gcd(C,6)=1]: totals [1577, 3097, 1842, 3014], eliminated [1577, 3097, 1842, 3014]
+  remaining: 0
+  surviving forms [level, index, prime] and how often: [;]

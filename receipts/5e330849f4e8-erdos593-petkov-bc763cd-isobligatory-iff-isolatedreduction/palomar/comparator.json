@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos593",
+  "theorem_names": [
+    "Erdos593.TripleSystem.isObligatory_iff_isolatedReduction_intrinsic",
+    "Erdos593.TripleSystem.isObligatory_iff_constructible_isolatedReduction",
+    "Erdos593.TripleSystem.not_isObligatory_of_not_linear"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

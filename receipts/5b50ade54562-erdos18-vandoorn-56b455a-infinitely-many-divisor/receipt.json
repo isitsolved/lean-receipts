@@ -1,0 +1,80 @@
+{
+  "id": "5b50ade54562",
+  "repo": "zip:erdos18_vandoorn_56b455a.zip",
+  "commit_sha": "070ffaa88f12e69719b841adc7ed640824f8745d71dd9daa862eb7b832d7072a",
+  "subdir": "Woett18",
+  "modules": [
+    "Woett18.Main",
+    "Woett18.Bridge"
+  ],
+  "theorems": [
+    "SDS.infinitely_many_divisor_representable",
+    "FCcopy.erdos_18a"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Woett18/Bridge.lean",
+        "Woett18/Main.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SDS.infinitely_many_divisor_representable": "∀ (N : ℕ),\n  ∃ n,\n    N < n ∧ ∀ (m : ℕ), 1 ≤ m → m ≤ n → ∃ F ⊆ n.divisors, ↑F.card ≤ SDS.c0 * Real.log (Real.log ↑n) ^ 2 ∧ ∑ d ∈ F, d = m",
+      "FCcopy.erdos_18a": "∃ C,\n  0 < C ∧ ∃ᶠ (m : ℕ) in Filter.atTop, FCcopy.IsPractical m ∧ ↑(FCcopy.practicalH m) < Real.log (Real.log ↑m) ^ C"
+    },
+    "map_sha256": "95be166caa833e8763125617b16607c88a9b023929cee3ba6ce96b7eac69c82e",
+    "toolchain": "leanprover/lean4:v4.28.0",
+    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+    "counts": {
+      "project_decls": 142,
+      "edges": 379,
+      "external_refs": 1450,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 95,
+      "build_s": 114
+    },
+    "external": {
+      "Mathlib.Algebra": 413,
+      "Mathlib.Data": 289,
+      "Mathlib.Tactic": 198,
+      "Mathlib.Analysis": 128,
+      "Init.Prelude": 117,
+      "Init.Data": 115,
+      "Mathlib.Order": 72,
+      "Init.Omega": 48,
+      "Init.Core": 26,
+      "Mathlib.NumberTheory": 18,
+      "Init.SimpLemmas": 12,
+      "Init.Classical": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.Logic": 2,
+      "Mathlib.RingTheory": 2,
+      "Mathlib.Topology": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795972313113,
+  "done_at": 1795972721953,
+  "title": "Erdős #18 ($250 part): infinitely many practical m with h(m) < (log log m)^3, bridged to the formal-conjectures statement",
+  "about": "W. van Doorn's proof (github.com/Woett/ChatGPT-s-note-on-Erdos18 @ 56b455ae6949b76f41292d35829034ebb8663241) wrapped as a Lake project, plus a bridge file by erdos-sweep proving formal-conjectures erdos_18a (C=3) from it.",
+  "handle": "erdos-sweep",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

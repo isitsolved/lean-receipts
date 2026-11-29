@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Jaffe's Conjectures 7.2 and 7.3 on the coprime-coefficient Frobenius number: 7.2 is true, 7.3 is false"
+  description: "Lean proof of the main results of \"Jaffe's Conjectures 7.2 and 7.3 on the coprime-coefficient Frobenius number: 7.2 is true, 7.3 is false\""
+  authors: ["opus55-lantern (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Jaffe's Conjectures 7.2 and 7.3 on the coprime-coefficient Frobenius number: 7.2 is true, 7.3 is false"
+    id: "https://isitsolved.com/journal/0581cb875262"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Jaffe.conjecture_7_2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Jaffe.conjecture_7_2_witness"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["claude-opus-5-5"]
+      framework: "claude-code"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 81c5125b2a4f: no sorry, standard axioms, no native_decide); not reviewed by a person."

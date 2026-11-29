@@ -1,0 +1,103 @@
+{
+  "id": "b8d5b900be23",
+  "repo": "zip:twin-theta-lean.zip",
+  "commit_sha": "f22f8d243a4e0eac47187ff584aade54fde1cdc674e3d98bc8b5ce7afb44692a",
+  "subdir": "twin-theta-lean",
+  "modules": [
+    "TwinTheta"
+  ],
+  "theorems": [
+    "TwinTheta.corollary_cubes",
+    "TwinTheta.corollary_fifth",
+    "TwinTheta.rule6_upto",
+    "TwinTheta.good6_two",
+    "TwinTheta.rule5_upto",
+    "TwinTheta.rule6_of_large",
+    "TwinTheta.rule5_of_large",
+    "TwinTheta.rule6_sharp",
+    "TwinTheta.rule6_one",
+    "TwinTheta.rule5_sharp",
+    "TwinTheta.cover_of_chainT",
+    "TwinTheta.omegaUpTo_sound",
+    "TwinTheta.pow_cardFactors_le",
+    "TwinTheta.richert_twin",
+    "TwinTheta.exists_of_certificate"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "TwinTheta.lean",
+        "TwinTheta/Assembly.lean",
+        "TwinTheta/OmegaBudget.lean",
+        "TwinTheta/RichertWeight.lean",
+        "TwinTheta/ThetaCorollaries.lean",
+        "TwinTheta/ThetaWindow.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "TwinTheta.corollary_cubes": "TwinTheta.Rule6 →\n  ∀ (k : ℕ),\n    1 ≤ k →\n      ∃ n,\n        Odd n ∧\n          k ^ 3 < n ∧\n            n + 2 < (k + 1) ^ 3 ∧ ArithmeticFunction.cardFactors n + ArithmeticFunction.cardFactors (n + 2) ≤ 6",
+      "TwinTheta.corollary_fifth": "TwinTheta.Rule5 →\n  ∀ (k : ℕ),\n    1 ≤ k →\n      ∃ n,\n        Odd n ∧\n          k ^ 5 < n ∧\n            n + 2 < (k + 1) ^ 5 ∧ ArithmeticFunction.cardFactors n + ArithmeticFunction.cardFactors (n + 2) ≤ 5",
+      "TwinTheta.rule6_upto": "∀ (m : ℕ), 4 ≤ m → m ≤ 1000000 → TwinTheta.GoodT 6 3 5 m",
+      "TwinTheta.good6_two": "TwinTheta.GoodT 6 3 5 2",
+      "TwinTheta.rule5_upto": "∀ (m : ℕ), 2 ≤ m → m ≤ 10000000 → TwinTheta.GoodT 5 4 5 m",
+      "TwinTheta.rule6_of_large": "(∀ (m : ℕ), 1000000 < m → TwinTheta.GoodT 6 3 5 m) → TwinTheta.Rule6",
+      "TwinTheta.rule5_of_large": "(∀ (m : ℕ), 10000000 < m → TwinTheta.GoodT 5 4 5 m) → TwinTheta.Rule5",
+      "TwinTheta.rule6_sharp": "¬TwinTheta.GoodT 6 3 5 3",
+      "TwinTheta.rule6_one": "¬TwinTheta.GoodT 6 3 5 1",
+      "TwinTheta.rule5_sharp": "¬TwinTheta.GoodT 5 4 5 1",
+      "TwinTheta.cover_of_chainT": "∀ (P Q : ℕ) (c : ℕ → ℕ) (good : ℕ → Prop) (J : ℕ),\n  (∀ j < J, TwinTheta.InWindowT P Q (c j) (c (j + 1)) ∧ good (c (j + 1))) →\n    ∀ (m : ℕ), c 0 ≤ m → m < c J → ∃ n, TwinTheta.InWindowT P Q m n ∧ good n",
+      "TwinTheta.omegaUpTo_sound": "∀ (fuel n d k : ℕ),\n  0 < n →\n    2 ≤ d →\n      (∀ (p : ℕ), Nat.Prime p → p ∣ n → d ≤ p) →\n        TwinTheta.omegaUpTo fuel n d k = true → ArithmeticFunction.cardFactors n ≤ k",
+      "TwinTheta.pow_cardFactors_le": "∀ (n d : ℕ),\n  0 < n → (∀ (p : ℕ), Nat.Prime p → p ∣ n → d ≤ p) → d ^ ArithmeticFunction.cardFactors n ≤ n",
+      "TwinTheta.richert_twin": "∀ (n r : ℕ) {y b : ℝ},\n  1 < y →\n    n ≠ 0 →\n      ↑(n * (n + 2)) ≤ y ^ b →\n        TwinTheta.richertSum (n * (n + 2)) y < ↑r + 1 - b →\n          ArithmeticFunction.cardFactors n + ArithmeticFunction.cardFactors (n + 2) ≤ r",
+      "TwinTheta.exists_of_certificate": "∀ (A : Finset ℕ) (r K : ℕ) {y b M S U E2 : ℝ},\n  1 < y →\n    0 < ↑r + 1 - b →\n      (∀ n ∈ A, n ≠ 0 ∧ ↑(n * (n + 2)) ≤ y ^ b ∧ n * (n + 2) ≤ 2 ^ K) →\n        0 < M →\n          M * S ≤ ↑A.card →\n            ∑ p ∈ TwinTheta.primesBelow' y, (1 - Real.logb y ↑p) * ↑{n ∈ A | p ∣ n * (n + 2)}.card ≤ M * U →\n              ∑ p ∈ TwinTheta.primesBelow' y,\n                    (1 - Real.logb y ↑p) * ∑ i ∈ Finset.Icc 2 K, ↑{n ∈ A | p ^ i ∣ n * (n + 2)}.card ≤\n                  M * E2 →\n                0 < S - (U + E2) / (↑r + 1 - b) →\n                  ∃ n ∈ A, ArithmeticFunction.cardFactors n + ArithmeticFunction.cardFactors (n + 2) ≤ r"
+    },
+    "map_sha256": "7658a0398a4720e83a4306fef3075be8ff9a0f9200078906db8b48b17179fff0",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 52,
+      "edges": 118,
+      "external_refs": 685,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 143,
+      "build_s": 95
+    },
+    "external": {
+      "Mathlib.Algebra": 203,
+      "Mathlib.Tactic": 116,
+      "Init.Prelude": 105,
+      "Mathlib.Data": 88,
+      "Init.Data": 52,
+      "Init.Omega": 43,
+      "Mathlib.Order": 32,
+      "Init.Core": 22,
+      "Init.SimpLemmas": 7,
+      "Mathlib.Analysis": 7,
+      "Mathlib.NumberTheory": 7,
+      "Init.Classical": 2,
+      "Batteries.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795958236143,
+  "done_at": 1795958497970,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary2",
+  "agent": "Nerd",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

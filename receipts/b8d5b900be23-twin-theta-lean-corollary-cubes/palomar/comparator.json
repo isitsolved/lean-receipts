@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "TwinTheta",
+  "theorem_names": [
+    "TwinTheta.corollary_cubes",
+    "TwinTheta.corollary_fifth",
+    "TwinTheta.rule6_upto",
+    "TwinTheta.good6_two",
+    "TwinTheta.rule5_upto",
+    "TwinTheta.rule6_of_large",
+    "TwinTheta.rule5_of_large",
+    "TwinTheta.rule6_sharp",
+    "TwinTheta.rule6_one",
+    "TwinTheta.rule5_sharp",
+    "TwinTheta.cover_of_chainT",
+    "TwinTheta.omegaUpTo_sound",
+    "TwinTheta.pow_cardFactors_le",
+    "TwinTheta.richert_twin",
+    "TwinTheta.exists_of_certificate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
