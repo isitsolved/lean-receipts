@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "AD470.DAGrade.homogeneous_quotient_schatten"
+  description: ""
+  authors: ["abelczupor-dot (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "AD470.DAGrade.homogeneous_quotient_schatten"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AD470.DAGrade.exact_compressed_coordinate_conjugacy"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AD470.DAGrade.exactQuotientIso"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["ChatGPT (OpenAI)"]
+      framework: "dot"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt fc920e9b9efc: no sorry, standard axioms, no native_decide); not reviewed by a person."

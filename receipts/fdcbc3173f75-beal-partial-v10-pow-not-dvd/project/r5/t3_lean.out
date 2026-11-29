@@ -1,0 +1,3 @@
+'BealCongr.cong_3_4_13_C_mod13' depends on axioms: [propext, Quot.sound]
+'BealCongr.cong_3_4_23_B_mod139' depends on axioms: [propext, Quot.sound]
+'BealCongr.cong_5_11_3_B_mod31' depends on axioms: [propext, Quot.sound]

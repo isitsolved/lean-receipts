@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RamseyBounds",
+  "theorem_names": [
+    "RamseyBounds.ramsey_4_5_3",
+    "RamseyBounds.ramsey_4_6_3",
+    "RamseyBounds.ramsey_5_5_3",
+    "RamseyBounds.ramsey_6_6_4",
+    "RamseyBounds.ramsey_6_6_5",
+    "RamseyBounds.not_forall_exists_monochromatic_98",
+    "RamseyBounds.not_forall_exists_monochromatic_600",
+    "RamseyBounds.not_forall_exists_monochromatic_83"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

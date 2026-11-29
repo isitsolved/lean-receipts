@@ -1,0 +1,14 @@
+DONE x=3 y=4 z=53 L=38.770 pairs=6.848e+09 candidates=1 M1=62244 K=24 seconds=0.2
+DONE x=3 y=53 z=4 L=38.770 pairs=2.271e+10 candidates=1 M1=62244 K=24 seconds=1.0
+DONE x=4 y=53 z=3 L=38.770 pairs=2.461e+10 candidates=0 M1=62244 K=24 seconds=0.7
+DONE x=3 y=4 z=47 L=41.810 pairs=3.842e+10 candidates=1 M1=62244 K=24 seconds=0.9
+DONE x=3 y=47 z=4 L=41.810 pairs=1.883e+11 candidates=1 M1=62244 K=24 seconds=7.3
+DONE x=4 y=47 z=3 L=41.810 pairs=1.984e+11 candidates=0 M1=62244 K=24 seconds=7.7
+DONE x=3 y=4 z=43 L=44.790 pairs=3.952e+11 candidates=2 M1=62244 K=24 seconds=7.8
+DONE x=3 y=43 z=4 L=44.790 pairs=1.496e+12 candidates=2 M1=62244 K=24 seconds=65.6
+DONE x=4 y=43 z=3 L=44.790 pairs=1.637e+12 candidates=0 M1=62244 K=24 seconds=48.1
+DONE x=3 y=4 z=41 L=47.570 pairs=1.791e+12 candidates=1 M1=62244 K=24 seconds=36.6
+DONE x=3 y=41 z=4 L=47.570 pairs=9.92e+12 candidates=5 M1=62244 K=24 seconds=762.8
+DONE x=4 y=41 z=3 L=47.570 pairs=1.087e+13 candidates=2 M1=62244 K=24 seconds=479.6
+DONE x=3 y=4 z=13 L=40.000 pairs=2.816e+12 candidates=52 M1=62244 K=24 seconds=116.3
+DONE x=3 y=13 z=4 L=40.000 pairs=9.124e+12 candidates=41 M1=62244 K=24 seconds=368.5

@@ -1,0 +1,4 @@
+mode=beal N=1000000000 values=1260 pairs=710283 solutions=68 coprime=0 seconds=0.0
+mode=beal N=100000000000 values=5401 pairs=12993879 solutions=142 coprime=0 seconds=0.0
+mode=beal N=1000000000000 values=11307 pairs=56883881 solutions=198 coprime=0 seconds=0.0
+mode=beal N=1000000000000000 values=106776 pairs=5055116127 solutions=599 coprime=0 seconds=3.4

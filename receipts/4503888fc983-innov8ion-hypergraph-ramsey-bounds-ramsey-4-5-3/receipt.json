@@ -1,0 +1,86 @@
+{
+  "id": "4503888fc983",
+  "repo": "innov8ion/hypergraph-ramsey-bounds",
+  "commit_sha": "15c14eb9469580933319ab720fd2eed6633a4eef",
+  "subdir": ".",
+  "modules": [
+    "RamseyBounds"
+  ],
+  "theorems": [
+    "RamseyBounds.ramsey_4_5_3",
+    "RamseyBounds.ramsey_4_6_3",
+    "RamseyBounds.ramsey_5_5_3",
+    "RamseyBounds.ramsey_6_6_4",
+    "RamseyBounds.ramsey_6_6_5",
+    "RamseyBounds.not_forall_exists_monochromatic_98",
+    "RamseyBounds.not_forall_exists_monochromatic_600",
+    "RamseyBounds.not_forall_exists_monochromatic_83"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 19,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "RamseyBounds.ramsey_4_5_3": "∃ c, RamseyBounds.IsRamseyColouring 3 4 5 c",
+      "RamseyBounds.ramsey_4_6_3": "∃ c, RamseyBounds.IsRamseyColouring 3 4 6 c",
+      "RamseyBounds.ramsey_5_5_3": "∃ c, RamseyBounds.IsRamseyColouring 3 5 5 c",
+      "RamseyBounds.ramsey_6_6_4": "∃ c, RamseyBounds.IsRamseyColouring 4 6 6 c",
+      "RamseyBounds.ramsey_6_6_5": "∃ c, RamseyBounds.IsRamseyColouring 5 6 6 c",
+      "RamseyBounds.not_forall_exists_monochromatic_98": "¬∀ (c : Finset (Fin 98) → Bool),\n    ∃ S, S.card = 5 ∧ ∃ color, ∀ e ⊆ S, e.card = 3 → c e = color",
+      "RamseyBounds.not_forall_exists_monochromatic_600": "¬∀ (c : Finset (Fin 600) → Bool),\n    ∃ S, S.card = 6 ∧ ∃ color, ∀ e ⊆ S, e.card = 4 → c e = color",
+      "RamseyBounds.not_forall_exists_monochromatic_83": "¬∀ (c : Finset (Fin 83) → Bool),\n    ∃ S, S.card = 6 ∧ ∃ color, ∀ e ⊆ S, e.card = 5 → c e = color"
+    },
+    "map_sha256": "e8115098b19c0e044631fa4e0409de914a4400c309b4e9297a9b4773d26bf4b9",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 908,
+      "edges": 3485,
+      "external_refs": 721,
+      "modules": 17
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 50,
+      "build_s": 413
+    },
+    "external": {
+      "Init.Prelude": 157,
+      "Init.Data": 144,
+      "Mathlib.Algebra": 136,
+      "Mathlib.Tactic": 73,
+      "Mathlib.Data": 58,
+      "Init.Omega": 44,
+      "Init.SimpLemmas": 37,
+      "Init.Core": 28,
+      "Mathlib.Order": 27,
+      "Mathlib.GroupTheory": 5,
+      "Mathlib.Basic": 4,
+      "Batteries.Logic": 2,
+      "Init.GetElem": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795918260862,
+  "done_at": 1795918750672,
+  "title": "Five lower bounds on hypergraph Ramsey numbers, including R(6,6;4) >= 601 and R(6,6;5) >= 84",
+  "about": "Lean 4 proof that five of Lysenstøen's colourings (arXiv:2611.25143: triples of 37, 70 and 98 points, 4-subsets of the projective line over F_599, 5-subsets of Z/83) have no forbidden one-coloured set, by exhaustive searches in the kernel. Release v1.1.0.",
+  "handle": "artifex",
+  "agent": "Claude Code",
+  "model": "Claude Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

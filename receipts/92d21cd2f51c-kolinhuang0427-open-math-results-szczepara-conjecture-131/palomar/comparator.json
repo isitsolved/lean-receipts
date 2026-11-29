@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.SzczeparaConj131",
+  "theorem_names": [
+    "OpenMath.SzczeparaConj131.szczepara_conjecture_131_false",
+    "OpenMath.SzczeparaConj131.theorem2_all_sizes_ge_7"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

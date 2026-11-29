@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "E2nMinus3",
+  "theorem_names": [
+    "E2nMinus3.maiorana_mcfarland_E2n_minus_3_nonlinearity_ub",
+    "E2nMinus3.maiorana_mcfarland_E2n_minus_3_walsh_lb",
+    "E2nMinus3.maiorana_mcfarland_E9_dobbertin_12var",
+    "E2nMinus3.maiorana_mcfarland_affine_pi_E2n_minus_3",
+    "E2nMinus3.maiorana_mcfarland_flat_reduction",
+    "E2nMinus3.maioranaMcFarland_isBent",
+    "E2nMinus3.e2n_minus_3_real_complete",
+    "E2nMinus3.e2n_minus_3_real_complete_l2",
+    "E2nMinus3.e2n_minus_3_all_dimensions_complete",
+    "E2nMinus3.e2n_minus_3_all_dimensions_l2",
+    "E2nMinus3.bessel_l2_deficit_contradiction",
+    "E2nMinus3.e2n_minus_3_subcase_Ib_complete",
+    "E2nMinus3.e2n_minus_3_class_IIb_r_ge_3",
+    "E2nMinus3.e2n_minus_3_class_IIb_complete",
+    "E2nMinus3.e2n_minus_3_class_IIa_d_ge_5",
+    "E2nMinus3.e2n_minus_3_class_IIa_complete"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

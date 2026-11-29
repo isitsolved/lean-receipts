@@ -1,0 +1,4 @@
+DONE x=3 y=5 z=13 L=53.340 pairs=1.64e+14 candidates=25 M1=62244 K=24 seconds=151.8
+DONE x=3 y=13 z=5 L=53.340 pairs=4.263e+14 candidates=48 M1=62244 K=24 seconds=239.4
+DONE x=5 y=13 z=3 L=53.340 pairs=5.779e+14 candidates=58 M1=62244 K=24 seconds=371.6
+ALLDONE

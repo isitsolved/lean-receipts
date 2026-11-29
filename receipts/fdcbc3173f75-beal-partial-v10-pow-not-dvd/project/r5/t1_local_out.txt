@@ -1,0 +1,10 @@
+primes l < 200 (l not 2, 3) with obstructions: {13: ([7], [6])}
+p = 11: orders (i),(ii) impossible for b mod 13 in [2]; order (iii) impossible for b mod 13 in [11]
+p = 13: orders (i),(ii) impossible for b mod 13 in [7]; order (iii) impossible for b mod 13 in [6]
+p = 17: orders (i),(ii) impossible for b mod 13 in [11]; order (iii) impossible for b mod 13 in [2]
+p = 19: orders (i),(ii) impossible for b mod 13 in [6]; order (iii) impossible for b mod 13 in [7]
+p = 23: orders (i),(ii) impossible for b mod 13 in [2]; order (iii) impossible for b mod 13 in [11]
+mod 2^6, sign +1: residues K with no primitive solution: [] (count 0)
+mod 2^6, sign -1: residues K with no primitive solution: [] (count 0)
+mod 3^5, sign +1: residues K with no primitive solution: [] (count 0)
+mod 3^5, sign -1: residues K with no primitive solution: [] (count 0)

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AD470.ExactOperators",
+  "theorem_names": [
+    "AD470.DAGrade.homogeneous_quotient_schatten",
+    "AD470.DAGrade.exact_compressed_coordinate_conjugacy",
+    "AD470.DAGrade.exactQuotientIso"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,1 @@
+cases checked: 156  cases with an obstruction: 0

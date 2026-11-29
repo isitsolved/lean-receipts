@@ -1,0 +1,72 @@
+A^3 + B^4 = C^13:
+   fix C (U^3 + W^4 = C^13), primes tested <= 13: [(13, [7])]  allowed fraction 0.9231
+   fix A (U^13 - W^4 = A^3), primes tested <= 1249: [(53, [5, 8, 10, 20, 26, 34, 41, 47, 51])]  allowed fraction 0.8302
+   fix B (U^13 - W^3 = B^4), primes tested <= 547: [(79, [25, 54])]  allowed fraction 0.9747
+A^3 + B^13 = C^4:
+   fix C (U^3 + W^13 = C^4), primes tested <= 547: [(79, [25, 54])]  allowed fraction 0.9747
+   fix A (U^4 - W^13 = A^3), primes tested <= 1249: [(53, [2, 6, 12, 19, 27, 33, 43, 45, 48])]  allowed fraction 0.8302
+   fix B (U^4 - W^3 = B^13), primes tested <= 13: [(13, [7])]  allowed fraction 0.9231
+A^4 + B^13 = C^3:
+   fix C (U^4 + W^13 = C^3), primes tested <= 1249: [(53, [2, 6, 12, 19, 27, 33, 43, 45, 48])]  allowed fraction 0.8302
+   fix A (U^3 - W^13 = A^4), primes tested <= 547: [(79, [25, 54])]  allowed fraction 0.9747
+   fix B (U^3 - W^4 = B^13), primes tested <= 13: [(13, [6])]  allowed fraction 0.9231
+A^3 + B^4 = C^17:
+   fix C (U^3 + W^4 = C^17), primes tested <= 13: [(13, [11])]  allowed fraction 0.9231
+   fix A (U^17 - W^4 = A^3), primes tested <= 1973: [(137, [33, 42, 44, 45, 92, 93, 95, 104])]  allowed fraction 0.9416
+   fix B (U^17 - W^3 = B^4), primes tested <= 1021: [(103, [15, 49, 54, 88])]  allowed fraction 0.9612
+A^3 + B^17 = C^4:
+   fix C (U^3 + W^17 = C^4), primes tested <= 1021: [(103, [15, 49, 54, 88])]  allowed fraction 0.9612
+   fix A (U^4 - W^17 = A^3), primes tested <= 1973: [(137, [33, 42, 44, 45, 92, 93, 95, 104])]  allowed fraction 0.9416
+   fix B (U^4 - W^3 = B^17), primes tested <= 13: [(13, [11])]  allowed fraction 0.9231
+A^4 + B^17 = C^3:
+   fix C (U^4 + W^17 = C^3), primes tested <= 1973: [(137, [33, 42, 44, 45, 92, 93, 95, 104])]  allowed fraction 0.9416
+   fix A (U^3 - W^17 = A^4), primes tested <= 1021: [(103, [15, 49, 54, 88])]  allowed fraction 0.9612
+   fix B (U^3 - W^4 = B^17), primes tested <= 13: [(13, [2])]  allowed fraction 0.9231
+A^3 + B^4 = C^19:
+   fix C (U^3 + W^4 = C^19), primes tested <= 13: [(13, [6])]  allowed fraction 0.9231
+   fix A (U^19 - W^4 = A^3), primes tested <= 2357: [(229, [31, 32, 166])]  allowed fraction 0.9869
+   fix B (U^19 - W^3 = B^4), primes tested <= 571: []  allowed fraction 1.0000
+A^3 + B^19 = C^4:
+   fix C (U^3 + W^19 = C^4), primes tested <= 571: []  allowed fraction 1.0000
+   fix A (U^4 - W^19 = A^3), primes tested <= 2357: [(229, [63, 197, 198])]  allowed fraction 0.9869
+   fix B (U^4 - W^3 = B^19), primes tested <= 13: [(13, [6])]  allowed fraction 0.9231
+A^4 + B^19 = C^3:
+   fix C (U^4 + W^19 = C^3), primes tested <= 2357: [(229, [63, 197, 198])]  allowed fraction 0.9869
+   fix A (U^3 - W^19 = A^4), primes tested <= 571: []  allowed fraction 1.0000
+   fix B (U^3 - W^4 = B^19), primes tested <= 13: [(13, [7])]  allowed fraction 0.9231
+A^3 + B^4 = C^23:
+   fix C (U^3 + W^4 = C^23), primes tested <= 13: [(13, [2])]  allowed fraction 0.9231
+   fix A (U^23 - W^4 = A^3), primes tested <= 4049: [(47, [2, 4, 16, 21, 28]), (139, [52, 99, 127]), (277, [90, 191, 273])]  allowed fraction 0.8649
+   fix B (U^23 - W^3 = B^4), primes tested <= 1933: [(139, [12, 16, 41, 51, 88, 98, 123, 127]), (277, [80, 91, 186, 197])]  allowed fraction 0.9288
+A^3 + B^23 = C^4:
+   fix C (U^3 + W^23 = C^4), primes tested <= 1933: [(139, [12, 16, 41, 51, 88, 98, 123, 127]), (277, [80, 91, 186, 197])]  allowed fraction 0.9288
+   fix A (U^4 - W^23 = A^3), primes tested <= 4049: [(47, [19, 26, 31, 43, 45]), (139, [12, 40, 87]), (277, [4, 86, 187])]  allowed fraction 0.8649
+   fix B (U^4 - W^3 = B^23), primes tested <= 13: [(13, [2])]  allowed fraction 0.9231
+A^4 + B^23 = C^3:
+   fix C (U^4 + W^23 = C^3), primes tested <= 4049: [(47, [19, 26, 31, 43, 45]), (139, [12, 40, 87]), (277, [4, 86, 187])]  allowed fraction 0.8649
+   fix A (U^3 - W^23 = A^4), primes tested <= 1933: [(139, [12, 16, 41, 51, 88, 98, 123, 127]), (277, [80, 91, 186, 197])]  allowed fraction 0.9288
+   fix B (U^3 - W^4 = B^23), primes tested <= 13: [(13, [11])]  allowed fraction 0.9231
+A^3 + B^5 = C^7:
+   fix C (U^3 + W^5 = C^7), primes tested <= 61: [(31, [14, 17])]  allowed fraction 0.9355
+   fix A (U^7 - W^5 = A^3), primes tested <= 491: [(71, [2, 18, 33, 38, 53, 69])]  allowed fraction 0.9155
+   fix B (U^7 - W^3 = B^5), primes tested <= 127: [(43, [18, 19, 24, 25])]  allowed fraction 0.9070
+A^3 + B^7 = C^5:
+   fix C (U^3 + W^7 = C^5), primes tested <= 127: [(43, [18, 19, 24, 25])]  allowed fraction 0.9070
+   fix A (U^5 - W^7 = A^3), primes tested <= 491: [(71, [2, 18, 33, 38, 53, 69])]  allowed fraction 0.9155
+   fix B (U^5 - W^3 = B^7), primes tested <= 61: [(31, [14, 17])]  allowed fraction 0.9355
+A^5 + B^7 = C^3:
+   fix C (U^5 + W^7 = C^3), primes tested <= 491: [(71, [2, 18, 33, 38, 53, 69])]  allowed fraction 0.9155
+   fix A (U^3 - W^7 = A^5), primes tested <= 127: [(43, [18, 19, 24, 25])]  allowed fraction 0.9070
+   fix B (U^3 - W^5 = B^7), primes tested <= 61: [(31, [14, 17])]  allowed fraction 0.9355
+A^3 + B^5 = C^11:
+   fix C (U^3 + W^5 = C^11), primes tested <= 61: [(31, [10, 21])]  allowed fraction 0.9355
+   fix A (U^11 - W^5 = A^3), primes tested <= 1321: []  allowed fraction 1.0000
+   fix B (U^11 - W^3 = B^5), primes tested <= 397: [(67, [4, 11, 21, 46, 56, 63])]  allowed fraction 0.9104
+A^3 + B^11 = C^5:
+   fix C (U^3 + W^11 = C^5), primes tested <= 397: [(67, [4, 11, 21, 46, 56, 63])]  allowed fraction 0.9104
+   fix A (U^5 - W^11 = A^3), primes tested <= 1321: []  allowed fraction 1.0000
+   fix B (U^5 - W^3 = B^11), primes tested <= 61: [(31, [10, 21])]  allowed fraction 0.9355
+A^5 + B^11 = C^3:
+   fix C (U^5 + W^11 = C^3), primes tested <= 1321: []  allowed fraction 1.0000
+   fix A (U^3 - W^11 = A^5), primes tested <= 397: [(67, [4, 11, 21, 46, 56, 63])]  allowed fraction 0.9104
+   fix B (U^3 - W^5 = B^11), primes tested <= 61: [(31, [10, 21])]  allowed fraction 0.9355

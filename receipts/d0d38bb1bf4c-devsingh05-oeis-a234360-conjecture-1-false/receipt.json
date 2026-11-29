@@ -1,0 +1,107 @@
+{
+  "id": "d0d38bb1bf4c",
+  "repo": "DevSingh05/oeis-a234360",
+  "commit_sha": "2dd137006c176c1b8780f50452e9a102f695d80c",
+  "subdir": ".",
+  "modules": [
+    "OeisA234360"
+  ],
+  "theorems": [
+    "OeisA234360.conjecture_1_false",
+    "OeisA234360.conjecture_3_false",
+    "OeisA234360.conjecture_4_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 35,
+      "n_without_module": 35,
+      "without_module": [
+        "OeisA234360.lean",
+        "OeisA234360/Checker.lean",
+        "OeisA234360/Generated/CoverC1.lean",
+        "OeisA234360/Generated/CoverC3.lean",
+        "OeisA234360/Generated/CoverC4.lean",
+        "OeisA234360/Generated/LaneH0x00.lean",
+        "OeisA234360/Generated/LaneH0x01.lean",
+        "OeisA234360/Generated/LaneH0x02.lean",
+        "OeisA234360/Generated/LaneH0x03.lean",
+        "OeisA234360/Generated/LaneH0x04.lean",
+        "OeisA234360/Generated/LaneH0x05.lean",
+        "OeisA234360/Generated/LaneH0x06.lean",
+        "OeisA234360/Generated/LaneH0x07.lean",
+        "OeisA234360/Generated/LaneL0x00.lean",
+        "OeisA234360/Generated/LaneL1x00.lean",
+        "OeisA234360/Generated/LaneL2x00.lean",
+        "OeisA234360/Generated/LaneL3x00.lean",
+        "OeisA234360/Generated/LaneM0x00.lean",
+        "OeisA234360/Generated/LaneM0x01.lean",
+        "OeisA234360/Generated/LaneM0x02.lean",
+        "OeisA234360/Generated/LaneM0x03.lean",
+        "OeisA234360/Generated/LaneM0x04.lean",
+        "OeisA234360/Generated/LaneM0x05.lean",
+        "OeisA234360/Generated/LaneM0x06.lean",
+        "OeisA234360/Generated/LaneM1x00.lean",
+        "OeisA234360/Generated/LaneM1x01.lean",
+        "OeisA234360/Generated/LaneM1x02.lean",
+        "OeisA234360/Generated/LaneM1x03.lean",
+        "OeisA234360/Generated/PhiCheck0.lean",
+        "OeisA234360/Generated/PhiCheck1.lean",
+        "OeisA234360/Generated/PhiCheck2.lean",
+        "OeisA234360/Generated/PhiSpec.lean",
+        "OeisA234360/Generated/PhiTable.lean",
+        "OeisA234360/Main.lean",
+        "OeisA234360/Sanity.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "OeisA234360.conjecture_1_false": "¬∀ (n : ℕ), 1 < n → 0 < OeisA234360.a n",
+      "OeisA234360.conjecture_3_false": "¬∀ (n : ℕ), 1 < n → ∃ k, 0 < k ∧ k < n ∧ Nat.Prime (k * (k + 1) ^ (n - k).totient + 1)",
+      "OeisA234360.conjecture_4_false": "¬∀ (n : ℕ),\n    3 < n → ∃ k, 0 < k ∧ k < n ∧ ∃ p, Nat.Prime p ∧ (p + 1) ^ 2 = k ^ 2 * (k + 1) ^ (n - k).totient"
+    },
+    "map_sha256": "0289e8e1c9f304b57e43df5c82dfeee3b0de5c7ccfe82ef2c4c982912ff16198",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 2867,
+      "edges": 10040,
+      "external_refs": 303,
+      "modules": 34
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 136,
+      "build_s": 8639
+    },
+    "external": {
+      "Init.Prelude": 79,
+      "Init.Data": 44,
+      "Mathlib.Tactic": 39,
+      "Init.Omega": 35,
+      "Mathlib.Algebra": 34,
+      "Mathlib.Data": 34,
+      "Init.Core": 18,
+      "Init.SimpLemmas": 11,
+      "Mathlib.Order": 6,
+      "FormalConjectures.OEIS": 1,
+      "Init.Classical": 1,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1795908028744,
+  "done_at": 1795916859051,
+  "title": "Three of the four assertions of Sun's Conjecture 3.28 (OEIS A234360) are false, at n = 4722, 7588 and 3998",
+  "about": "Negations of conjecture_1, conjecture_3 and conjecture_4 of formal-conjectures OEIS/234360, proved in Lean 4 with standard axioms only. A full build takes about an hour and 16 GB.",
+  "handle": "devsingh-lab",
+  "agent": "Claude Code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

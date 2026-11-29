@@ -1,0 +1,346 @@
+SIG x=3 y=4 z=13 N=1e28 coprime_pairs=197391609 trivial_excluded=5634318 exact=0 seconds=126.8
+theta<=0.05 observed=0 expected=0.02
+theta<=0.10 observed=0 expected=0.03
+theta<=0.15 observed=0 expected=0.06
+theta<=0.20 observed=0 expected=0.10
+theta<=0.25 observed=0 expected=0.21
+theta<=0.30 observed=1 expected=0.60
+theta<=0.35 observed=3 expected=2.87
+theta<=0.40 observed=25 expected=26.37
+theta<=0.45 observed=347 expected=366.31
+theta<=0.50 observed=6167 expected=6203.90
+theta<=0.55 observed=115839 expected=116173.16
+theta<=0.60 observed=2300111 expected=2307644.61
+MISS theta=0.2967 P=7 Q=88 d=1817
+MISS theta=0.3371 P=73 Q=554699 d=143649168
+MISS theta=0.3499 P=95 Q=2266093 d=769564174
+MISS theta=0.3567 P=47 Q=93136 d=56473652
+MISS theta=0.3568 P=57 Q=106772 d=139154926
+MISS theta=0.3588 P=48 Q=112145 d=69033606
+MISS theta=0.3620 P=56 Q=151159 d=167706719
+MISS theta=0.3642 P=81 Q=1594321 d=12754576
+MISS theta=0.3701 P=35 Q=18367 d=26850355
+MISS theta=0.3753 P=124 Q=5822967 d=10387341078
+SIG x=3 y=13 z=4 N=1e28 coprime_pairs=633492475 trivial_excluded=29050270 exact=0 seconds=456.1
+theta<=0.05 observed=0 expected=0.01
+theta<=0.10 observed=0 expected=0.02
+theta<=0.15 observed=0 expected=0.05
+theta<=0.20 observed=0 expected=0.11
+theta<=0.25 observed=0 expected=0.30
+theta<=0.30 observed=2 expected=1.14
+theta<=0.35 observed=7 expected=7.07
+theta<=0.40 observed=88 expected=73.92
+theta<=0.45 observed=1140 expected=1080.47
+theta<=0.50 observed=19471 expected=18799.89
+theta<=0.55 observed=366997 expected=359196.74
+theta<=0.60 observed=7301253 expected=7258561.41
+MISS theta=0.2663 P=9 Q=8990 d=16255
+MISS theta=0.2822 P=3 Q=515 d=1150
+MISS theta=0.3321 P=37 Q=348008 d=22825058
+MISS theta=0.3356 P=9 Q=131242 d=7418112
+MISS theta=0.3440 P=33 Q=204862 d=20101316
+MISS theta=0.3465 P=29 Q=643490 d=112105475
+MISS theta=0.3472 P=65 Q=2364559 d=707580544
+MISS theta=0.3521 P=35 Q=208351 d=30302386
+MISS theta=0.3570 P=17 Q=105489 d=14914285
+MISS theta=0.3586 P=41 Q=1202134 d=526689612
+SIG x=4 y=13 z=3 N=1e28 coprime_pairs=810067429 trivial_excluded=34292755 exact=0 seconds=430.1
+theta<=0.05 observed=0 expected=0.02
+theta<=0.10 observed=0 expected=0.04
+theta<=0.15 observed=0 expected=0.08
+theta<=0.20 observed=0 expected=0.16
+theta<=0.25 observed=1 expected=0.42
+theta<=0.30 observed=3 expected=1.49
+theta<=0.35 observed=7 expected=8.88
+theta<=0.40 observed=106 expected=91.81
+theta<=0.45 observed=1353 expected=1345.71
+theta<=0.50 observed=23907 expected=23557.57
+theta<=0.55 observed=459741 expected=452993.87
+theta<=0.60 observed=9244207 expected=9210627.29
+MISS theta=0.2282 P=2 Q=79 d=54
+MISS theta=0.2533 P=4 Q=41 d=97
+MISS theta=0.2971 P=4 Q=2363 d=10199
+MISS theta=0.3178 P=41 Q=440444 d=15099529
+MISS theta=0.3390 P=25 Q=64431 d=3419215
+MISS theta=0.3468 P=57 Q=206083 d=83130346
+MISS theta=0.3491 P=37 Q=589265 d=114470603
+MISS theta=0.3523 P=7 Q=852750 d=228003648
+MISS theta=0.3526 P=10 Q=576671 d=133424544
+MISS theta=0.3533 P=11 Q=457 d=60643
+SIG x=3 y=4 z=17 N=1e29 coprime_pairs=99906496 trivial_excluded=814255 exact=0 seconds=64.9
+theta<=0.05 observed=0 expected=0.02
+theta<=0.10 observed=0 expected=0.03
+theta<=0.15 observed=0 expected=0.04
+theta<=0.20 observed=0 expected=0.07
+theta<=0.25 observed=0 expected=0.13
+theta<=0.30 observed=0 expected=0.31
+theta<=0.35 observed=1 expected=1.19
+theta<=0.40 observed=3 expected=9.24
+theta<=0.45 observed=129 expected=126.58
+theta<=0.50 observed=2217 expected=2276.72
+theta<=0.55 observed=46236 expected=46509.32
+theta<=0.60 observed=1015956 expected=1018585.12
+MISS theta=0.3450 P=3 Q=94 d=456
+MISS theta=0.3864 P=6 Q=433 d=129303
+MISS theta=0.3877 P=25 Q=245346 d=1635814857
+MISS theta=0.4010 P=21 Q=297517 d=912444655
+MISS theta=0.4018 P=37 Q=2009689 d=50821604763
+MISS theta=0.4042 P=11 Q=17011 d=13287678
+MISS theta=0.4042 P=18 Q=134057 d=396287009
+MISS theta=0.4075 P=35 Q=3597634 d=15380719552
+MISS theta=0.4101 P=35 Q=2107003 d=55551934959
+MISS theta=0.4104 P=21 Q=394921 d=850351788
+SIG x=3 y=17 z=4 N=1e29 coprime_pairs=407075373 trivial_excluded=37722582 exact=0 seconds=249.0
+theta<=0.05 observed=0 expected=0.00
+theta<=0.10 observed=0 expected=0.01
+theta<=0.15 observed=0 expected=0.02
+theta<=0.20 observed=0 expected=0.05
+theta<=0.25 observed=0 expected=0.14
+theta<=0.30 observed=0 expected=0.52
+theta<=0.35 observed=4 expected=3.05
+theta<=0.40 observed=40 expected=30.76
+theta<=0.45 observed=526 expected=462.81
+theta<=0.50 observed=9248 expected=8647.60
+theta<=0.55 observed=186757 expected=181016.81
+theta<=0.60 observed=4071249 expected=4046380.11
+MISS theta=0.3203 P=5 Q=1238 d=8083
+MISS theta=0.3322 P=5 Q=1888 d=22099
+MISS theta=0.3383 P=4 Q=54233 d=2547430
+MISS theta=0.3437 P=4 Q=25441 d=1138815
+MISS theta=0.3520 P=3 Q=259 d=2477
+MISS theta=0.3532 P=15 Q=2325898 d=986000897
+MISS theta=0.3585 P=25 Q=7343406 d=7014965441
+MISS theta=0.3628 P=20 Q=4249677 d=4160633711
+MISS theta=0.3657 P=2 Q=283 d=3863
+MISS theta=0.3670 P=3 Q=34564 d=4600220
+SIG x=4 y=17 z=3 N=1e29 coprime_pairs=498705819 trivial_excluded=38536724 exact=0 seconds=331.5
+theta<=0.05 observed=0 expected=0.01
+theta<=0.10 observed=0 expected=0.01
+theta<=0.15 observed=0 expected=0.03
+theta<=0.20 observed=0 expected=0.07
+theta<=0.25 observed=0 expected=0.20
+theta<=0.30 observed=1 expected=0.68
+theta<=0.35 observed=2 expected=3.77
+theta<=0.40 observed=36 expected=37.03
+theta<=0.45 observed=579 expected=555.25
+theta<=0.50 observed=10862 expected=10414.88
+theta<=0.55 observed=224310 expected=219160.62
+theta<=0.60 observed=4948735 expected=4924958.97
+MISS theta=0.2907 P=33 Q=2356418 d=35741626
+MISS theta=0.3420 P=43 Q=2745697 d=3144544603
+MISS theta=0.3529 P=6 Q=1133447 d=351404790
+MISS theta=0.3531 P=9 Q=667649 d=168226553
+MISS theta=0.3543 P=10 Q=610171 d=158382918
+MISS theta=0.3561 P=7 Q=3958 d=169032
+MISS theta=0.3683 P=32 Q=4590005 d=6727830882
+MISS theta=0.3712 P=37 Q=3124601 d=8460415682
+MISS theta=0.3716 P=6 Q=947381 d=765255884
+MISS theta=0.3756 P=5 Q=6344513 d=16622365279
+SIG x=3 y=4 z=23 N=1e30 coprime_pairs=63370731 trivial_excluded=79307 exact=0 seconds=55.8
+theta<=0.05 observed=0 expected=0.00
+theta<=0.10 observed=0 expected=0.00
+theta<=0.15 observed=0 expected=0.01
+theta<=0.20 observed=0 expected=0.02
+theta<=0.25 observed=0 expected=0.04
+theta<=0.30 observed=0 expected=0.11
+theta<=0.35 observed=1 expected=0.47
+theta<=0.40 observed=4 expected=3.55
+theta<=0.45 observed=49 expected=49.63
+theta<=0.50 observed=948 expected=973.30
+theta<=0.55 observed=22113 expected=22225.44
+theta<=0.60 observed=546313 expected=548412.23
+MISS theta=0.3442 P=6 Q=13675 d=1426839
+MISS theta=0.3918 P=14 Q=1066085 d=21259808206
+MISS theta=0.3926 P=10 Q=56089 d=1073044466
+MISS theta=0.3965 P=11 Q=27915 d=3140378906
+MISS theta=0.4227 P=7 Q=61242 d=121308889
+MISS theta=0.4234 P=7 Q=10618 d=169451122
+MISS theta=0.4242 P=13 Q=1761353 d=66196078420
+MISS theta=0.4245 P=10 Q=292519 d=5604156577
+MISS theta=0.4282 P=18 Q=8324951 d=2242341712031
+MISS theta=0.4309 P=13 Q=660468 d=109310058096
+SIG x=3 y=23 z=4 N=1e30 coprime_pairs=283625485 trivial_excluded=47358325 exact=0 seconds=181.5
+theta<=0.05 observed=0 expected=0.00
+theta<=0.10 observed=0 expected=0.00
+theta<=0.15 observed=0 expected=0.01
+theta<=0.20 observed=0 expected=0.02
+theta<=0.25 observed=0 expected=0.06
+theta<=0.30 observed=1 expected=0.23
+theta<=0.35 observed=1 expected=1.35
+theta<=0.40 observed=20 expected=13.60
+theta<=0.45 observed=204 expected=212.10
+theta<=0.50 observed=4634 expected=4272.33
+theta<=0.55 observed=102129 expected=98345.14
+theta<=0.60 observed=2459561 expected=2439189.44
+MISS theta=0.2886 P=2 Q=571 d=1520
+MISS theta=0.3509 P=6 Q=979277 d=256379468
+MISS theta=0.3564 P=15 Q=7488862 d=5390438303
+MISS theta=0.3613 P=3 Q=1094 d=24069
+MISS theta=0.3738 P=3 Q=53569 d=11757706
+MISS theta=0.3767 P=3 Q=5947459 d=16091300877
+MISS theta=0.3813 P=4 Q=1296037 d=2099820721
+MISS theta=0.3836 P=15 Q=16768691 d=121251089729
+MISS theta=0.3846 P=2 Q=225 d=4154
+MISS theta=0.3852 P=3 Q=20836 d=4507560
+SIG x=4 y=23 z=3 N=1e30 coprime_pairs=339832535 trivial_excluded=47437607 exact=0 seconds=242.8
+theta<=0.05 observed=0 expected=0.00
+theta<=0.10 observed=0 expected=0.00
+theta<=0.15 observed=0 expected=0.01
+theta<=0.20 observed=0 expected=0.03
+theta<=0.25 observed=0 expected=0.08
+theta<=0.30 observed=0 expected=0.29
+theta<=0.35 observed=2 expected=1.65
+theta<=0.40 observed=15 expected=16.01
+theta<=0.45 observed=241 expected=248.08
+theta<=0.50 observed=5282 expected=5017.93
+theta<=0.55 observed=119494 expected=116227.55
+theta<=0.60 observed=2915233 expected=2900459.78
+MISS theta=0.3109 P=3 Q=1124 d=6325
+MISS theta=0.3163 P=7 Q=64182 d=1640156
+MISS theta=0.3539 P=11 Q=3698774 d=1990154693
+MISS theta=0.3758 P=3 Q=6965 d=598923
+MISS theta=0.3780 P=2 Q=565 d=14478
+MISS theta=0.3802 P=3 Q=9825757 d=43175509796
+MISS theta=0.3819 P=3 Q=36532 d=9333686
+MISS theta=0.3869 P=19 Q=15972411 d=261592016177
+MISS theta=0.3874 P=11 Q=578577 d=1990538545
+MISS theta=0.3924 P=11 Q=3291572 d=17071580022
+SIG x=3 y=5 z=7 N=1e26 coprime_pairs=207495592 trivial_excluded=483596 exact=0 seconds=130.1
+theta<=0.05 observed=0 expected=0.03
+theta<=0.10 observed=0 expected=0.05
+theta<=0.15 observed=0 expected=0.09
+theta<=0.20 observed=0 expected=0.19
+theta<=0.25 observed=0 expected=0.45
+theta<=0.30 observed=2 expected=1.51
+theta<=0.35 observed=12 expected=8.51
+theta<=0.40 observed=74 expected=77.24
+theta<=0.45 observed=919 expected=935.69
+theta<=0.50 observed=13261 expected=13168.33
+theta<=0.55 observed=200740 expected=201274.34
+theta<=0.60 observed=3234580 expected=3236769.38
+MISS theta=0.2720 P=94 Q=167 d=5708
+MISS theta=0.2992 P=96 Q=175 d=14191
+MISS theta=0.3194 P=2410 Q=13487 d=36441463
+MISS theta=0.3360 P=331 Q=399 d=844901
+MISS theta=0.3371 P=620 Q=5821 d=3616269
+MISS theta=0.3378 P=3716 Q=71885 d=257250741
+MISS theta=0.3411 P=553 Q=3627 d=3492419
+MISS theta=0.3450 P=2296 Q=3009 d=130535657
+MISS theta=0.3477 P=503 Q=4086 d=3566511
+MISS theta=0.3482 P=1436 Q=20717 d=43633987
+SIG x=3 y=7 z=5 N=1e26 coprime_pairs=289711596 trivial_excluded=1397652 exact=0 seconds=175.8
+theta<=0.05 observed=0 expected=0.08
+theta<=0.10 observed=0 expected=0.12
+theta<=0.15 observed=0 expected=0.19
+theta<=0.20 observed=0 expected=0.33
+theta<=0.25 observed=0 expected=0.69
+theta<=0.30 observed=1 expected=2.12
+theta<=0.35 observed=15 expected=11.55
+theta<=0.40 observed=122 expected=104.88
+theta<=0.45 observed=1281 expected=1279.28
+theta<=0.50 observed=18151 expected=18112.10
+theta<=0.55 observed=279351 expected=278247.65
+theta<=0.60 observed=4493070 expected=4494821.70
+MISS theta=0.2523 P=11 Q=117 d=406
+MISS theta=0.3135 P=1783 Q=67474 d=36714897
+MISS theta=0.3151 P=2281 Q=119698 d=99692423
+MISS theta=0.3197 P=316 Q=10935 d=2858092
+MISS theta=0.3222 P=196 Q=2181 d=220490
+MISS theta=0.3279 P=117 Q=5075 d=1189971
+MISS theta=0.3292 P=235 Q=10551 d=4186755
+MISS theta=0.3328 P=13 Q=40 d=338
+MISS theta=0.3329 P=1195 Q=21633 d=10564170
+MISS theta=0.3343 P=59 Q=1011 d=105232
+SIG x=5 y=7 z=3 N=1e26 coprime_pairs=478738355 trivial_excluded=1843031 exact=0 seconds=279.3
+theta<=0.05 observed=0 expected=0.06
+theta<=0.10 observed=0 expected=0.10
+theta<=0.15 observed=0 expected=0.18
+theta<=0.20 observed=0 expected=0.36
+theta<=0.25 observed=0 expected=0.87
+theta<=0.30 observed=1 expected=3.00
+theta<=0.35 observed=13 expected=17.33
+theta<=0.40 observed=175 expected=161.56
+theta<=0.45 observed=2006 expected=2002.91
+theta<=0.50 observed=28664 expected=28759.14
+theta<=0.55 observed=446668 expected=447588.54
+theta<=0.60 observed=7318459 expected=7318173.37
+MISS theta=0.2881 P=129 Q=1307 d=32107
+MISS theta=0.3014 P=2179 Q=60054 d=17245035
+MISS theta=0.3116 P=39 Q=179 d=3845
+MISS theta=0.3216 P=94 Q=24585 d=11482242
+MISS theta=0.3217 P=34 Q=13 d=2812
+MISS theta=0.3234 P=215 Q=4783 d=892849
+MISS theta=0.3376 P=1084 Q=13057 d=15904199
+MISS theta=0.3387 P=3723 Q=68615 d=307493298
+MISS theta=0.3393 P=34 Q=315 d=17394
+MISS theta=0.3416 P=411 Q=127073 d=522272101
+SIG x=3 y=5 z=11 N=1e31 coprime_pairs=196841177 trivial_excluded=891332 exact=0 seconds=109.5
+theta<=0.05 observed=0 expected=0.01
+theta<=0.10 observed=0 expected=0.02
+theta<=0.15 observed=0 expected=0.03
+theta<=0.20 observed=0 expected=0.06
+theta<=0.25 observed=0 expected=0.12
+theta<=0.30 observed=0 expected=0.28
+theta<=0.35 observed=0 expected=0.98
+theta<=0.40 observed=6 expected=7.13
+theta<=0.45 observed=93 expected=104.28
+theta<=0.50 observed=2209 expected=2202.24
+theta<=0.55 observed=54670 expected=54866.33
+theta<=0.60 observed=1485861 expected=1489195.05
+MISS theta=0.3652 P=21 Q=646 d=177837
+MISS theta=0.3769 P=23 Q=871 d=333237
+MISS theta=0.3904 P=622 Q=230097 d=994434488154
+MISS theta=0.3934 P=128 Q=12893 d=1312165579
+MISS theta=0.3943 P=486 Q=431737 d=440919893263
+MISS theta=0.3980 P=593 Q=803090 d=1326693426032
+MISS theta=0.4072 P=460 Q=254223 d=844311961046
+MISS theta=0.4079 P=213 Q=38312 d=27926324827
+MISS theta=0.4120 P=17 Q=60 d=376535
+MISS theta=0.4139 P=101 Q=10637 d=1329434600
+SIG x=3 y=11 z=5 N=1e31 coprime_pairs=428489035 trivial_excluded=7328173 exact=0 seconds=244.8
+theta<=0.05 observed=0 expected=0.01
+theta<=0.10 observed=0 expected=0.02
+theta<=0.15 observed=0 expected=0.04
+theta<=0.20 observed=0 expected=0.08
+theta<=0.25 observed=0 expected=0.16
+theta<=0.30 observed=0 expected=0.41
+theta<=0.35 observed=2 expected=1.68
+theta<=0.40 observed=17 expected=13.91
+theta<=0.45 observed=216 expected=215.10
+theta<=0.50 observed=4664 expected=4637.81
+theta<=0.55 observed=117359 expected=116963.51
+theta<=0.60 observed=3207973 expected=3205602.63
+MISS theta=0.3369 P=99 Q=44713 d=66856041
+MISS theta=0.3377 P=150 Q=65407 d=87635031
+MISS theta=0.3542 P=16 Q=1957 d=674274
+MISS theta=0.3597 P=164 Q=115445 d=1218290715
+MISS theta=0.3672 P=153 Q=92912 d=1243984682
+MISS theta=0.3765 P=58 Q=126297 d=4008603599
+MISS theta=0.3798 P=38 Q=5411 d=12049516
+MISS theta=0.3864 P=243 Q=260299 d=27249162325
+MISS theta=0.3868 P=73 Q=16116 d=120215527
+MISS theta=0.3879 P=5 Q=52 d=2019
+SIG x=5 y=11 z=3 N=1e31 coprime_pairs=610115709 trivial_excluded=8208606 exact=0 seconds=343.5
+theta<=0.05 observed=0 expected=0.02
+theta<=0.10 observed=0 expected=0.03
+theta<=0.15 observed=0 expected=0.05
+theta<=0.20 observed=0 expected=0.10
+theta<=0.25 observed=0 expected=0.22
+theta<=0.30 observed=0 expected=0.58
+theta<=0.35 observed=1 expected=2.35
+theta<=0.40 observed=16 expected=19.18
+theta<=0.45 observed=315 expected=296.55
+theta<=0.50 observed=6413 expected=6437.81
+theta<=0.55 observed=163693 expected=163655.82
+theta<=0.60 observed=4525525 expected=4520288.49
+MISS theta=0.3424 P=381 Q=494482 d=6912454461
+MISS theta=0.3533 P=2 Q=13 d=93
+MISS theta=0.3579 P=89 Q=16440 d=53830025
+MISS theta=0.3647 P=35 Q=34519 d=188246482
+MISS theta=0.3647 P=7 Q=411 d=58433
+MISS theta=0.3752 P=138 Q=32081 d=701348119
+MISS theta=0.3869 P=538 Q=1374881 d=810407947561
+MISS theta=0.3890 P=40 Q=33479 d=633261008
+MISS theta=0.3896 P=32 Q=2133 d=3849733
+MISS theta=0.3900 P=14 Q=851 d=519107
+ALLDONE

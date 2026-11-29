@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BealAbc",
+  "theorem_names": [
+    "BealTorsion.pow_not_dvd",
+    "BealTorsion.not_dvd_of_coprime",
+    "BealCongr.mod_eq",
+    "BealCongr.cong_3_4_13_C_mod13",
+    "BealCongr.cong_3_4_23_C_mod13",
+    "BealCongr.cong_3_4_13_A_mod53",
+    "BealCongr.cong_3_4_23_A_mod277",
+    "BealCongr.cong_3_5_7_C_mod31",
+    "BealCongr.cong_3_5_7_A_mod71",
+    "BealCongr.cong_3_5_7_B_mod43",
+    "BealCongr.cong_3_5_11_C_mod31",
+    "BealCongr.cong_3_5_11_B_mod67",
+    "BealBakerBound.baker_bound_3_5_19",
+    "BealSieve.mordell_i",
+    "BealAbc.abc_sharp",
+    "BealPartial.bealConjecture_of_reduced"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "fdcbc3173f75",
+  "repo": "zip:beal-partial-v10.zip",
+  "commit_sha": "613a020d0b510e6aa561f21e1070e8ea585f843fc770ee129306e1978fd4fa20",
+  "subdir": "beal-partial",
+  "modules": [
+    "BealAbc",
+    "BealBaker",
+    "BealBakerBound",
+    "BealCongr",
+    "BealLocal",
+    "BealPartial",
+    "BealSieve",
+    "BealTorsion"
+  ],
+  "theorems": [
+    "BealTorsion.pow_not_dvd",
+    "BealTorsion.not_dvd_of_coprime",
+    "BealCongr.mod_eq",
+    "BealCongr.cong_3_4_13_C_mod13",
+    "BealCongr.cong_3_4_23_C_mod13",
+    "BealCongr.cong_3_4_13_A_mod53",
+    "BealCongr.cong_3_4_23_A_mod277",
+    "BealCongr.cong_3_5_7_C_mod31",
+    "BealCongr.cong_3_5_7_A_mod71",
+    "BealCongr.cong_3_5_7_B_mod43",
+    "BealCongr.cong_3_5_11_C_mod31",
+    "BealCongr.cong_3_5_11_B_mod67",
+    "BealBakerBound.baker_bound_3_5_19",
+    "BealSieve.mordell_i",
+    "BealAbc.abc_sharp",
+    "BealPartial.bealConjecture_of_reduced"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 8,
+      "without_module": [
+        "BealAbc.lean",
+        "BealBaker.lean",
+        "BealBakerBound.lean",
+        "BealCongr.lean",
+        "BealLocal.lean",
+        "BealPartial.lean",
+        "BealSieve.lean",
+        "BealTorsion.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BealTorsion.pow_not_dvd": "∀ {a b m : ℕ}, a.gcd b = 1 → 2 ≤ b → 1 ≤ m → ¬b ^ (2 * m) ∣ a",
+      "BealTorsion.not_dvd_of_coprime": "∀ {a b : ℕ}, a.gcd b = 1 → 2 ≤ b → ¬b ∣ a",
+      "BealCongr.mod_eq": "∀ {A B C x y z l : ℕ},\n  A ^ x + B ^ y = C ^ z → ((A % l) ^ x % l + (B % l) ^ y % l) % l = (C % l) ^ z % l",
+      "BealCongr.cong_3_4_13_C_mod13": "∀ {A B C : ℕ}, A ^ 3 + B ^ 4 = C ^ 13 → C % 13 ∉ [7]",
+      "BealCongr.cong_3_4_23_C_mod13": "∀ {A B C : ℕ}, A ^ 3 + B ^ 4 = C ^ 23 → C % 13 ∉ [2]",
+      "BealCongr.cong_3_4_13_A_mod53": "∀ {A B C : ℕ}, A ^ 3 + B ^ 4 = C ^ 13 → A % 53 ∉ [5, 8, 10, 20, 26, 34, 41, 47, 51]",
+      "BealCongr.cong_3_4_23_A_mod277": "∀ {A B C : ℕ}, A ^ 3 + B ^ 4 = C ^ 23 → A % 277 ∉ [90, 191, 273]",
+      "BealCongr.cong_3_5_7_C_mod31": "∀ {A B C : ℕ}, A ^ 3 + B ^ 5 = C ^ 7 → C % 31 ∉ [14, 17]",
+      "BealCongr.cong_3_5_7_A_mod71": "∀ {A B C : ℕ}, A ^ 3 + B ^ 5 = C ^ 7 → A % 71 ∉ [2, 18, 33, 38, 53, 69]",
+      "BealCongr.cong_3_5_7_B_mod43": "∀ {A B C : ℕ}, A ^ 3 + B ^ 5 = C ^ 7 → B % 43 ∉ [18, 19, 24, 25]",
+      "BealCongr.cong_3_5_11_C_mod31": "∀ {A B C : ℕ}, A ^ 3 + B ^ 5 = C ^ 11 → C % 31 ∉ [10, 21]",
+      "BealCongr.cong_3_5_11_B_mod67": "∀ {A B C : ℕ}, A ^ 3 + B ^ 5 = C ^ 11 → B % 67 ∉ [4, 11, 21, 46, 56, 63]",
+      "BealBakerBound.baker_bound_3_5_19": "BealBaker.BakerAbc →\n  ∀ {A B C x y z : ℕ},\n    0 < A →\n      0 < B →\n        3 ≤ x →\n          3 ≤ y →\n            3 ≤ z →\n              x * y * z = 285 →\n                x * y + y * z + z * x = 167 → A ^ x + B ^ y = C ^ z → A.gcd (B.gcd C) = 1 → C ^ z < 10 ^ 56",
+      "BealSieve.mordell_i": "∀ {A B C : ℤ} {m r : ℕ},\n  C ≠ 0 → A ^ 3 + B ^ 4 = C ^ (6 * m + r) → (↑B ^ 2 / ↑C ^ (3 * m)) ^ 2 = (-↑A / ↑C ^ (2 * m)) ^ 3 + ↑C ^ r",
+      "BealAbc.abc_sharp": "∀ {A B C x y z : ℕ},\n  A ≠ 0 →\n    B ≠ 0 →\n      x ≠ 0 → y ≠ 0 → z ≠ 0 → A ^ x + B ^ y = C ^ z → (A * B * C) ^ (x * y * z) < (C ^ z) ^ (x * y + y * z + z * x)",
+      "BealPartial.bealConjecture_of_reduced": "(∀ (p q r : ℕ),\n    p = 4 ∨ Nat.Prime p ∧ Odd p →\n      q = 4 ∨ Nat.Prime q ∧ Odd q → r = 4 ∨ Nat.Prime r ∧ Odd r → BealPartial.BealFor p q r) →\n  BealPartial.bealConjecture"
+    },
+    "map_sha256": "aec1004ea5c7503fa0f15f9cfc5f6aa57a62a107cacf49c3039dca1716975227",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 37,
+      "edges": 60,
+      "external_refs": 701,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 99,
+      "build_s": 229
+    },
+    "external": {
+      "Mathlib.Algebra": 198,
+      "Mathlib.Tactic": 127,
+      "Init.Prelude": 102,
+      "Mathlib.Data": 96,
+      "Init.Data": 79,
+      "Init.Omega": 36,
+      "Mathlib.Order": 32,
+      "Init.Core": 18,
+      "Mathlib.Analysis": 7,
+      "Init.SimpLemmas": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795909604736,
+  "done_at": 1795909995522,
+  "title": null,
+  "about": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

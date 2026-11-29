@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.GuruswamiLeeConj24",
+  "theorem_names": [
+    "OpenMath.GuruswamiLeeConj24.guruswami_lee_conjecture_2_4",
+    "OpenMath.GuruswamiLeeConj24.guruswami_lee_conjecture_2_4_unique_maximizer",
+    "OpenMath.JuknaIndClique.corollary2_disjoint_clique_pair_collision",
+    "OpenMath.JuknaIndClique.corollary2_exists_cross_nonedge",
+    "OpenMath.KptWronskianRoots.not_kpt_section6_open_question",
+    "OpenMath.KptWronskianRoots.not_kpt_section6_open_question_polynomial",
+    "OpenMath.NordstromRazborovConj1.corollary_general_bound",
+    "OpenMath.NordstromRazborovConj1.nordstrom_razborov_conjecture_1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

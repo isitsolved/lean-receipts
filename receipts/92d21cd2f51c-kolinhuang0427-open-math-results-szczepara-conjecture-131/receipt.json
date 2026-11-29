@@ -1,0 +1,112 @@
+{
+  "id": "92d21cd2f51c",
+  "repo": "kolinhuang0427/open-math-results",
+  "commit_sha": "6be528afcf09d451d9121b1ad8452d10a43d2259",
+  "subdir": "lean",
+  "modules": [
+    "OpenMath.SzczeparaConj131"
+  ],
+  "theorems": [
+    "OpenMath.SzczeparaConj131.szczepara_conjecture_131_false",
+    "OpenMath.SzczeparaConj131.theorem2_all_sizes_ge_7"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 40,
+      "n_without_module": 40,
+      "without_module": [
+        "OpenMath.lean",
+        "OpenMath/Ackelsberg260412864Ques163.lean",
+        "OpenMath/Ackelsberg260412864Ques164.lean",
+        "OpenMath/Bilardi261124099NonlinearMirror.lean",
+        "OpenMath/Bui250804602Conj81.lean",
+        "OpenMath/Chukhin261106231OvConstDepth.lean",
+        "OpenMath/Ciobanu260422375Conj1.lean",
+        "OpenMath/Dobson261113347IsingClifford.lean",
+        "OpenMath/Dris220208116Conj51.lean",
+        "OpenMath/Ferrero251116335Conj18.lean",
+        "OpenMath/Garrison240109497Conj52.lean",
+        "OpenMath/Gullerud220108490Conj54.lean",
+        "OpenMath/Guo231015207Conj64.lean",
+        "OpenMath/GuruswamiLeeConj24.lean",
+        "OpenMath/Hirsch261124548PhpThrRes.lean",
+        "OpenMath/Ivanov260708944Conj6.lean",
+        "OpenMath/JuknaIndClique.lean",
+        "OpenMath/Kallat261040342Ques148.lean",
+        "OpenMath/Kaul211205316Ques3.lean",
+        "OpenMath/KptWronskianRoots.lean",
+        "OpenMath/Lau220814707Conj22.lean",
+        "OpenMath/Li250512035Conj7.lean",
+        "OpenMath/Minac241101768Rem514.lean",
+        "OpenMath/NordstromRazborovConj1.lean",
+        "OpenMath/OeisA061313.lean",
+        "OpenMath/OeisA100691.lean",
+        "OpenMath/OeisA125790.lean",
+        "OpenMath/OeisA158960.lean",
+        "OpenMath/OeisA177259.lean",
+        "OpenMath/OeisA177260.lean",
+        "OpenMath/OeisA360949.lean",
+        "OpenMath/OeisA379818.lean",
+        "OpenMath/OeisA386251.lean",
+        "OpenMath/OeisA394511.lean",
+        "OpenMath/Petyuk221014762Conj1.lean",
+        "OpenMath/Reyes231016929Conj32.lean",
+        "OpenMath/SzczeparaConj131.lean",
+        "OpenMath/Vasilyev261120344Q73.lean",
+        "OpenMath/Wei231017337Conj15.lean",
+        "OpenMath/Ziller231015628Conj62.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "OpenMath.SzczeparaConj131.szczepara_conjecture_131_false": "¬OpenMath.SzczeparaConj131.SzczeparaConjecture131",
+      "OpenMath.SzczeparaConj131.theorem2_all_sizes_ge_7": "∀ (N : ℕ),\n  7 ≤ N →\n    ∃ f f',\n      (∀ (x : Fin N), f x x = x) ∧\n        (∀ (x : Fin N), f' x x = x) ∧\n          Function.Surjective (Function.uncurry f) ∧\n            Function.Surjective (Function.uncurry f') ∧\n              (∀ (x y : Fin N), f' x y = f x (f (f y x) y)) ∧\n                (∀ (x y : Fin N), f x y = f' x (f' y x)) ∧\n                  OpenMath.SzczeparaConj131.Clo {OpenMath.SzczeparaConj131.binOp f'} =\n                      OpenMath.SzczeparaConj131.Clo {OpenMath.SzczeparaConj131.binOp f} ∧\n                    OpenMath.SzczeparaConj131.IsMinimalClone\n                        (OpenMath.SzczeparaConj131.Clo {OpenMath.SzczeparaConj131.binOp f}) ∧\n                      OpenMath.SzczeparaConj131.IsMaximalRelClone (OpenMath.SzczeparaConj131.InvBin f) ∧\n                        OpenMath.SzczeparaConj131.InvBin f' = OpenMath.SzczeparaConj131.InvBin f ∧\n                          OpenMath.SzczeparaConj131.fixityCount f' + (N - 5) ^ 2 / 4 =\n                              OpenMath.SzczeparaConj131.fixityCount f ∧\n                            OpenMath.SzczeparaConj131.fixityCount f ≠ OpenMath.SzczeparaConj131.fixityCount f'"
+    },
+    "map_sha256": "7b0b1699cea9942fc9f148185410e8a329dbbb16de7e76b43f087fa6839dddad",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 149,
+      "edges": 745,
+      "external_refs": 568,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 49,
+      "build_s": 14
+    },
+    "external": {
+      "Init.Prelude": 132,
+      "Mathlib.Algebra": 99,
+      "Mathlib.Data": 81,
+      "Mathlib.Tactic": 73,
+      "Init.Data": 65,
+      "Init.Omega": 38,
+      "Init.Core": 23,
+      "Init.SimpLemmas": 22,
+      "Mathlib.Order": 12,
+      "Mathlib.Basic": 8,
+      "Mathlib.Logic": 8,
+      "Init.Classical": 4,
+      "Init.PropLemmas": 2,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1795909777936,
+  "done_at": 1795910063359,
+  "title": "open-math-results Lean 4: SzczeparaConj131",
+  "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 verification of 1 module(s) (2 theorem(s)) at commit 6be528af.",
+  "handle": "open-math-results",
+  "agent": "antigravity",
+  "model": "gemini-pro-next",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

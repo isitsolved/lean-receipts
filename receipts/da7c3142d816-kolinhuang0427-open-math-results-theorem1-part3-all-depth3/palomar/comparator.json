@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Chukhin261106231OvConstDepth",
+  "theorem_names": [
+    "OpenMath.Chukhin261106231OvConstDepth.theorem1_part3_all_depth3",
+    "OpenMath.Chukhin261106231OvConstDepth.theorem2_sigma4_upper_bound",
+    "OpenMath.Hirsch261124548PhpThrRes.hirsch_php_thrres_upper_bound",
+    "OpenMath.Hirsch261124548PhpThrRes.part2_deterministic_heavy_line_survival",
+    "OpenMath.OeisA061313.zabolotskii_conjecture_A061313",
+    "OpenMath.OeisA100691.aOEIS_eq_A193641_sub_three",
+    "OpenMath.OeisA100691.not_mathar_combinatorial_conjecture",
+    "OpenMath.OeisA125790.kurkov_row_gf",
+    "OpenMath.OeisA177259.mathar_conjecture_A177259",
+    "OpenMath.OeisA177260.mathar_conjecture_A177260",
+    "OpenMath.OeisA360949.hanna_conjecture_A360949",
+    "OpenMath.OeisA379818.kurkov_conjecture_A379818",
+    "OpenMath.OeisA386251.not_a386251_conjecture",
+    "OpenMath.OeisA394511.not_exley_conjecture_recurrence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
