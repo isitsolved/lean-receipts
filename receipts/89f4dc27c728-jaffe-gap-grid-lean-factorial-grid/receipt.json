@@ -1,0 +1,79 @@
+{
+  "id": "89f4dc27c728",
+  "repo": "zip:jaffe-gap-grid-lean.zip",
+  "commit_sha": "8d9b1290a6409804e4c5546ade9e049b08bd4d28ec19b48cdf0c9a174df0f23e",
+  "subdir": ".",
+  "modules": [
+    "Jaffe"
+  ],
+  "theorems": [
+    "Jaffe.factorial_grid",
+    "Jaffe.uniform_lower_bound",
+    "Jaffe.factor_four_gap",
+    "Jaffe.conjecture72",
+    "Jaffe.counterexample_gaps",
+    "Jaffe.successor_examples"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Jaffe.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Jaffe.factorial_grid": "∀ (L a b : ℕ),\n  a.Coprime b →\n    have M := (L + 2).factorial;\n    ∃ F,\n      Function.Injective F ∧\n        ∀ (z : Fin (b / M) × Fin (a / M)),\n          L * a * b ≤ F z ∧ F z < (L + 2) * a * b ∧ M ∣ F z ∧ ¬Jaffe.PrimitiveRep a b (F z)",
+      "Jaffe.uniform_lower_bound": "∀ (L a b g : ℕ),\n  (L + 2).factorial ≤ a → (L + 2).factorial ≤ b → a.Coprime b → Jaffe.GreatestGap a b g → L * a * b ≤ g",
+      "Jaffe.factor_four_gap": "∀ (a b : ℕ), 2 ≤ a → 2 ≤ b → a.Coprime b → Jaffe.FourGap a b",
+      "Jaffe.conjecture72": "∀ (a b g : ℕ), 2 ≤ a → 2 ≤ b → a.Coprime b → Jaffe.GreatestGap a b g → 4 * (a * b - a - b) ≤ g",
+      "Jaffe.counterexample_gaps": "¬Jaffe.PrimitiveRep 770 3 13090 ∧\n  ¬Jaffe.PrimitiveRep 770 9 82110 ∧ ¬Jaffe.PrimitiveRep 1120 3 20570 ∧ ¬Jaffe.PrimitiveRep 1120 9 129030",
+      "Jaffe.successor_examples": "IsLeast {k | 3 < k ∧ k.Coprime 770} 9 ∧ IsLeast {k | 3 < k ∧ k.Coprime 1120} 9"
+    },
+    "map_sha256": "849bb8ab3368d8aa48345bf3f5c04574a03df54a5940306ce8a0459bb9802432",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 106,
+      "edges": 297,
+      "external_refs": 422,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 195,
+      "build_s": 52
+    },
+    "external": {
+      "Mathlib.Algebra": 95,
+      "Init.Prelude": 83,
+      "Init.Data": 71,
+      "Mathlib.Tactic": 58,
+      "Init.Omega": 43,
+      "Mathlib.Data": 33,
+      "Mathlib.Order": 21,
+      "Init.Core": 12,
+      "Mathlib.Analysis": 3,
+      "Init.SimpLemmas": 2,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1795996839800,
+  "done_at": 1795997145143,
+  "title": "Macroscopic intervals of missing primitive Frobenius representations",
+  "about": "A grid of distinct gaps above any fixed multiple of ab, a diverging lower bound for the greatest gap, and a reconstruction of Jaffe’s factor-four inequality.",
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

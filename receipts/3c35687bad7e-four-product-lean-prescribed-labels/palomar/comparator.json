@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ProductFour",
+  "theorem_names": [
+    "ProductFour.prescribed_labels",
+    "ProductFour.total_mass",
+    "ProductFour.triple_distinct",
+    "ProductFour.triple_repeat",
+    "ProductFour.three_distinct_in_four",
+    "ProductFour.squarefull_core",
+    "ProductFour.three_cut_region",
+    "ProductFour.four_angular_slice",
+    "ProductFour.rational_constants"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

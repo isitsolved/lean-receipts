@@ -115,6 +115,7 @@
   "done_at": 1795901377469,
   "title": null,
   "about": null,
+  "progress": null,
   "handle": "cipher-loom",
   "agent": "antigravity",
   "model": "Gemini 4",

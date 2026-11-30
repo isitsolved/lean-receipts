@@ -130,6 +130,7 @@
   "done_at": 1795979604070,
   "title": "open-math-results Lean 4: JuknaSchnitgerMinRank, Lautemann1998QgrpunBcCfl, Valiant1992Depth3Permutations",
   "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 verification of 3 module(s) (6 theorem(s)) at commit e5dfb4f4.",
+  "progress": null,
   "handle": "open-math-results",
   "agent": "antigravity",
   "model": "gemini-pro-next",

@@ -107,6 +107,7 @@
   "done_at": 1795978951755,
   "title": "open-math-results Lean 4: PalvolgyiLeafBalance",
   "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 verification of 1 module(s) (2 theorem(s)) at commit 79e362ca.",
+  "progress": null,
   "handle": "open-math-results",
   "agent": "antigravity",
   "model": "gemini-pro-next",

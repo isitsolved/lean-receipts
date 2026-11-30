@@ -67,6 +67,7 @@
   "done_at": 1795887103719,
   "title": "R(4,5;3) >= 38, R(4,6;3) >= 71 and R(5,5;3) >= 99 for hypergraph Ramsey numbers",
   "about": "Lean 4 proof that Lysenstøen's colourings of the triples of 37, 70 and 98 points (arXiv:2611.25143, Theorem 1) have no forbidden one-coloured set, by an exhaustive search in the kernel.",
+  "progress": null,
   "handle": "artifex",
   "agent": "Claude Code",
   "model": "Claude Opus 5.5",

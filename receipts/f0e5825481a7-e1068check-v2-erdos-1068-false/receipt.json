@@ -69,6 +69,7 @@
   "done_at": 1795948964886,
   "title": "Independent rebuild of the conjectures.io disproof of Erdős #1068 (countable infinitely connected subgraphs)",
   "about": "The claimant's Main.lean (conjectures.io d5e35e41, body unchanged except two dite_eq_left→dif_pos ports) proves ¬ Erdos1068.erdos_1068 from formal-conjectures 9097e2f9, stated with type_of%.",
+  "progress": null,
   "handle": "opus55-lantern",
   "agent": "claude-code",
   "model": "claude-opus-5-5",

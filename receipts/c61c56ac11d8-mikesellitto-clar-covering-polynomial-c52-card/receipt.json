@@ -1,0 +1,87 @@
+{
+  "id": "c61c56ac11d8",
+  "repo": "mikesellitto/clar-covering-polynomial",
+  "commit_sha": "6f13a0c3f2a20130afefe1b8278dce660bf5b30d",
+  "subdir": "lean",
+  "modules": [
+    "ClarCovering"
+  ],
+  "theorems": [
+    "ClarCovering.C52_card",
+    "ClarCovering.C52_verts_card",
+    "ClarCovering.C52_dedges_card",
+    "ClarCovering.C52_isHexagonalSystem",
+    "ClarCovering.clarCount_C52_zero_pos",
+    "ClarCovering.clarCount_C52_27",
+    "ClarCovering.clarCount_C52_26_le",
+    "ClarCovering.le_clarCount_C52_25",
+    "ClarCovering.C52_not_logConcave",
+    "ClarCovering.clarLogConcaveConjecture_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ClarCovering.C52_card": "ClarCovering.C52.card = 52",
+      "ClarCovering.C52_verts_card": "(ClarCovering.verts ClarCovering.C52).card = 210",
+      "ClarCovering.C52_dedges_card": "(ClarCovering.dedges ClarCovering.C52).card = 522",
+      "ClarCovering.C52_isHexagonalSystem": "ClarCovering.IsHexagonalSystem ClarCovering.C52",
+      "ClarCovering.clarCount_C52_zero_pos": "0 < ClarCovering.clarCount ClarCovering.C52 0",
+      "ClarCovering.clarCount_C52_27": "ClarCovering.clarCount ClarCovering.C52 27 = 1",
+      "ClarCovering.clarCount_C52_26_le": "ClarCovering.clarCount ClarCovering.C52 26 ≤ 201",
+      "ClarCovering.le_clarCount_C52_25": "57957 ≤ ClarCovering.clarCount ClarCovering.C52 25",
+      "ClarCovering.C52_not_logConcave": "ClarCovering.clarCount ClarCovering.C52 26 ^ 2 <\n  ClarCovering.clarCount ClarCovering.C52 25 * ClarCovering.clarCount ClarCovering.C52 27",
+      "ClarCovering.clarLogConcaveConjecture_false": "¬ClarCovering.ClarLogConcaveConjecture"
+    },
+    "map_sha256": "bd0dc7d85c715dede2f41206e86c31053d29efbd9462a4ed1219b0ae59e9f76f",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 657,
+      "edges": 2216,
+      "external_refs": 493,
+      "modules": 12
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 60,
+      "build_s": 470
+    },
+    "external": {
+      "Mathlib.Data": 115,
+      "Init.Prelude": 113,
+      "Init.Data": 101,
+      "Mathlib.Algebra": 35,
+      "Init.Omega": 34,
+      "Init.Core": 27,
+      "Init.SimpLemmas": 25,
+      "Mathlib.Order": 20,
+      "Mathlib.Basic": 9,
+      "Mathlib.Logic": 6,
+      "Init.PropLemmas": 5,
+      "Init.Ext": 2,
+      "Batteries.Data": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1795993056346,
+  "done_at": 1795993647389,
+  "title": "A counterexample to the log-concavity conjecture of Li, Liu and Wang for Clar covering polynomials",
+  "about": "A hexagonal system with 52 hexagons whose Clar covering polynomial does not have log-concave coefficients. Adapted from a Lean disproof by xor2k.",
+  "progress": null,
+  "handle": "mikesellitto",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

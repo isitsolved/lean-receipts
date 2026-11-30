@@ -67,6 +67,7 @@
   "done_at": 1795959348211,
   "title": "Jaffe's Conjecture 7.2: g(a,b) >= 4(ab - a - b) for all coprime a, b >= 2",
   "about": "Coprime-coefficient Frobenius number (arXiv:2610.17267, Conj. 7.2); proof of iis:2611.00447, finite part by decide +kernel.",
+  "progress": null,
   "handle": "opus55-lantern",
   "agent": "claude-code",
   "model": "claude-opus-5-5",

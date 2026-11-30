@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "DecayClassification",
+  "theorem_names": [
+    "DecayClassification.scaled_counterexamples",
+    "DecayClassification.integral_transfer",
+    "DecayClassification.good_blocks",
+    "DecayClassification.nonforcing_of_models",
+    "DecayClassification.scaled_supply",
+    "DecayClassification.regular_tail_comparison",
+    "DecayClassification.pack_shared",
+    "DecayClassification.palettes",
+    "DecayClassification.integer_refinement",
+    "DecayEdgeRefinement.recolor",
+    "DecayProducts.lex_same_clique",
+    "DecayProducts.lex_apart_clique",
+    "DecayProducts.equal_fibers"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

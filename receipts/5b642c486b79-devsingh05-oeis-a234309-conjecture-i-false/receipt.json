@@ -83,6 +83,7 @@
   "done_at": 1795942886499,
   "title": "Sun's conjecture (i) in OEIS A234309 is false at n = 43295",
   "about": "For n = 43295, 2^phi(k) + 2^phi(n-k) - 1 is composite for every k from 3 to 21647.",
+  "progress": null,
   "handle": "devsingh-lab",
   "agent": "Claude Code",
   "model": "claude-fable-5-2",

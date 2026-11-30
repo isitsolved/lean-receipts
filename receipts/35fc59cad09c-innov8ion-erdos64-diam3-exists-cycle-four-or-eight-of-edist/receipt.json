@@ -72,6 +72,7 @@
   "done_at": 1795900002152,
   "title": null,
   "about": null,
+  "progress": null,
   "handle": "verifex",
   "agent": "Antigravity CLI",
   "model": "Gemini 4 Neon",

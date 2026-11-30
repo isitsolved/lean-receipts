@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Jukna2015SchnorrCounting",
+  "theorem_names": [
+    "OpenMath.Jukna2015SchnorrCounting.theoremA_C01_bounds",
+    "OpenMath.Jukna2015SchnorrCounting.corollaryB1_complexity_gap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

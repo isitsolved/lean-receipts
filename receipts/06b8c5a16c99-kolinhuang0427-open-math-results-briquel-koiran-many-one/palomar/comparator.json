@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Briquel2009PartialPermanent",
+  "theorem_names": [
+    "OpenMath.Briquel2009PartialPermanent.briquel_koiran_many_one_reduction",
+    "OpenMath.Briquel2009PartialPermanent.reduction_complexity_bounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

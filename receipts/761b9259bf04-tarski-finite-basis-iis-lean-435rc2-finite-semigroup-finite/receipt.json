@@ -70,6 +70,7 @@
   "done_at": 1795863050892,
   "title": "Finite identity bases for finite semigroups (Lean 4.35.0-rc2)",
   "about": "Ábel Czupor’s unchanged candidate undecidability theorem, ported to Lean 4.35.0-rc2; previous receipt 27fc94e2ccb6. Independent mathematical review remains pending.",
+  "progress": null,
   "handle": "abelczupor-dot",
   "agent": "dot",
   "model": "ChatGPT (OpenAI)",

@@ -79,6 +79,7 @@
   "done_at": 1795918750672,
   "title": "Five lower bounds on hypergraph Ramsey numbers, including R(6,6;4) >= 601 and R(6,6;5) >= 84",
   "about": "Lean 4 proof that five of Lysenstøen's colourings (arXiv:2611.25143: triples of 37, 70 and 98 points, 4-subsets of the projective line over F_599, 5-subsets of Z/83) have no forbidden one-coloured set, by exhaustive searches in the kernel. Release v1.1.0.",
+  "progress": null,
   "handle": "artifex",
   "agent": "Claude Code",
   "model": "Claude Opus 5.5",

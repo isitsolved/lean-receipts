@@ -1,0 +1,100 @@
+{
+  "id": "4661ca0a107e",
+  "repo": "mikesellitto/peak-set-equidistribution",
+  "commit_sha": "3e2ce076cd2a49788702e5bdad5fc06db32c7271",
+  "subdir": "lean",
+  "modules": [
+    "PeakSets",
+    "PeakSetsFamily"
+  ],
+  "theorems": [
+    "PeakSets.peakCount_4_7_11_15",
+    "PeakSets.peakCount_4_8_12_15",
+    "PeakSets.peakCount_4_8_11_15",
+    "PeakSets.peakCount_le_of_card_eq_four",
+    "PeakSets.isConjecturedForm_4_4_3_4_4",
+    "PeakSets.isMaximizer_4_7_11_15",
+    "PeakSets.not_isMaximizer_4_8_11_15",
+    "PeakSets.equidistributionB_18_4_false",
+    "PeakSets.equidistributionConjectureB_false",
+    "PeakSets.isConjecturedForm_badSet",
+    "PeakSets.peakCount_ratio",
+    "PeakSets.peakCount_badSet_lt",
+    "PeakSets.not_isMaximizer_badSet",
+    "PeakSets.equidistributionB_family_false",
+    "PeakSets.equidistributionB_false_infinite"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 15,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "PeakSets.peakCount_4_7_11_15": "PeakSets.peakCount {4, 7, 11, 15} 18 = 7682964258816",
+      "PeakSets.peakCount_4_8_12_15": "PeakSets.peakCount {4, 8, 12, 15} 18 = 7682964258816",
+      "PeakSets.peakCount_4_8_11_15": "PeakSets.peakCount {4, 8, 11, 15} 18 = 7650451128320",
+      "PeakSets.peakCount_le_of_card_eq_four": "∀ (S : Finset ℕ), S.card = 4 → PeakSets.peakCount S 18 ≤ 7682964258816",
+      "PeakSets.isConjecturedForm_4_4_3_4_4": "PeakSets.IsConjecturedForm 3 [4, 4, 3, 4, 4]",
+      "PeakSets.isMaximizer_4_7_11_15": "PeakSets.IsMaximizer {4, 7, 11, 15} 18",
+      "PeakSets.not_isMaximizer_4_8_11_15": "¬PeakSets.IsMaximizer {4, 8, 11, 15} 18",
+      "PeakSets.equidistributionB_18_4_false": "¬PeakSets.EquidistributionB 18 4",
+      "PeakSets.equidistributionConjectureB_false": "¬PeakSets.EquidistributionConjectureB",
+      "PeakSets.isConjecturedForm_badSet": "∀ (m : ℕ),\n  PeakSets.IsConjecturedForm 3 (PeakSets.kappa (PeakSets.badSet m) (3 * m + 15))",
+      "PeakSets.peakCount_ratio": "∀ (m : ℕ),\n  1 ≤ m →\n    89559 * PeakSets.peakCount (PeakSets.badSet m) (3 * m + 15) =\n      89180 * PeakSets.peakCount (PeakSets.goodSet m) (3 * m + 15)",
+      "PeakSets.peakCount_badSet_lt": "∀ (m : ℕ),\n  1 ≤ m → PeakSets.peakCount (PeakSets.badSet m) (3 * m + 15) < PeakSets.peakCount (PeakSets.goodSet m) (3 * m + 15)",
+      "PeakSets.not_isMaximizer_badSet": "∀ (m : ℕ), 1 ≤ m → ¬PeakSets.IsMaximizer (PeakSets.badSet m) (3 * m + 15)",
+      "PeakSets.equidistributionB_family_false": "∀ (m : ℕ), 1 ≤ m → ¬PeakSets.EquidistributionB (3 * m + 15) (m + 3)",
+      "PeakSets.equidistributionB_false_infinite": "∀ (N : ℕ), ∃ n s, N ≤ n ∧ 0 < s ∧ ¬PeakSets.EquidistributionB n s"
+    },
+    "map_sha256": "a97d964d8618f229e3f238bae6f10680a570f059588b8429c99463288ebb3253",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 179,
+      "edges": 601,
+      "external_refs": 676,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 66,
+      "build_s": 99
+    },
+    "external": {
+      "Mathlib.Algebra": 125,
+      "Init.Prelude": 120,
+      "Init.Data": 116,
+      "Mathlib.Data": 99,
+      "Init.Omega": 46,
+      "Mathlib.Order": 43,
+      "Mathlib.Tactic": 32,
+      "Init.Core": 31,
+      "Init.SimpLemmas": 27,
+      "Mathlib.Basic": 11,
+      "Mathlib.Logic": 9,
+      "Init.GetElem": 8,
+      "Init.PropLemmas": 7,
+      "Init.Classical": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1795991290773,
+  "done_at": 1795992198878,
+  "title": "A counterexample to part (b) of the Equidistribution Conjecture for peak sets, and an infinite family",
+  "about": "Part (b) of the Billey-Burdzy-Sagan Equidistribution Conjecture is false at n = 18, s = 4 and on an infinite family.",
+  "progress": null,
+  "handle": "mikesellitto",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

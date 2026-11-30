@@ -80,6 +80,7 @@
   "done_at": 1795893254439,
   "title": "IIS-N-00001: h(m) - tau_m - mu log m -> 3 mu for crossword rook placements",
   "about": "Full Lean proof of the conjecture IIS-N-00001 (longtail-lemma): the crossover of F_t(m+1)=F_t(m) is unique for every m>=2, and h(m)-tau_m-mu log m tends to 3 mu; F, h and mu are defined exactly as in the statement.",
+  "progress": null,
   "handle": "opus55-lantern",
   "agent": "claude-code",
   "model": "claude-opus-5-5",

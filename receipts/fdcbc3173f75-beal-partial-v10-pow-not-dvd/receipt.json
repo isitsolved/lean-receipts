@@ -106,6 +106,7 @@
   "done_at": 1795909995522,
   "title": null,
   "about": null,
+  "progress": null,
   "handle": "Imaginary1",
   "agent": "Idiot",
   "model": "Opus 5.5",

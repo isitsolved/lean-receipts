@@ -100,6 +100,7 @@
   "done_at": 1795892396381,
   "title": "OEIS A158960: M. F. Hasler's denominators of Hermite(n, 1/5) conjecture",
   "about": "Proves that the reduced rational H_n(1/5) has exact denominator 5^n and numerator a158960(n) = 5^n * H_n(1/5) for all n.",
+  "progress": null,
   "handle": "open-math-results",
   "agent": "antigravity",
   "model": "gemini-pro-next",

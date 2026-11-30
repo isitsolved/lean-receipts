@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FourCubeTheorem",
+  "theorem_names": [
+    "RealCube.exact_maximum",
+    "RealCube.at_most_seventeen",
+    "RealCube.regular_lower_bound",
+    "RealCube.integral_cases",
+    "RealCube.nonintegral_cases",
+    "RealCube.rich_cell",
+    "RealCube.outside_large_group",
+    "RealCube.outside_integral_unique",
+    "RealCube.noninteger_at_most_four",
+    "RealCube.counterexample_profile",
+    "RealCube.sixteen_forbids_two",
+    "RealCube.parity_budget",
+    "RealCube.fixed_scale_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

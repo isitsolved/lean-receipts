@@ -1,0 +1,102 @@
+{
+  "id": "664f92a27d87",
+  "repo": "mikesellitto/cd-index-boolean-lattice",
+  "commit_sha": "6ac6e311accba4369c6eccf9d5c7ff83fb41c430",
+  "subdir": "lean",
+  "modules": [
+    "CdIndex",
+    "CdIndexTwo"
+  ],
+  "theorems": [
+    "CdIndex.existsUnique_isCdIndex",
+    "CdIndex.conjecture1_2_3_5_false",
+    "CdIndex.conjecture1_false",
+    "CdIndex.strictlyBetterBalanced_5_5_4_6",
+    "CdIndex.beta_0_5_0_7_5_lt",
+    "CdIndex.conjecture3_false",
+    "CdIndex.specialCase_false",
+    "CdIndex.beta_14_2_8_0_3_lt",
+    "CdIndex.conjecture2_false",
+    "CdIndex.beta_rec",
+    "CdIndex.beta_2_j_2_2_2_lt",
+    "CdIndex.beta_2_2_2_j_2_lt",
+    "CdIndex.beta_j_2_8_0_3_lt",
+    "CdIndex.beta_0_5_0_j_5_lt",
+    "CdIndex.conjecture1_2_j_5_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 41,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "CdIndex.existsUnique_isCdIndex": "∀ (n : ℕ), 1 ≤ n → ∃! Φ, CdIndex.IsCdIndex n Φ",
+      "CdIndex.conjecture1_2_3_5_false": "¬CdIndex.Conjecture1For 2 3 5",
+      "CdIndex.conjecture1_false": "¬CdIndex.Conjecture1",
+      "CdIndex.strictlyBetterBalanced_5_5_4_6": "CdIndex.StrictlyBetterBalanced 5 5 4 6",
+      "CdIndex.beta_0_5_0_7_5_lt": "CdIndex.beta [0, 5, 0, 7, 5] < CdIndex.beta [0, 4, 0, 7, 6]",
+      "CdIndex.conjecture3_false": "¬CdIndex.Conjecture3",
+      "CdIndex.specialCase_false": "¬CdIndex.SpecialCase",
+      "CdIndex.beta_14_2_8_0_3_lt": "CdIndex.beta [14, 2, 8, 0, 3] < CdIndex.beta [14, 3, 8, 0, 2]",
+      "CdIndex.conjecture2_false": "¬CdIndex.Conjecture2",
+      "CdIndex.beta_rec": "∀ (M : List ℕ),\n  M ≠ [] →\n    M ≠ [0] →\n      CdIndex.beta M =\n        (List.map CdIndex.beta (CdIndex.decrements M)).sum + (List.map CdIndex.beta (CdIndex.merges M)).sum",
+      "CdIndex.beta_2_j_2_2_2_lt": "∀ (j : ℕ), 3 ≤ j → CdIndex.beta [2, j, 2, 2, 2] < CdIndex.beta [2, 2, j, 2, 2]",
+      "CdIndex.beta_2_2_2_j_2_lt": "∀ (j : ℕ), 3 ≤ j → CdIndex.beta [2, 2, 2, j, 2] < CdIndex.beta [2, 2, j, 2, 2]",
+      "CdIndex.beta_j_2_8_0_3_lt": "∀ (j : ℕ), 14 ≤ j → CdIndex.beta [j, 2, 8, 0, 3] < CdIndex.beta [j, 3, 8, 0, 2]",
+      "CdIndex.beta_0_5_0_j_5_lt": "∀ (j : ℕ), 7 ≤ j → CdIndex.beta [0, 5, 0, j, 5] < CdIndex.beta [0, 4, 0, j, 6]",
+      "CdIndex.conjecture1_2_j_5_false": "∀ (j : ℕ), 3 ≤ j → ¬CdIndex.Conjecture1For 2 j 5"
+    },
+    "map_sha256": "3fd8f34ebc55cfcee221206cd63b2662f29d19e6858535c5f6de4ddb81c169fd",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 251,
+      "edges": 1091,
+      "external_refs": 672,
+      "modules": 36
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 61,
+      "build_s": 256
+    },
+    "external": {
+      "Mathlib.Algebra": 180,
+      "Init.Prelude": 133,
+      "Init.Data": 105,
+      "Mathlib.Data": 56,
+      "Mathlib.Tactic": 45,
+      "Init.Omega": 38,
+      "Init.SimpLemmas": 30,
+      "Mathlib.Order": 23,
+      "Init.Core": 22,
+      "Mathlib.Logic": 13,
+      "Init.GetElem": 7,
+      "Mathlib.Basic": 6,
+      "Mathlib.LinearAlgebra": 6,
+      "Init.Classical": 3,
+      "Init.PropLemmas": 2,
+      "Mathlib.GroupTheory": 2,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1795991291283,
+  "done_at": 1795992521896,
+  "title": "Counterexamples to three conjectures of Mahajan on the cd-index of the Boolean lattice",
+  "about": "Conjectures 1, 2 and 3 of Mahajan (arXiv:math/0211390) are false; three infinite families of counterexamples.",
+  "progress": null,
+  "handle": "mikesellitto",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

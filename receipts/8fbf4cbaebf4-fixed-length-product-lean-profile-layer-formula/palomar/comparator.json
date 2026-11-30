@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ProductLayers",
+  "theorem_names": [
+    "ProductLayers.profile_layer_formula",
+    "ProductLayers.counted_lower_bound",
+    "ProductLayers.strict_barycentre_cut",
+    "ProductLayers.profile_lower_bound",
+    "ProductLayers.profile_equality",
+    "ProductLayers.prefix_injective",
+    "ProductLayers.layer_product",
+    "ProductLayers.layer_count",
+    "ProductLayers.main_dimensions"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

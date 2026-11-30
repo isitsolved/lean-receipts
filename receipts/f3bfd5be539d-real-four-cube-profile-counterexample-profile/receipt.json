@@ -1,0 +1,109 @@
+{
+  "id": "f3bfd5be539d",
+  "repo": "zip:real-four-cube-profile.zip",
+  "commit_sha": "b5f22a38ec4f708a5304e7e5556aac326abee336b48962004dbcebe9dce8999d",
+  "subdir": ".",
+  "modules": [
+    "AllRealCube"
+  ],
+  "theorems": [
+    "RealCube.counterexample_profile",
+    "RealCube.counterexample_side_cap",
+    "RealCube.sixteen_forbids_two",
+    "RealCube.two_scales_of_eleven",
+    "RealCube.nonintegral_budget",
+    "RealCube.parity_budget",
+    "RealCube.large_cube_restriction",
+    "RealCube.dominant_side",
+    "RealCube.at_most_sixteen_same_side",
+    "RealCube.incidence_lower",
+    "RealCube.small_edge_bound",
+    "RealCube.fixed_scale_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 14,
+      "without_module": [
+        "AllRealCube.lean",
+        "RealCubeBudget.lean",
+        "RealCubeCoverage.lean",
+        "RealCubeDominant.lean",
+        "RealCubeEdges.lean",
+        "RealCubeExpansion.lean",
+        "RealCubeGeometry.lean",
+        "RealCubeIncidence.lean",
+        "RealCubeIntersections.lean",
+        "RealCubeNeighbors.lean",
+        "RealCubeParity.lean",
+        "RealCubeResidues.lean",
+        "RealCubeSixteen.lean",
+        "RealCubeTable.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "RealCube.counterexample_profile": "∀ {S : RealCube.Host} {C : Finset RealCube.Cube},\n  RealCube.supported S C →\n    Finset.card S ≤ 81 →\n      C.card = 18 →\n        (∃ h ∈ Finset.image Prod.snd C, 7 ≤ (RealCube.sideGroup C h).card) ∧ ∀ h > 0, (RealCube.sideGroup C h).card ≤ 10",
+      "RealCube.counterexample_side_cap": "∀ {S : RealCube.Host} {C : Finset RealCube.Cube},\n  RealCube.supported S C → Finset.card S ≤ 81 → C.card = 18 → ∀ {h : ℝ}, 0 < h → (RealCube.sideGroup C h).card ≤ 10",
+      "RealCube.sixteen_forbids_two": "∀ (S A B : RealCube.Host) {h : ℝ},\n  0 < h →\n    RealCube.expansion 4 h A ⊆ S →\n      RealCube.expansion 4 (2 * h) B ⊆ S → Finset.card A = 16 → Finset.card B = 2 → Finset.card S ≤ 81 → False",
+      "RealCube.two_scales_of_eleven": "∀ {S : RealCube.Host} {C : Finset RealCube.Cube},\n  RealCube.supported S C →\n    Finset.card S ≤ 81 →\n      ∀ {h : ℝ}, 0 < h → 11 ≤ (RealCube.sideGroup C h).card → ∀ {c : RealCube.Cube}, c ∈ C → c.2 = h ∨ c.2 = 2 * h",
+      "RealCube.nonintegral_budget": "∀ {S A : RealCube.Host} {h k : ℝ},\n  0 < h →\n    0 < k →\n      ¬RealCube.integralStep h k →\n        ∀ (a : RealCube.Point 4),\n          RealCube.expansion 4 h A ⊆ S →\n            RealCube.vertices 4 k a ⊆ S →\n              0 < Finset.card A → Finset.card A ≤ 16 → 15 + RealCube.price 4 (Finset.card A) ≤ Finset.card S",
+      "RealCube.parity_budget": "∀ (S A B : RealCube.Host) {h : ℝ},\n  0 < h →\n    RealCube.expansion 4 h A ⊆ S →\n      RealCube.expansion 4 (2 * h) B ⊆ S →\n        7 ≤ Finset.card A →\n          Finset.card A ≤ 16 →\n            0 < Finset.card B →\n              Finset.card B ≤ 16 →\n                RealCube.price 4 (Finset.card B) + 1 + 7 * RealCube.beta (Finset.card A) ≤ Finset.card S",
+      "RealCube.large_cube_restriction": "∀ {h k : ℝ},\n  0 < h →\n    2 * h < k →\n      ∀ (A S : RealCube.Host) (a : RealCube.Point 4),\n        RealCube.expansion 4 h A ⊆ S →\n          RealCube.vertices 4 k a ⊆ S →\n            Finset.card S ≤ 81 →\n              (RealCube.expansion 4 h A).card ≤ 69 ∧ 12 ≤ (RealCube.vertices 4 k a \\ RealCube.expansion 4 h A).card",
+      "RealCube.dominant_side": "∀ {C : Finset RealCube.Cube} {S : Finset (RealCube.Point 4)},\n  RealCube.supported S C → C.card = 18 → S.card ≤ 81 → ∃ h ∈ Finset.image Prod.snd C, 7 ≤ (RealCube.sideGroup C h).card",
+      "RealCube.at_most_sixteen_same_side": "∀ {C : Finset RealCube.Cube} {S : Finset (RealCube.Point 4)},\n  RealCube.supported S C → S.card ≤ 81 → ∀ {h : ℝ}, 0 < h → (RealCube.sideGroup C h).card ≤ 16",
+      "RealCube.incidence_lower": "∀ (S : Finset (RealCube.Point 4)) (C : Finset RealCube.Cube),\n  S.card ≤ 81 → C.card = 18 → RealCube.supported S C → 1044 ≤ RealCube.pairs C C RealCube.overlap",
+      "RealCube.small_edge_bound": "∀ {h : ℝ},\n  0 < h →\n    ∀ (A : Finset (RealCube.Point 4)), A.card ≤ 6 → RealCube.pairs A A (RealCube.adj h) ≤ 2 * RealCube.edgeMax A.card",
+      "RealCube.fixed_scale_bound": "∀ d ≤ 4,\n  ∀ {h : ℝ},\n    0 < h → ∀ (A : Finset (RealCube.Point d)), A.card ≤ 18 → RealCube.price d A.card ≤ (RealCube.expansion d h A).card"
+    },
+    "map_sha256": "bf45a85ec504586e45ad0d3d40fd768d94904784f2169bcddd61fbd6a4078c5a",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 123,
+      "edges": 556,
+      "external_refs": 781,
+      "modules": 15
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 211,
+      "build_s": 450
+    },
+    "external": {
+      "Mathlib.Algebra": 182,
+      "Mathlib.Data": 165,
+      "Init.Prelude": 114,
+      "Mathlib.Tactic": 88,
+      "Init.Data": 66,
+      "Init.Omega": 48,
+      "Init.Core": 37,
+      "Mathlib.Order": 33,
+      "Init.SimpLemmas": 26,
+      "Init.GetElem": 6,
+      "Mathlib.Analysis": 6,
+      "Init.Classical": 4,
+      "Init.PropLemmas": 3,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796005487576,
+  "done_at": 1796006204316,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

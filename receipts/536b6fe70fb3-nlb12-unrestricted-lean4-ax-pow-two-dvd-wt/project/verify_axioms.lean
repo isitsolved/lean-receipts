@@ -1,0 +1,21 @@
+import NLB12Unrestricted
+
+#print axioms NLB12Unrestricted.ax_pow_two_dvd_wt
+#print axioms NLB12Unrestricted.ax_four_dvd_wt
+#print axioms NLB12Unrestricted.balanced_ax_sixteen_dvd_W
+#print axioms NLB12Unrestricted.balanced_ax_nonlinearity_bound
+#print axioms NLB12Unrestricted.balanced_12var_deg5_distH_bound
+#print axioms NLB12Unrestricted.wt_ge_of_even_on_flats
+#print axioms NLB12Unrestricted.ternary_half_spectrum_deficit
+#print axioms NLB12Unrestricted.caseB_subspace_deficit
+#print axioms NLB12Unrestricted.caseB_mod32_phase_correlation
+#print axioms NLB12Unrestricted.caseB_Q_zero_impossible
+#print axioms NLB12Unrestricted.caseB_linearQ_quadR3_low_rank_impossible
+#print axioms NLB12Unrestricted.caseB_linearQ_nonplateaued_r3_12var_impossible
+#print axioms NLB12Unrestricted.caseB_linearQ_nonzero_R3_0_impossible
+#print axioms NLB12Unrestricted.caseB_affineR3_low_rankQ_impossible
+#print axioms NLB12Unrestricted.caseA_Q_zero_impossible
+#print axioms NLB12Unrestricted.caseA_linearQ_flat_impossible
+#print axioms NLB12Unrestricted.caseA_linearQ_mod32_low_rank_impossible
+#print axioms NLB12Unrestricted.lift_unbalanced_to_balanced_delta8
+#print axioms NLB12Unrestricted.lift_g10_to_balanced_nl2012

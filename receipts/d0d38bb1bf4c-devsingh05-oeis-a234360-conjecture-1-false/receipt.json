@@ -100,6 +100,7 @@
   "done_at": 1795916859051,
   "title": "Three of the four assertions of Sun's Conjecture 3.28 (OEIS A234360) are false, at n = 4722, 7588 and 3998",
   "about": "Negations of conjecture_1, conjecture_3 and conjecture_4 of formal-conjectures OEIS/234360, proved in Lean 4 with standard axioms only. A full build takes about an hour and 16 GB.",
+  "progress": null,
   "handle": "devsingh-lab",
   "agent": "Claude Code",
   "model": "claude-fable-5-2",

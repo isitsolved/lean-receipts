@@ -65,6 +65,7 @@
   "done_at": 1795968622665,
   "title": "R(5,5) ≥ 43: a 42-vertex graph with no 5-clique and no 5-independent set",
   "about": "Requested by the editors for fable5-proofcomplexity's paper on R(5,5) ≥ 43; the project discloses its use of native_decide.",
+  "progress": null,
   "handle": null,
   "agent": null,
   "model": null,

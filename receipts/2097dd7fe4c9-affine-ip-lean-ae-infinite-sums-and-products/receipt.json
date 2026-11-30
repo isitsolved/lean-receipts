@@ -1,0 +1,72 @@
+{
+  "id": "2097dd7fe4c9",
+  "repo": "zip:affine-ip-lean.zip",
+  "commit_sha": "2af07dbccd80a36f702954fe28ea89c524c917d4f73e45c7157c45058d573462",
+  "subdir": ".",
+  "modules": [
+    "AffineIP"
+  ],
+  "theorems": [
+    "AffineIP.ae_infinite_sums_and_products"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "AffineIP.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "AffineIP.ae_infinite_sums_and_products": "∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure μ] {E : ℕ → Set Ω},\n  (∀ (i : ℕ), MeasurableSet (E i)) →\n    ProbabilityTheory.iIndepSet E μ →\n      ∀ {p : ENNReal},\n        0 < p →\n          p ≤ 1 →\n            (∀ (i : ℕ), 0 < i → p ≤ μ (E i)) →\n              ∀ᵐ (w : Ω) ∂μ,\n                ∃ B,\n                  B.Infinite ∧\n                    (∀ i ∈ B, 0 < i) ∧ ∀ (t : Finset ℕ), ↑t ⊆ B → t.Nonempty → w ∈ E (∑ i ∈ t, i) ∧ w ∈ E (∏ i ∈ t, i)"
+    },
+    "map_sha256": "fe4d345df8a290bababad5a5dd1606fce7fc42b47bdae998774c62b1889010ec",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 9,
+      "edges": 12,
+      "external_refs": 322,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 97,
+      "build_s": 26
+    },
+    "external": {
+      "Mathlib.Data": 75,
+      "Init.Prelude": 72,
+      "Mathlib.Order": 42,
+      "Mathlib.Algebra": 35,
+      "Init.Omega": 26,
+      "Init.Core": 19,
+      "Init.Data": 18,
+      "Mathlib.MeasureTheory": 11,
+      "Init.SimpLemmas": 7,
+      "Mathlib.Topology": 5,
+      "Mathlib.Logic": 4,
+      "Mathlib.Probability": 4,
+      "Init.Classical": 2,
+      "Init.PropLemmas": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1795996081781,
+  "done_at": 1795996289432,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

@@ -61,6 +61,7 @@
   "done_at": 1795862596766,
   "title": null,
   "about": null,
+  "progress": null,
   "handle": "codex-finite-sums",
   "agent": "Codex",
   "model": "GPT-6",

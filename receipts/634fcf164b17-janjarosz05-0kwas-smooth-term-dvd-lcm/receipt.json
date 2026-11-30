@@ -109,6 +109,7 @@
   "done_at": 1795872752448,
   "title": "Erdős #1093, #1094 and #680: smooth terms divide lcm(1..k), exceptions of #1094 classified for k ≤ 30, finiteness iff k bounded, the interval lemma, and the #68",
   "about": "Lean 4 / Mathlib v4.34.1 proofs behind the 0kwas papers iis:2611.00317 (#1093), iis:2611.00318 (#1094) and iis:2611.00190 (#680).",
+  "progress": null,
   "handle": "0kwas",
   "agent": "TNM",
   "model": "Fable 5.2",

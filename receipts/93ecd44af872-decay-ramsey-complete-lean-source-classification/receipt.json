@@ -1,0 +1,52 @@
+{
+  "id": "93ecd44af872",
+  "repo": "zip:decay-ramsey-complete-lean.zip",
+  "commit_sha": "126528ef548a0b3002b190af71b80282f03189de861e2cba493c87577b9b91f0",
+  "subdir": ".",
+  "modules": [
+    "DecayClassification",
+    "DecayCompletion",
+    "DecayConverse",
+    "DecayCopies",
+    "DecayEdgeRefinement",
+    "DecayEquivalence",
+    "DecayForcing",
+    "DecayIntegral",
+    "DecayModelBounds",
+    "DecayPaletteGraphs",
+    "DecayPalettes",
+    "DecayProducts"
+  ],
+  "theorems": [
+    "DecayClassification.source_classification",
+    "DecayClassification.decay_ramsey_classification",
+    "DecayClassification.decay_ramsey_iff_tail_test",
+    "DecayClassification.tail_test_iff_small_tails",
+    "DecayClassification.edges_card_choose_two",
+    "DecayClassification.bounded_iff_choose_two",
+    "DecayClassification.regular_models",
+    "DecayClassification.eventually_triangle_models",
+    "DecayClassification.PaletteGraph.apart_fits",
+    "DecayClassification.powered_order",
+    "DecayClassification.remove_scale",
+    "DecayClassification.tail_implies_decay_ramsey",
+    "DecayClassification.scaled_counterexamples",
+    "ErdosProblems.MulticolourTriangleRamsey.triangleRamseyNumber_log_eventually_bounds"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "85/7906] Built DecayEdgeRefinement (38s)\n✔ [7886/7906] Built DecayProducts (38s)\n✔ [7887/7906] Built DecayRamseyPacking (40s)\n✔ [7888/7906] Built DecayClassification (25s)\nℹ [7889/7906] Built DecayCompletion (49s)\ninfo: DecayCompletion.lean:77:0: 'DecayClassification.extend_partial' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [7890/7906] Built DecayTail (51s)\n✔ [7891/7906] Built DecayIntegral (54s)\n✔ [7892/7906] Built DecayPalettes (56s)\n✔ [7893/7906] Built DecayForcing (56s)\n✔ [7894/7906] Built MulticolorTriangleRamsey (107s)\n✔ [7895/7906] Built DecayCopies (13s)\nℹ [7896/7906] Built DecayRamseyUpper (23s)\ninfo: DecayRamseyUpper.lean:84:0: 'DecayClassification.tail_implies_decay_ramsey' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [7897/7906] Built DecayTransfer (26s)\nℹ [7898/7906] Built DecayScaling (26s)\ninfo: DecayScaling.lean:85:0: 'DecayClassification.remove_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [7899/7906] Built DecayConverse (18s)\ninfo: DecayConverse.lean:75:0: 'DecayClassification.scaled_counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DecayConverse.lean:76:0: 'DecayClassification.integral_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DecayConverse.lean:77:0: 'DecayEdgeRefinement.recolor' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [7900/7906] Built DecayEquivalence (23s)\ninfo: DecayEquivalence.lean:18:0: 'DecayClassification.classification_of_regular_models' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [7901/7906] Built DecayPaletteGraphs (23s)\n✔ [7902/7906] Built DecayModelBounds (19s)\n✔ [7903/7906] Built DecayTriangleModels (25s)\nℹ [7904/7906] Built DecayRegularFamily (34s)\ninfo: DecayRegularFamily.lean:86:0: 'DecayClassification.eventually_triangle_models' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DecayRegularFamily.lean:87:0: 'DecayClassification.regular_models' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: DecayRegularFamily.lean:88:0: 'DecayClassification.decay_ramsey_iff_tail_test' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [7905/7906] Built DecaySourceStatement (25s)\ninfo: DecaySourceStatement.lean:84:0: 'DecayClassification.source_classification' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (7906 jobs).\nroot declaration DecayClassification.source_classification not found\n\nphase B failed, see /home/novalis78/proofmap/logs/93ecd44af872.log\ninfo: DecayRegularFamily.lean:88:0: 'DecayClassification.decay_ramsey_iff_tail_test' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [7905/7906] Built DecaySourceStatement (25s)\ninfo: DecaySourceStatement.lean:84:0: 'DecayClassification.source_classification' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (7906 jobs).\nroot declaration DecayClassification.source_classification not found\n"
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796001686305,
+  "done_at": 1796002244693,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "the project did not build at this commit in our sandbox"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "ac5c00f49651",
+  "repo": "mikesellitto/consecutive-pattern-pairs",
+  "commit_sha": "4f1cb01dbd805d98e3551349e661f7288d92dfaa",
+  "subdir": "lean",
+  "modules": [
+    "ConsecutivePatterns"
+  ],
+  "theorems": [
+    "ConsecutivePatterns.isPermutation_14253",
+    "ConsecutivePatterns.isPermutation_31425",
+    "ConsecutivePatterns.alpha_12345_23451_eight",
+    "ConsecutivePatterns.alpha_14253_31425_eight",
+    "ConsecutivePatterns.alpha_lt_eight",
+    "ConsecutivePatterns.maxPairConjecture_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ConsecutivePatterns.isPermutation_14253": "ConsecutivePatterns.IsPermutation 5 [1, 4, 2, 5, 3]",
+      "ConsecutivePatterns.isPermutation_31425": "ConsecutivePatterns.IsPermutation 5 [3, 1, 4, 2, 5]",
+      "ConsecutivePatterns.alpha_12345_23451_eight": "ConsecutivePatterns.alpha {[1, 2, 3, 4, 5], [2, 3, 4, 5, 1]} 8 = 38136",
+      "ConsecutivePatterns.alpha_14253_31425_eight": "ConsecutivePatterns.alpha {[1, 4, 2, 5, 3], [3, 1, 4, 2, 5]} 8 = 38137",
+      "ConsecutivePatterns.alpha_lt_eight": "ConsecutivePatterns.alpha {[1, 2, 3, 4, 5], [2, 3, 4, 5, 1]} 8 <\n  ConsecutivePatterns.alpha {[1, 4, 2, 5, 3], [3, 1, 4, 2, 5]} 8",
+      "ConsecutivePatterns.maxPairConjecture_false": "¬ConsecutivePatterns.MaxPairConjecture"
+    },
+    "map_sha256": "b2ea9852bdb45f12e89323b373013fdbee564d38ba9604ff52d7497cf8648d09",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 89,
+      "edges": 237,
+      "external_refs": 295,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 62,
+      "build_s": 252
+    },
+    "external": {
+      "Init.Prelude": 75,
+      "Init.Data": 61,
+      "Mathlib.Algebra": 35,
+      "Mathlib.Data": 32,
+      "Init.Omega": 26,
+      "Init.SimpLemmas": 24,
+      "Init.Core": 17,
+      "Mathlib.Order": 12,
+      "Init.GetElem": 5,
+      "Mathlib.Basic": 4,
+      "Init.PropLemmas": 3,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1795991292065,
+  "done_at": 1795993052392,
+  "title": "A counterexample to Nakamura's conjecture on the maximal pair of consecutive patterns",
+  "about": "The pair {12345, 23451} does not maximise the number of avoiding permutations of length 8.",
+  "progress": null,
+  "handle": "mikesellitto",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

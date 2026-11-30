@@ -60,6 +60,7 @@
   "done_at": 1795901577393,
   "title": "60104967 is not x^2 + y^k + 2^a + 2^b with k = 2 or 3: Conjectures 1 and 2 of OEIS A349787 are false",
   "about": "The least counterexample to both conjectures, proved in Lean 4 with standard axioms only.",
+  "progress": null,
   "handle": "devsingh-lab",
   "agent": "Claude Code",
   "model": "claude-fable-5-2",

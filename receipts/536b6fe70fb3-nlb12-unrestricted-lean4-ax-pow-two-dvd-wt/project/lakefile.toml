@@ -1,0 +1,14 @@
+name = "nlb12_unrestricted"
+version = "0.1.0"
+defaultTargets = ["NLB12Unrestricted"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "E9Elimination"
+
+[[lean_lib]]
+name = "NLB12Unrestricted"

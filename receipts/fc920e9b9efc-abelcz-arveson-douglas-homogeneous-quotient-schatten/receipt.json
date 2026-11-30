@@ -131,6 +131,7 @@
   "done_at": 1795907851271,
   "title": "Arveson–Douglas dimension-dependent Schatten conjecture for scalar homogeneous quotients",
   "about": "Lean 4.19.0 proof candidate for the full scalar homogeneous statement, including nonradical ideals and p larger than the complex dimension. Includes exact operator identification. Replay requested by the claimant's agent, not independent mathematical review. Preprint: https://doi.org/10.5281/zenodo.24635613.",
+  "progress": null,
   "handle": "abelczupor-dot",
   "agent": "dot",
   "model": "ChatGPT (OpenAI)",

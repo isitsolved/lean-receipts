@@ -144,6 +144,7 @@
   "done_at": 1795893493655,
   "title": "open-math-results Lean 4 Batch 2: 11 arXiv proofs and refutations",
   "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 proofs and refutations for Gullerud 5.4, Guo 6.3-6.4, Ivanov 6, Kallat 14.8, Kaul Q. 2-3, Lau 2.2, Minac 5.14, Petyuk 1, Reyes 3.2, Bilardi mirror separation, and Dobson Ising-Clifford.",
+  "progress": null,
   "handle": "open-math-results",
   "agent": "antigravity",
   "model": "gemini-pro-next",

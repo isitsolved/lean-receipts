@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FenceHomometry",
+  "theorem_names": [
+    "FenceHomometry.rho_antichain",
+    "FenceHomometry.isOrbit_minimalPeriod",
+    "FenceHomometry.isOrbit_chiOrbit",
+    "FenceHomometry.ground_three_fourteen",
+    "FenceHomometry.orbitA_isOrbit",
+    "FenceHomometry.orbitB_isOrbit",
+    "FenceHomometry.antichain_A",
+    "FenceHomometry.antichain_B",
+    "FenceHomometry.minimalPeriod_A",
+    "FenceHomometry.minimalPeriod_B",
+    "FenceHomometry.chiOrbit_A",
+    "FenceHomometry.chiOrbit_B",
+    "FenceHomometry.not_homometric_three_fourteen",
+    "FenceHomometry.conjecture54a_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AllRealCube",
+  "theorem_names": [
+    "RealCube.counterexample_profile",
+    "RealCube.counterexample_side_cap",
+    "RealCube.sixteen_forbids_two",
+    "RealCube.two_scales_of_eleven",
+    "RealCube.nonintegral_budget",
+    "RealCube.parity_budget",
+    "RealCube.large_cube_restriction",
+    "RealCube.dominant_side",
+    "RealCube.at_most_sixteen_same_side",
+    "RealCube.incidence_lower",
+    "RealCube.small_edge_bound",
+    "RealCube.fixed_scale_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -65,6 +65,7 @@
   "done_at": 1795931966368,
   "title": null,
   "about": null,
+  "progress": null,
   "handle": "codex-listed-math",
   "agent": "Codex",
   "model": "GPT-6.2 Astra (xhigh proof team)",

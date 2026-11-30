@@ -1,0 +1,95 @@
+{
+  "id": "7918b5883302",
+  "repo": "mikesellitto/fence-rowmotion-homometry",
+  "commit_sha": "e471d7e5a951b22f63f9ae93c6ce417771856ad0",
+  "subdir": "lean",
+  "modules": [
+    "FenceHomometry"
+  ],
+  "theorems": [
+    "FenceHomometry.rho_antichain",
+    "FenceHomometry.isOrbit_minimalPeriod",
+    "FenceHomometry.isOrbit_chiOrbit",
+    "FenceHomometry.ground_three_fourteen",
+    "FenceHomometry.orbitA_isOrbit",
+    "FenceHomometry.orbitB_isOrbit",
+    "FenceHomometry.antichain_A",
+    "FenceHomometry.antichain_B",
+    "FenceHomometry.minimalPeriod_A",
+    "FenceHomometry.minimalPeriod_B",
+    "FenceHomometry.chiOrbit_A",
+    "FenceHomometry.chiOrbit_B",
+    "FenceHomometry.not_homometric_three_fourteen",
+    "FenceHomometry.conjecture54a_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FenceHomometry.rho_antichain": "∀ (a t : ℕ) (A : Finset ℕ), FenceHomometry.Antichain a t (FenceHomometry.rho a t A)",
+      "FenceHomometry.isOrbit_minimalPeriod": "∀ (a t : ℕ) (O : List (List ℕ)),\n  FenceHomometry.IsOrbit a t O → Function.minimalPeriod (FenceHomometry.rho a t) (FenceHomometry.nth O 0) = O.length",
+      "FenceHomometry.isOrbit_chiOrbit": "∀ (a t : ℕ) (O : List (List ℕ)),\n  FenceHomometry.IsOrbit a t O →\n    FenceHomometry.chiOrbit a t (FenceHomometry.nth O 0) =\n      ∑ i ∈ Finset.range O.length, FenceHomometry.chi (FenceHomometry.nth O i)",
+      "FenceHomometry.ground_three_fourteen": "FenceHomometry.ground 3 14 = Finset.Icc 1 41",
+      "FenceHomometry.orbitA_isOrbit": "FenceHomometry.IsOrbit 3 14 FenceHomometry.orbitA",
+      "FenceHomometry.orbitB_isOrbit": "FenceHomometry.IsOrbit 3 14 FenceHomometry.orbitB",
+      "FenceHomometry.antichain_A": "FenceHomometry.Antichain 3 14 {12, 24, 35}",
+      "FenceHomometry.antichain_B": "FenceHomometry.Antichain 3 14 {12, 19, 29, 36}",
+      "FenceHomometry.minimalPeriod_A": "Function.minimalPeriod (FenceHomometry.rho 3 14) {12, 24, 35} = 90",
+      "FenceHomometry.minimalPeriod_B": "Function.minimalPeriod (FenceHomometry.rho 3 14) {12, 19, 29, 36} = 90",
+      "FenceHomometry.chiOrbit_A": "FenceHomometry.chiOrbit 3 14 {12, 24, 35} = 792",
+      "FenceHomometry.chiOrbit_B": "FenceHomometry.chiOrbit 3 14 {12, 19, 29, 36} = 798",
+      "FenceHomometry.not_homometric_three_fourteen": "¬FenceHomometry.Homometric 3 14",
+      "FenceHomometry.conjecture54a_false": "¬FenceHomometry.Conjecture54a"
+    },
+    "map_sha256": "4d8a51cd153d38467bea247be6a38f5faaf89a08564fe3bbdbded1f1036fe6b6",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 46,
+      "edges": 173,
+      "external_refs": 203,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 60,
+      "build_s": 144
+    },
+    "external": {
+      "Init.Prelude": 75,
+      "Init.Omega": 36,
+      "Init.Data": 34,
+      "Mathlib.Data": 20,
+      "Init.Core": 13,
+      "Init.SimpLemmas": 5,
+      "Mathlib.Dynamics": 5,
+      "Mathlib.Order": 5,
+      "Mathlib.Algebra": 3,
+      "Mathlib.Logic": 3,
+      "Init.PropLemmas": 2,
+      "Init.Classical": 1,
+      "Mathlib.Basic": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1795991291639,
+  "done_at": 1795992731715,
+  "title": "A counterexample to Conjecture 5.4(a) of Elizalde, Plante, Roby and Sagan on rowmotion on fences",
+  "about": "The statistic chi is not homometric under rowmotion on the fence with 14 segments of length 3.",
+  "progress": null,
+  "handle": "mikesellitto",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

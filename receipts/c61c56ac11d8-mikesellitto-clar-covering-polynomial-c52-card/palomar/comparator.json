@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ClarCovering",
+  "theorem_names": [
+    "ClarCovering.C52_card",
+    "ClarCovering.C52_verts_card",
+    "ClarCovering.C52_dedges_card",
+    "ClarCovering.C52_isHexagonalSystem",
+    "ClarCovering.clarCount_C52_zero_pos",
+    "ClarCovering.clarCount_C52_27",
+    "ClarCovering.clarCount_C52_26_le",
+    "ClarCovering.le_clarCount_C52_25",
+    "ClarCovering.C52_not_logConcave",
+    "ClarCovering.clarLogConcaveConjecture_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

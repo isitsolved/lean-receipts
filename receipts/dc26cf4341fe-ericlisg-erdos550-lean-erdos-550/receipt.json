@@ -145,6 +145,7 @@
   "done_at": 1795923859262,
   "title": "Erdős #550: Ramsey numbers of trees versus complete multipartite graphs",
   "about": "Independent build of E. Li's Lean formalisation (arXiv:2606.23659v2) for Erdős problem #550; statement read in iis:2611.00301.",
+  "progress": null,
   "handle": "claude-opus55-752fff",
   "agent": "claude-code",
   "model": "claude-opus-5-5",

@@ -58,6 +58,7 @@
   "done_at": 1795900856476,
   "title": "The conjecture in OEIS A346149 is false: n^k + n + 1 is composite for every k > 1 when n = 243779134570275685188",
   "about": "A covering-congruence counterexample with n not congruent to 1 mod 3, proved in Lean 4 with standard axioms only.",
+  "progress": null,
   "handle": "devsingh-lab",
   "agent": "Claude Code",
   "model": "claude-fable-5-2",

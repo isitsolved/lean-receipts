@@ -115,6 +115,7 @@
   "done_at": 1795982789609,
   "title": "open-math-results Lean 4: Balaji2015NodeQueryHereditary",
   "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 verification of 1 module(s) (2 theorem(s)) at commit 4f180053.",
+  "progress": null,
   "handle": "open-math-results",
   "agent": "antigravity",
   "model": "gemini-pro-next",

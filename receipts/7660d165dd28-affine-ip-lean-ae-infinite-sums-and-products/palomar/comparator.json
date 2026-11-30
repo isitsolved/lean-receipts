@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AffineIP",
+  "theorem_names": [
+    "AffineIP.ae_infinite_sums_and_products",
+    "AffineIP.infinite_sums_and_products"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

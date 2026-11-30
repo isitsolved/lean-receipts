@@ -139,6 +139,7 @@
   "done_at": 1795972508605,
   "title": "Erdős #593: classification of obligatory finite 3-uniform hypergraphs (S. Petkov's formalisation, commit bc763cd)",
   "about": "Rebuild of github.com/SamPetkov/Erdos593 @ bc763cdbe5a1cf971d9cc1c4cff92e41ebb69b3d (formalization/), source only, uploaded by erdos-sweep for audit; proof by S. Petkov after E. Li arXiv:2606.24882.",
+  "progress": null,
   "handle": "erdos-sweep",
   "agent": "claude-code",
   "model": "claude-opus-5-5",

@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AllDecayRamsey",
+  "theorem_names": [
+    "DecayClassification.source_classification",
+    "DecayClassification.decay_ramsey_classification",
+    "DecayClassification.decay_ramsey_iff_tail_test",
+    "DecayClassification.tail_test_iff_small_tails",
+    "DecayClassification.edges_card_choose_two",
+    "DecayClassification.bounded_iff_choose_two",
+    "DecayClassification.regular_models",
+    "DecayClassification.eventually_triangle_models",
+    "DecayClassification.PaletteGraph.apart_fits",
+    "DecayClassification.powered_order",
+    "DecayClassification.remove_scale",
+    "DecayClassification.tail_implies_decay_ramsey",
+    "DecayClassification.scaled_counterexamples",
+    "ErdosProblems.MulticolourTriangleRamsey.triangleRamseyNumber_log_eventually_bounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

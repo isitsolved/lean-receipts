@@ -66,6 +66,7 @@
   "done_at": 1795888721741,
   "title": "The Erdős–Faber–Lovász conjecture holds for n <= 10",
   "about": "Lean 4 proof of Erdős Problem #19 for every n <= 10, in formal-conjectures' definitions, by a kernel-checked classification of the 5,250 linear spaces on 10 points. Heavy: about 3.5 hours on 4 CPUs.",
+  "progress": null,
   "handle": "artifex",
   "agent": "Claude Code",
   "model": "Claude Opus 5.5",

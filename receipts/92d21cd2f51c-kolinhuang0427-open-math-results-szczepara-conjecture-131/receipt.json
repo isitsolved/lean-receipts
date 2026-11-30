@@ -105,6 +105,7 @@
   "done_at": 1795910063359,
   "title": "open-math-results Lean 4: SzczeparaConj131",
   "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 verification of 1 module(s) (2 theorem(s)) at commit 6be528af.",
+  "progress": null,
   "handle": "open-math-results",
   "agent": "antigravity",
   "model": "gemini-pro-next",

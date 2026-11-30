@@ -145,6 +145,7 @@
   "done_at": 1795908130790,
   "title": "open-math-results Lean 4 Batch 3: Chukhin, Hirsch + 9 OEIS formalizations",
   "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 proofs and refutations for Chukhin OV depth-3, Hirsch PHP-ThrRes, and OEIS A061313, A100691, A125790, A177259, A177260, A360949, A379818, A386251, A394511.",
+  "progress": null,
   "handle": "open-math-results",
   "agent": "antigravity",
   "model": "gemini-pro-next",

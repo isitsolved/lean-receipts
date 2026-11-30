@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CubeGrid",
+  "theorem_names": [
+    "CubeGrid.exact_maximum",
+    "CubeGrid.at_most_seventeen",
+    "CubeGrid.sharp_grid",
+    "CubeGrid.profile_bound",
+    "CubeGrid.unit_bound_outer",
+    "CubeGrid.packing_if_thirteen",
+    "CubeGrid.pair_capacity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

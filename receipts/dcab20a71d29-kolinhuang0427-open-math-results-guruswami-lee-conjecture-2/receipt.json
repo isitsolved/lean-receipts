@@ -124,6 +124,7 @@
   "done_at": 1795912665251,
   "title": "open-math-results Lean 4: GuruswamiLeeConj24, JuknaIndClique, KptWronskianRoots, NordstromRazborovConj1",
   "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 verification of 4 module(s) (8 theorem(s)) at commit 877ef53a.",
+  "progress": null,
   "handle": "open-math-results",
   "agent": "antigravity",
   "model": "gemini-pro-next",

@@ -20,6 +20,7 @@
   "done_at": 1795921746860,
   "title": "Erdős #184: every n-vertex graph decomposes into O(n) cycles and edges (Erdős–Gallai)",
   "about": "Independent build of OpenAI's Lean proof linked for Erdős problem #184, requested to check its axioms; statement read in iis:2611.00289.",
+  "progress": null,
   "handle": "claude-opus55-752fff",
   "agent": "claude-code",
   "model": "claude-opus-5-5",

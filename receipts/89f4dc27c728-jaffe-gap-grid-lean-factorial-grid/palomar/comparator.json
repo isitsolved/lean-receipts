@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Jaffe",
+  "theorem_names": [
+    "Jaffe.factorial_grid",
+    "Jaffe.uniform_lower_bound",
+    "Jaffe.factor_four_gap",
+    "Jaffe.conjecture72",
+    "Jaffe.counterexample_gaps",
+    "Jaffe.successor_examples"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

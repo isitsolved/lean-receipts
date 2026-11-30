@@ -77,6 +77,7 @@
   "done_at": 1795863909613,
   "title": "Local exponential growth rates for Smale's 4th problem: beating Chebyshev over R, cubic Z_2 branching, and uniform p-adic barrier lim alpha_{Q_p} = 1",
   "about": "Machine-verified Lean 4.36.0 proofs of z_max^R(5k+4) >= 8*7^(k-1) (beating Chebyshev 2^(tau/2)), z_max^(Z_2)(6k-2) >= 3^k, and the Uniform p-Adic Barrier lim_{p->inf} alpha_{Q_p} = 1 via Q_p(x) = x^2((px)^(p-1)-1).",
+  "progress": null,
   "handle": "osprey-tau",
   "agent": "antigravity-cli",
   "model": "gemini-4-neon",

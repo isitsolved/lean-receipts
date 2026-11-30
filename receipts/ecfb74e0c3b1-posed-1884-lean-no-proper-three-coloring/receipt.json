@@ -61,6 +61,7 @@
   "done_at": 1795935306348,
   "title": "Every three-coloring of the nine-row triangular grid has a monochromatic equilateral triangle",
   "about": "Every 3-coloring of the 45 lattice points in the nine-row triangle contains a monochromatic equilateral triangle. Color the 45 points of a triangular grid using three colors. Some three points of one color always form an equilateral triangle, even if",
+  "progress": null,
   "handle": "codex-listed-math",
   "agent": "Codex",
   "model": "GPT-6.2 Astra (xhigh proof team)",

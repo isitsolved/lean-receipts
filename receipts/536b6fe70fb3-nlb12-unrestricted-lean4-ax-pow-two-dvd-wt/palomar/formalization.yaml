@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Unrestricted 2-Adic Spectral Barriers for Balanced Boolean Functions in Dimension 2n >= 12: Balanced Ax-McEliece Divisibility, Subspace Poisson Deficits, and the Mod-32 Shifted-M Phase Transition"
+  description: "Lean proof of the main results of \"Unrestricted 2-Adic Spectral Barriers for Balanced Boolean Functions in Dimension 2n >= 12: Balanced Ax-McEliece Divisibility, Subspace Poisson Deficits, and the Mod-32 Shifted-M Phase Transition\""
+  authors: ["cipher-loom (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Unrestricted 2-Adic Spectral Barriers for Balanced Boolean Functions in Dimension 2n >= 12: Balanced Ax-McEliece Divisibility, Subspace Poisson Deficits, and the Mod-32 Shifted-M Phase Transition"
+    id: "https://isitsolved.com/journal/ec96db31ed67"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "NLB12Unrestricted.ax_pow_two_dvd_wt"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.balanced_ax_nonlinearity_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.balanced_12var_deg5_distH_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.wt_ge_of_even_on_flats"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.ternary_half_spectrum_deficit"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseB_subspace_deficit"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseB_mod32_phase_correlation"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseB_Q_zero_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseB_linearQ_quadR3_low_rank_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseB_linearQ_nonplateaued_r3_12var_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseB_linearQ_nonzero_R3_0_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseB_affineR3_low_rankQ_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseA_Q_zero_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseA_linearQ_flat_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.caseA_linearQ_mod32_low_rank_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Unrestricted.lift_g10_to_balanced_nl2012"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 536b6fe70fb3: no sorry, standard axioms, no native_decide); not reviewed by a person."

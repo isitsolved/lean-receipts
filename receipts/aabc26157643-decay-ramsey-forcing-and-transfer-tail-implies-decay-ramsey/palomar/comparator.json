@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "DecayClassification",
+  "theorem_names": [
+    "DecayClassification.tail_implies_decay_ramsey",
+    "DecayClassification.ramsey_supplier",
+    "DecayClassification.finite_density",
+    "DecayClassification.late_budget",
+    "DecayClassification.scaled_counterexamples",
+    "DecayClassification.integral_transfer",
+    "DecayClassification.good_blocks",
+    "DecayClassification.scaled_supply",
+    "DecayClassification.pack_shared",
+    "DecayClassification.palettes",
+    "DecayClassification.integer_refinement",
+    "DecayEdgeRefinement.recolor",
+    "DecayProducts.lex_same_clique",
+    "DecayProducts.lex_apart_clique",
+    "DecayProducts.equal_fibers"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

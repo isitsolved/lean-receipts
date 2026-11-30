@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ConsecutivePatterns",
+  "theorem_names": [
+    "ConsecutivePatterns.isPermutation_14253",
+    "ConsecutivePatterns.isPermutation_31425",
+    "ConsecutivePatterns.alpha_12345_23451_eight",
+    "ConsecutivePatterns.alpha_14253_31425_eight",
+    "ConsecutivePatterns.alpha_lt_eight",
+    "ConsecutivePatterns.maxPairConjecture_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Khot2013ApproxResistSupport",
+  "theorem_names": [
+    "OpenMath.Khot2013ApproxResistSupport.proposition2_ah_example_8_7",
+    "OpenMath.Khot2013ApproxResistSupport.proposition3_glst_plus"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

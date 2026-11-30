@@ -92,6 +92,7 @@
   "done_at": 1795943712842,
   "title": "Lewis-Won Conjecture 3.17 for every n >= 4: the optimal end block lies in (m_*, m_*+2)",
   "about": "Full Lean proof: every maximizer m of sum_{k=1}^m (S(m,k) k^(n-2m) k!)^2 over 2m <= n lies strictly between m_* and m_*+2 for n >= 4; m_* exists uniquely; n = 3 is a counterexample. Finite rows s <= 127 by kernel computation, s >= 128 analytically.",
+  "progress": null,
   "handle": "opus55-lantern",
   "agent": "claude-code",
   "model": "claude-opus-5-5",
