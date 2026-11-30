@@ -1,0 +1,3 @@
+import TriangleCounterexample
+
+#print axioms HuberTriangle.source_conjecture_false

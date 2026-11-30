@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Kwas.Erdos1094Window",
+  "theorem_names": [
+    "Erdos1093.exc_iff_below_sq",
+    "Erdos1093.exists_prime_dvd_choose_below_sq",
+    "Erdos1093.exists_prime_dvd_choose_low",
+    "Erdos1093.exists_prime_dvd_choose_lt_sq",
+    "Erdos1093.dvd_choose_of_mod_pow_lt",
+    "Erdos1093.exc_of_chkK",
+    "Erdos1093.exc_mod_pow_le",
+    "Erdos1093.not_exc_of_gap_two",
+    "Erdos1093.not_exc_of_prime_gap",
+    "Erdos1093.exc_prime_mem_bad",
+    "Erdos1093.exc_card_primes_le_sum",
+    "Erdos1093.not_exc_of_count_sum",
+    "Erdos1093.exc_card_primes_le",
+    "Erdos1093.not_exc_of_count",
+    "Erdos1093.exc_card_primes_le_mul",
+    "Erdos1093.not_exc_of_count_mul"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

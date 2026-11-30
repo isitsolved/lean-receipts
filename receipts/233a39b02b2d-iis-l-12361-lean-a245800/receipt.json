@@ -1,0 +1,75 @@
+{
+  "id": "233a39b02b2d",
+  "repo": "zip:IIS-L-12361-lean.zip",
+  "commit_sha": "5f7d565b3e8cae9abc86cf7000092262507f7a735e457ada744356190f5e47f1",
+  "subdir": ".",
+  "modules": [
+    "HarmonicStatement"
+  ],
+  "theorems": [
+    "HarmonicGroups.A245800"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "FibonacciHarmonic.lean",
+        "HarmonicRatio.lean",
+        "HarmonicStatement.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HarmonicGroups.A245800": "(∀ (R : ℝ) (hR : 0 < R),\n    Filter.Tendsto (fun n => ↑(HarmonicGroups.groupLength R hR (n + 2)) / ↑(HarmonicGroups.groupLength R hR (n + 1)))\n      Filter.atTop (nhds (Real.exp R))) ∧\n  ∀ (n : ℕ), HarmonicGroups.groupLength (Real.log Real.goldenRatio) ⋯ n = Nat.fib n"
+    },
+    "map_sha256": "4dbf6d83b2bbb4f8d21b1452704a16ec3c53c6ec5589c888d3cee069eed85a50",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 27,
+      "edges": 53,
+      "external_refs": 685,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 107,
+      "build_s": 28
+    },
+    "external": {
+      "Mathlib.Algebra": 167,
+      "Mathlib.Tactic": 156,
+      "Mathlib.Data": 99,
+      "Init.Prelude": 84,
+      "Mathlib.Order": 44,
+      "Init.Data": 34,
+      "Init.Omega": 29,
+      "Mathlib.Analysis": 23,
+      "Mathlib.Topology": 23,
+      "Init.Core": 13,
+      "Mathlib.NumberTheory": 5,
+      "Init.SimpLemmas": 4,
+      "Batteries.Logic": 3,
+      "Batteries.Classes": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796031649715,
+  "done_at": 1796031976460,
+  "title": "Minimal harmonic blocks have an exponential growth ratio and a Fibonacci threshold",
+  "about": "Minimal harmonic blocks at threshold R have consecutive-length ratio tending to exp(R). At threshold log φ the lengths are exactly the Fibonacci numbers, starting 1, 1, 2. Group consecutive terms of the harmonic series until each group first reaches",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

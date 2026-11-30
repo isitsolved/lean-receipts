@@ -1,0 +1,3 @@
+import SignedStatement
+
+#print axioms SignedExample.cochromatic_complete_graphs

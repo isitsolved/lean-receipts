@@ -1,0 +1,94 @@
+{
+  "id": "ef75ade396f2",
+  "repo": "zip:IIS-L-18760-lean.zip",
+  "commit_sha": "7a7bf7f4dcd4b5d92fd343f1db32e1319fe90ec1bb7df1e2c44dd8264a08edd1",
+  "subdir": ".",
+  "modules": [
+    "HohnStatement"
+  ],
+  "theorems": [
+    "HohnGraph.bounded_sphere_chains"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 15,
+      "n_without_module": 15,
+      "without_module": [
+        "HohnAlign.lean",
+        "HohnAnnihilate.lean",
+        "HohnBridge.lean",
+        "HohnCommon.lean",
+        "HohnCompact.lean",
+        "HohnDenominator.lean",
+        "HohnFinite.lean",
+        "HohnGeometry.lean",
+        "HohnHitting.lean",
+        "HohnPaths.lean",
+        "HohnRigidity.lean",
+        "HohnSeedLimit.lean",
+        "HohnStatement.lean",
+        "HohnWord.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HohnGraph.bounded_sphere_chains": "∃ B, ∀ (n : ℕ) (a : HohnGraph.SharedPath n), n + 1 ≤ B"
+    },
+    "map_sha256": "3875b826c336eef4debdd960ae5fd6b80e7e469fb9da622d694019f1ebe1ab1d",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 93,
+      "edges": 303,
+      "external_refs": 1153,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 102,
+      "build_s": 34
+    },
+    "external": {
+      "Mathlib.Algebra": 349,
+      "Mathlib.Data": 168,
+      "Mathlib.Tactic": 152,
+      "Init.Prelude": 120,
+      "Init.Data": 75,
+      "Mathlib.Order": 69,
+      "Mathlib.Topology": 48,
+      "Mathlib.Analysis": 42,
+      "Init.Omega": 36,
+      "Init.Core": 24,
+      "Mathlib.LinearAlgebra": 20,
+      "Init.SimpLemmas": 14,
+      "Mathlib.Logic": 14,
+      "Mathlib.RingTheory": 7,
+      "Init.Classical": 6,
+      "Batteries.Logic": 2,
+      "Mathlib.NumberTheory": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.PropLemmas": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796031646114,
+  "done_at": 1796031838353,
+  "title": "A uniform bound on chains of primitive sphere-radius quadruples",
+  "about": "There is a uniform finite upper bound on simple shared-triple chains of primitive sphere-radius quadruples. This disproves arbitrarily long chains and rules out an infinite one. Two qualifying sets of four sphere radii are neighbors when they have th",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

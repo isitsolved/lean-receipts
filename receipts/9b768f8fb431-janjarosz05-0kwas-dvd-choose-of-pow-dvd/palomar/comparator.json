@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Kwas.Erdos1093",
+  "theorem_names": [
+    "Erdos1093.dvd_choose_of_pow_dvd",
+    "Erdos1093.prime_dvd_choose_bigM",
+    "Erdos1093.two_dvd_choose_bigM",
+    "Erdos1093.minFac_choose_bigM",
+    "Erdos1093.not_good_choose_bigM",
+    "Erdos1093.bigM_two",
+    "Erdos1093.bigM_ne_term",
+    "Erdos1093.prime_pow_le_of_dvd_term",
+    "Erdos1093.smooth_term_dvd_lcm"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

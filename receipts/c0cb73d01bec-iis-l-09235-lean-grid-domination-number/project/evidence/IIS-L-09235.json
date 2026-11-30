@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-09235",
+  "title": "A291775: Domination number of the n-Sierpinski carpet graph.",
+  "source": "OEIS",
+  "source_id": "oeis-a291775",
+  "source_url": "https://oeis.org/A291775",
+  "statement": "From Allan Bickle, Aug 10 2024: The level 0 Sierpinski carpet graph is a single vertex. The level n Sierpinski carpet graph is formed from 8 copies of level n-1 by joining boundary vertices between adjacent copies. Conjecture: For n>1, a(n) = 2^(3n-2) + 2. There is an independent dominating set of this size consisting of the vertices on every third diagonal and two corner vertices.",
+  "verdict": "oeis",
+  "our_verdict": "oeis",
+  "why": "A conjecture written in an OEIS entry, usually supported by computation. Nobody here has checked whether it has been settled since.",
+  "checks": [],
+  "authors": null,
+  "posed": null,
+  "score": null,
+  "views": null,
+  "answers": null,
+  "also_on": "https://lefttosolve.com/p/oeis-a291775",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-09235/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-09235"
+}

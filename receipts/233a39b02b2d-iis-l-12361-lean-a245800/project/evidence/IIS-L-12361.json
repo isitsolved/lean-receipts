@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-12361",
+  "title": "A245800: a(n) is the least number k such that Sum{j=S(n)+1..S(n)+k} 1/j >= 1/2, where S(n) = Sum{i=1..n-1} a(i) and S(1) = 0.",
+  "source": "OEIS",
+  "source_id": "oeis-a245800",
+  "source_url": "https://oeis.org/A245800",
+  "statement": "Conjecture 1: If the summation threshold (which, for this sequence, is defined as 1/2) is set to any positive number R, then the limiting ratio of consecutive terms in the resulting sequence is e^R. · Conjecture 2: If the summation threshold is set to log(phi) = 0.4812118250..., then the Fibonacci sequence is generated.",
+  "verdict": "oeis",
+  "our_verdict": "oeis",
+  "why": "A conjecture written in an OEIS entry, usually supported by computation. Nobody here has checked whether it has been settled since.",
+  "checks": [],
+  "authors": null,
+  "posed": null,
+  "score": null,
+  "views": null,
+  "answers": null,
+  "also_on": "https://lefttosolve.com/p/oeis-a245800",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-12361/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-12361"
+}

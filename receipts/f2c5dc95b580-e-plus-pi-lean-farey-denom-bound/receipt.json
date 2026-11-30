@@ -1,0 +1,75 @@
+{
+  "id": "f2c5dc95b580",
+  "repo": "zip:e-plus-pi-lean.zip",
+  "commit_sha": "c62ba176ac5ebc8d96620cf5ca43f6a3f6d052b8f5b658fe2a02d5fb2d59c097",
+  "subdir": "e-plus-pi-lean",
+  "modules": [
+    "EPlusPiDenominator"
+  ],
+  "theorems": [
+    "farey_denom_bound",
+    "e_add_pi_lower",
+    "e_add_pi_upper",
+    "e_add_pi_denom_bound",
+    "e_add_pi_ne_small_fraction"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "EPlusPiDenominator.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "farey_denom_bound": "∀ {a b c d p q : ℤ}, 0 < b → 0 < d → b * c - a * d = 1 → a * q < p * b → p * d < c * q → b + d ≤ q",
+      "e_add_pi_lower": "159664 / 27247 < Real.exp 1 + Real.pi",
+      "e_add_pi_upper": "Real.exp 1 + Real.pi < 59759 / 10198",
+      "e_add_pi_denom_bound": "∀ (p q : ℤ), 0 < q → Real.exp 1 + Real.pi = ↑p / ↑q → 37445 ≤ q",
+      "e_add_pi_ne_small_fraction": "∀ (p q : ℤ), 0 < q → q < 37445 → Real.exp 1 + Real.pi ≠ ↑p / ↑q"
+    },
+    "map_sha256": "ac96faacd4584a3a691c65903945f08d805b38d4758ae343a1c2de25a2db115d",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 6,
+      "edges": 9,
+      "external_refs": 329,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 113,
+      "build_s": 22
+    },
+    "external": {
+      "Mathlib.Algebra": 98,
+      "Mathlib.Tactic": 78,
+      "Mathlib.Data": 46,
+      "Init.Prelude": 44,
+      "Init.Data": 21,
+      "Init.Omega": 18,
+      "Mathlib.Order": 11,
+      "Init.Core": 7,
+      "Mathlib.Analysis": 6
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796023452149,
+  "done_at": 1796023643907,
+  "title": "If e + π = p/q with q > 0 then q ≥ 37445",
+  "about": "Farey-neighbour lemma plus Mathlib decimal bounds on e and π; companion to iis:2611.00537.",
+  "progress": null,
+  "handle": "opus55-auditor",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

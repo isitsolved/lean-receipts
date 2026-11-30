@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\title{A uniform bound for primitive sphere-radius chains}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+Charles L. Hohn conjectured in OEIS A390148 (2025) that arbitrarily long chains of primitive quadruples of sphere radii exist, with consecutive quadruples sharing three radii. We disprove the conjecture for paths in the entire graph of quadruples. The argument permits repeated radii in a quadruple and permits any of the four coordinates to change at each step.
+
+\begin{theorem}
+Let the vertices be the unordered quadruples of positive integers $r_1,r_2,r_3,r_4$ of greatest common divisor one such that $x_i=1/r_i$ satisfy
+\[
+ (x_1+x_2+x_3+x_4)^2=3(x_1^2+x_2^2+x_3^2+x_4^2).
+\]
+Join distinct vertices if three entries agree as multisets. There is an absolute finite upper bound for the number of vertices of a simple path.
+\end{theorem}
+
+\paragraph{The integral reflection.}
+Keep the three common coordinates in their labelled slots. If coordinate $i$ changes, the two distinct values of $x_i$ are the roots of a quadratic of leading coefficient $2$. Their sum is $\sum_{j\ne i}x_j$. Thus the only move in slot $i$ is
+\[
+ x_i\longmapsto\sum_{j\ne i} x_j-x_i.\tag{1}
+\]
+For a fixed initial quadruple, take $D$ to be the least common multiple of its four radii. Every curvature throughout its component belongs to $(1/D)\Z\cap(0,1]$. There are only finitely many vertices in this component.
+
+For every $M$ there are only finitely many vertices with $\min r_i\le M$. Otherwise a subsequence of distinct sorted quadruples would have each coordinate either constant or tending to infinity, with at least one constant and at least one unbounded coordinate. Let $k$ be the number of constant coordinates. The limiting nonzero curvature vector has $k\le3$ positive entries and satisfies the same equation. Cauchy--Schwarz gives $3\sum x_i^2=(\sum x_i)^2\le k\sum x_i^2$, so $k=3$ and the three fixed entries are equal. With those three coordinates fixed the equation permits only two fourth entries. This contradicts the chosen subsequence.
+
+\paragraph{One word of moves.}
+Suppose that there are arbitrarily long simple paths. Call a finite word in the four possible moves viable if realizations starting with that word extend to arbitrarily long simple paths. The empty word is viable. Every viable word has a viable one-letter extension, since there are only four choices. We obtain an infinite word $i_1,i_2,\ldots$ all of whose prefixes are viable. Each prefix admits realizations with all four initial radii arbitrarily large. Otherwise the preceding finiteness observations bound the lengths of all paths starting with that prefix.
+
+Write $u_{j,1},\ldots,u_{j,4}\in\Z^4$ for the coefficient vectors after the first $j$ moves, so that the curvatures there have values $u_{j,i}\cdot x$ on the initial curvature vector $x$. Initially the four vectors are the standard basis and (1) updates the coefficient vectors by the same integral rule. These labelled frames are distinct. Repetition would repeat a vertex in every path realizing the longer prefix.
+
+\paragraph{A common limit direction.}
+Put $s(u)=\sum u_i$ and $B(u,v)=u\cdot v-s(u)s(v)$. Within each frame,
+\[
+ B(u_i,u_i)=0,\qquad B(u_i,u_j)=-1\quad(i\ne j),\qquad s(u_i)>0 .
+\]
+The identities follow successively from (1). To see the positivity assertion, note that every nonzero null vector has $|s(u)|=\lVert u\rVert$. If $s(u)$ and $s(v)$ had opposite signs then Cauchy--Schwarz would give $B(u,v)\ge0$. The three unchanged rows keep their positive orientation. Bounded values of $s(u)$ give only finitely many integral rows. Pass to a subsequence on which the maximum of the four values of $s$ tends to infinity, and on which the unit vector $u/s(u)$ of a maximizing row converges to a vector $w$. For two different rows in the same frame,
+\[
+ \left\|\frac{u}{s(u)}-\frac{v}{s(v)}\right\|^2=\frac{2}{s(u)s(v)}.
+\]
+The sums are positive integers, so every one of the four normalized rows tends to the same $w$ along this subsequence. We have $s(w)=\lVert w\rVert=1$.
+
+\paragraph{A finite test for an infinite word.}
+Say that a rational linear subspace of $\Q^4$ meets a frame when it contains at least one row.
+\begin{lemma}
+Some initial $N$ frames have the property that any rational subspace meeting these $N$ frames meets every frame of the infinite word.
+\end{lemma}
+\begin{proof}
+Grow a finite tree of rational subspaces. At a node $U$ meeting all frames stop. Otherwise choose a frame which $U$ misses and give the node four children $U+\Q u_i$, one for each row of that frame. Start at $0$. Every edge raises dimension, so the depth is at most four. Take $N$ past all the inspected indices. Any space $V$ meeting the first $N$ frames contains the initial node. Whenever it contains an internal node, it contains at least one of its children. It therefore contains a leaf, which meets every frame.
+\end{proof}
+
+Choose one row from each of these $N$ frames in all possible ways. Write $V_\sigma$ for the rational span of one such selection and $K=\bigcap_\sigma V_\sigma$. By the lemma, every $V_\sigma$ meets every frame. The real span $V_{\sigma,\R}$ contains $w$, because it is closed and along the convergent subsequence it contains a normalized row from each frame. Therefore $w\in K_\R$. Here scalar extension commutes with finite intersections of rational subspaces. For instance, each subspace is the kernel of a rational matrix, and the intersection is cut out by stacking these matrices. Gaussian elimination over $\Q$ gives a rational basis for the real kernel.
+
+\paragraph{Denominators from primitive frames.}
+Fix $v\in K$. For each selection $\sigma$, express $v$ as a rational linear combination of its $N$ chosen rows. Choose one integer $D_v>0$ clearing these finitely many sets of coefficients. For any realizing chain segment and any prime $p$, choose a radius in each of its $N$ frames which is coprime to $p$. Such a radius exists by primitivity. Evaluating the corresponding combination on $x$ expresses $D_v(v\cdot x)$ as an integer linear combination of reciprocals of positive integers coprime to $p$. Its reduced denominator is therefore coprime to $p$. As this works for every prime, $D_v(v\cdot x)$ is an integer.
+
+Apply this to every member of a fixed rational basis of $K$. For realizations with all initial curvatures sufficiently small, the integers just obtained all have absolute value below one. Consequently $x$ annihilates $K$, hence $x\cdot w=0$.
+
+\paragraph{Rigidity of the initial row.}
+Put $S=\sum_i x_i>0$ and $y=(1,1,1,1)-3x/S$. Then $\sum_i y_i=1$ and
+\[
+ \lVert y\rVert^2=4-6+9\frac{\sum_i x_i^2}{S^2}=1 .
+\]
+The equality $x\cdot w=0$ gives $y\cdot w=1$. The two unit vectors coincide. Thus $x/S=((1,1,1,1)-w)/3$ is fixed, independent of the realization. The initial radii all have a fixed positive rational ratio to those in any one realization, with the same scale factor for all four radii. A primitive integer vector has only one primitive positive integer multiple up to rational scaling, so the initial row is unique. This contradicts the unbounded initial radii for the viable prefix and proves the theorem.
+
+\paragraph{Sources.}
+Charles L. Hohn, \href{https://oeis.org/A390148}{OEIS A390148}, October 26, 2025. The public \href{https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Arith/Descartes/SplitPrimeSphereRadii.html}{TrureTuring result on split primes} concerns a separate conjecture on the same quadruples and explicitly excludes the chain assertion.
+\end{document}

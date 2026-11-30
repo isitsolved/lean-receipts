@@ -1,0 +1,37 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.88in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue}
+\pagestyle{empty}
+\begin{document}
+\begin{center}{\Large\bfseries Two co-chromatic signed complete graphs}\\[4pt]
+A counterexample to Conjecture 2.7 of Greaves, Syatriadi and Utomo
+\end{center}
+
+Let $S$ and $T$ be signed copies of $K_8$, on vertices $0,1,\ldots,7$. Each pair below denotes a negative edge. All unlisted edges are positive.
+\[
+\begin{aligned}
+S^-&=\{15,26,36,17,27,47,57,67\},\\
+T^-&=\{15,26,36,27,37,47\}.
+\end{aligned}
+\]
+
+\paragraph{Theorem.} The two signings are not switching-isomorphic. They have the same even chromatic polynomial and the same odd chromatic polynomial.
+
+\paragraph{Switching.} A triangle is negative when it contains an odd number of negative edges. Switching at a vertex changes two signs on every incident triangle, preserving the parity. In $T$, vertices 2 and 3 have identical signs to every vertex outside the pair, and $23$ is positive. Thus no negative triangle contains $23$. In $S$ every pair belongs to some negative triangle, as is verified directly from the eight negative edges. This property is invariant under relabeling and switching, which separates $S$ from $T$.
+
+\paragraph{Counting.} For a signing $G$ and $U\subseteq V$, write $a_k(G[U])$ for the number of partitions of $U$ into $k$ nonempty blocks in each of which every triangle is negative. Such a block may receive one nonzero absolute color in exactly two ways: fix the sign at its least vertex. Each remaining edge from that vertex forces the sign at its other endpoint; these assignments satisfy all edges precisely when all triangles in the block are negative. For $m$ available nonzero magnitudes, the number of proper signed colorings without zero is therefore
+\[
+E_G(2m)=\sum_{k=0}^8 a_k(G)\,2^k(m)_k,
+\quad (m)_k=m(m-1)\cdots(m-k+1).
+\]
+A zero color may occur on at most one vertex. Thus, defining $b_k(G)=\sum_v a_k(G-v)$, one obtains $O_G(2m+1)=E_G(2m)+\sum_k b_k(G)2^k(m)_k$. The two signings have the following common coefficients.
+\begin{center}\begin{tabular}{c|rrrrrrrrr}
+$k$&0&1&2&3&4&5&6&7&8\\\hline
+$a_k$&0&0&0&79&549&665&234&28&1\\
+$b_k$&0&0&10&528&1580&960&168&8&0
+\end{tabular}\end{center}
+The table can be checked by taking $a_0(\varnothing)=1$ and successively tabulating the 256 vertex subsets. For $U\ne\varnothing$, sum $a_{k-1}(G[U\setminus B])$ over the admissible blocks $B\subseteq U$ containing $\min U$. This counts each partition once. Matching the even and odd counts for every $m$ proves the stated polynomial identities.\hfill$\square$
+
+\paragraph{Source.} G.~R.~W.~Greaves, J.~Syatriadi and C.~I.~Utomo, \emph{Chromatic polynomials of signed graphs and dominating-vertex deletion formulae}, \href{https://arxiv.org/html/2407.00883#S2.Thmthm7}{Conjecture~2.7}, \textit{Journal of Graph Theory} (2025), \href{https://doi.org/10.1002/jgt.23236}{doi:10.1002/jgt.23236}.
+\end{document}

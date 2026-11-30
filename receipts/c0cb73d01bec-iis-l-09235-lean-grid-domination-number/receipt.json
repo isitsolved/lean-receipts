@@ -1,0 +1,87 @@
+{
+  "id": "c0cb73d01bec",
+  "repo": "zip:IIS-L-09235-lean.zip",
+  "commit_sha": "71e1b68725a40116afae947c945edca87e047e26f115482a7b5387b06fae2e40",
+  "subdir": ".",
+  "modules": [
+    "CarpetGridStatement"
+  ],
+  "theorems": [
+    "Carpet.grid_domination_number"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 14,
+      "without_module": [
+        "CarpetAggregation.lean",
+        "CarpetBasic.lean",
+        "CarpetBudget.lean",
+        "CarpetFaces.lean",
+        "CarpetFacesGeometry.lean",
+        "CarpetGeometry.lean",
+        "CarpetGrid.lean",
+        "CarpetGridStatement.lean",
+        "CarpetLocal.lean",
+        "CarpetLower.lean",
+        "CarpetSide.lean",
+        "CarpetStatement.lean",
+        "CarpetUpper.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Carpet.grid_domination_number": "∀ (n : ℕ),\n  2 ≤ n → IsLeast {m | ∃ P, Carpet.gridDominates n P ∧ P.card = m} (2 ^ (3 * n - 2) + 2)"
+    },
+    "map_sha256": "eee9778c82cab88d5ed3ed5fd6a3f639b48295f342f0ab2e5f03896a990dd07b",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 85,
+      "edges": 547,
+      "external_refs": 666,
+      "modules": 13
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 136,
+      "build_s": 41
+    },
+    "external": {
+      "Mathlib.Algebra": 152,
+      "Init.Prelude": 124,
+      "Mathlib.Data": 123,
+      "Init.Data": 77,
+      "Init.Omega": 48,
+      "Mathlib.Tactic": 45,
+      "Init.Core": 30,
+      "Init.SimpLemmas": 25,
+      "Mathlib.Order": 24,
+      "Init.PropLemmas": 6,
+      "Init.Classical": 3,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 2,
+      "Init.Ext": 2,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796018458376,
+  "done_at": 1796020015511,
+  "title": "The domination number of the finite Sierpiński carpet graph",
+  "about": "The level-n Sierpiński carpet graph has domination number 2^(3n−2)+2 for every n ≥ 2. Mark squares in the carpet until every remaining square shares a side with a marked one. The proof determines the smallest possible number of marks at every level f",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

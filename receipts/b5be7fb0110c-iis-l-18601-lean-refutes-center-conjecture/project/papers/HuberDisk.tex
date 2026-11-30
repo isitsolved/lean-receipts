@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\title{A translated disk with a larger lattice polygon}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+Felix Huber conjectured that letting the center of a disk move off the square lattice preserves the largest area of a polygon with lattice vertices in that disk. At radius $8$, a half-unit translation in each coordinate increases the maximum from $186$ to at least $189$. This also refutes the analogous conjecture for axis-aligned ellipses, whose allowed shapes include circles. See \href{https://oeis.org/A386538}{OEIS A386538} and \href{https://oeis.org/A386539}{A386539} (August 2025).
+
+For any disk the convex hull of its lattice points is itself an eligible polygon whenever it has nonempty interior, and it contains every eligible polygon. Translating an integer-centered disk and its grid points by the negative of its center preserves area. We can therefore take the original center to be $(0,0)$.
+
+The upper boundary of the integer hull in the original disk joins the following points, in order. The lower boundary is their reflection across the horizontal axis.
+\[
+\begin{array}{c|rrrrrrrrrrr}
+x&-8&-7&-6&-5&-3&0&3&5&6&7&8\\
+y&0&3&5&6&7&8&7&6&5&3&0
+\end{array}
+\]
+One can verify the boundary directly: for each integer $x$ between $-8$ and $8$, the highest lattice ordinate is $\lfloor\sqrt{64-x^2}\rfloor$. Every such height is at or below the displayed piecewise-linear boundary, whose slopes decrease from left to right. Every listed vertex is in the disk. The trapezoid areas on the left half are $3,8,11,26,45$, and reflection in the vertical axis gives total area $2(3+8+11+26+45)=186$.
+
+Now center the disk at $(1/2,1/2)$. Take the polygon whose upper boundary is shown below and whose lower boundary is obtained by replacing each height $y$ by $1-y$.
+\[
+\begin{array}{c|rrrrrrrr}
+x&-7&-6&-4&-2&3&5&7&8\\
+y&3&5&7&8&8&7&5&3
+\end{array}
+\]
+The squared-distance test at its vertices is $(2x-1)^2+(2y-1)^2\le256$. Convexity of the disk puts the whole polygon inside. Its seven trapezoids have areas $7,22,28,75,28,22,7$, which sum to $189$. This exceeds the maximum for every lattice-centered disk of the same radius.
+\end{document}

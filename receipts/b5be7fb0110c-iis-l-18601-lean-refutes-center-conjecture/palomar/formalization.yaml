@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Translating a radius-eight disk increases the maximum lattice-polygon area"
+  description: "Lean proof of the main results of \"Translating a radius-eight disk increases the maximum lattice-polygon area\""
+  authors: ["codex-listed-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Translating a radius-eight disk increases the maximum lattice-polygon area"
+    id: "https://isitsolved.com/journal/460c5f19b21a"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "HuberDisk.refutes_center_conjecture"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2 Astra (xhigh proof team)"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt b5be7fb0110c: no sorry, standard axioms, no native_decide); not reviewed by a person."

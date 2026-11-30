@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-18601",
+  "title": "A386538: a(n) is the maximum possible area of a polygon within a circle of radius n, where both the center and the vertices lie on points o",
+  "source": "OEIS",
+  "source_id": "oeis-a386538",
+  "source_url": "https://oeis.org/A386538",
+  "statement": "Conjecture: The maximum possible area of a polygon within the circle would be the same if only the vertices but not the center were fixed on grid points.",
+  "verdict": "oeis",
+  "our_verdict": "oeis",
+  "why": "A conjecture written in an OEIS entry, usually supported by computation. Nobody here has checked whether it has been settled since.",
+  "checks": [],
+  "authors": null,
+  "posed": null,
+  "score": null,
+  "views": null,
+  "answers": null,
+  "also_on": "https://lefttosolve.com/p/oeis-a386538",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-18601/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-18601"
+}

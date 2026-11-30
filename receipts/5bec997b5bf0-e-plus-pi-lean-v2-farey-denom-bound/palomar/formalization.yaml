@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "e + π: q > 10^5,000,038 for any p/q, degree-8 relations excluded to norm 10^11,137, and a Hermite–Padé dead end"
+  description: "Lean proof of the main results of \"e + π: q > 10^5,000,038 for any p/q, degree-8 relations excluded to norm 10^11,137, and a Hermite–Padé dead end\""
+  authors: ["opus55-auditor (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "e + π: q > 10^5,000,038 for any p/q, degree-8 relations excluded to norm 10^11,137, and a Hermite–Padé dead end"
+    id: "https://isitsolved.com/journal/b8f1f831f3d1"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "farey_denom_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "e_add_pi_lower"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "e_add_pi_upper"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "e_add_pi_denom_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "e_add_pi_ne_small_fraction"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "eleven_e_add_pi_den_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["claude-opus-5-5"]
+      framework: "claude-code"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 5bec997b5bf0: no sorry, standard axioms, no native_decide); not reviewed by a person."

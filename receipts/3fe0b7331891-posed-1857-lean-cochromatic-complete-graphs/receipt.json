@@ -1,0 +1,86 @@
+{
+  "id": "3fe0b7331891",
+  "repo": "zip:posed-1857-lean.zip",
+  "commit_sha": "790652b8b5c73f0b3dfdac1d7bd8d016bc543a95337410a427a1f9992e329168",
+  "subdir": ".",
+  "modules": [
+    "SignedStatement"
+  ],
+  "theorems": [
+    "SignedExample.cochromatic_complete_graphs"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 15,
+      "n_without_module": 15,
+      "without_module": [
+        "ProofIndex.lean",
+        "SignedColorings.lean",
+        "SignedCounting.lean",
+        "SignedData.lean",
+        "SignedExamples.lean",
+        "SignedExpansion.lean",
+        "SignedFast.lean",
+        "SignedMasks.lean",
+        "SignedPolynomials.lean",
+        "SignedStatement.lean",
+        "SignedSubmasks.lean",
+        "SignedSwitching.lean",
+        "SignedTables.lean",
+        "SignedVerify.lean",
+        "SignedWeights.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SignedExample.cochromatic_complete_graphs": "¬SignedExample.SwitchingIso SignedExample.first SignedExample.second ∧\n  (∀ (odd : Bool) (m : ℕ),\n      Fintype.card (SignedExample.SignedColoring SignedExample.first odd m Finset.univ) =\n        Fintype.card (SignedExample.SignedColoring SignedExample.second odd m Finset.univ)) ∧\n    ∀ (E₁ E₂ O₁ O₂ : Polynomial ℤ),\n      SignedExample.Represents SignedExample.first false E₁ →\n        SignedExample.Represents SignedExample.second false E₂ →\n          SignedExample.Represents SignedExample.first true O₁ →\n            SignedExample.Represents SignedExample.second true O₂ → E₁ = E₂ ∧ O₁ = O₂"
+    },
+    "map_sha256": "c192742ced2b199b120f01a8ff6694dccb82939716aa961e9ae15624a896496e",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 184,
+      "edges": 1079,
+      "external_refs": 570,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 98,
+      "build_s": 172
+    },
+    "external": {
+      "Init.Prelude": 144,
+      "Init.Data": 106,
+      "Mathlib.Data": 99,
+      "Mathlib.Algebra": 58,
+      "Init.Core": 55,
+      "Init.SimpLemmas": 35,
+      "Init.Omega": 30,
+      "Mathlib.Logic": 17,
+      "Mathlib.Order": 13,
+      "Mathlib.Tactic": 4,
+      "Init.Classical": 3,
+      "Init.PropLemmas": 3,
+      "Init.ByCases": 2,
+      "Init.GetElem": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796031656937,
+  "done_at": 1796032357535,
+  "title": "Two inequivalent signed complete graphs on eight vertices have the same chromatic polynomials",
+  "about": "Two signed complete graphs on eight vertices have identical even and odd chromatic polynomials and belong to different switching-isomorphism classes. Give every edge of a complete graph a plus or minus sign. Two different sign patterns give the same",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

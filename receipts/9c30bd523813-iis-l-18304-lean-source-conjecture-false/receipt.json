@@ -1,0 +1,80 @@
+{
+  "id": "9c30bd523813",
+  "repo": "zip:IIS-L-18304-lean.zip",
+  "commit_sha": "34c57a8196612a43cb39e6d2ec69a0a4c2f34845b6ba9057b8e4b51520b5f761",
+  "subdir": ".",
+  "modules": [
+    "TriangleCounterexample"
+  ],
+  "theorems": [
+    "HuberTriangle.source_conjecture_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "ProofIndex.lean",
+        "TriangleCertificate.lean",
+        "TriangleCounterexample.lean",
+        "TriangleFit.lean",
+        "TrianglePrefix.lean",
+        "TriangleSequence.lean",
+        "TriangleTable.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HuberTriangle.source_conjecture_false": "¬HuberTriangle.SourceConjecture HuberTriangle.sourceRow"
+    },
+    "map_sha256": "0d7930b9e5edb30d9a851d08c9fb432c8e6af61ceb47b42215d1d6cf4b636ec6",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 49,
+      "edges": 174,
+      "external_refs": 639,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 87,
+      "build_s": 30
+    },
+    "external": {
+      "Mathlib.Algebra": 131,
+      "Mathlib.Tactic": 107,
+      "Init.Prelude": 102,
+      "Mathlib.Data": 70,
+      "Init.Data": 67,
+      "Init.Omega": 45,
+      "Mathlib.Analysis": 39,
+      "Mathlib.Order": 25,
+      "Mathlib.Topology": 25,
+      "Init.Core": 12,
+      "Init.Classical": 5,
+      "Init.SimpLemmas": 3,
+      "Mathlib.Logic": 3,
+      "Init.GetElem": 2,
+      "Mathlib.NumberTheory": 2,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796031660454,
+  "done_at": 1796032477635,
+  "title": "A smaller enclosing primitive Pythagorean triangle at step 95",
+  "about": "At step 95, Huber’s greedy primitive right triangle has semiperimeter 10353. A different primitive right triangle of semiperimeter 10234 strictly encloses the preceding one. A sequence of integer-sided right triangles was conjectured to choose the sm",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

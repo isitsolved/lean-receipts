@@ -1,0 +1,82 @@
+{
+  "id": "b5be7fb0110c",
+  "repo": "zip:IIS-L-18601-lean.zip",
+  "commit_sha": "33b4e29da6e292a06c0973ae2f1273973a1a09347cd22321c483ca0343cab1a2",
+  "subdir": ".",
+  "modules": [
+    "HuberCounterexample"
+  ],
+  "theorems": [
+    "HuberDisk.refutes_center_conjecture"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 9,
+      "n_without_module": 9,
+      "without_module": [
+        "HuberCommon.lean",
+        "HuberContainment.lean",
+        "HuberCounterexample.lean",
+        "HuberTranslate.lean",
+        "HuberTrapezoid.lean",
+        "HuberTrapezoidBasic.lean",
+        "HuberUnion.lean",
+        "HuberVolumes.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HuberDisk.refutes_center_conjecture": "¬∀ (n : ℕ),\n    0 < n → ∀ (c : HuberDisk.Plane), ∃ a b, HuberDisk.hullArea c ↑n ≤ HuberDisk.hullArea (↑a, ↑b) ↑n"
+    },
+    "map_sha256": "9c3deed546c07940ee98d13d3ed42ce4d7848c4f2cf65b4ff0bac952774e21c7",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 43,
+      "edges": 147,
+      "external_refs": 774,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 88,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 172,
+      "Mathlib.Tactic": 136,
+      "Mathlib.Data": 95,
+      "Init.Prelude": 79,
+      "Mathlib.MeasureTheory": 57,
+      "Mathlib.Analysis": 47,
+      "Mathlib.Topology": 45,
+      "Init.Data": 38,
+      "Mathlib.Order": 38,
+      "Init.Omega": 32,
+      "Init.Core": 17,
+      "Init.SimpLemmas": 13,
+      "Batteries.Logic": 2,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796031653326,
+  "done_at": 1796032085155,
+  "title": "Translating a radius-eight disk increases the maximum lattice-polygon area",
+  "about": "At radius eight a half-lattice center permits polygon area 189, exceeding the lattice-centered maximum 186. A disk may contain a larger polygon with integer-coordinate vertices when its center moves off the integer grid. At radius eight, moving the c",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+}

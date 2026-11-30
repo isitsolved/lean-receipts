@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EPlusPiDenominator",
+  "theorem_names": [
+    "farey_denom_bound",
+    "e_add_pi_lower",
+    "e_add_pi_upper",
+    "e_add_pi_denom_bound",
+    "e_add_pi_ne_small_fraction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

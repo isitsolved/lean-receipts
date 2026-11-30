@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LiCriterion",
+  "theorem_names": [
+    "RiemannHypothesis.li_criterion_rhs_of_RH",
+    "RiemannHypothesis.li_criterion_forward",
+    "RiemannHypothesis.summable_lambda_summand_of_RH",
+    "RiemannHypothesis.summable_inv_sq_nontrivialPosZeros",
+    "RiemannHypothesis.exists_nontrivialPosZeros_norm_gt"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

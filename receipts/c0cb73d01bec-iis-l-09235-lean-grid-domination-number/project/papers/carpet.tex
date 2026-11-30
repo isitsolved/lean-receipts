@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,geometry,hyperref}
+\geometry{margin=1in}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\C}{\mathcal C}
+\title{The domination number of the finite Sierpi\'nski carpet}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the level-$n$ square-grid Sierpi\'nski carpet with $8^n$ vertices, we prove
+that the domination number is $2^{3n-2}+2$ for every $n\ge2$.
+This establishes Allan Bickle's conjecture recorded in OEIS A291775.
+\end{abstract}
+
+Write $\C_0=\{(0,0)\}$ and let $\C_{j+1}$ consist of all $3b+(r,c)$
+with $b\in\C_j$, $0\le r,c\le2$ and $(r,c)\ne(1,1)$. The graph on
+$\C_n$ joins cells whose row and column coordinates have Manhattan distance one.
+A dominating set meets the closed neighborhood of every vertex.
+Partition the board into the $B=8^{n-1}$ surviving $3\times3$ blocks.
+Each block has four corner cells and four side midpoints forming an 8-cycle.
+Two edge-adjacent blocks have three edges between their facing sides.
+
+\begin{theorem}
+The level-$n$ carpet has domination number $2B+2=2^{3n-2}+2$ for $n\ge2$.
+\end{theorem}
+
+Bickle gave the upper-bound construction. Select the northwest and southeast
+corners of every block, and the northeast and southwest corners of the board.
+Every midpoint is dominated within its block. A northeast block-corner cell
+is dominated whenever there is a block directly to its north or east.
+The only block with neither neighbor is the northeast block of the board.
+To see this, write the block coordinates $(i,j)$ in ternary, with rows
+increasing to the south. A block survives exactly when no digit position
+has two 1s. When the north neighbor lies inside the board and fails to
+survive, let $r$ be the least index of a nonzero digit of $i$. Subtraction
+of one can create a forbidden pair only if $i_r=2$ and $j_r=1$.
+For a missing interior east neighbor let $t$ be the least index of a
+non-2 digit of $j$. Addition of one requires $j_t=0$ and $i_t=1$.
+If $r<t$, then $j_r=2$. If $t<r$, then $i_t=0$. Equality of the two
+indices also contradicts the digit requirements. All blocks along the
+outer perimeter survive, so an absent neighbor outside the board yields
+only the indicated board-corner exception. A half-turn handles southwest
+corners.
+
+For the lower bound, let $D$ be a dominating set. Say a midpoint is
+\emph{exposed} if its side has no neighboring block, including at a hole.
+Let $e$ count chosen exposed midpoints. For every midpoint $v$ put
+$d_v=|N[v]\cap D|-1$. Each chosen block-corner dominates exactly its
+two adjacent midpoints. A chosen midpoint dominates itself and, precisely
+when its side is unexposed, the facing midpoint. Counting the incidences
+with the $4B$ midpoints gives
+\[
+       e+\sum_v d_v=2|D|-4B .
+\]
+Assume $|D|\le 2B+1$ so that the left side is at most two.
+
+View each unit of $e$ or $d_v$ as one record. Associate records to
+outer sides as follows.
+A chosen exposed midpoint is associated with a side if it points outward
+there, or points out of an adjacent side in the block at their common
+board corner. A record of $d_v$ is associated with a side if its midpoint
+points outward on that side, or points across a seam between successive
+blocks along the side. Each such record belongs to at most one side.
+Indeed, side strips meet only in the board-corner blocks. The directions
+across seams on one strip point away from the board corner, whereas the
+outward directions of both strips point away from the board. An exposed
+midpoint record meets at most two sides and meets two only when it points
+out of a board-corner block.
+
+\begin{lemma}
+Every outer side meets a record.
+\end{lemma}
+\begin{proof}
+Suppose a side meets none. Number its blocks from one end to the other.
+The outward midpoint of each block is unchosen and has coverage exactly
+one. Hence precisely one of that block's two corners on the side is
+chosen. At the first board corner both exposed incident midpoints are
+unchosen, so the corner cell itself is chosen. Its block's other corner
+on the side is therefore unchosen.
+
+At a seam between consecutive blocks the two corner cells on the board
+boundary cannot both be unchosen. Otherwise each would require the
+inward neighbor in its own block. These two neighbors are facing
+midpoints across the seam. Selecting both gives duplicate coverage
+there, contrary to the hypothesis. Thus in each successive block the
+corner toward the first end is chosen. The other corner of the last
+block remains unchosen, although the two incident exposed midpoints at
+that board corner are also unchosen. This contradicts domination.
+\end{proof}
+
+The four sides must now each meet exactly one record. The only
+possibility is two chosen exposed midpoints, each at a board-corner block
+and associated with two sides. Their board corners are diagonally
+opposite. All $d_v$ vanish and every other exposed midpoint is unchosen.
+
+Rotate or reflect the board so one exceptional midpoint is on the top
+side of the leftmost block $A$. Write $F$ for the next block to its
+right. At the far right board corner on this top side, the corner cell
+itself is chosen. Following the preceding seam argument from right to
+left as far as $F$, where all outward midpoints are unchosen, shows
+that the top-right corner of $F$ is chosen and its top-left corner is
+unchosen. Neither top corner of $A$ is chosen, since its top midpoint
+is already covered by itself. To dominate the top-left corner of $F$,
+the left midpoint of $F$ must therefore be chosen.
+
+The block immediately below $F$ has coordinates $(1,1)$ in the
+northwest $3\times3$ group of blocks. It is a hole for every $n\ge2$.
+The bottom midpoint of $F$ is consequently exposed and unchosen.
+Its only possible dominators are now the lower two corners of $F$.
+Choosing the lower-left corner would duplicate coverage of the chosen
+left midpoint. Choosing the lower-right corner would duplicate coverage
+of the right midpoint, already dominated by the upper-right corner.
+This final contradiction proves the lower bound.
+
+\paragraph{Source.}
+A. Bickle, conjecture dated August 10, 2024, in
+\href{https://oeis.org/A291775}{OEIS A291775}.
+The problem is indexed as
+\href{https://isitsolved.com/longlist/IIS-L-09235}{Is It Solved? IIS-L-09235}.
+\end{document}

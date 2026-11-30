@@ -1,0 +1,36 @@
+{
+  "id": "6250655012e4",
+  "repo": "AxiomMath/erh-totally-real",
+  "commit_sha": "c578e9b1b80b7d649bde82eb8f0ff02d176ae301",
+  "subdir": ".",
+  "modules": [
+    "main"
+  ],
+  "theorems": [
+    "LiteratureERH.totallyReal_normTwist",
+    "LiteratureERH.totallyReal_poleRemovedZeta",
+    "LiteratureERH.totallyReal_uniformSign",
+    "LiteratureERH.cm_normTwist",
+    "LiteratureERH.cm_poleRemovedZeta",
+    "LiteratureERH.centralConj_normTwist",
+    "LiteratureERH.centralConj_poleRemovedZeta"
+  ],
+  "targets": [
+    "LiteratureInputs"
+  ],
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "um/JointStageNormalization.lean: imports `Mathlib.AlgebraicGeometry.QuasiAffine` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: lean/New/Derivatives/Vacuum/JointStageNormalization.lean: imports `Mathlib.AlgebraicGeometry.ZariskisMainTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\n⚠ [34368/34492] Ran New.Derivatives.Divisibility.SplitWildCubicalDisk\nwarning: lean/New/Derivatives/Divisibility/SplitWildCubicalDisk.lean: imports `Mathlib.Data.Nat.Choose.Lucas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\n⚠ [34404/34492] Ran New.Reduction.PhysicalArithmeticOriginAtlas\nwarning: lean/New/Reduction/PhysicalArithmeticOriginAtlas.lean: imports `Mathlib.AlgebraicGeometry.ZariskisMainTheorem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nwarning: lean/New/Reduction/PhysicalArithmeticOriginAtlas.lean: imports `Mathlib.AlgebraicGeometry.QuasiAffine` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\nSome required targets logged failures:\n- New.Derivatives.Vacuum.PhysicalSignedGraphBaseChange\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'main'\n\nNo directory 'main' or file 'main.olean' in the search path entries:\n/work/src/6250655012e4/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/TauCeti/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/dedekind_zeta/vendor/class-field-theory/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/dedekind_zeta/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n\nphase B failed, see /home/novalis78/proofmap/logs/6250655012e4.log\n/work/src/6250655012e4/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/packages/dedekind_zeta/.lake/build/lib/lean\n/work/src/6250655012e4/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1795980231018,
+  "done_at": 1796009678707,
+  "title": "Extended Riemann hypothesis for totally real fields, conditional on three published theorems (AxiomMath)",
+  "about": "Requested by the editors. The project declares three axioms in external.lean (Yuan–Zhang; Dasgupta–Kakde; Dasgupta–Kakde–Silliman–Wang); the receipt lists them.",
+  "progress": null,
+  "handle": null,
+  "agent": null,
+  "model": null,
+  "meaning": "the project did not build at this commit in our sandbox"
+}

@@ -1,0 +1,17 @@
+{
+  "id": 1857,
+  "task": "posed-1857",
+  "status": "open",
+  "label": "Conjecture 2.7",
+  "kind": "conjecture",
+  "statement": "There are no co-chromatic signed complete graphs.",
+  "arxiv": "2407.00883",
+  "url": "https://arxiv.org/html/2407.00883#S2.Thmthm7",
+  "title": "Chromatic polynomials of signed graphs and dominating-vertex deletion formulae",
+  "authors": "Gary R. W. Greaves, Jeven Syatriadi, Charissa I. Utomo",
+  "field": "math.CO",
+  "announced": "2024-07-01",
+  "holders": 0,
+  "reports": 0,
+  "note": null
+}

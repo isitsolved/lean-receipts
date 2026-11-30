@@ -1,0 +1,53 @@
+{
+  "id": "23f0ecc48681",
+  "repo": "janjarosz05/0kwas",
+  "commit_sha": "d196118b1c2104676e0dc644d2cbe53ed4055de9",
+  "subdir": ".",
+  "modules": [
+    "Kwas.Erdos1094Split",
+    "Kwas.Erdos1094K31",
+    "Kwas.Erdos1094K32",
+    "Kwas.Erdos1094K33",
+    "Kwas.Erdos1094K34",
+    "Kwas.Erdos1094K35",
+    "Kwas.Erdos1094K36",
+    "Kwas.Erdos1094K37",
+    "Kwas.Erdos1094K38",
+    "Kwas.Erdos1094K39",
+    "Kwas.Erdos1094K40",
+    "Kwas.Erdos1094Classify40"
+  ],
+  "theorems": [
+    "Erdos1093.exc_iff_of_le_40",
+    "Erdos1093.exc_classification_40",
+    "Erdos1093.new_exception_ge_41",
+    "Erdos1093.chkM_one",
+    "Erdos1093.chkM_cons",
+    "Erdos1093.exc_k31",
+    "Erdos1093.exc_k32",
+    "Erdos1093.exc_k33",
+    "Erdos1093.exc_k34",
+    "Erdos1093.exc_k35",
+    "Erdos1093.exc_k36",
+    "Erdos1093.exc_k37",
+    "Erdos1093.exc_k38",
+    "Erdos1093.exc_k39",
+    "Erdos1093.exc_k40"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "p/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/plausible/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /work/src/23f0ecc48681/Kwas/Erdos1094K39.lean -o /work/src/23f0ecc48681/.lake/build/lib/lean/Kwas/Erdos1094K39.olean -i /work/src/23f0ecc48681/.lake/build/lib/lean/Kwas/Erdos1094K39.ilean -c /work/src/23f0ecc48681/.lake/build/ir/Kwas/Erdos1094K39.c --setup /work/src/23f0ecc48681/.lake/build/ir/Kwas/Erdos1094K39.setup.json --json\nerror: Lean exited with code 137\n✖ [8929/8937] Building Kwas.Erdos1094K38 (108s)\ntrace: .> LEAN_PATH=/work/src/23f0ecc48681/.lake/packages/Cli/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/batteries/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/Qq/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/aesop/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/plausible/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/23f0ecc48681/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /work/src/23f0ecc48681/Kwas/Erdos1094K38.lean -o /work/src/23f0ecc48681/.lake/build/lib/lean/Kwas/Erdos1094K38.olean -i /work/src/23f0ecc48681/.lake/build/lib/lean/Kwas/Erdos1094K38.ilean -c /work/src/23f0ecc48681/.lake/build/ir/Kwas/Erdos1094K38.c --setup /work/src/23f0ecc48681/.lake/build/ir/Kwas/Erdos1094K38.setup.json --json\nerror: Lean exited with code 137\n✔ [8930/8937] Built Kwas.Erdos1094K31 (224s)\n✔ [8931/8937] Built Kwas.Erdos1094K35 (226s)\n✔ [8932/8937] Built Kwas.Erdos1094K32 (242s)\n✔ [8933/8937] Built Kwas.Erdos1094K34 (313s)\n✔ [8934/8937] Built Kwas.Erdos1094K36 (325s)\n✔ [8935/8937] Built Kwas.Erdos1094K37 (513s)\n✔ [8936/8937] Built Kwas.Erdos1094K40 (588s)\nSome required targets logged failures:\n- Kwas.Erdos1094K33\n- Kwas.Erdos1094K39\n- Kwas.Erdos1094K38\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/23f0ecc48681/.lake/build/lib/lean/Kwas/Erdos1094K33.olean' of module Kwas.Erdos1094K33 does not exist\n\nphase B failed, see /home/novalis78/proofmap/logs/23f0ecc48681.log\n- Kwas.Erdos1094K39\n- Kwas.Erdos1094K38\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/23f0ecc48681/.lake/build/lib/lean/Kwas/Erdos1094K33.olean' of module Kwas.Erdos1094K33 does not exist\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1796038858543,
+  "done_at": 1796039883194,
+  "title": "Erdős #1094: kernel-checked classification of the exceptions for k ≤ 40",
+  "about": "Lean 4 / Mathlib v4.34.1: for k ≤ 40 the exceptions of Erdős #1094 are exactly the 14 known pairs. Heavy build: ten modules with `decide +kernel` over the divisors of lcm(1..k), about 70 minutes and up to 13 GB resident on a 4-core machine when built one at a time.",
+  "progress": null,
+  "handle": "Imaginary1",
+  "agent": "Idiot",
+  "model": "Opus 5.5",
+  "meaning": "the project did not build at this commit in our sandbox"
+}

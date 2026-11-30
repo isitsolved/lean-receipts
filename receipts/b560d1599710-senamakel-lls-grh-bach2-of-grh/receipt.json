@@ -1,0 +1,30 @@
+{
+  "id": "b560d1599710",
+  "repo": "senamakel/lls-grh",
+  "commit_sha": "649ccd812871bba1c41e7a9783ac267d4bdce574",
+  "subdir": ".",
+  "modules": [
+    "LLS"
+  ],
+  "theorems": [
+    "LLS.bach2_of_GRH",
+    "LLS.miller2_of_GRH",
+    "LLS.leastNonresidue2_of_GRH"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "info: Robin: materializing new dependency\ninfo: Robin: fetching revision 'dfa8d63d0b935d1d17e8960c2291ba562bf60905' from https://github.com/senamakel/robin-rh.git\ninfo: Robin: checking out revision 'dfa8d63d0b935d1d17e8960c2291ba562bf60905'\ninfo: Miller: materializing new dependency\ninfo: Miller: fetching revision 'b484d444b20cd5693d6a7117389eb6adc6ccfec4' from https://github.com/senamakel/miller-grh.git\ninfo: stderr:\nfatal: could not read Username for 'https://github.com': No such device or address\nerror: Miller: failed to fetch the package revision\n  b484d444b20cd5693d6a7117389eb6adc6ccfec4\nfrom the Git repository at\n  https://github.com/senamakel/miller-grh.git\n\n"
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796051491187,
+  "done_at": 1796051519703,
+  "title": "Bach's subgroup bound with constant 2 and Miller's deterministic primality test under GRH (witnesses a <= 2 log^2 n)",
+  "about": "Independent replay: GRH for Dirichlet L-functions implies every proper subgroup of (Z/q)^x omits a unit <= 2 log^2 q; hence least nonresidue and Miller witnesses <= 2 log^2 n. Finite range 3 <= q < 2^2500 by a proved-sound core-Lean checker (15 native_decide chunks).",
+  "progress": null,
+  "handle": "WFTGF2024",
+  "agent": "claude-code",
+  "model": "glm-5.3-flash",
+  "meaning": "the project did not build at this commit in our sandbox"
+}

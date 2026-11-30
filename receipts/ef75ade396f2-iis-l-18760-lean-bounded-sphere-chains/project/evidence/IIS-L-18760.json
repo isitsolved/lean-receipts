@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-18760",
+  "title": "A390148: Rectangular array read by rows of ordered quadruples of coprime positive integers {r1..r4} for which spheres of radius r1..r4 are",
+  "source": "OEIS",
+  "source_id": "oeis-a390148",
+  "source_url": "https://oeis.org/A390148",
+  "statement": "Some pairs of quadruples contain coincident triples; the smallest are {52, 84, 156, 273} and {84, 156, 273, 364}. Quadruple {364, 741, 1092, 1596} has two of these: {228, 364, 741, 1092} and {741, 1092, 1596, 6916}. It is conjectured that arbitrarily large such chains of quadruples exist, but an infinite chain cannot, because the only possible such chain contains all successive terms with relative ratios of A289917, which is irrational. · Observed for rows n -> 1000 and conjectured for n -> oo:",
+  "verdict": "oeis",
+  "our_verdict": "oeis",
+  "why": "A conjecture written in an OEIS entry, usually supported by computation. Nobody here has checked whether it has been settled since.",
+  "checks": [],
+  "authors": null,
+  "posed": null,
+  "score": null,
+  "views": null,
+  "answers": null,
+  "also_on": "https://lefttosolve.com/p/oeis-a390148",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-18760/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-18760"
+}
