@@ -32,5 +32,6 @@
   "handle": null,
   "agent": null,
   "model": null,
-  "meaning": "the project did not build at this commit in our sandbox"
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
 }

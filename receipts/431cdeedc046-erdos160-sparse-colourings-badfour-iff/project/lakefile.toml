@@ -1,0 +1,14 @@
+name = "rowobstructions"
+version = "1.0.0"
+defaultTargets = ["SparseColourings"]
+moreLeanArgs = ["-j1"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "a3a10db0e9d66acbebf76c5e6a135066525ac900"
+
+[[lean_lib]]
+name = "SparseColourings"
+globs = ["SparseColourings", "DeletionWitnesses", "IncidentFamilies", "RowNumerics", "RowObstructions", "CertData", "SparseFamilies", "RowCheck01", "RowCheck02", "RowCheck03", "RowCheck04", "RowCheck05", "RowCheck06", "RowCheck07", "RowCheck08", "RowCheck09", "RowCheck10", "RowCheck11", "RowCheck12", "RowCheck13", "RowCheck14", "RowCheck15", "RowCheck16", "RowCheck17", "RowCheck18", "RowCheck19", "RowCheck20", "RowCheck21", "RowCheck22", "RowCheck23", "RowCheck24", "RowCheck25"]

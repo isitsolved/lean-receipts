@@ -1,0 +1,67 @@
+{
+  "id": "8514c433e7a9",
+  "repo": "zip:erdos319-stability-checks.zip",
+  "commit_sha": "34e9540aa4bc57bccea0faaaa677892eb64034ce4237d33407dcc0bed3b54a81",
+  "subdir": ".",
+  "modules": [
+    "Erdos319Finite"
+  ],
+  "theorems": [
+    "Erdos319Finite.balance_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Erdos319Finite.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos319Finite.balance_iff": "∀ {ι : Type u_1} [inst : DecidableEq ι] {G : Type u_2} [inst_1 : AddCommGroup G]\n  (w : ι → G) (P M : Finset ι),\n  Disjoint P M → (Erdos319Finite.primitiveParts w P M ↔ Erdos319Finite.uniqueBalance w P M)"
+    },
+    "map_sha256": "dd3a337b423020245efc4f41e6a72eebcfcb58c78d576d3dbec65cc6ab2aa720",
+    "toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+    "counts": {
+      "project_decls": 4,
+      "edges": 5,
+      "external_refs": 98,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 156,
+      "build_s": 66
+    },
+    "external": {
+      "Mathlib.Data": 28,
+      "Init.Prelude": 27,
+      "Mathlib.Algebra": 17,
+      "Init.Core": 11,
+      "Mathlib.Order": 8,
+      "Init.SimpLemmas": 4,
+      "Init.PropLemmas": 2,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796093319443,
+  "done_at": 1796098877344,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

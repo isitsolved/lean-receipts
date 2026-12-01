@@ -1,0 +1,84 @@
+{
+  "id": "2cca3347fc34",
+  "repo": "zip:erdos824-primitive-lean.zip",
+  "commit_sha": "d4b7632bb8f2af976cb760c9be2d16b98576afec7239618964f22b58b4b5e825",
+  "subdir": ".",
+  "modules": [
+    "Erdos824Primitive"
+  ],
+  "theorems": [
+    "Erdos824Primitive.upper_exponents_equal",
+    "Erdos824Primitive.frequently_many_primitive",
+    "Erdos824Primitive.finite_count_bound",
+    "Erdos824Primitive.eventually_superpolylog_primitive"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Erdos824Primitive.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos824Primitive.upper_exponents_equal": "∀ (A : ℕ → Prop),\n  (∀ ⦃u n : ℕ⦄, u ∣ n → A n → A u) →\n    {r | 0 ≤ r ∧ ∀ (s : ℝ), r < s → Erdos824Primitive.PowerBound (fun p => Erdos824Primitive.maxCoordinate ↑p) s} =\n      {r | 0 ≤ r ∧ ∀ (s : ℝ), r < s → Erdos824Primitive.PowerBound (fun p => Erdos824Primitive.maxCoordinate ↑p) s}",
+      "Erdos824Primitive.frequently_many_primitive": "∀ (A : ℕ → Prop),\n  (∀ ⦃u n : ℕ⦄, u ∣ n → A n → A u) →\n    ∀ {r s : ℝ},\n      0 ≤ r →\n        r < s →\n          ¬Erdos824Primitive.PowerBound (fun p => Erdos824Primitive.maxCoordinate ↑p) s →\n            ∀ (N : ℕ), ∃ X, N ≤ X ∧ ∃ T, (∀ p ∈ T, Erdos824Primitive.maxCoordinate ↑p ≤ X) ∧ ↑X ^ r < ↑T.card",
+      "Erdos824Primitive.finite_count_bound": "∀ (A : ℕ → Prop),\n  (∀ ⦃u n : ℕ⦄, u ∣ n → A n → A u) →\n    ∀ {s t : ℝ},\n      0 < s →\n        s < t →\n          1 < t →\n            ∃ C,\n              0 < C ∧\n                ∀ (X : ℕ),\n                  0 < X →\n                    ∀ (T : Finset (Erdos824Primitive.PairFamily A)),\n                      (∀ p ∈ T, Erdos824Primitive.maxCoordinate ↑p ≤ X) →\n                        ∃ S,\n                          (∀ p ∈ S, Erdos824Primitive.maxCoordinate ↑p ≤ X) ∧\n                            ↑T.card ≤ ↑X ^ (2 * s) * Real.exp (C * ↑S.card ^ (t - s))",
+      "Erdos824Primitive.eventually_superpolylog_primitive": "∀ (A : ℕ → Prop),\n  (∀ ⦃u n : ℕ⦄, u ∣ n → A n → A u) →\n    (∀ (ε : ℝ),\n        0 < ε →\n          ∀ᶠ (X : ℕ) in Filter.atTop, ∃ T, (∀ p ∈ T, Erdos824Primitive.maxCoordinate ↑p ≤ X) ∧ ↑X ^ (2 - ε) < ↑T.card) →\n      ∀ (K : ℝ),\n        0 ≤ K →\n          ∀ᶠ (X : ℕ) in Filter.atTop, ∃ S, (∀ p ∈ S, Erdos824Primitive.maxCoordinate ↑p ≤ X) ∧ Real.log ↑X ^ K < ↑S.card"
+    },
+    "map_sha256": "ec20113a2e624c0e0a99901512c5719e5e955a210cf85f34203decd0dd23cb5f",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 33,
+      "edges": 115,
+      "external_refs": 793,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 111,
+      "build_s": 18
+    },
+    "external": {
+      "Mathlib.Algebra": 227,
+      "Mathlib.Tactic": 126,
+      "Init.Prelude": 93,
+      "Mathlib.Data": 80,
+      "Mathlib.Order": 49,
+      "Mathlib.Analysis": 42,
+      "Init.Data": 40,
+      "Mathlib.Basic": 40,
+      "Init.Omega": 26,
+      "Init.Core": 21,
+      "Mathlib.Topology": 20,
+      "Mathlib.NumberTheory": 15,
+      "Init.SimpLemmas": 6,
+      "Init.Classical": 3,
+      "Batteries.Classes": 1,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796082265428,
+  "done_at": 1796082440396,
+  "title": "Counting primitive equal-divisor-sum pairs",
+  "about": "Factorization transfers the upper counting exponent and yields a uniform logarithmic lower bound in Weisenberg’s variant of Erdős 824.",
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

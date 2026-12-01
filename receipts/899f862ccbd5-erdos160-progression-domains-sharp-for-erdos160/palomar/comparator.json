@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ProgressionColours",
+  "theorem_names": [
+    "ProgressionColours.sharp_for_erdos160",
+    "ProgressionColours.sharp_universal_domain",
+    "ProgressionColours.sharp_transversal",
+    "ProgressionColours.universal_iff",
+    "ProgressionColours.blocked_realizable",
+    "ProgressionColours.mono_blocked",
+    "ProgressionColours.pivot_covered",
+    "ProgressionColours.exact_cover_lower",
+    "ProgressionColours.transfer_three_free_bound",
+    "ProgressionColours.roth_to_colours",
+    "ProgressionColours.better_lower_from_roth",
+    "ProgressionColours.better_upper_from_quarter",
+    "ProgressionColours.Insertion.three_obstructions",
+    "ProgressionColours.Insertion.obstruction_minimum",
+    "ProgressionColours.Insertion.no_single_insertion",
+    "ProgressionColours.Insertion.old_valid_checks"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

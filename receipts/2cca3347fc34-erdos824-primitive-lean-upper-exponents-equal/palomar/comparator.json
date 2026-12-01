@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos824Primitive",
+  "theorem_names": [
+    "Erdos824Primitive.upper_exponents_equal",
+    "Erdos824Primitive.frequently_many_primitive",
+    "Erdos824Primitive.finite_count_bound",
+    "Erdos824Primitive.eventually_superpolylog_primitive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

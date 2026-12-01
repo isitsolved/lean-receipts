@@ -1,0 +1,486 @@
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.081}
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3382, "seconds": 0.081}
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 384, "seconds": 0.055}
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.052}
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 0, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.061}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 3697, "seconds": 0.059}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 6454, "seconds": 0.06}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 1, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2638, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 60, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 2, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.05}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 3742, "seconds": 0.062}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 6511, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.033}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.055}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 5, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.05}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2567, "seconds": 0.059}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 60, "seconds": 0.063}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 6, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.053}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.064}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 6779, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 7024, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.067}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.06}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.049}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.033}
+{"modulus": 78, "multiplier": 5, "shift": 7, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.05}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3274, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 753, "seconds": 0.055}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.055}
+{"modulus": 78, "multiplier": 5, "shift": 8, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.06}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.075}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 3703, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 6780, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.057}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.068}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 9, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.059}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2430, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 10, "seconds": 0.05}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.064}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.061}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 10, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.058}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 6860, "seconds": 0.052}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 7299, "seconds": 0.063}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.074}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.063}
+{"modulus": 78, "multiplier": 5, "shift": 11, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3383, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 754, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.058}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.057}
+{"modulus": 78, "multiplier": 5, "shift": 12, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.056}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.056}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 2813, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 6355, "seconds": 0.069}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.049}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 13, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.057}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.056}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2410, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 10, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 14, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 6701, "seconds": 0.064}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 7205, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.06}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.056}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 15, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.068}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2999, "seconds": 0.063}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 573, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.059}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.066}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 16, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 2806, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 7860, "seconds": 0.06}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 17, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.06}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2432, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 10, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 18, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 8319, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 7939, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.08}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 19, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3616, "seconds": 0.073}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 586, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.05}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 20, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 2804, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 8050, "seconds": 0.053}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 21, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.049}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2714, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 10, "seconds": 0.052}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 22, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 7779, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 7109, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 23, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.064}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3802, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 567, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 24, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.055}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 3344, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 8483, "seconds": 0.049}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 5, "shift": 25, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2669, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 10, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.061}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 26, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.033}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.033}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 7304, "seconds": 0.062}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 7554, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.057}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 27, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.061}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3095, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 168, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 28, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.027}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 3400, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 9176, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 29, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2942, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 6, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.033}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 30, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 7859, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 7430, "seconds": 0.052}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 5, "shift": 31, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3111, "seconds": 0.054}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 163, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 32, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 3585, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 9488, "seconds": 0.058}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.057}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 33, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2480, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 31, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 5, "shift": 34, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 7424, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 6855, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 35, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2508, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 164, "seconds": 0.069}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 36, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 4483, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 9412, "seconds": 0.048}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.033}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 37, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2505, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 31, "seconds": 0.068}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.055}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 38, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 7086, "seconds": 0.058}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 6835, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 2, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.051}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 39, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.049}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.077}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 2589, "seconds": 0.039}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 119, "seconds": 0.045}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.058}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 40, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 4467, "seconds": 0.044}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 8020, "seconds": 0.04}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 5, "shift": 41, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4, "seconds": 0.033}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 23, "seconds": 0.042}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.033}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 31, "shift": 0, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 5103, "seconds": 0.038}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4048, "seconds": 0.034}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1236, "seconds": 0.035}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.027}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 3, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.027}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4, "seconds": 0.031}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 48, "seconds": 0.05}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.069}
+{"modulus": 78, "multiplier": 31, "shift": 6, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 5037, "seconds": 0.041}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3741, "seconds": 0.04}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1369, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.027}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 31, "shift": 9, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.041}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 43, "seconds": 0.038}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 31, "shift": 12, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 5640, "seconds": 0.049}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4864, "seconds": 0.054}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 923, "seconds": 0.036}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.027}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 31, "shift": 15, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.053}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.042}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 5200, "seconds": 0.054}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4893, "seconds": 0.043}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1238, "seconds": 0.042}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 33, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4, "seconds": 0.041}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 23, "seconds": 0.037}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.055}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.043}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 31, "shift": 36, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 4109, "seconds": 0.034}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 3336, "seconds": 0.04}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1343, "seconds": 0.036}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 31, "shift": 39, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.04}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4, "seconds": 0.034}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 43, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.038}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.05}
+{"modulus": 78, "multiplier": 31, "shift": 42, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.027}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 5751, "seconds": 0.039}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 5515, "seconds": 0.04}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 926, "seconds": 0.027}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.027}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.034}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.032}
+{"modulus": 78, "multiplier": 31, "shift": 45, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.028}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.03}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.035}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4, "seconds": 0.033}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 23, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.05}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.053}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.045}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.031}
+{"modulus": 78, "multiplier": 31, "shift": 48, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.036}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 5028, "seconds": 0.036}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4226, "seconds": 0.059}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 1281, "seconds": 0.037}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.054}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.037}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.029}
+{"modulus": 78, "multiplier": 31, "shift": 51, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.039}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [4, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.047}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [2, 2, 4], "result": "UNSAT", "nodes": 1, "seconds": 0.051}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [1, 1, 2, 4], "result": "UNSAT", "nodes": 4, "seconds": 0.059}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [1, 1, 1, 1, 4], "result": "UNSAT", "nodes": 48, "seconds": 0.05}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [2, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.059}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [1, 1, 2, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.046}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [1, 1, 1, 1, 2, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.052}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [1, 1, 1, 1, 1, 1, 2], "result": "UNSAT", "nodes": 1, "seconds": 0.055}
+{"modulus": 78, "multiplier": 31, "shift": 54, "cycles": [1, 1, 1, 1, 1, 1, 1, 1], "result": "UNSAT", "nodes": 1, "seconds": 0.044}

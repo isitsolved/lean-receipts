@@ -1,0 +1,111 @@
+{
+  "id": "fc179bf05c21",
+  "repo": "zip:erdos160-eight-colour-spectrum.zip",
+  "commit_sha": "a12377b50cd15e66986a4c3974b1b5670d086c3800b5f3b7b3a5e837e913bd54",
+  "subdir": ".",
+  "modules": [
+    "EightSpectrum",
+    "PaletteDomains",
+    "SparsePalette",
+    "ArbitraryInsertion"
+  ],
+  "theorems": [
+    "ProgressionColours.Eight.full_eight_spectrum",
+    "ProgressionColours.Eight.eight_iff_unrestricted",
+    "ProgressionColours.Eight.eight_optimum",
+    "ProgressionColours.Eight.every_word_valid",
+    "ProgressionColours.Eight.reflect_valid",
+    "ProgressionColours.Eight.bit_correct",
+    "ProgressionColours.Eight.masks_correct",
+    "ProgressionColours.safe_iff_hits_of_attainable",
+    "ProgressionColours.coprime_intersection",
+    "ProgressionColours.fresh_valid",
+    "ProgressionColours.bounded_palette_coprime",
+    "ProgressionColours.sharp_with_one_extra",
+    "ProgressionColours.Insertion.insertion_any_colour"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "ArbitraryInsertion.lean",
+        "ColourRestrictions.lean",
+        "EightChecks.lean",
+        "EightData.lean",
+        "EightSpectrum.lean",
+        "Growth.lean",
+        "Insertion.lean",
+        "PaletteDomains.lean",
+        "ProgressionColours.lean",
+        "SparsePalette.lean",
+        "audit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ProgressionColours.Eight.full_eight_spectrum": "∀ (a d : ℕ),\n  ProgressionColours.Blocked 78 2 a d →\n    ∃ c, ProgressionColours.Valid 78 2 c ∧ ProgressionColours.Mono c (ProgressionColours.progression a d 2)",
+      "ProgressionColours.Eight.eight_iff_unrestricted": "∀ S ⊆ Finset.range 78,\n  ProgressionColours.SafeFor (Fin 8) 78 2 S ↔ ProgressionColours.Universal 78 2 S",
+      "ProgressionColours.Eight.eight_optimum": "∃ S ⊆ Finset.range 78,\n  ProgressionColours.SafeFor (Fin 8) 78 2 S ∧\n    S.card = 52 ∧ ∀ A ⊆ Finset.range 78, ProgressionColours.SafeFor (Fin 8) 78 2 A → A.card ≤ S.card",
+      "ProgressionColours.Eight.every_word_valid": "∀ (w : ProgressionColours.Eight.Word),\n  ProgressionColours.Valid 78 2 (ProgressionColours.Eight.shade w)",
+      "ProgressionColours.Eight.reflect_valid": "∀ {α : Type u_1} {c : ℕ → α},\n  ProgressionColours.Valid 78 2 c → ProgressionColours.Valid 78 2 fun i => c (77 - i)",
+      "ProgressionColours.Eight.bit_correct": "∀ (w : ProgressionColours.Eight.Word) (i : Fin 78),\n  (ProgressionColours.Eight.mask (ProgressionColours.Eight.shade w ↑i)).testBit (128 * ↑w + ↑i) = true",
+      "ProgressionColours.Eight.masks_correct": "∀ (u v : Fin 8) (d : Fin 26),\n  0 < ↑d →\n    ProgressionColours.Eight.forbidden (ProgressionColours.Eight.mask u ||| ProgressionColours.Eight.mask v) ↑d = 0",
+      "ProgressionColours.safe_iff_hits_of_attainable": "∀ {α : Type u_1} {N k : ℕ},\n  ∀ S ⊆ Finset.range N,\n    (∀ (a d : ℕ),\n        ProgressionColours.Blocked N k a d →\n          ∃ c, ProgressionColours.Valid N k c ∧ ProgressionColours.Mono c (ProgressionColours.progression a d k)) →\n      (ProgressionColours.SafeFor α N k S ↔ ProgressionColours.Hits N k (Finset.range N \\ S))",
+      "ProgressionColours.coprime_intersection": "∀ {N k a d b e : ℕ},\n  ProgressionColours.Blocked N k a d →\n    d.Coprime (k + 1).factorial →\n      0 < e →\n        b + (k + 1) * e < N →\n          ∀ {x y : ℕ},\n            x ∈ ProgressionColours.progression a d k →\n              y ∈ ProgressionColours.progression a d k →\n                x ∈ ProgressionColours.progression b e (k + 1) → y ∈ ProgressionColours.progression b e (k + 1) → x = y",
+      "ProgressionColours.fresh_valid": "∀ {N k : ℕ} {α : Type u_1} {c : ℕ → α},\n  ProgressionColours.Valid N k c →\n    ∀ (P : Finset ℕ),\n      (∀ (b e : ℕ),\n          0 < e →\n            b + (k + 1) * e < N →\n              ∀ x ∈ P,\n                ∀ y ∈ P,\n                  x ∈ ProgressionColours.progression b e (k + 1) →\n                    y ∈ ProgressionColours.progression b e (k + 1) → x = y) →\n        ProgressionColours.Valid N k (ProgressionColours.mark P c)",
+      "ProgressionColours.bounded_palette_coprime": "∀ {N k a d K : ℕ},\n  ProgressionColours.Blocked N k a d →\n    d.Coprime (k + 1).factorial →\n      ∀ (c : ℕ → Fin K),\n        ProgressionColours.Valid N k c →\n          ∃ c', ProgressionColours.Valid N k c' ∧ ProgressionColours.Mono c' (ProgressionColours.progression a d k)",
+      "ProgressionColours.sharp_with_one_extra": "∀ {q K : ℕ},\n  0 < q →\n    q.Coprime 6 →\n      ∀ (c : ℕ → Fin K),\n        ProgressionColours.Valid (3 * q) 2 c →\n          ∃ S ⊆ Finset.range (3 * q),\n            ProgressionColours.SafeFor (Fin (K + 1)) (3 * q) 2 S ∧\n              S.card = 2 * q ∧\n                ∀ A ⊆ Finset.range (3 * q), ProgressionColours.SafeFor (Fin (K + 1)) (3 * q) 2 A → A.card ≤ S.card",
+      "ProgressionColours.Insertion.insertion_any_colour": "∀ (p : Fin 78) (col : ℕ),\n  ¬ProgressionColours.Valid 78 2 (ProgressionColours.Insertion.insertAt (↑p) col)"
+    },
+    "map_sha256": "ae7dec3e88a5fe36d4c777157cce835977eff37b0395c7cebaddecbab1fdb909",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 68,
+      "edges": 219,
+      "external_refs": 435,
+      "modules": 10
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 100,
+      "build_s": 53
+    },
+    "external": {
+      "Init.Prelude": 108,
+      "Init.Data": 90,
+      "Mathlib.Data": 48,
+      "Init.Omega": 46,
+      "Mathlib.Algebra": 29,
+      "Init.Core": 28,
+      "Init.SimpLemmas": 28,
+      "Init.Grind": 17,
+      "Mathlib.Tactic": 16,
+      "Mathlib.Order": 12,
+      "Mathlib.Logic": 5,
+      "Init.Classical": 4,
+      "Init.GetElem": 2,
+      "Init.BinderNameHint": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796087112169,
+  "done_at": 1796087311685,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

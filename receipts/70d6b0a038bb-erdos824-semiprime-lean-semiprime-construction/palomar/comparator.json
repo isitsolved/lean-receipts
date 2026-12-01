@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos824Semiprime",
+  "theorem_names": [
+    "Erdos824Primitive.semiprime_construction",
+    "Erdos824Primitive.semiprime_gap",
+    "Erdos824Primitive.semiprime_parameters_unique",
+    "Erdos824Primitive.row_collision_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

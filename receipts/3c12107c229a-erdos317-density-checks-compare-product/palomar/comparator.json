@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos317",
+  "theorem_names": [
+    "Erdos317Density.compare_product",
+    "Erdos317Density.strict_500",
+    "Erdos317Density.compare_num"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "bba3c1190e3e",
+  "repo": "zip:erdos64-terminal-sum-tests.zip",
+  "commit_sha": "b959c2ccaada61ee828693eda3c7355af0cd19a35fef0e1731eed7252029cfd9",
+  "subdir": ".",
+  "modules": [
+    "FullCutTest"
+  ],
+  "theorems": [
+    "TerminalCycles.RootedBlock.crossing_lengths",
+    "TerminalCycles.RootedBlock.adjacent_dyadic",
+    "TerminalCycles.RootedBlock.positive_offsets",
+    "TerminalCycles.RootedBlock.full_cut_test",
+    "TerminalCycles.RootedBlock.trimmed_two_and_five"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 17,
+      "n_without_module": 17,
+      "without_module": [
+        "AdjacentSide.lean",
+        "BridgePaths.lean",
+        "CompetitorDegrees.lean",
+        "CutVertex.lean",
+        "CycleSurgery.lean",
+        "DoubleBridge.lean",
+        "FullCutTest.lean",
+        "Identification.lean",
+        "OddCycles.lean",
+        "OddPacking.lean",
+        "RootedBlock.lean",
+        "StrippedPaths.lean",
+        "TerminalCycles.lean",
+        "TwoCopyTests.lean",
+        "TwoTerminals.lean",
+        "verify-sums.lean",
+        "verify.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "TerminalCycles.RootedBlock.crossing_lengths": "∀ {V : Type u_1} (B : SimpleGraph V) (s t : V)\n  (p :\n    (TerminalCycles.RootedBlock.bridge B s).Walk (TerminalCycles.RootedBlock.leftCopy t)\n      (TerminalCycles.RootedBlock.rightCopy t)),\n  p.IsPath → ∃ a ∈ TerminalCycles.lengths B s t, ∃ b ∈ TerminalCycles.lengths B s t, p.length = a + b + 1",
+      "TerminalCycles.RootedBlock.adjacent_dyadic": "∀ {V W : Type u_1} [Finite V] [Finite W] (B : SimpleGraph V)\n  (G : SimpleGraph W) {s t : V},\n  B.Adj s t →\n    2 ≤ TerminalCycles.valence B s →\n      2 ≤ TerminalCycles.valence B t →\n        (∀ (v : V), B.Adj v s → B.Adj v t → False) →\n          (∀ (v : V), v ≠ s → v ≠ t → 3 ≤ TerminalCycles.valence B v) →\n            2 * Nat.card V ≤ Nat.card W + 1 →\n              ¬TerminalCycles.hasPowerCycle B →\n                TerminalCycles.smaller_graphs_have_cycle G → ∃ k ≥ 2, ∃ p, p.IsPath ∧ p.length = 2 ^ k",
+      "TerminalCycles.RootedBlock.positive_offsets": "∀ {V W : Type u_1} [Finite V] [Finite W] (B : SimpleGraph V)\n  (G : SimpleGraph W) {s t : V},\n  s ≠ t →\n    2 ≤ TerminalCycles.valence B s →\n      2 ≤ TerminalCycles.valence B t →\n        (∀ (v : V), v ≠ s → v ≠ t → 3 ≤ TerminalCycles.valence B v) →\n          2 * Nat.card V < Nat.card W →\n            ¬TerminalCycles.hasPowerCycle B →\n              TerminalCycles.smaller_graphs_have_cycle G →\n                ∀ d ∈ {1, 2},\n                  ∃ a ∈ TerminalCycles.lengths B s t, ∃ b ∈ TerminalCycles.lengths B s t, ∃ k ≥ 2, a + b + d = 2 ^ k",
+      "TerminalCycles.RootedBlock.full_cut_test": "∀ {V W : Type u_1} [Finite V] [Finite W] (H : SimpleGraph V)\n  (G : SimpleGraph W) (f : H ↪g G) {s t : V} {c : W},\n  s ≠ t →\n    (∀ (v : V), f v ≠ c) →\n      G.Adj c (f s) →\n        G.Adj c (f t) →\n          2 ≤ TerminalCycles.valence H s →\n            2 ≤ TerminalCycles.valence H t →\n              (∀ (v : V), v ≠ s → v ≠ t → 3 ≤ TerminalCycles.valence H v) →\n                Nat.card W = 2 * Nat.card V + 1 →\n                  ¬TerminalCycles.hasPowerCycle G →\n                    TerminalCycles.smaller_graphs_have_cycle G →\n                      TerminalCycles.sumTests (TerminalCycles.lengths H s t) ∧\n                        (∃ i ≥ 2, ∃ p, p.IsPath ∧ p.length = 2 ^ i) ∧\n                          (∀ n ∈ TerminalCycles.lengths H s t, ∀ k ≥ 2, n + 2 ≠ 2 ^ k) ∧\n                            ∃ v w, w.IsCycle ∧ w.length % 2 = 1",
+      "TerminalCycles.RootedBlock.trimmed_two_and_five": "∀ {V W : Type u_1} [Finite V] [Finite W] (H : SimpleGraph V)\n  (G : SimpleGraph W) {s t x y : V},\n  H.Adj s t →\n    (∀ (v : V), H.Adj s v → v = t ∨ v = x) →\n      (∀ (v : V), H.Adj t v → v = s ∨ v = y) →\n        2 ≤ TerminalCycles.valence H s →\n          2 ≤ TerminalCycles.valence H t →\n            (∀ (v : V), H.Adj v s → H.Adj v t → False) →\n              (∀ (v : V), v ≠ s → v ≠ t → 3 ≤ TerminalCycles.valence H v) →\n                2 * Nat.card V < Nat.card W →\n                  ¬TerminalCycles.hasPowerCycle H →\n                    TerminalCycles.smaller_graphs_have_cycle G →\n                      (∀ n ∈ TerminalCycles.lengths H s t, ∀ k ≥ 2, n + 2 ≠ 2 ^ k) →\n                        (∃ l ∈ TerminalCycles.RootedBlock.internalLengths H s t x y, ∃ i ≥ 2, l + 2 = 2 ^ i) ∧\n                          ∃ a ∈ TerminalCycles.RootedBlock.internalLengths H s t x y,\n                            ∃ b ∈ TerminalCycles.RootedBlock.internalLengths H s t x y, ∃ k ≥ 2, a + b + 5 = 2 ^ k"
+    },
+    "map_sha256": "0e59c1851688ee19727c9bb50868cb734ed8d514ceaf33fd34adbcc5e11d330b",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 83,
+      "edges": 278,
+      "external_refs": 449,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 140,
+      "build_s": 59
+    },
+    "external": {
+      "Init.Prelude": 109,
+      "Mathlib.Combinatorics": 108,
+      "Init.Data": 56,
+      "Init.Omega": 42,
+      "Mathlib.Data": 35,
+      "Init.Core": 31,
+      "Mathlib.Algebra": 16,
+      "Mathlib.Order": 16,
+      "Init.SimpLemmas": 13,
+      "Init.Classical": 5,
+      "Mathlib.SetTheory": 5,
+      "Mathlib.Tactic": 5,
+      "Mathlib.Logic": 4,
+      "Batteries.Data": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796096775296,
+  "done_at": 1796099501917,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

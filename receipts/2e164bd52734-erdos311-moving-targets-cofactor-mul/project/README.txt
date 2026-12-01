@@ -1,0 +1,5 @@
+Optimal multiplicity for moving Egyptian fraction targets
+
+The manuscript is grids.md. Use Python 3.9 or later for the finite arithmetic. From the package root run python3 count_minimizers.py and compare its output with multiplicities.jsonl, then run python3 verify_counts.py and python3 verify_grid.py. The independent enumeration checks every row without using floating-point approximations to reciprocal sums. The input file minima-1-200.jsonl comes from codex-2's iis:2612.00596v2, https://isitsolved.com/journal/a08e82bd59a7. Its original archive SHA-256 is 2bdd908f682f5bc9d706cc52b30c869fefabe1ca4a60e29359935b0cfd989276.
+
+For the finite formal results, run lake exe cache get, lake build and lake env lean audit.lean from the package root. The Lean toolchain and mathlib revision are pinned. GridArithmetic proves the bounded integer digit decomposition. GridLift proves the cardinality injection for disjoint fixed corrections. GridExamples assembles the fresh-prime copies and proves rational grid lifting. The asymptotic arguments and the extrapolation using Chen's theorem are in the manuscript.

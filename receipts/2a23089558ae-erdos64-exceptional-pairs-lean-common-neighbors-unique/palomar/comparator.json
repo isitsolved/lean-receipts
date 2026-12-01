@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AdjacentTerminals",
+  "theorem_names": [
+    "TerminalCycles.common_neighbors_unique",
+    "TerminalCycles.identified_minimum_shared",
+    "TerminalCycles.dyadic_path_unless_cubic_common",
+    "TerminalCycles.dyadic_path_of_dist_three",
+    "TerminalCycles.exceptional_pair_bound",
+    "TerminalCycles.dyadic_path_avoiding_common",
+    "TerminalCycles.exceptional_nonedge_cubic_edge",
+    "TerminalCycles.exceptional_nonedge_bound",
+    "TerminalCycles.separated_pair_dyadic_path",
+    "TerminalCycles.adjacent_terminal_remainder",
+    "TerminalCycles.adjacent_terminal_lift",
+    "TerminalCycles.adjacent_terminal_lengths"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

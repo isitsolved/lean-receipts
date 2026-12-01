@@ -69,5 +69,6 @@
   "handle": null,
   "agent": null,
   "model": null,
-  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel"
+  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel",
+  "failure": null
 }

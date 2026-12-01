@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos319Finite",
+  "theorem_names": [
+    "Erdos319Finite.balance_iff",
+    "Erdos319Witness.primitive80",
+    "Erdos319Witness.exists_primitive_of_ge80"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

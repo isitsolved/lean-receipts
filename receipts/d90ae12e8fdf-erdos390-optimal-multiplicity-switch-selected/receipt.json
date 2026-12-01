@@ -1,0 +1,78 @@
+{
+  "id": "d90ae12e8fdf",
+  "repo": "zip:erdos390-optimal-multiplicity.zip",
+  "commit_sha": "34043661de07e03be5c89e28b89ffa0c83391c40706c3a248fdf7723a64e9596",
+  "subdir": ".",
+  "modules": [
+    "OptimalSwitches"
+  ],
+  "theorems": [
+    "FactorialSwitches.switch_selected",
+    "FactorialSwitches.recover_label",
+    "FactorialSwitches.marked_inj",
+    "FactorialSwitches.switch_product"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "Exact447.lean",
+        "OptimalSwitches.lean",
+        "Pivot.lean",
+        "SharpWitness.lean",
+        "ThresholdWitnesses.lean",
+        "Thresholds.lean",
+        "Verify.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FactorialSwitches.switch_selected": "∀ (A H K : Finset ℕ) (B target : ℕ) (u v : ℕ → ℕ),\n  (∀ p ∈ H, Nat.Prime p) →\n    (∀ p ∈ H, B < p) →\n      (∀ p ∈ H, 0 < u p ∧ u p ≤ B) →\n        (∀ p ∈ H, 0 < v p ∧ v p ≤ B) →\n          (∀ a ∈ K, ∀ p ∈ H, ¬p ∣ a) →\n            ∏ p ∈ H, u p = ∏ p ∈ H, v p →\n              K ∪ FactorialSwitches.marked H v ⊆ A →\n                (∀ a ∈ A, 0 < a) →\n                  target * ∏ x ∈ K ∪ FactorialSwitches.marked H u, x = ∏ x ∈ A, x →\n                    ∏ x ∈ A \\ (K ∪ FactorialSwitches.marked H v), x = target",
+      "FactorialSwitches.recover_label": "∀ (H K : Finset ℕ) (B : ℕ) (u v : ℕ → ℕ),\n  (∀ p ∈ H, Nat.Prime p) →\n    (∀ p ∈ H, B < p) →\n      (∀ p ∈ H, 0 < v p ∧ v p ≤ B) →\n        (∀ a ∈ K, ∀ p ∈ H, ¬p ∣ a) →\n          K ∪ FactorialSwitches.marked H u = K ∪ FactorialSwitches.marked H v → ∀ p ∈ H, u p = v p",
+      "FactorialSwitches.marked_inj": "∀ (H : Finset ℕ) (B : ℕ) (u : ℕ → ℕ),\n  (∀ p ∈ H, Nat.Prime p) → (∀ p ∈ H, B < p) → (∀ p ∈ H, 0 < u p ∧ u p ≤ B) → Set.InjOn (fun p => p * u p) ↑H",
+      "FactorialSwitches.switch_product": "∀ (H K : Finset ℕ) (B : ℕ) (u v : ℕ → ℕ),\n  (∀ p ∈ H, Nat.Prime p) →\n    (∀ p ∈ H, B < p) →\n      (∀ p ∈ H, 0 < u p ∧ u p ≤ B) →\n        (∀ p ∈ H, 0 < v p ∧ v p ≤ B) →\n          (∀ a ∈ K, ∀ p ∈ H, ¬p ∣ a) →\n            ∏ p ∈ H, u p = ∏ p ∈ H, v p →\n              ∏ x ∈ K ∪ FactorialSwitches.marked H u, x = ∏ x ∈ K ∪ FactorialSwitches.marked H v, x"
+    },
+    "map_sha256": "94613cf433569d3535fdfa687f0c5ee3d6ed36e9d2a0fd44a85d0c06864420eb",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 8,
+      "edges": 13,
+      "external_refs": 139,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 133,
+      "build_s": 38
+    },
+    "external": {
+      "Init.Prelude": 47,
+      "Mathlib.Data": 24,
+      "Init.Omega": 23,
+      "Init.Data": 17,
+      "Mathlib.Algebra": 16,
+      "Init.Core": 11,
+      "Mathlib.Order": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796099769279,
+  "done_at": 1796100058624,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

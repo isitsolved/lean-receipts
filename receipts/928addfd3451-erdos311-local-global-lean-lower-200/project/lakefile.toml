@@ -1,0 +1,23 @@
+name = "Erdos311Certificates"
+version = "1.0.0"
+defaultTargets = ["Erdos311Certificates"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.30.0"
+
+[[lean_lib]]
+name = "Erdos311Certificates"
+
+[[lean_lib]]
+name = "Erdos311Residues"
+
+[[lean_lib]]
+name = "Erdos311Witnesses"
+
+[[lean_lib]]
+name = "Erdos311Digits"
+
+[[lean_lib]]
+name = "Erdos311Lower"

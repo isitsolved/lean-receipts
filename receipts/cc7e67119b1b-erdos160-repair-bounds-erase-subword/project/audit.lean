@@ -1,0 +1,15 @@
+import PuncturedColourings
+#print axioms PuncturedColourings.erase_subword
+#print axioms PuncturedColourings.followsErase
+#print axioms PuncturedColourings.validErase
+#print axioms PuncturedColourings.moveAllowsEveryDeletion
+#print axioms PuncturedColourings.omittedDeletionObstructs
+#print axioms PuncturedColourings.witnessHoles
+#print axioms PuncturedColourings.puncturedProgressions
+#print axioms PuncturedColourings.restoreOne
+#print axioms PuncturedColourings.punctureCanRestore
+#print axioms PuncturedColourings.maximalClassSupport
+#print axioms PuncturedColourings.seventeenPerClass
+#print axioms PuncturedColourings.maximalProgressions
+#print axioms PuncturedColourings.pairClassCounts
+#print axioms PuncturedColourings.pairProgressions

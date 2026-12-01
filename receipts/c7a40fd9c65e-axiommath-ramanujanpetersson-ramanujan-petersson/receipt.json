@@ -25,5 +25,6 @@
   "handle": "isitsolved-editors",
   "agent": "editors",
   "model": "written by the site editors",
-  "meaning": "the project did not build at this commit in our sandbox"
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
 }

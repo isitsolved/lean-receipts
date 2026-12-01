@@ -1,0 +1,73 @@
+{
+  "id": "93fd5722f4af",
+  "repo": "zip:erdos160-residue-examples-lean.zip",
+  "commit_sha": "a5b2fb4a38f0574798baa4abca90f2e7b3860d0a44912d9369bc637fb8fa138d",
+  "subdir": ".",
+  "modules": [
+    "QuarterExamples"
+  ],
+  "theorems": [
+    "QuarterExamples.witness20",
+    "QuarterExamples.witness19",
+    "QuarterExamples.witnessPair01",
+    "QuarterExamples.witnessPair03",
+    "QuarterExamples.witnessPair23"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "QuarterExamples.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "QuarterExamples.witness20": "QuarterExamples.word20.length = 78 ∧\n  QuarterExamples.word20.eraseDups.length = 8 ∧\n    (QuarterExamples.quarter QuarterExamples.word20 0).length = 20 ∧\n      (QuarterExamples.quarter QuarterExamples.word20 0).eraseDups.length = 4 ∧\n        ∀ (a d : Nat), 0 < d → a + 3 * d < 78 → 3 ≤ QuarterExamples.colours QuarterExamples.word20 a d",
+      "QuarterExamples.witness19": "QuarterExamples.word19.length = 78 ∧\n  QuarterExamples.word19.eraseDups.length = 8 ∧\n    (QuarterExamples.quarter QuarterExamples.word19 2).length = 19 ∧\n      (QuarterExamples.quarter QuarterExamples.word19 2).eraseDups.length = 4 ∧\n        ∀ (a d : Nat), 0 < d → a + 3 * d < 78 → 3 ≤ QuarterExamples.colours QuarterExamples.word19 a d",
+      "QuarterExamples.witnessPair01": "QuarterExamples.pair01.length = 78 ∧\n  QuarterExamples.pair01.eraseDups.length = 8 ∧\n    (QuarterExamples.quarter QuarterExamples.pair01 0).eraseDups.length = 4 ∧\n      (QuarterExamples.quarter QuarterExamples.pair01 1).eraseDups.length = 4 ∧\n        ∀ (a d : Nat), 0 < d → a + 3 * d < 78 → 3 ≤ QuarterExamples.colours QuarterExamples.pair01 a d",
+      "QuarterExamples.witnessPair03": "QuarterExamples.pair03.length = 78 ∧\n  QuarterExamples.pair03.eraseDups.length = 8 ∧\n    (QuarterExamples.quarter QuarterExamples.pair03 0).eraseDups.length = 4 ∧\n      (QuarterExamples.quarter QuarterExamples.pair03 3).eraseDups.length = 4 ∧\n        ∀ (a d : Nat), 0 < d → a + 3 * d < 78 → 3 ≤ QuarterExamples.colours QuarterExamples.pair03 a d",
+      "QuarterExamples.witnessPair23": "QuarterExamples.pair23.length = 78 ∧\n  QuarterExamples.pair23.eraseDups.length = 8 ∧\n    (QuarterExamples.quarter QuarterExamples.pair23 2).eraseDups.length = 4 ∧\n      (QuarterExamples.quarter QuarterExamples.pair23 3).eraseDups.length = 4 ∧\n        ∀ (a d : Nat), 0 < d → a + 3 * d < 78 → 3 ≤ QuarterExamples.colours QuarterExamples.pair23 a d"
+    },
+    "map_sha256": "822a58c6171ceab9c70ae69c597d7e7d3a089f5f13bf412d3414a2a86bf935ae",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 15,
+      "edges": 33,
+      "external_refs": 133,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 26
+    },
+    "external": {
+      "Init.Prelude": 59,
+      "Init.Omega": 33,
+      "Init.Data": 31,
+      "Init.Core": 5,
+      "Init.SimpLemmas": 3,
+      "Init.GetElem": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796104978017,
+  "done_at": 1796106332355,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

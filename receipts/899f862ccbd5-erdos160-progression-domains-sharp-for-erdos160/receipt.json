@@ -1,0 +1,113 @@
+{
+  "id": "899f862ccbd5",
+  "repo": "zip:erdos160-progression-domains.zip",
+  "commit_sha": "97af2ba77b3127c43695efbd3b1098d05b0d6f5fa51b23b8aae9d6eb8cfd1210",
+  "subdir": ".",
+  "modules": [
+    "ProgressionColours",
+    "ColourRestrictions",
+    "Insertion",
+    "Growth"
+  ],
+  "theorems": [
+    "ProgressionColours.sharp_for_erdos160",
+    "ProgressionColours.sharp_universal_domain",
+    "ProgressionColours.sharp_transversal",
+    "ProgressionColours.universal_iff",
+    "ProgressionColours.blocked_realizable",
+    "ProgressionColours.mono_blocked",
+    "ProgressionColours.pivot_covered",
+    "ProgressionColours.exact_cover_lower",
+    "ProgressionColours.transfer_three_free_bound",
+    "ProgressionColours.roth_to_colours",
+    "ProgressionColours.better_lower_from_roth",
+    "ProgressionColours.better_upper_from_quarter",
+    "ProgressionColours.Insertion.three_obstructions",
+    "ProgressionColours.Insertion.obstruction_minimum",
+    "ProgressionColours.Insertion.no_single_insertion",
+    "ProgressionColours.Insertion.old_valid_checks"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "ColourRestrictions.lean",
+        "Growth.lean",
+        "Insertion.lean",
+        "ProgressionColours.lean",
+        "audit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ProgressionColours.sharp_for_erdos160": "∀ (N : ℕ),\n  2 ≤ N →\n    ∃ S ⊆ Finset.range N,\n      ProgressionColours.Universal N 2 S ∧\n        S.card = 2 * ((N + 2) / 3) ∧ ∀ A ⊆ Finset.range N, ProgressionColours.Universal N 2 A → A.card ≤ S.card",
+      "ProgressionColours.sharp_universal_domain": "∀ (N L : ℕ),\n  3 ≤ L →\n    ∃ S ⊆ Finset.range N,\n      ProgressionColours.Universal N (L - 1) S ∧\n        S.card = N - ProgressionColours.count (L - 1) (N / L) (N % L) ∧\n          ∀ A ⊆ Finset.range N, ProgressionColours.Universal N (L - 1) A → A.card ≤ S.card",
+      "ProgressionColours.sharp_transversal": "∀ (N L : ℕ),\n  2 ≤ L →\n    ∃ T,\n      ProgressionColours.Hits N (L - 1) T ∧\n        T.card = ProgressionColours.count (L - 1) (N / L) (N % L) ∧\n          ∀ (S : Finset ℕ), ProgressionColours.Hits N (L - 1) S → T.card ≤ S.card",
+      "ProgressionColours.universal_iff": "∀ {N k : ℕ},\n  2 ≤ k → ∀ S ⊆ Finset.range N, ProgressionColours.Universal N k S ↔ ProgressionColours.Hits N k (Finset.range N \\ S)",
+      "ProgressionColours.blocked_realizable": "∀ {N k a d : ℕ},\n  2 ≤ k →\n    ProgressionColours.Blocked N k a d →\n      ProgressionColours.Valid N k (ProgressionColours.single_class (ProgressionColours.progression a d k)) ∧\n        ProgressionColours.Mono (ProgressionColours.single_class (ProgressionColours.progression a d k))\n          (ProgressionColours.progression a d k)",
+      "ProgressionColours.mono_blocked": "∀ {α : Type u_1} {N k a d : ℕ} {c : ℕ → α},\n  ProgressionColours.Valid N k c →\n    0 < d →\n      a + k * d < N →\n        ProgressionColours.Mono c (ProgressionColours.progression a d k) → ProgressionColours.Blocked N k a d",
+      "ProgressionColours.pivot_covered": "∀ {k q r a d : ℕ},\n  r ≤ k →\n    ProgressionColours.Blocked ((k + 1) * q + r) k a d →\n      r * (q + 1) ≤ a + r * d ∧ a + r * d < r * (q + 1) + ProgressionColours.count k q r",
+      "ProgressionColours.exact_cover_lower": "∀ {k q r : ℕ},\n  r ≤ k → ∀ (T : Finset ℕ), ProgressionColours.Hits ((k + 1) * q + r) k T → ProgressionColours.count k q r ≤ T.card",
+      "ProgressionColours.transfer_three_free_bound": "∀ {N M K R : ℕ} (c : ℕ → Fin K),\n  ProgressionColours.Valid N 2 c →\n    3 * M ≤ 2 * N + 2 →\n      (∀ A ⊆ Finset.range M, (∀ (a d : ℕ), 0 < d → ¬ProgressionColours.progression a d 2 ⊆ A) → A.card ≤ R) → M ≤ R * K",
+      "ProgressionColours.roth_to_colours": "∀ {b : ℝ},\n  0 < b →\n    ProgressionColours.RothBound b →\n      ∃ c', 0 < c' ∧ ∀ᶠ (N : ℕ) in Filter.atTop, Real.exp (c' * Real.log ↑N ^ b) ≤ ↑(ProgressionColours.h N)",
+      "ProgressionColours.better_lower_from_roth": "ProgressionColours.RothBound (1 / 9) →\n  ∃ g,\n    (g =O[Filter.atTop] fun n => ↑(ProgressionColours.h n)) ∧\n      ∀ (C : ℝ), 0 < C → (fun n => Real.exp (C * Real.log ↑n ^ (1 / 12))) =o[Filter.atTop] g",
+      "ProgressionColours.better_upper_from_quarter": "(∀ (ε : ℝ),\n    0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(ProgressionColours.h n) ≤ ↑n ^ (1 / 4 + ε)) →\n  ∃ g, (fun n => ↑(ProgressionColours.h n)) =O[Filter.atTop] g ∧ g =o[Filter.atTop] fun n => ↑n ^ (2 / 3)",
+      "ProgressionColours.Insertion.three_obstructions": "ProgressionColours.Insertion.Ensemble\n  {ProgressionColours.Insertion.A, ProgressionColours.Insertion.B, ProgressionColours.Insertion.C}",
+      "ProgressionColours.Insertion.obstruction_minimum": "∀ (S : Finset ProgressionColours.Insertion.Query),\n  ProgressionColours.Insertion.Ensemble S → 3 ≤ S.card",
+      "ProgressionColours.Insertion.no_single_insertion": "∀ (p : Fin 78) (col : Fin 7),\n  ¬ProgressionColours.Valid 78 2 (ProgressionColours.Insertion.insertAt ↑p ↑col)",
+      "ProgressionColours.Insertion.old_valid_checks": "∀ (a : Fin 77) (d : Fin 26),\n  0 < ↑d →\n    ↑a + 3 * ↑d < 77 →\n      ProgressionColours.Insertion.low (ProgressionColours.Insertion.old ↑a)\n          (ProgressionColours.Insertion.old (↑a + ↑d)) (ProgressionColours.Insertion.old (↑a + 2 * ↑d))\n          (ProgressionColours.Insertion.old (↑a + 3 * ↑d)) =\n        false"
+    },
+    "map_sha256": "382082dd91e9dc1f53033bd6f0b1e854d1cba140911de3297e1d118fe5713cad",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 55,
+      "edges": 169,
+      "external_refs": 742,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 92,
+      "build_s": 54
+    },
+    "external": {
+      "Mathlib.Algebra": 131,
+      "Init.Prelude": 112,
+      "Mathlib.Tactic": 110,
+      "Mathlib.Data": 108,
+      "Init.Data": 72,
+      "Init.Omega": 47,
+      "Mathlib.Order": 43,
+      "Mathlib.Analysis": 39,
+      "Init.Core": 26,
+      "Init.SimpLemmas": 24,
+      "Init.Grind": 17,
+      "Init.Classical": 4,
+      "Mathlib.Topology": 4,
+      "Init.GetElem": 2,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796086065774,
+  "done_at": 1796086248544,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

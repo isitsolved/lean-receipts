@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OptimalSwitches",
+  "theorem_names": [
+    "FactorialSwitches.switch_selected",
+    "FactorialSwitches.recover_label",
+    "FactorialSwitches.marked_inj",
+    "FactorialSwitches.switch_product"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

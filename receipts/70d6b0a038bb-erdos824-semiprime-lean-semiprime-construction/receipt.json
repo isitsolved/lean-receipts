@@ -1,0 +1,79 @@
+{
+  "id": "70d6b0a038bb",
+  "repo": "zip:erdos824-semiprime-lean.zip",
+  "commit_sha": "00606bd79b14d09876cb3225cd35bceaa32316aba359a6014110abae0bdc3eb2",
+  "subdir": ".",
+  "modules": [
+    "Erdos824Semiprime"
+  ],
+  "theorems": [
+    "Erdos824Primitive.semiprime_construction",
+    "Erdos824Primitive.semiprime_gap",
+    "Erdos824Primitive.semiprime_parameters_unique",
+    "Erdos824Primitive.row_collision_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Erdos824Primitive.lean",
+        "Erdos824Semiprime.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos824Primitive.semiprime_construction": "∀ {q r p t n : ℕ},\n  Nat.Prime q →\n    Nat.Prime r →\n      Nat.Prime p →\n        Nat.Prime t →\n          q < r →\n            r < p →\n              p < t →\n                1 < n →\n                  p + 1 = (q + 1) * n →\n                    t + 1 = (r + 1) * n →\n                      q * t < r * p ∧\n                        Erdos824Primitive.Primitive (q * t, r * p) ∧ Squarefree (q * t) ∧ Squarefree (r * p)",
+      "Erdos824Primitive.semiprime_gap": "∀ {q r p t n : ℕ},\n  q ≤ r → 1 ≤ n → p + 1 = (q + 1) * n → t + 1 = (r + 1) * n → r * p - q * t = (r - q) * (n - 1)",
+      "Erdos824Primitive.semiprime_parameters_unique": "∀ {q r p t n q' r' p' t' n' : ℕ},\n  Nat.Prime q →\n    Nat.Prime r →\n      Nat.Prime p →\n        Nat.Prime t →\n          Nat.Prime q' →\n            Nat.Prime r' →\n              Nat.Prime p' →\n                Nat.Prime t' →\n                  q < t →\n                    r < p →\n                      q' < t' →\n                        r' < p' →\n                          t + 1 = (r + 1) * n →\n                            t' + 1 = (r' + 1) * n' → q * t = q' * t' → r * p = r' * p' → q = q' ∧ r = r' ∧ n = n'",
+      "Erdos824Primitive.row_collision_bound": "∀ {ι : Type u_1} (S : Finset ι) (d : ι → ℕ),\n  2 * ↑S.card ≤ ∑ i ∈ S, ↑(d i) → (∑ i ∈ S, ↑(d i)) ^ 2 ≤ 4 * ↑S.card * ∑ i ∈ S, ↑(d i) * (↑(d i) - 1) / 2"
+    },
+    "map_sha256": "d09cbeb46e8df327e1d1b09b9ed1a205dbbfcaef891b87ae6e5bcde5b2574b44",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 12,
+      "edges": 14,
+      "external_refs": 479,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 188,
+      "build_s": 100
+    },
+    "external": {
+      "Mathlib.Algebra": 137,
+      "Mathlib.Tactic": 94,
+      "Init.Prelude": 73,
+      "Init.Omega": 36,
+      "Mathlib.Data": 36,
+      "Init.Data": 35,
+      "Mathlib.Basic": 26,
+      "Mathlib.Order": 15,
+      "Init.Core": 14,
+      "Mathlib.NumberTheory": 6,
+      "Init.SimpLemmas": 4,
+      "Mathlib.RingTheory": 2,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796083720160,
+  "done_at": 1796085030790,
+  "title": "Primitive equal-divisor-sum semiprimes from shifted primes",
+  "about": "Two shifted-prime hits give primitive squarefree semiprimes, with exact gap, unique parameters and a finite incidence lower bound.",
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

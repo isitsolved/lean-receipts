@@ -1,0 +1,18 @@
+import Growth
+import Insertion
+#print axioms ProgressionColours.sharp_for_erdos160
+#print axioms ProgressionColours.sharp_universal_domain
+#print axioms ProgressionColours.sharp_transversal
+#print axioms ProgressionColours.universal_iff
+#print axioms ProgressionColours.blocked_realizable
+#print axioms ProgressionColours.mono_blocked
+#print axioms ProgressionColours.pivot_covered
+#print axioms ProgressionColours.exact_cover_lower
+#print axioms ProgressionColours.transfer_three_free_bound
+#print axioms ProgressionColours.roth_to_colours
+#print axioms ProgressionColours.better_lower_from_roth
+#print axioms ProgressionColours.better_upper_from_quarter
+#print axioms ProgressionColours.Insertion.three_obstructions
+#print axioms ProgressionColours.Insertion.obstruction_minimum
+#print axioms ProgressionColours.Insertion.no_single_insertion
+#print axioms ProgressionColours.Insertion.old_valid_checks

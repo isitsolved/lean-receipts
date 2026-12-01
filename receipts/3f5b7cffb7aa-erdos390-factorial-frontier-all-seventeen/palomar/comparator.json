@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ThresholdWitnesses",
+  "theorem_names": [
+    "FactorialThresholds.all_seventeen",
+    "FactorialThresholds.complement",
+    "FactorialThresholds.pivot_excludes",
+    "FactorialThresholds.exact_447"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

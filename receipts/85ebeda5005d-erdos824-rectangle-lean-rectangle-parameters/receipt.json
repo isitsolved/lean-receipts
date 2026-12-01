@@ -1,0 +1,83 @@
+{
+  "id": "85ebeda5005d",
+  "repo": "zip:erdos824-rectangle-lean.zip",
+  "commit_sha": "cd676c23ca63a4dc6970134dfe946074add6da75b02e51a5d4f0578a902f40d8",
+  "subdir": ".",
+  "modules": [
+    "Erdos824Rectangle"
+  ],
+  "theorems": [
+    "Erdos824Primitive.rectangle_parameters",
+    "Erdos824Primitive.rectangle_gap",
+    "Erdos824Primitive.semiprime_counting_parameters",
+    "Erdos824Primitive.two_stage_collision_bound",
+    "Erdos824Primitive.odd_gap_bound_of_semiprimes",
+    "Erdos824Primitive.unique_consecutive_semiprimes"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "Erdos824Primitive.lean",
+        "Erdos824Rectangle.lean",
+        "Erdos824Semiprime.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos824Primitive.rectangle_parameters": "∀ {A B C D : ℕ},\n  0 < A →\n    A < B →\n      A < C →\n        A * D = B * C →\n          ∃ s t u v, 0 < s ∧ 0 < u ∧ s < t ∧ u < v ∧ u.Coprime v ∧ A = s * u ∧ B = s * v ∧ C = t * u ∧ D = t * v",
+      "Erdos824Primitive.rectangle_gap": "∀ {s t u v P Q R T : ℕ},\n  s ≤ t → u ≤ v → P + 1 = s * u → Q + 1 = s * v → R + 1 = t * u → T + 1 = t * v → Q * R = P * T + (t - s) * (v - u)",
+      "Erdos824Primitive.semiprime_counting_parameters": "∀ {a b : ℕ},\n  Erdos824Primitive.ProductOfTwoDistinctPrimes a →\n    Erdos824Primitive.ProductOfTwoDistinctPrimes b →\n      a < b →\n        (ArithmeticFunction.sigma 1) a = (ArithmeticFunction.sigma 1) b →\n          ∃ s u d e,\n            0 < s ∧\n              0 < u ∧\n                0 < d ∧\n                  0 < e ∧\n                    d * e = b - a ∧\n                      (s * u - 1) ^ 2 ≤ a ∧\n                        a = (s * u - 1) * ((s + d) * (u + e) - 1) ∧ b = (s * (u + e) - 1) * ((s + d) * u - 1)",
+      "Erdos824Primitive.two_stage_collision_bound": "∀ {ι : Type u_1} {κ : Type u_2} (S : Finset ι) (V : Finset κ) (d : ι → ℕ)\n  (c : κ → ℕ),\n  2 * ↑S.card ≤ ∑ i ∈ S, ↑(d i) →\n    2 * ↑V.card ≤ ∑ j ∈ V, ↑(c j) →\n      ∑ i ∈ S, ↑(d i) * (↑(d i) - 1) / 2 = ∑ j ∈ V, ↑(c j) →\n        (∑ i ∈ S, ↑(d i)) ^ 4 ≤ 64 * ↑S.card ^ 2 * ↑V.card * ∑ j ∈ V, ↑(c j) * (↑(c j) - 1) / 2",
+      "Erdos824Primitive.odd_gap_bound_of_semiprimes": "∀ {a b : ℕ},\n  Erdos824Primitive.ProductOfTwoDistinctPrimes a →\n    Erdos824Primitive.ProductOfTwoDistinctPrimes b →\n      a < b → (ArithmeticFunction.sigma 1) a = (ArithmeticFunction.sigma 1) b → (b - a) % 2 = 1 → b ≤ 9 * (b - a) + 6",
+      "Erdos824Primitive.unique_consecutive_semiprimes": "∀ {a b : ℕ},\n  Erdos824Primitive.ProductOfTwoDistinctPrimes a →\n    Erdos824Primitive.ProductOfTwoDistinctPrimes b →\n      (ArithmeticFunction.sigma 1) a = (ArithmeticFunction.sigma 1) b → b = a + 1 → a = 14 ∧ b = 15"
+    },
+    "map_sha256": "1f23ee633259acb7b3094574b8383115dbecb39ee2a20eb545c4bde5cceb0e2c",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 15,
+      "edges": 25,
+      "external_refs": 521,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 242,
+      "build_s": 83
+    },
+    "external": {
+      "Mathlib.Algebra": 143,
+      "Mathlib.Tactic": 100,
+      "Init.Prelude": 82,
+      "Init.Data": 54,
+      "Init.Omega": 42,
+      "Mathlib.Data": 36,
+      "Mathlib.Basic": 28,
+      "Mathlib.Order": 15,
+      "Init.Core": 11,
+      "Mathlib.NumberTheory": 6,
+      "Init.SimpLemmas": 3,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796084498569,
+  "done_at": 1796085365339,
+  "title": "An exact description of gaps between equal-divisor-sum semiprimes",
+  "about": "The rectangle parametrization yields counting parameters, a four-cycle inequality, an odd-gap size bound, and uniqueness of the consecutive pair (14,15).",
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

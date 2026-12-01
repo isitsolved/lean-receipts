@@ -1,0 +1,74 @@
+{
+  "id": "ee1d4ddba503",
+  "repo": "zip:IIS-L-18572-lean.zip",
+  "commit_sha": "afebc7832a60470259bd8af6f9800de7f783973ac7151eb34a5d76eeded2e64b",
+  "subdir": ".",
+  "modules": [
+    "StarStatement"
+  ],
+  "theorems": [
+    "RotatingStars.only_overwrite"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "ProofIndex.lean",
+        "StarDyadic.lean",
+        "StarProcess.lean",
+        "StarStatement.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "RotatingStars.only_overwrite": "∀ {m n i j : ℕ},\n  0 < m →\n    m < n →\n      i < m →\n        j < n →\n          (RotatingStars.samePoint (RotatingStars.angle n j) (RotatingStars.angle m i) ↔ m = 1 ∧ n = 2 ∧ i = 0 ∧ j = 1)"
+    },
+    "map_sha256": "cdea0eaba05f613da30edb1d2be82aa3dea1a8d806303f1936ceb975dad45a3d",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 50,
+      "edges": 191,
+      "external_refs": 648,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 108,
+      "build_s": 18
+    },
+    "external": {
+      "Mathlib.Algebra": 193,
+      "Mathlib.Tactic": 130,
+      "Init.Prelude": 90,
+      "Mathlib.Data": 77,
+      "Init.Data": 46,
+      "Init.Omega": 37,
+      "Mathlib.Order": 26,
+      "Init.Core": 22,
+      "Mathlib.NumberTheory": 14,
+      "Init.SimpLemmas": 6,
+      "Mathlib.Analysis": 6,
+      "Batteries.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796104859217,
+  "done_at": 1796106387189,
+  "title": "Exactly one vertex is overwritten in Nagy’s rotating stars",
+  "about": "In Nagy’s rotating-star construction the second vertex of the 2-star overwrites the 1-star. No other vertices coincide. Nagy’s construction places successively larger stars on a grid of positions. Exactly one previously occupied vertex is ever hit ag",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LeanProject",
+  "theorem_names": [
+    "Erdos341FC.erdos_341",
+    "Erdos341.not_erdos_341",
+    "Erdos341.erdos_341_negative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

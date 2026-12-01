@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RecordBounds",
+  "theorem_names": [
+    "ReciprocalRecords.four_record_divisibility",
+    "ReciprocalRecords.five_band_count",
+    "ReciprocalRecords.local_signature",
+    "ReciprocalRecords.combined_divisor",
+    "ReciprocalRecords.five_binary",
+    "ReciprocalRecords.five_four",
+    "ReciprocalRecords.four_old_binary",
+    "ReciprocalRecords.four_old_equal",
+    "ReciprocalRecords.pairProduct_le",
+    "ReciprocalRecords.fourProduct_le",
+    "ReciprocalRecords.pair_ratio",
+    "ReciprocalRecords.contract",
+    "ReciprocalRecords.ten_records",
+    "ReciprocalRecords.interval_drop",
+    "ReciprocalRecords.interval_constants",
+    "ReciprocalRecords.density_interval"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

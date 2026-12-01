@@ -1,0 +1,81 @@
+{
+  "id": "763b6e229d51",
+  "repo": "zip:erdos824-squarefree-reduction.zip",
+  "commit_sha": "73f4ca45bbba5f6914168778b66c3ab4f912437713b01d49b3d649a3013dde8b",
+  "subdir": ".",
+  "modules": [
+    "Erdos824.SquarefreeConditional"
+  ],
+  "theorems": [
+    "Erdos824.coprime_squarefree_of_smooth_successors",
+    "Erdos824.squarefree_of_smooth_successors"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "Erdos824.lean",
+        "Erdos824/LiZhuang/Analytic.lean",
+        "Erdos824/LiZhuang/Core.lean",
+        "Erdos824/LiZhuang/Defs.lean",
+        "Erdos824/LiZhuang/Main.lean",
+        "Erdos824/SquarefreeConditional.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos824.coprime_squarefree_of_smooth_successors": "Erdos824.LiZhuang.SmoothSuccessorHypWeak →\n  ∀ (ε : ℝ), 0 < ε → ∀ᶠ (x : ℕ) in Filter.atTop, ↑x ^ (2 - ε) < ↑(Erdos824.LiZhuang.hCoprimeSquarefree x)",
+      "Erdos824.squarefree_of_smooth_successors": "Erdos824.LiZhuang.SmoothSuccessorHypWeak →\n  ∀ (ε : ℝ), 0 < ε → ∀ᶠ (x : ℕ) in Filter.atTop, ↑x ^ (2 - ε) < ↑(Erdos824.hSquarefree x)"
+    },
+    "map_sha256": "abb00ed0205cd2beec0da701ec818e76d6a39d1ed6aec29f0a7221abffc8993a",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 33,
+      "edges": 52,
+      "external_refs": 920,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 262,
+      "build_s": 1573
+    },
+    "external": {
+      "Mathlib.Algebra": 226,
+      "Mathlib.Tactic": 144,
+      "Mathlib.Data": 143,
+      "Init.Prelude": 103,
+      "Mathlib.Analysis": 69,
+      "Mathlib.Order": 65,
+      "Init.Data": 54,
+      "Mathlib.Basic": 40,
+      "Init.Omega": 34,
+      "Init.Core": 24,
+      "Init.SimpLemmas": 8,
+      "Mathlib.NumberTheory": 6,
+      "Mathlib.RingTheory": 2,
+      "Batteries.Logic": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796082868966,
+  "done_at": 1796084732781,
+  "title": "The squarefree addendum to Erdős 824 from smooth prime successors",
+  "about": "Checks Li and Zhuang’s squarefree addendum with their explicit smooth-successor hypothesis, including the count with both squarefree coordinates and coprimality.",
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

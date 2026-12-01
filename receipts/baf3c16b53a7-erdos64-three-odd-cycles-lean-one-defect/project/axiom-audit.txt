@@ -1,0 +1,6 @@
+'TerminalCycles.RootedBlock.one_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.global_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.two_terminal_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.odd_cycle_of_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.triangle_closures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.three_disjoint_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

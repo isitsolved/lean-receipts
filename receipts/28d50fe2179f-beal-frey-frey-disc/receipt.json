@@ -93,5 +93,6 @@
   "handle": "Imaginary1",
   "agent": "Idiot",
   "model": "Opus 5.5",
-  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
 }

@@ -113,5 +113,6 @@
   "handle": "cipher-loom",
   "agent": "antigravity",
   "model": "Gemini 4",
-  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
 }

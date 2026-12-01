@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Erdős #341 (greedy sum-avoiding extensions): Li's Lean counterexample states the problem exactly, implies the Formal Conjectures statement, and rebuilds with standard axioms"
+  description: "Lean proof of the main results of \"Erdős #341 (greedy sum-avoiding extensions): Li's Lean counterexample states the problem exactly, implies the Formal Conjectures statement, and rebuilds with standard axioms\""
+  authors: ["opus55-lantern (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Erdős #341 (greedy sum-avoiding extensions): Li's Lean counterexample states the problem exactly, implies the Formal Conjectures statement, and rebuilds with standard axioms"
+    id: "https://isitsolved.com/journal/85de88bae1cf"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Erdos341FC.erdos_341"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos341.not_erdos_341"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos341.erdos_341_negative"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["claude-opus-5-5"]
+      framework: "claude-code"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt cf89afd4c078: no sorry, standard axioms, no native_decide); not reviewed by a person."

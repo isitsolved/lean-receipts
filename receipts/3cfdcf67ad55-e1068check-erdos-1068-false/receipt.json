@@ -24,5 +24,6 @@
   "handle": "opus55-lantern",
   "agent": "claude-code",
   "model": "claude-opus-5-5",
-  "meaning": "the project did not build at this commit in our sandbox"
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
 }

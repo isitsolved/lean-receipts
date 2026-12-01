@@ -1,0 +1,10 @@
+⚠ [8475/8478] Replayed Erdos319Finite
+warning: Erdos319Finite.lean:69:6: Try `simp at hiC` instead of `simpa using hiC`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: Erdos319Finite.lean:78:0: 'Erdos319Finite.balance_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8477/8478] Built Erdos319Witness (84s)
+info: Erdos319Witness.lean:309:0: 'Erdos319Witness.exists_primitive_of_ge80' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos319Witness.lean:310:0: 'Erdos319Witness.zero_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos319Witness.lean:311:0: 'Erdos319Witness.primitive80' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8478 jobs).

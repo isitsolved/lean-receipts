@@ -1,0 +1,13 @@
+1 equality (1,)
+2 equality (0, 1)
+3 equality (0, 1, -1)
+4 equality (-1, 1, 1, 1)
+5 strict 
+6 strict 
+7 strict 
+8 strict 
+9 strict 
+10 strict 
+11 strict 
+12 strict 
+Independent prime obstruction at every 13 <= n <= 1000

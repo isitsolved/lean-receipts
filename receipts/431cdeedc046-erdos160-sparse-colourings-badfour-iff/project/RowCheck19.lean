@@ -1,0 +1,51 @@
+import RowCheck17
+
+namespace RowObstructions
+
+set_option maxHeartbeats 0
+
+set_option maxRecDepth 1000000
+
+private theorem piece0 : (List.range 5).all (fun j => decide (load pack (0 + j,19) ≤ cap)) = true := by decide +kernel
+
+private theorem piece5 : (List.range 5).all (fun j => decide (load pack (5 + j,19) ≤ cap)) = true := by decide +kernel
+
+private theorem piece10 : (List.range 5).all (fun j => decide (load pack (10 + j,19) ≤ cap)) = true := by decide +kernel
+
+private theorem piece15 : (List.range 5).all (fun j => decide (load pack (15 + j,19) ≤ cap)) = true := by decide +kernel
+
+private theorem piece20 : (List.range 1).all (fun j => decide (load pack (20 + j,19) ≤ cap)) = true := by decide +kernel
+
+theorem capAt19 : (List.range 21).all (fun a => decide (load pack (a,19) ≤ cap)) = true := by
+  apply List.all_eq_true.mpr
+  intro a ha
+  have upto := List.mem_range.mp ha
+
+  by_cases h0 : a < 5
+  · have eqn : 0 + (a - 0) = a := by omega
+    have hp := (List.all_eq_true.mp piece0) (a-0) (List.mem_range.mpr (by omega))
+    simpa only [eqn] using hp
+
+  by_cases h5 : a < 10
+  · have eqn : 5 + (a - 5) = a := by omega
+    have hp := (List.all_eq_true.mp piece5) (a-5) (List.mem_range.mpr (by omega))
+    simpa only [eqn] using hp
+
+  by_cases h10 : a < 15
+  · have eqn : 10 + (a - 10) = a := by omega
+    have hp := (List.all_eq_true.mp piece10) (a-10) (List.mem_range.mpr (by omega))
+    simpa only [eqn] using hp
+
+  by_cases h15 : a < 20
+  · have eqn : 15 + (a - 15) = a := by omega
+    have hp := (List.all_eq_true.mp piece15) (a-15) (List.mem_range.mpr (by omega))
+    simpa only [eqn] using hp
+
+  by_cases h20 : a < 21
+  · have eqn : 20 + (a - 20) = a := by omega
+    have hp := (List.all_eq_true.mp piece20) (a-20) (List.mem_range.mpr (by omega))
+    simpa only [eqn] using hp
+
+  omega
+
+end RowObstructions

@@ -1,0 +1,2 @@
+{'nonadjacent': 60, 'adjacent, edge completion': 12, 'adjacent, identification': 0}
+Two Petersen-based adjacent-terminal identifications verified.

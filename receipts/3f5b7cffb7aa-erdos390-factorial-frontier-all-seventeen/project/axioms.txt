@@ -1,0 +1,6 @@
+'FactorialThresholds.all_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialThresholds.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialThresholds.pivot_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialThresholds.shortage_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialThresholds.exact_447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialThresholds.fit_2045_4131' depends on axioms: [propext, Classical.choice, Quot.sound]

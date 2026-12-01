@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Agrawal2011DetImmanants",
+  "theorem_names": [
+    "OpenMath.Agrawal2011DetImmanants.counterexample_2_2_4_16_256",
+    "OpenMath.Agrawal2011DetImmanants.refutation_minor_conjecture",
+    "OpenMath.Jukna2006UnboundedQuadratic.refutation_problem8_1",
+    "OpenMath.Jukna2006UnboundedQuadratic.refutation_problem21",
+    "OpenMath.Jukna2013InPlaceXorGap.theorem4_explicit_separation",
+    "OpenMath.Jukna2013InPlaceXorGap.affirmative_jukna_sergeev_followup"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

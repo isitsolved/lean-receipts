@@ -1,0 +1,29 @@
+{
+  "id": "8e720426331b",
+  "repo": "Rogerhu12/hecke-seven-eighths",
+  "commit_sha": "c77efa9237c4635ed61933fbca98722c359c984a",
+  "subdir": ".",
+  "modules": [
+    "HeckeSevenEighthsSolution"
+  ],
+  "theorems": [
+    "HeckeSevenEighths.heckeL_zeroFree"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "-reducible, so consider marking this\ndefinition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.\nwarning: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP_V2/FirstSourceContracts.lean:41:17: Definition `Expansion.ActualProbeContext.finiteAdeleBorel` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this\ndefinition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.\n⚠ [17245/17264] Built HeckeSkeleton.Moments.MOM_ENGINE_STEP.CombinedSupportPoolAtlas (11s)\nwarning: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:29:10: This simp argument is unused:\n  Multiset.count_filter\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hS, hT]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:41:10: This simp argument is unused:\n  Multiset.count_filter\n\nHint: Omit it from the simp argument list.\n  [apply] simp [hS, hT]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:136:42: `if_true` has been deprecated: Use `ite_true` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲\nwarning: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:144:22: `if_true` has been deprecated: Use `ite_true` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲\nwarning: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:145:21: `if_false` has been deprecated: Use `ite_false` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲\ninfo: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:314:0: 'HeckeSkeleton.Moments.EngineStep.supportResidual_twice' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:315:0: 'HeckeSkeleton.Moments.EngineStep.FirstGaussPoolData.combinedAtlasForLabel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:316:0: 'HeckeSkeleton.Moments.EngineStep.FirstGaussPoolData.sum_residualSource_combinedLabels' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: src/HeckeSkeleton/Moments/MOM_ENGINE_STEP/CombinedSupportPoolAtlas.lean:317:0: 'HeckeSkeleton.Moments.EngineStep.FirstGaussPoolData.combinedLabels_card_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n✔ [17246/17264] Built HeckeSkeleton.Moments.MOM_ENGINE_STEP_V2.ProfileFormula (13s)\n✔ [17247/17264] Built HeckeSkeleton.Moments.MOM_ENGINE_STEP_V2.TerminalData (11s)\n\ntimed out after 10 hours"
+  },
+  "node": "decima-receipts",
+  "created_at": 1796001162818,
+  "done_at": 1796080109065,
+  "title": "Zero-free region Re(s) > 7/8 for every unitary Hecke character over every number field (Hu)",
+  "about": "Theorem 1.2 of Hexagon 2610.00216v2; claim IIS-C-2450. The author reports a comparator-checked formalization using only the three standard axioms.",
+  "progress": null,
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

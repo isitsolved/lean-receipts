@@ -1,0 +1,105 @@
+{
+  "id": "928addfd3451",
+  "repo": "zip:erdos311-local-global-lean.zip",
+  "commit_sha": "87c948921570fe7b307e2417fd4126f742982f1f1909bb0412b581962c362bba",
+  "subdir": ".",
+  "modules": [
+    "Erdos311Certificates",
+    "Erdos311Residues",
+    "Erdos311Digits",
+    "Erdos311Witnesses",
+    "Erdos311Lower"
+  ],
+  "theorems": [
+    "Erdos311Lower.lower_200",
+    "Erdos311Lower.computed",
+    "Erdos311Witnesses.table_sound",
+    "Erdos311Witnesses.table_range",
+    "Erdos311Certificates.exact_of_gap",
+    "Erdos311Residues.necessary",
+    "Erdos311Residues.top_digits_necessary",
+    "Erdos311Residues.central_lift",
+    "Erdos311Residues.glue",
+    "Erdos311Residues.subset_hit",
+    "Erdos311Digits.one_digit",
+    "Erdos311Digits.lift_power",
+    "Erdos311Digits.small_divisors_in_unit"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "Erdos311Certificates.lean",
+        "Erdos311Digits.lean",
+        "Erdos311Lower.lean",
+        "Erdos311Residues.lean",
+        "Erdos311Witnesses.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos311Lower.lower_200": "∀ A ⊆ Finset.Icc 1 200,\n  ∑ j ∈ A, (↑j)⁻¹ ≠ 1 → ↑Erdos311Lower.gap / ↑Erdos311Lower.scale ≤ |∑ j ∈ A, (↑j)⁻¹ - 1|",
+      "Erdos311Lower.computed": "((Erdos311Lower.residues Erdos311Lower.scale Erdos311Lower.modulus Erdos311Lower.pivots).all\n    fun r => decide (r = 0 ∨ Erdos311Lower.gap ≤ r ∧ r + Erdos311Lower.gap ≤ Erdos311Lower.modulus)) =\n  true",
+      "Erdos311Witnesses.table_sound": "∀ r ∈ Erdos311Witnesses.rows,\n  ∃ A ⊆ Finset.Icc 1 r.n, 0 < Erdos311Witnesses.error r ∧ |∑ j ∈ A, (↑j)⁻¹ - 1| = Erdos311Witnesses.error r",
+      "Erdos311Witnesses.table_range": "List.map Erdos311Witnesses.Row.n Erdos311Witnesses.rows = List.range' 1 200",
+      "Erdos311Certificates.exact_of_gap": "∀ (N : ℕ) (d : ℚ),\n  0 < d →\n    (∃ x ∈ Erdos311Residues.subsetSums N, |x - 1| = d) →\n      (∀ (u : ℕ),\n          Erdos311Residues.locallyAdmissible N u →\n            ↑u / ↑(Erdos311Residues.commonDen N) ≠ 1 → d ≤ |↑u / ↑(Erdos311Residues.commonDen N) - 1|) →\n        IsLeast {y | ∃ x ∈ Erdos311Residues.subsetSums N, x ≠ 1 ∧ y = |x - 1|} d",
+      "Erdos311Residues.necessary": "∀ (N u : ℕ),\n  ↑u / ↑(Erdos311Residues.commonDen N) ∈ Erdos311Residues.subsetSums N → Erdos311Residues.locallyAdmissible N u",
+      "Erdos311Residues.top_digits_necessary": "∀ (N u : ℕ),\n  Erdos311Residues.representedModuloOne N u → Erdos311Residues.firstDigits N u",
+      "Erdos311Residues.central_lift": "∀ (N m D : ℕ),\n  0 < m →\n    ∀ (x : ℚ) (T F C : Finset ℕ),\n      T ∪ F ∪ C ⊆ Finset.Icc 1 N →\n        Disjoint T F →\n          Disjoint (T ∪ F) C →\n            Erdos311Residues.onGrid (m * D) (x - Erdos311Residues.harmonic T) →\n              (∀ j ∈ F, Erdos311Residues.onGrid (m * D) (↑j)⁻¹) →\n                1 / 3 / ↑m ≤ x - Erdos311Residues.harmonic T →\n                  x - Erdos311Residues.harmonic T - 1 / ↑m ≤ Erdos311Residues.harmonic F →\n                    (∀ j ∈ F, (↑j)⁻¹ ≤ 1 / ↑m - 1 / 3 / ↑m) →\n                      (∀ (v : ℚ),\n                          Erdos311Residues.onGrid D v →\n                            1 / 3 ≤ v → v ≤ 1 → ∃ B ⊆ C, Erdos311Residues.harmonic B = v / ↑m) →\n                        x ∈ Erdos311Residues.subsetSums N",
+      "Erdos311Residues.glue": "∀ {ι : Type u_1} {κ : Type u_2} {G : Type u_3} [inst : DecidableEq ι] [DecidableEq κ]\n  [inst_2 : AddCommMonoid G] (I : Finset κ) (block take : κ → Finset ι) (w : ι → G) (target : G) (R : κ → Type u_4)\n  [inst_3 : (i : κ) → AddCommMonoid (R i)] (project : (i : κ) → G →+ R i),\n  (∀ i ∈ I, ∀ j ∈ I, i ≠ j → Disjoint (block i) (block j)) →\n    (∀ i ∈ I, take i ⊆ block i) →\n      (∀ i ∈ I, ∀ j ∉ block i, (project i) (w j) = 0) →\n        (∀ i ∈ I, (project i) (∑ j ∈ take i, w j) = (project i) target) →\n          ∀ i ∈ I, (project i) (∑ j ∈ I.biUnion take, w j) = (project i) target",
+      "Erdos311Residues.subset_hit": "∀ {ι : Type u_1} (S : Finset ι) (w : ι → ℚ) (lo hi z : ℚ),\n  lo ≤ z → z - hi ≤ ∑ j ∈ S, w j → (∀ j ∈ S, w j ≤ hi - lo) → ∃ F ⊆ S, lo ≤ z - ∑ j ∈ F, w j ∧ z - ∑ j ∈ F, w j ≤ hi",
+      "Erdos311Digits.one_digit": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] (a k c : ℕ),\n  ¬p ∣ c →\n    (∀ (t : ℕ), 0 < t → t < p → t ∣ c) →\n      ∀ (digit : ZMod p),\n        digit ≠ 0 → ∃ t, 0 < t ∧ t < p ∧ ↑(c / t) = digit ∧ p ^ (a + k) * c / (p ^ a * t) = p ^ k * (c / t)",
+      "Erdos311Digits.lift_power": "∀ {p : ℕ} (k : ℕ) (residualValue nextWeight digitValue : ℤ),\n  residualValue = ↑p ^ k * digitValue →\n    ∀ (digitWeight : ℤ),\n      nextWeight = ↑p ^ k * digitWeight → ↑p ∣ digitValue - digitWeight → ↑p ^ (k + 1) ∣ residualValue - nextWeight",
+      "Erdos311Digits.small_divisors_in_unit": "∀ (N p e c : ℕ),\n  Nat.Prime p → p ≤ N → (Finset.Icc 1 N).lcm id = p ^ e * c → ∀ (t : ℕ), 0 < t → t < p → t ∣ c"
+    },
+    "map_sha256": "ef93c265ba94c1f473e35c51307880da87f216bf47ca036cf9432dd58ca9f6be",
+    "toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+    "counts": {
+      "project_decls": 43,
+      "edges": 88,
+      "external_refs": 625,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 166,
+      "build_s": 236
+    },
+    "external": {
+      "Mathlib.Algebra": 191,
+      "Mathlib.Data": 98,
+      "Init.Prelude": 95,
+      "Mathlib.Tactic": 76,
+      "Init.Data": 68,
+      "Init.Omega": 32,
+      "Mathlib.Order": 27,
+      "Init.Core": 18,
+      "Init.SimpLemmas": 8,
+      "Mathlib.Analysis": 7,
+      "Mathlib.Logic": 2,
+      "Batteries.Logic": 1,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796090583095,
+  "done_at": 1796098397220,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

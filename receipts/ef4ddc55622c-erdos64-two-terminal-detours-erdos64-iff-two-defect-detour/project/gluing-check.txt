@@ -1,0 +1,2 @@
+21904 labelled two-graph joins checked, including both placements of a single edge.
+125750 integer windows checked through shortest length 500.

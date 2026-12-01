@@ -1,0 +1,15 @@
+import EightSpectrum
+import ArbitraryInsertion
+#print axioms ProgressionColours.Eight.full_eight_spectrum
+#print axioms ProgressionColours.Eight.eight_iff_unrestricted
+#print axioms ProgressionColours.Eight.eight_optimum
+#print axioms ProgressionColours.Eight.every_word_valid
+#print axioms ProgressionColours.Eight.reflect_valid
+#print axioms ProgressionColours.Eight.bit_correct
+#print axioms ProgressionColours.Eight.masks_correct
+#print axioms ProgressionColours.safe_iff_hits_of_attainable
+#print axioms ProgressionColours.coprime_intersection
+#print axioms ProgressionColours.fresh_valid
+#print axioms ProgressionColours.bounded_palette_coprime
+#print axioms ProgressionColours.sharp_with_one_extra
+#print axioms ProgressionColours.Insertion.insertion_any_colour

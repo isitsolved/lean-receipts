@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos311Certificates",
+  "theorem_names": [
+    "Erdos311Lower.lower_200",
+    "Erdos311Lower.computed",
+    "Erdos311Witnesses.table_sound",
+    "Erdos311Witnesses.table_range",
+    "Erdos311Certificates.exact_of_gap",
+    "Erdos311Residues.necessary",
+    "Erdos311Residues.top_digits_necessary",
+    "Erdos311Residues.central_lift",
+    "Erdos311Residues.glue",
+    "Erdos311Residues.subset_hit",
+    "Erdos311Digits.one_digit",
+    "Erdos311Digits.lift_power",
+    "Erdos311Digits.small_divisors_in_unit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

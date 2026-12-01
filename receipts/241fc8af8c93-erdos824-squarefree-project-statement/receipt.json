@@ -1,0 +1,37 @@
+{
+  "id": "241fc8af8c93",
+  "repo": "zip:erdos824-squarefree-project.zip",
+  "commit_sha": "3facb9b208916b3f16e3f3ed1d987c982dcb4cebc21a8f350196c5d14384d920",
+  "subdir": ".",
+  "modules": [
+    "Erdos824",
+    "Challenge",
+    "Erdos821"
+  ],
+  "theorems": [
+    "Erdos824.Final.statement",
+    "Erdos824.Theorem.olean",
+    "Erdos824.erdos_824",
+    "Erdos824.Final.packageInterfaces",
+    "Erdos824.Final.supply",
+    "Erdos824.statement_of_supply_proof",
+    "Erdos824.erdos_824.variants.squarefree"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "riables false`\n✔ [9983/9990] Built Erdos821.P5.FullLiftNumerics (8.0s)\n⚠ [9984/9990] Built Erdos821.P5.FullLiftCancellation (8.8s)\nwarning: Erdos821/P5/FullLiftCancellation.lean:63:19: `Set.compl_setOf` has been deprecated: Use `Set.compl_ofPred` instead\n⚠ [9985/9990] Built Erdos821.P5.MellinCellCancellation (9.3s)\nwarning: Erdos821/P5/MellinCellCancellation.lean:66:19: `Set.compl_setOf` has been deprecated: Use `Set.compl_ofPred` instead\nwarning: Erdos821/P5/MellinCellCancellation.lean:29:38: Variable name `z` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _z\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n✔ [9986/9990] Built Erdos821.P5.StrippedFamilyCancellation (10s)\n✔ [9987/9990] Built Erdos821.P5.ComparisonPatternCancellation (10s)\n✔ [9988/9990] Built Erdos821.P5.RawCorrelationBound (9.3s)\n✔ [9989/9990] Built Erdos821.P5.ComparisonFamilyCancellation (9.0s)\n✔ [9990/9990] Built Erdos821.P5.ShiftAssembly (9.3s)\nSome required targets logged failures:\n- PrimeNumberTheoremAnd.Erdos970.MertensClassical\n- Erdos821.P1.Mertens\n- Erdos821.P1.ClassicalInputs\n- Erdos824.Succ.Blueprint.Assembly\n- Erdos824.Main\n- Erdos824.Bridge\n- OAI.NumberTheory.TwoPoint.Bounds.PrimeReciprocalTheorem\n- Erdos821.P8Grid.Base\n- Erdos821.P8Grid.Grid\n- Erdos821.P8Grid.Cell\n- Erdos821.P8Low.Proof\n- Erdos821.P8.IntegralAssembly\n- Erdos821.P8Grid.ProxyInputs\n- Erdos824.Succ.P8.ProxyInputs\n- Erdos821.P7Band.Dyadic\n- Erdos821.P7Band.Geometry\n- Erdos821.P7Band.Proof\n- Erdos821.P7.Geometry\n- Erdos821.P7.FreeSlotMass\n- Erdos821.P7.FreeWindowTask\n- Erdos821.P7.ConditionedMass\n- Erdos821.P7.WindowAverage\n- Erdos821.P7.MassComparison\n- Erdos821.P7.ConditionalBounds\n- Erdos821.P7Prefix.PrefixHarmonicTask\n- Erdos821.P7HQ.HarmonicQLower\n- Erdos821.P7.Bounds\n- Erdos821.P7Free.Window\n- Erdos821.P7Free.Proof\n- Erdos821.P7.FinalBounds\n- Erdos821.S34.CharacterCellBridge\n- Erdos821.S34.ComparisonKernel\n- Erdos821.S34.IdealAssembly\n- Erdos821.S34.IdealFiniteAssembly\n- Erdos821.S34.IdealInputs\n- Erdos821.Prelim.Mertens\n- Erdos821.Prelim\n- Erdos821.P2Rough.RoughPolynomial\n- Erdos821.Prelim.SieveInputsProof\n- Erdos821.P5.ShiftTwoTasks\n- Erdos821.P5.LongRoughProof\n- Erdos821.P5MarkedEnergy.Final\n- Erdos821.P5MarkedEnergy.Main\n- Erdos824.Final\n- Erdos824.Theorem\n- Erdos824.Squarefree\n- Erdos824\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/241fc8af8c93/.lake/build/lib/lean/Erdos824.olean' of module Erdos824 does not exist\n\nphase B failed, see /home/llopin/proofmap/logs/241fc8af8c93.log\n- Erdos824.Squarefree\n- Erdos824\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/241fc8af8c93/.lake/build/lib/lean/Erdos824.olean' of module Erdos824 does not exist\n"
+  },
+  "node": "decima-receipts",
+  "created_at": 1796086128323,
+  "done_at": 1796097775612,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

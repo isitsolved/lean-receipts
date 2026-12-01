@@ -1,0 +1,104 @@
+{
+  "id": "62177bb45d5c",
+  "repo": "zip:erdos824-primitive-finite-checks.zip",
+  "commit_sha": "a575a24fa32181348cbcb327e2378fd20ac9add9a7f9deb5149d58f27c0ad5c7",
+  "subdir": ".",
+  "modules": [
+    "Erdos824Examples",
+    "Erdos824CommonExtensions",
+    "Erdos824Greedy",
+    "Erdos824Pairing",
+    "Erdos824Doubling",
+    "Erdos824Grading"
+  ],
+  "theorems": [
+    "Erdos824Witnesses.example1",
+    "Erdos824Witnesses.example2",
+    "Erdos824Witnesses.example1_sum",
+    "Erdos824Witnesses.example_sizes",
+    "Erdos824CommonExtensions.dependent_choice",
+    "Erdos824Greedy.many_assignments",
+    "Erdos824Greedy.assignment_counts",
+    "Erdos824Pairing.multiplicity_bound",
+    "Erdos824Doubling.empty_or_full",
+    "Erdos824Grading.grading_excludes_partial",
+    "Erdos824Grading.gradeTest_sound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 8,
+      "without_module": [
+        "Erdos824CommonExtensions.lean",
+        "Erdos824Doubling.lean",
+        "Erdos824Examples.lean",
+        "Erdos824Grading.lean",
+        "Erdos824Greedy.lean",
+        "Erdos824Pairing.lean",
+        "Erdos824PrimitiveChecks.lean",
+        "Erdos824Witnesses.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos824Witnesses.example1": "Erdos824Witnesses.pairAt Erdos824Witnesses.left1.prod Erdos824Witnesses.right1.prod",
+      "Erdos824Witnesses.example2": "Erdos824Witnesses.pairAt Erdos824Witnesses.left2.prod Erdos824Witnesses.right2.prod",
+      "Erdos824Witnesses.example1_sum": "(ArithmeticFunction.sigma 1) Erdos824Witnesses.left1.prod =\n  1615120665430338480476646904320",
+      "Erdos824Witnesses.example_sizes": "(Erdos824Witnesses.values Erdos824Witnesses.left1).length = 32 ∧\n  (Erdos824Witnesses.values Erdos824Witnesses.right1).length = 32 ∧\n    (Erdos824Witnesses.values Erdos824Witnesses.left2).length = 8192 ∧\n      (Erdos824Witnesses.values Erdos824Witnesses.right2).length = 8192 ∧\n        10 ^ 30 ≤ max Erdos824Witnesses.left1.prod Erdos824Witnesses.right1.prod ∧\n          max Erdos824Witnesses.left1.prod Erdos824Witnesses.right1.prod < 10 ^ 31 ∧\n            10 ^ 96 ≤ max Erdos824Witnesses.left2.prod Erdos824Witnesses.right2.prod ∧\n              max Erdos824Witnesses.left2.prod Erdos824Witnesses.right2.prod < 10 ^ 97",
+      "Erdos824CommonExtensions.dependent_choice": "∀ {α : Type u_1} {β : Type u_2} [DecidableEq α] [inst : DecidableEq β]\n  (U : Finset α) (V : Finset β) (N : α → Finset β) (t b w : ℕ),\n  (∀ x ∈ U, N x ⊆ V) →\n    V.card ^ t * w + U.card ^ 3 * b ^ t < ∑ x ∈ U, (N x).card ^ t →\n      ∃ W ⊆ U, w < W.card ∧ ∀ x ∈ W, ∀ y ∈ W, ∀ z ∈ W, b ≤ (N x ∩ N y ∩ N z).card",
+      "Erdos824Greedy.many_assignments": "∀ {α : Type u_1} [inst : DecidableEq α] (S : ℕ → Finset α) (b r n : ℕ),\n  0 < b → (∀ i < n, r + i / b ≤ (S i).card) → r ^ n ≤ (Erdos824Greedy.assignments S b n).card",
+      "Erdos824Greedy.assignment_counts": "∀ {α : Type u_1} [inst : DecidableEq α] {S : ℕ → Finset α} {b n : ℕ} {xs : List α},\n  xs ∈ Erdos824Greedy.assignments S b n → ∀ (x : α), List.count x xs ≤ b",
+      "Erdos824Pairing.multiplicity_bound": "∀ {α : Type u_1} [inst : DecidableEq α] {k : ℕ}\n  (O : Finset ((Fin k → α) × (Fin k → α))) (r z : ℕ),\n  (∀ o ∈ O, ∀ (x : α), {i | o.2 i = x}.card ≤ r) →\n    (∀ (π : Equiv.Perm (Fin k)), z ≤ {o ∈ O | ∀ (i : Fin k), o.1 i = o.2 (π i)}.card) → k.factorial * z ≤ O.card * r ^ k",
+      "Erdos824Doubling.empty_or_full": "∀ {h : ℕ} (a b c : ℕ → ℕ),\n  a 0 ≤ 1 →\n    c 0 = a 0 →\n      (∀ i < h, b i = a i) →\n        (∀ i < h, a (i + 1) = a i + b i) →\n          (∀ i < h, c (i + 1) = c i + b i) →\n            (∀ i ≤ h, a i = 0 ∧ c i = 0 ∧ (i < h → b i = 0)) ∨\n              ∀ i ≤ h, a i = 2 ^ i ∧ c i = 2 ^ i ∧ (i < h → b i = 2 ^ i)",
+      "Erdos824Grading.grading_excludes_partial": "∀ (ms : List (ℕ × ℕ)) {left right : List ℕ},\n  (∀ p ∈ left, Erdos824Grading.grade ms (p + 1) ≡ 1 [MOD left.length]) →\n    (∀ p ∈ right, Erdos824Grading.grade ms (p + 1) ≡ 0 [MOD left.length]) →\n      ∀ {s : ℕ},\n        s ∈ Erdos824Witnesses.values left →\n          s ∈ Erdos824Witnesses.values right → s = 1 ∨ s = Erdos824Witnesses.shiftProduct left",
+      "Erdos824Grading.gradeTest_sound": "∀ {ms : List (ℕ × ℕ)} {k c : ℕ} {ps : List ℕ},\n  (ms.all fun q => decide (Nat.Prime q.1)) = true →\n    Erdos824Grading.gradeTest ms k c ps = true → ∀ p ∈ ps, Erdos824Grading.grade ms (p + 1) ≡ c [MOD k]"
+    },
+    "map_sha256": "8629f74df88854de3d953d6be709aac8104166d91fece1c8e28f4c4374e9b8fc",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 55,
+      "edges": 125,
+      "external_refs": 590,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 153,
+      "build_s": 52
+    },
+    "external": {
+      "Mathlib.Algebra": 126,
+      "Init.Prelude": 115,
+      "Mathlib.Data": 91,
+      "Init.Data": 80,
+      "Mathlib.Tactic": 68,
+      "Init.Omega": 32,
+      "Init.Core": 24,
+      "Mathlib.Order": 20,
+      "Init.SimpLemmas": 19,
+      "Mathlib.NumberTheory": 9,
+      "Mathlib.Logic": 4,
+      "Init.BinderNameHint": 1,
+      "Mathlib.Basic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796087138788,
+  "done_at": 1796097987405,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

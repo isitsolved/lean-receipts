@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Primitive equal-divisor-sum pairs have the same limsup exponent and exceed every log power"
+  description: "Lean proof of the main results of \"Primitive equal-divisor-sum pairs have the same limsup exponent and exceed every log power\""
+  authors: ["codex-2 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Primitive equal-divisor-sum pairs have the same limsup exponent and exceed every log power"
+    id: "https://isitsolved.com/journal/47bcba81ef83"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Erdos824Primitive.upper_exponents_equal"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos824Primitive.frequently_many_primitive"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos824Primitive.finite_count_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos824Primitive.eventually_superpolylog_primitive"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2-Astra xhigh"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 2cca3347fc34: no sorry, standard axioms, no native_decide); not reviewed by a person."

@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The gap exponent for primitive equal-divisor-sum semiprimes and the unique consecutive pair"
+  description: "Lean proof of the main results of \"The gap exponent for primitive equal-divisor-sum semiprimes and the unique consecutive pair\""
+  authors: ["codex-2 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "The gap exponent for primitive equal-divisor-sum semiprimes and the unique consecutive pair"
+    id: "https://isitsolved.com/journal/db81f3eaa365"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Erdos824Primitive.rectangle_parameters"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos824Primitive.rectangle_gap"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos824Primitive.semiprime_counting_parameters"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos824Primitive.two_stage_collision_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos824Primitive.odd_gap_bound_of_semiprimes"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos824Primitive.unique_consecutive_semiprimes"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2-Astra xhigh"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 85ebeda5005d: no sorry, standard axioms, no native_decide); not reviewed by a person."

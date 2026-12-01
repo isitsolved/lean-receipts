@@ -1,0 +1,100 @@
+{
+  "id": "324db25f740f",
+  "repo": "zip:erdos64-cut-side-lean.zip",
+  "commit_sha": "560a6af3e7a6307ffe668a166266a6c1cdb162e4dbcf35917a3deeaf767f2703",
+  "subdir": ".",
+  "modules": [
+    "CutVertex",
+    "OddCycles"
+  ],
+  "theorems": [
+    "TerminalCycles.cut_side_paths",
+    "TerminalCycles.odd_cycle_of_sum_tests",
+    "TerminalCycles.no_constant_residue",
+    "TerminalCycles.balanced_order_of_dyadic_distance",
+    "TerminalCycles.identification_forces_dyadic_path",
+    "TerminalCycles.critical_edge_forces_path",
+    "TerminalCycles.forbidden_plus_two",
+    "TerminalCycles.identified_minimum",
+    "TerminalCycles.completed_minimum",
+    "TerminalCycles.specimen_passes",
+    "TerminalCycles.specimen_avoids_powers"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "CompetitorDegrees.lean",
+        "CutVertex.lean",
+        "CycleSurgery.lean",
+        "Identification.lean",
+        "OddCycles.lean",
+        "TerminalCycles.lean",
+        "audit-declarations.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "TerminalCycles.cut_side_paths": "∀ {V W : Type u_1} [Finite V] [Finite W] (H : SimpleGraph V) (G : SimpleGraph W)\n  (f : H ↪g G) (s t : V) (c : W),\n  s ≠ t →\n    ¬H.Adj s t →\n      (∀ (v : V), f v ≠ c) →\n        G.Adj c (f s) →\n          G.Adj c (f t) →\n            Nat.card V < Nat.card W →\n              2 ≤ TerminalCycles.valence H s →\n                2 ≤ TerminalCycles.valence H t →\n                  (∀ (v : V), v ≠ s → v ≠ t → 3 ≤ TerminalCycles.valence H v) →\n                    ¬TerminalCycles.hasPowerCycle G →\n                      TerminalCycles.smaller_graphs_have_cycle G →\n                        (∃ i ≥ 2, ∃ p, p.IsPath ∧ p.length = 2 ^ i) ∧\n                          (∃ j ≥ 2, ∃ p, p.IsPath ∧ p.length + 1 = 2 ^ j) ∧\n                            ∀ (p : H.Walk s t), p.IsPath → ∀ k ≥ 2, p.length + 2 ≠ 2 ^ k",
+      "TerminalCycles.odd_cycle_of_sum_tests": "∀ {V : Type u_1} {G : SimpleGraph V} {s t : V},\n  TerminalCycles.sumTests (TerminalCycles.lengths G s t) → ∃ u c, c.IsCycle ∧ c.length % 2 = 1",
+      "TerminalCycles.no_constant_residue": "∀ (S : Set ℕ), TerminalCycles.sumTests S → ∀ (r : Fin 3), ¬∀ a ∈ S, a % 3 = ↑r",
+      "TerminalCycles.balanced_order_of_dyadic_distance": "∀ {V W : Type u_1} [Finite V] [Finite W] (H : SimpleGraph V)\n  (s t : V) {i : ℕ},\n  H.dist s t = 2 ^ i →\n    Nat.card W = 2 * Nat.card V + 1 →\n      (∃ j ≥ 2, ∃ p, p.IsPath ∧ p.length + 1 = 2 ^ j) → 2 * H.dist s t ≤ Nat.card V ∧ 4 * H.dist s t + 1 ≤ Nat.card W",
+      "TerminalCycles.identification_forces_dyadic_path": "∀ {V : Type u_1} (G : SimpleGraph V) (s t : V),\n  s ≠ t →\n    ¬TerminalCycles.hasPowerCycle G →\n      TerminalCycles.hasPowerCycle (TerminalCycles.identify G s t) → ∃ k ≥ 2, ∃ q, q.IsPath ∧ q.length = 2 ^ k",
+      "TerminalCycles.critical_edge_forces_path": "∀ {V : Type u_1} (G : SimpleGraph V) (a b : V),\n  TerminalCycles.hasPowerCycle G →\n    ¬TerminalCycles.hasPowerCycle (G.deleteEdges {s(a, b)}) → ∃ k ≥ 2, ∃ p, p.IsPath ∧ p.length + 1 = 2 ^ k",
+      "TerminalCycles.forbidden_plus_two": "∀ {V W : Type u_1} {H : SimpleGraph V} {G : SimpleGraph W} (f : H ↪g G) {c : W}\n  {s t : V},\n  s ≠ t →\n    (∀ (v : V), f v ≠ c) →\n      G.Adj c (f s) →\n        G.Adj c (f t) → ¬TerminalCycles.hasPowerCycle G → ∀ (p : H.Walk s t), p.IsPath → ∀ k ≥ 2, p.length + 2 ≠ 2 ^ k",
+      "TerminalCycles.identified_minimum": "∀ {V : Type u_1} [Finite V] (G : SimpleGraph V) (s t : V),\n  ¬G.Adj s t →\n    (∀ (v : V), G.Adj v s → G.Adj v t → False) →\n      2 ≤ TerminalCycles.valence G s →\n        2 ≤ TerminalCycles.valence G t →\n          (∀ (v : V), v ≠ s → v ≠ t → 3 ≤ TerminalCycles.valence G v) →\n            ∀ (x : Option (TerminalCycles.Interior s t)), 3 ≤ TerminalCycles.valence (TerminalCycles.identify G s t) x",
+      "TerminalCycles.completed_minimum": "∀ {V : Type u_1} [Finite V] (G : SimpleGraph V) (s t : V),\n  s ≠ t →\n    ¬G.Adj s t →\n      2 ≤ TerminalCycles.valence G s →\n        2 ≤ TerminalCycles.valence G t →\n          (∀ (v : V), v ≠ s → v ≠ t → 3 ≤ TerminalCycles.valence G v) →\n            ∀ (x : V), 3 ≤ TerminalCycles.valence (TerminalCycles.completeEdge G s t) x",
+      "TerminalCycles.specimen_passes": "TerminalCycles.sumTests TerminalCycles.specimen",
+      "TerminalCycles.specimen_avoids_powers": "∀ k ≥ 2, 2 ^ k ∉ TerminalCycles.specimen"
+    },
+    "map_sha256": "33c13c3259572c251c05ceb0148f8e6113aa82090f55d0feec19e4984b4e975b",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 55,
+      "edges": 124,
+      "external_refs": 431,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 270,
+      "build_s": 78
+    },
+    "external": {
+      "Init.Prelude": 107,
+      "Mathlib.Combinatorics": 101,
+      "Init.Data": 57,
+      "Init.Omega": 37,
+      "Mathlib.Data": 32,
+      "Init.Core": 30,
+      "Mathlib.Order": 18,
+      "Mathlib.Algebra": 15,
+      "Init.SimpLemmas": 13,
+      "Mathlib.Tactic": 12,
+      "Mathlib.SetTheory": 4,
+      "Init.Classical": 3,
+      "Init.PropLemmas": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796082010929,
+  "done_at": 1796082401902,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

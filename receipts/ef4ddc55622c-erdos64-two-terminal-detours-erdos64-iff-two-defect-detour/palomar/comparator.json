@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Detour",
+  "theorem_names": [
+    "TerminalCycles.erdos64_iff_two_defect_detour",
+    "TerminalCycles.PathBlock.narrow_window_counterexample",
+    "TerminalCycles.PathBlock.narrow_window_refutes_erdos64",
+    "TerminalCycles.PathBlock.dyadic_gap_multiplier",
+    "TerminalCycles.PathBlock.close_without_power",
+    "TerminalCycles.mixed_sum_tests",
+    "TerminalCycles.cut_side_sum_tests",
+    "TerminalCycles.cut_side_conclusions",
+    "TerminalCycles.cut_disjoint_odd_cycles",
+    "TerminalCycles.zero_join_sum",
+    "TerminalCycles.one_join_sum",
+    "TerminalCycles.two_join_sum",
+    "TerminalCycles.wedge_cycle_from_side",
+    "TerminalCycles.wedge_terminal_split",
+    "TerminalCycles.wedge_left_path"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

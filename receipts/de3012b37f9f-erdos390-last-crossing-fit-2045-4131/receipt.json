@@ -1,0 +1,71 @@
+{
+  "id": "de3012b37f9f",
+  "repo": "zip:erdos390-last-crossing.zip",
+  "commit_sha": "a80b3801dd87f3420e40f835b483d786188bf9f63e80ecb8f3db86f4e14424d0",
+  "subdir": ".",
+  "modules": [
+    "SharpWitness"
+  ],
+  "theorems": [
+    "FactorialThresholds.fit_2045_4131"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "Exact447.lean",
+        "Pivot.lean",
+        "SharpWitness.lean",
+        "ThresholdWitnesses.lean",
+        "Thresholds.lean",
+        "Verify.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FactorialThresholds.fit_2045_4131": "FactorialThresholds.Fits 2045 4131"
+    },
+    "map_sha256": "363a6d5380d7337e57679d61dfc113096117412334cb2389abda01a4a4616102",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 4,
+      "edges": 4,
+      "external_refs": 50,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 132,
+      "build_s": 35
+    },
+    "external": {
+      "Init.Prelude": 29,
+      "Init.Data": 7,
+      "Init.Core": 5,
+      "Batteries.Data": 4,
+      "Init.SimpLemmas": 3,
+      "Mathlib.Algebra": 1,
+      "Mathlib.Data": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796099075951,
+  "done_at": 1796099673591,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

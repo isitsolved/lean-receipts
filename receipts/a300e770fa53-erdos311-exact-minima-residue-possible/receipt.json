@@ -1,0 +1,94 @@
+{
+  "id": "a300e770fa53",
+  "repo": "zip:erdos311-exact-minima.zip",
+  "commit_sha": "f8e5f2d11fcdb428954b25be70cdd084c0f371cb9b80f01ba185e3a43727226e",
+  "subdir": ".",
+  "modules": [
+    "Minimum61",
+    "ExactValue"
+  ],
+  "theorems": [
+    "ReciprocalMinimum.residue_possible",
+    "ReciprocalMinimum.expand_complete",
+    "ReciprocalMinimum.sieve_complete",
+    "ReciprocalMinimum.finite_sieve",
+    "ReciprocalMinimum.near_one",
+    "ReciprocalMinimum.attains",
+    "ReciprocalMinimum.reduced_fraction",
+    "ReciprocalMinimum.scaled_sum",
+    "ReciprocalMinimum.gap_le_error",
+    "ReciprocalMinimum.witness_error",
+    "ReciprocalMinimum.delta_61"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "ExactValue.lean",
+        "Minimum61.lean",
+        "audit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ReciprocalMinimum.residue_possible": "∀ (p : ℕ) (pick : ℕ → Bool) (ds : List ℕ),\n  ReciprocalMinimum.total pick ds % p ∈ ReciprocalMinimum.options p ds",
+      "ReciprocalMinimum.expand_complete": "∀ {t bound offset stride p : ℕ},\n  t ≤ bound →\n    0 < stride →\n      0 < p →\n        ∀ (old allowed : List ℕ),\n          t % stride ∈ old →\n            (t + offset) % p ∈ allowed → t % (stride * p) ∈ ReciprocalMinimum.expand bound offset stride p old allowed",
+      "ReciprocalMinimum.sieve_complete": "∀ {t bound offset : ℕ},\n  t ≤ bound →\n    ∀ (ds ps : List ℕ) (stride : ℕ) (old : List ℕ),\n      0 < stride →\n        t % stride ∈ old →\n          (∀ p ∈ ps, 0 < p ∧ (t + offset) % p ∈ ReciprocalMinimum.options p ds) →\n            t < stride * ps.prod → t ∈ ReciprocalMinimum.sieve bound offset ds ps stride old",
+      "ReciprocalMinimum.finite_sieve": "ReciprocalMinimum.computed = [ReciprocalMinimum.gap, 2 * ReciprocalMinimum.gap] ∨\n  ReciprocalMinimum.computed = [2 * ReciprocalMinimum.gap, ReciprocalMinimum.gap]",
+      "ReciprocalMinimum.near_one": "∀ (pick : ℕ → Bool),\n  ReciprocalMinimum.common - ReciprocalMinimum.gap ≤ ReciprocalMinimum.total pick ReciprocalMinimum.denominators →\n    ReciprocalMinimum.total pick ReciprocalMinimum.denominators ≤ ReciprocalMinimum.common + ReciprocalMinimum.gap →\n      ReciprocalMinimum.total pick ReciprocalMinimum.denominators = ReciprocalMinimum.common ∨\n        ReciprocalMinimum.total pick ReciprocalMinimum.denominators = ReciprocalMinimum.common + ReciprocalMinimum.gap",
+      "ReciprocalMinimum.attains": "ReciprocalMinimum.total ReciprocalMinimum.witness.contains ReciprocalMinimum.denominators =\n  ReciprocalMinimum.common + ReciprocalMinimum.gap",
+      "ReciprocalMinimum.reduced_fraction": "ReciprocalMinimum.gap * 65852004707580 = ReciprocalMinimum.common",
+      "ReciprocalMinimum.scaled_sum": "∀ A ⊆ Finset.Icc 1 61,\n  ↑(ReciprocalMinimum.total (fun d => decide (d ∈ A)) ReciprocalMinimum.denominators) =\n    ↑ReciprocalMinimum.common * ∑ d ∈ A, 1 / ↑d",
+      "ReciprocalMinimum.gap_le_error": "∀ A ⊆ Finset.Icc 1 61,\n  |1 - ∑ d ∈ A, 1 / ↑d| ≠ 0 → ↑ReciprocalMinimum.gap / ↑ReciprocalMinimum.common ≤ |1 - ∑ d ∈ A, 1 / ↑d|",
+      "ReciprocalMinimum.witness_error": "|1 - ∑ d ∈ ReciprocalMinimum.witness.toFinset, 1 / ↑d| =\n  ↑ReciprocalMinimum.gap / ↑ReciprocalMinimum.common",
+      "ReciprocalMinimum.delta_61": "sInf {x | x ≠ 0 ∧ ∃ A ⊆ Finset.Icc 1 61, x = |1 - ∑ d ∈ A, 1 / ↑d|} = 1 / 65852004707580"
+    },
+    "map_sha256": "034ba575b94ff8df78336e46c6b741433a739580aa4c24b55b072ee3a0c84f75",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 25,
+      "edges": 77,
+      "external_refs": 467,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 101,
+      "build_s": 18
+    },
+    "external": {
+      "Mathlib.Algebra": 98,
+      "Init.Prelude": 95,
+      "Mathlib.Data": 66,
+      "Init.Data": 63,
+      "Mathlib.Tactic": 50,
+      "Init.Omega": 34,
+      "Mathlib.Order": 22,
+      "Init.Core": 18,
+      "Init.SimpLemmas": 13,
+      "Mathlib.Analysis": 5,
+      "Init.ByCases": 2,
+      "Batteries.Data": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796087966940,
+  "done_at": 1796088099798,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

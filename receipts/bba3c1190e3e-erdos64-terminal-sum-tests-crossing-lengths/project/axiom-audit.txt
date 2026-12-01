@@ -1,0 +1,5 @@
+'TerminalCycles.RootedBlock.crossing_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.adjacent_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.positive_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.full_cut_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalCycles.RootedBlock.trimmed_two_and_five' depends on axioms: [propext, Classical.choice, Quot.sound]

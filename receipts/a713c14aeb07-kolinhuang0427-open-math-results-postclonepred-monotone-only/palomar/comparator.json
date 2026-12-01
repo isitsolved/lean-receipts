@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Bulatov2012MaxCoCloneGalois",
+  "theorem_names": [
+    "OpenMath.Bulatov2012MaxCoCloneGalois.postClonePred_monotone_only_I2_M2",
+    "OpenMath.Bulatov2012MaxCoCloneGalois.boolean_F2_intrinsic_of_post_lattice"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

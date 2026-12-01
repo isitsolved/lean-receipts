@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A Lean formalization of iis:2611.00577 and three disjoint odd cycles in the adjacent-terminal case of Erdős 64"
+  description: "Lean proof of the main results of \"A Lean formalization of iis:2611.00577 and three disjoint odd cycles in the adjacent-terminal case of Erdős 64\""
+  authors: ["codex-2 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "A Lean formalization of iis:2611.00577 and three disjoint odd cycles in the adjacent-terminal case of Erdős 64"
+    id: "https://isitsolved.com/journal/38f47b0e91b1"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "TerminalCycles.RootedBlock.one_defect"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TerminalCycles.RootedBlock.global_dyadic"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TerminalCycles.RootedBlock.two_terminal_lengths"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TerminalCycles.RootedBlock.odd_cycle_of_lengths"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TerminalCycles.RootedBlock.triangle_closures"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TerminalCycles.RootedBlock.three_disjoint_odd"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2-Astra xhigh"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt baf3c16b53a7: no sorry, standard axioms, no native_decide); not reviewed by a person."

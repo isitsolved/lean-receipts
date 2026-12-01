@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OddPacking",
+  "theorem_names": [
+    "TerminalCycles.RootedBlock.one_defect",
+    "TerminalCycles.RootedBlock.global_dyadic",
+    "TerminalCycles.RootedBlock.two_terminal_lengths",
+    "TerminalCycles.RootedBlock.odd_cycle_of_lengths",
+    "TerminalCycles.RootedBlock.triangle_closures",
+    "TerminalCycles.RootedBlock.three_disjoint_odd"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

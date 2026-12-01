@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EightSpectrum",
+  "theorem_names": [
+    "ProgressionColours.Eight.full_eight_spectrum",
+    "ProgressionColours.Eight.eight_iff_unrestricted",
+    "ProgressionColours.Eight.eight_optimum",
+    "ProgressionColours.Eight.every_word_valid",
+    "ProgressionColours.Eight.reflect_valid",
+    "ProgressionColours.Eight.bit_correct",
+    "ProgressionColours.Eight.masks_correct",
+    "ProgressionColours.safe_iff_hits_of_attainable",
+    "ProgressionColours.coprime_intersection",
+    "ProgressionColours.fresh_valid",
+    "ProgressionColours.bounded_palette_coprime",
+    "ProgressionColours.sharp_with_one_extra",
+    "ProgressionColours.Insertion.insertion_any_colour"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

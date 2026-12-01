@@ -1,0 +1,95 @@
+{
+  "id": "baf3c16b53a7",
+  "repo": "zip:erdos64-three-odd-cycles-lean.zip",
+  "commit_sha": "c1ab8ffd7f5404ecf2ab2655cccabacff6d582560651281aa84f786decd999dc",
+  "subdir": ".",
+  "modules": [
+    "OddPacking"
+  ],
+  "theorems": [
+    "TerminalCycles.RootedBlock.one_defect",
+    "TerminalCycles.RootedBlock.global_dyadic",
+    "TerminalCycles.RootedBlock.two_terminal_lengths",
+    "TerminalCycles.RootedBlock.odd_cycle_of_lengths",
+    "TerminalCycles.RootedBlock.triangle_closures",
+    "TerminalCycles.RootedBlock.three_disjoint_odd"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 12,
+      "n_without_module": 12,
+      "without_module": [
+        "AdjacentSide.lean",
+        "CompetitorDegrees.lean",
+        "CutVertex.lean",
+        "CycleSurgery.lean",
+        "DoubleBridge.lean",
+        "Identification.lean",
+        "OddCycles.lean",
+        "OddPacking.lean",
+        "RootedBlock.lean",
+        "TerminalCycles.lean",
+        "TwoTerminals.lean",
+        "verify.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "TerminalCycles.RootedBlock.one_defect": "∀ {V W : Type u_1} [Finite V] [Finite W] (B : SimpleGraph V)\n  (G : SimpleGraph W) (z : V),\n  2 ≤ TerminalCycles.valence B z →\n    (∀ (v : V), v ≠ z → 3 ≤ TerminalCycles.valence B v) →\n      2 * Nat.card V < Nat.card W → TerminalCycles.smaller_graphs_have_cycle G → TerminalCycles.hasPowerCycle B",
+      "TerminalCycles.RootedBlock.global_dyadic": "∀ {V : Type u_1} [Finite V] (G : SimpleGraph V) {s t : V},\n  s ≠ t →\n    ¬G.Adj s t →\n      (∀ (v : V), 3 ≤ TerminalCycles.valence G v) →\n        (∀ (v : V), G.Adj v s → G.Adj v t → 4 ≤ TerminalCycles.valence G v) →\n          ¬TerminalCycles.hasPowerCycle G →\n            TerminalCycles.smaller_graphs_have_cycle G → ∃ k ≥ 2, ∃ p, p.IsPath ∧ p.length = 2 ^ k",
+      "TerminalCycles.RootedBlock.two_terminal_lengths": "∀ {V W : Type u_1} [Finite V] [Finite W] (B : SimpleGraph V)\n  (G : SimpleGraph W) {s t : V},\n  s ≠ t →\n    ¬B.Adj s t →\n      2 ≤ TerminalCycles.valence B s →\n        2 ≤ TerminalCycles.valence B t →\n          (∀ (v : V), v ≠ s → v ≠ t → 3 ≤ TerminalCycles.valence B v) →\n            Nat.card V < Nat.card W →\n              2 * Nat.card V ≤ Nat.card W + 1 →\n                ¬TerminalCycles.hasPowerCycle B →\n                  TerminalCycles.smaller_graphs_have_cycle G →\n                    (∃ i ≥ 2, ∃ p, p.IsPath ∧ p.length = 2 ^ i) ∧ ∃ j ≥ 2, ∃ p, p.IsPath ∧ p.length + 1 = 2 ^ j",
+      "TerminalCycles.RootedBlock.odd_cycle_of_lengths": "∀ {V : Type u_1} {B : SimpleGraph V} {x y : V},\n  (∃ i ≥ 2, ∃ p, p.IsPath ∧ p.length = 2 ^ i) →\n    (∃ j ≥ 2, ∃ p, p.IsPath ∧ p.length + 1 = 2 ^ j) → ∃ v w, w.IsCycle ∧ w.length % 2 = 1",
+      "TerminalCycles.RootedBlock.triangle_closures": "∀ {V W : Type u_1} {R : SimpleGraph V} {G : SimpleGraph W} (f : R ↪g G)\n  {x y : V} {s t c : W},\n  G.Adj s t →\n    G.Adj c s →\n      G.Adj c t →\n        G.Adj s (f x) →\n          G.Adj (f y) t →\n            (∀ (v : V), f v ≠ s) →\n              (∀ (v : V), f v ≠ t) →\n                (∀ (v : V), f v ≠ c) →\n                  ¬TerminalCycles.hasPowerCycle G →\n                    ∀ (p : R.Walk x y),\n                      p.IsPath →\n                        (∃ q, q.IsPath ∧ q.length = p.length + 2) ∧ ∀ k ≥ 2, p.length + 3 ≠ 2 ^ k ∧ p.length + 4 ≠ 2 ^ k",
+      "TerminalCycles.RootedBlock.three_disjoint_odd": "∀ {U V W : Type u_1} [Finite U] [Finite V] [Finite W]\n  (R : SimpleGraph V) (G : SimpleGraph W) (H : SimpleGraph U) (f : R ↪g G) (g : H ↪g G) {s t c : W},\n  G.Adj s t →\n    G.Adj c s →\n      G.Adj c t →\n        (∀ (a : V), f a ≠ c ∧ f a ≠ s ∧ f a ≠ t) →\n          (∀ (a : U), g a ≠ c ∧ g a ≠ s ∧ g a ≠ t) →\n            (∀ (a : V) (b : U), f a ≠ g b) →\n              ∀ {x y : V},\n                x ≠ y →\n                  ¬R.Adj x y →\n                    2 ≤ TerminalCycles.valence R x →\n                      2 ≤ TerminalCycles.valence R y →\n                        (∀ (v : V), v ≠ x → v ≠ y → 3 ≤ TerminalCycles.valence R v) →\n                          Nat.card V < Nat.card W →\n                            2 * Nat.card V ≤ Nat.card W + 1 →\n                              ¬TerminalCycles.hasPowerCycle G →\n                                TerminalCycles.smaller_graphs_have_cycle G →\n                                  ∀ {a b : U},\n                                    a ≠ b →\n                                      ¬H.Adj a b →\n                                        2 ≤ TerminalCycles.valence H a →\n                                          2 ≤ TerminalCycles.valence H b →\n                                            (∀ (v : U), v ≠ a → v ≠ b → 3 ≤ TerminalCycles.valence H v) →\n                                              Nat.card U < Nat.card W →\n                                                2 * Nat.card U ≤ Nat.card W + 1 →\n                                                  ∃ C D E, C.Disjoint D ∧ C.Disjoint E ∧ D.Disjoint E"
+    },
+    "map_sha256": "1a15b835da0c8c696294feacb2f8d8e5049f7443901c6937d4c033a71c800a80",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 68,
+      "edges": 192,
+      "external_refs": 414,
+      "modules": 12
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 147,
+      "build_s": 44
+    },
+    "external": {
+      "Init.Prelude": 108,
+      "Mathlib.Combinatorics": 98,
+      "Init.Data": 54,
+      "Init.Omega": 37,
+      "Init.Core": 31,
+      "Mathlib.Data": 29,
+      "Mathlib.Order": 14,
+      "Init.SimpLemmas": 13,
+      "Mathlib.Algebra": 12,
+      "Init.Classical": 5,
+      "Mathlib.SetTheory": 5,
+      "Mathlib.Logic": 4,
+      "Init.PropLemmas": 2,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796095995176,
+  "done_at": 1796099297003,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

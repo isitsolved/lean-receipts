@@ -1,0 +1,77 @@
+{
+  "id": "3c12107c229a",
+  "repo": "zip:erdos317-density-checks.zip",
+  "commit_sha": "372354d727b9412932c69256288dadb9c05093c26a9addb2e73bf741c4a77985",
+  "subdir": ".",
+  "modules": [
+    "Erdos317"
+  ],
+  "theorems": [
+    "Erdos317Density.compare_product",
+    "Erdos317Density.strict_500",
+    "Erdos317Density.compare_num"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Erdos317.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos317Density.compare_product": "∀ {n m R : ℕ},\n  n ≤ m →\n    Erdos317Density.scale m = R * Erdos317Density.scale n →\n      ∀ (f g : ℕ → ℤ),\n        (∀ k ∈ Finset.Icc 1 n, Erdos317Density.signed (f k)) →\n          (∀ k ∈ Finset.Icc 1 m, Erdos317Density.signed (g k)) →\n            ↑(∏ p ∈ Erdos317Density.upperPrimes n m, p) ∣\n              Erdos317Density.num n f * Erdos317Density.num m g *\n                ((↑R * Erdos317Density.num n f) ^ 2 - Erdos317Density.num m g ^ 2)",
+      "Erdos317Density.strict_500": "∀ n ∈ Finset.Icc 5 500,\n  ∀ (f : ℕ → ℤ),\n    (∀ k ∈ Finset.Icc 1 n, Erdos317Density.signed (f k)) →\n      Erdos317Density.value n f ≠ 0 → 1 / ↑(Erdos317Density.scale n) < |Erdos317Density.value n f|",
+      "Erdos317Density.compare_num": "∀ {n m p R : ℕ},\n  Nat.Prime p →\n    p ≤ n →\n      n ≤ m →\n        m < 2 * p →\n          Erdos317Density.scale m = R * Erdos317Density.scale n →\n            ∀ (f g : ℕ → ℤ),\n              Erdos317Density.signed (f p) →\n                Erdos317Density.signed (g p) →\n                  ↑p ∣\n                    Erdos317Density.num n f * Erdos317Density.num m g *\n                      ((↑R * Erdos317Density.num n f) ^ 2 - Erdos317Density.num m g ^ 2)"
+    },
+    "map_sha256": "a6bc02ad2fb0541c281931b08d4895b95139309f8a72535f55f0a7c8a1294f72",
+    "toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+    "counts": {
+      "project_decls": 39,
+      "edges": 82,
+      "external_refs": 598,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 142,
+      "build_s": 102
+    },
+    "external": {
+      "Mathlib.Algebra": 207,
+      "Mathlib.Tactic": 85,
+      "Init.Prelude": 83,
+      "Mathlib.Data": 65,
+      "Init.Data": 55,
+      "Init.Omega": 39,
+      "Mathlib.Order": 25,
+      "Init.Core": 16,
+      "Mathlib.Analysis": 10,
+      "Init.SimpLemmas": 7,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 1,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796091723560,
+  "done_at": 1796098648639,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

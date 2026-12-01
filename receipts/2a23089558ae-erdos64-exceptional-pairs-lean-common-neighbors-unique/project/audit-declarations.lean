@@ -1,0 +1,14 @@
+import AdjacentTerminals
+
+#print axioms TerminalCycles.common_neighbors_unique
+#print axioms TerminalCycles.identified_minimum_shared
+#print axioms TerminalCycles.dyadic_path_unless_cubic_common
+#print axioms TerminalCycles.dyadic_path_of_dist_three
+#print axioms TerminalCycles.exceptional_pair_bound
+#print axioms TerminalCycles.dyadic_path_avoiding_common
+#print axioms TerminalCycles.exceptional_nonedge_cubic_edge
+#print axioms TerminalCycles.exceptional_nonedge_bound
+#print axioms TerminalCycles.separated_pair_dyadic_path
+#print axioms TerminalCycles.adjacent_terminal_remainder
+#print axioms TerminalCycles.adjacent_terminal_lift
+#print axioms TerminalCycles.adjacent_terminal_lengths

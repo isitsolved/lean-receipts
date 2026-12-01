@@ -1,0 +1,6 @@
+name = "QuarterExamples"
+version = "1.0.0"
+defaultTargets = ["QuarterExamples"]
+
+[[lean_lib]]
+name = "QuarterExamples"

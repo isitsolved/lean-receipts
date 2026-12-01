@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos824Examples",
+  "theorem_names": [
+    "Erdos824Witnesses.example1",
+    "Erdos824Witnesses.example2",
+    "Erdos824Witnesses.example1_sum",
+    "Erdos824Witnesses.example_sizes",
+    "Erdos824CommonExtensions.dependent_choice",
+    "Erdos824Greedy.many_assignments",
+    "Erdos824Greedy.assignment_counts",
+    "Erdos824Pairing.multiplicity_bound",
+    "Erdos824Doubling.empty_or_full",
+    "Erdos824Grading.grading_excludes_partial",
+    "Erdos824Grading.gradeTest_sound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

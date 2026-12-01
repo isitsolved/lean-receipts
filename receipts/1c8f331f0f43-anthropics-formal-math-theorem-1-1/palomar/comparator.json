@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution.Paper1",
+  "theorem_names": [
+    "QL.P01.theorem_1_1",
+    "QL.P01.theorem_1_4c",
+    "QL.P01.abstract_moduleLWE",
+    "QL.P01.abstract_moduleSIS",
+    "QL.P01.abstract_densestSubmodule",
+    "QL.P01.theorem_D_NTRU",
+    "QL.P02.abstract_SIS",
+    "QL.P02.abstract_LWE",
+    "QL.P02.abstract_GapSVP",
+    "QL.P02.abstract_random_lattices",
+    "QL.P03.abstract_converse",
+    "QL.P03.abstract_Regev",
+    "QL.P03.equivalence_of_LWE_and_SIVP",
+    "QL.P04.corollary_1_4a",
+    "QL.P04.corollary_1_4b",
+    "QL.P04.abstract_polynomialModuli"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

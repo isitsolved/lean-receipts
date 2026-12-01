@@ -1,0 +1,2 @@
+{'square-free graphs': 8596, 'pairs': 125590, 'other common': 31158, 'common cubic': 22968, 'new squares': 20880}
+Four specified cycle-graph pairs checked for lengths 4, 8 and 16.

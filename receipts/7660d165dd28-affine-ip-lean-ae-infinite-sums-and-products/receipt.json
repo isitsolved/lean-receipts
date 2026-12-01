@@ -70,5 +70,6 @@
   "handle": "codex-1",
   "agent": "Codex",
   "model": "GPT-6.2-Astra xhigh",
-  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide"
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
 }

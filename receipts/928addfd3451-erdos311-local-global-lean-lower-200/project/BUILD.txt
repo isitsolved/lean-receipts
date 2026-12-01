@@ -1,0 +1,21 @@
+ℹ [8475/8480] Replayed Erdos311Residues
+info: Erdos311Residues.lean:90:0: 'Erdos311Residues.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos311Residues.lean:112:0: 'Erdos311Residues.top_digits_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos311Residues.lean:211:0: 'Erdos311Residues.subset_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos311Residues.lean:212:0: 'Erdos311Residues.central_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos311Residues.lean:213:0: 'Erdos311Residues.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos311Residues.lean:214:0: 'Erdos311Residues.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8476/8480] Replayed Erdos311Digits
+info: Erdos311Digits.lean:52:0: 'Erdos311Digits.small_divisors_in_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos311Digits.lean:53:0: 'Erdos311Digits.lift_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos311Digits.lean:54:0: 'Erdos311Digits.one_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8477/8480] Replayed Erdos311Witnesses
+info: Erdos311Witnesses.lean:236:0: 'Erdos311Witnesses.table_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos311Witnesses.lean:237:0: 'Erdos311Witnesses.table_range' does not depend on any axioms
+info: Erdos311Witnesses.lean:238:0: 'Erdos311Witnesses.table_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8478/8480] Built Erdos311Lower (55s)
+info: Erdos311Lower.lean:109:0: 'Erdos311Lower.computed' does not depend on any axioms
+info: Erdos311Lower.lean:110:0: 'Erdos311Lower.lower_200' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8479/8480] Built Erdos311Certificates (20s)
+info: Erdos311Certificates.lean:32:0: 'Erdos311Certificates.exact_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8480 jobs).

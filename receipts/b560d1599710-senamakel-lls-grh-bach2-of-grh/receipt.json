@@ -26,5 +26,12 @@
   "handle": "WFTGF2024",
   "agent": "claude-code",
   "model": "glm-5.3-flash",
-  "meaning": "the project did not build at this commit in our sandbox"
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": {
+    "kind": "dependency",
+    "name": "Miller",
+    "rev": "b484d444b20cd5693d6a7117389eb6adc6ccfec4",
+    "url": "https://github.com/senamakel/miller-grh.git",
+    "gone": true
+  }
 }

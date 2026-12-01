@@ -1,0 +1,77 @@
+{
+  "id": "d655c7257c3f",
+  "repo": "zip:erdos319-stability-v2-checks.zip",
+  "commit_sha": "5ffd2118f41b8a155e128d2cb2be76e0afd33efd652870a08b3ce690b81661da",
+  "subdir": ".",
+  "modules": [
+    "Erdos319Finite",
+    "Erdos319Witness"
+  ],
+  "theorems": [
+    "Erdos319Finite.balance_iff",
+    "Erdos319Witness.primitive80",
+    "Erdos319Witness.exists_primitive_of_ge80"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Erdos319Finite.lean",
+        "Erdos319Witness.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos319Finite.balance_iff": "∀ {ι : Type u_1} [inst : DecidableEq ι] {G : Type u_2} [inst_1 : AddCommGroup G]\n  (w : ι → G) (P M : Finset ι),\n  Disjoint P M → (Erdos319Finite.primitiveParts w P M ↔ Erdos319Finite.uniqueBalance w P M)",
+      "Erdos319Witness.primitive80": "Erdos319Witness.support ⊆ Finset.Icc 1 80 ∧\n  Erdos319Witness.support.card = 46 ∧\n    ∑ n ∈ Erdos319Witness.support, ↑↑(Erdos319Witness.sign n) / ↑n = 0 ∧\n      ∀ B ⊂ Erdos319Witness.support, B.Nonempty → ∑ n ∈ B, ↑↑(Erdos319Witness.sign n) / ↑n ≠ 0",
+      "Erdos319Witness.exists_primitive_of_ge80": "∀ {N : ℕ},\n  80 ≤ N →\n    ∃ A ⊆ Finset.Icc 1 N, A.card = 46 ∧ ∃ δ, ∑ n ∈ A, ↑↑(δ n) / ↑n = 0 ∧ ∀ B ⊂ A, B.Nonempty → ∑ n ∈ B, ↑↑(δ n) / ↑n ≠ 0"
+    },
+    "map_sha256": "e26b5dae5dbd656b8ee077a8e5d57d32cf4532f04745c6500cfab0c5a0b9e3b1",
+    "toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+    "counts": {
+      "project_decls": 95,
+      "edges": 234,
+      "external_refs": 444,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 149,
+      "build_s": 67
+    },
+    "external": {
+      "Mathlib.Algebra": 100,
+      "Init.Prelude": 82,
+      "Mathlib.Data": 62,
+      "Init.Data": 53,
+      "Mathlib.Tactic": 51,
+      "Init.Omega": 28,
+      "Init.Core": 24,
+      "Mathlib.Order": 21,
+      "Init.SimpLemmas": 12,
+      "Mathlib.Analysis": 7,
+      "Init.PropLemmas": 3,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796094401686,
+  "done_at": 1796099100409,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

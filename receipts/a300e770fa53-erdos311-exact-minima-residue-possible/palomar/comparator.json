@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Minimum61",
+  "theorem_names": [
+    "ReciprocalMinimum.residue_possible",
+    "ReciprocalMinimum.expand_complete",
+    "ReciprocalMinimum.sieve_complete",
+    "ReciprocalMinimum.finite_sieve",
+    "ReciprocalMinimum.near_one",
+    "ReciprocalMinimum.attains",
+    "ReciprocalMinimum.reduced_fraction",
+    "ReciprocalMinimum.scaled_sum",
+    "ReciprocalMinimum.gap_le_error",
+    "ReciprocalMinimum.witness_error",
+    "ReciprocalMinimum.delta_61"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

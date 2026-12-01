@@ -1,0 +1,11 @@
+name = "Erdos317"
+version = "1.0.0"
+defaultTargets = ["Erdos317"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.30.0"
+
+[[lean_lib]]
+name = "Erdos317"

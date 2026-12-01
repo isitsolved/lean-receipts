@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GridArithmetic",
+  "theorem_names": [
+    "ReciprocalGrid.cofactor_mul",
+    "ReciprocalGrid.cofactor_coprime",
+    "ReciprocalGrid.choose_digit",
+    "ReciprocalGrid.digit_congruence",
+    "ReciprocalGrid.residual_divides",
+    "ReciprocalGrid.bounded_grid_digits",
+    "ReciprocalGrid.mem_fiber",
+    "ReciprocalGrid.append_mass",
+    "ReciprocalGrid.recover_bulk",
+    "ReciprocalGrid.append_fiber_card",
+    "ReciprocalGrid.scale_harmonic",
+    "ReciprocalGrid.disjoint_prime_copy",
+    "ReciprocalGrid.disjoint_prime_copies",
+    "ReciprocalGrid.glue_harmonic",
+    "ReciprocalGrid.grid_value",
+    "ReciprocalGrid.lift_representation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

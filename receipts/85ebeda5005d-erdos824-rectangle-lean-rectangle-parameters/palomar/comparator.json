@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos824Rectangle",
+  "theorem_names": [
+    "Erdos824Primitive.rectangle_parameters",
+    "Erdos824Primitive.rectangle_gap",
+    "Erdos824Primitive.semiprime_counting_parameters",
+    "Erdos824Primitive.two_stage_collision_bound",
+    "Erdos824Primitive.odd_gap_bound_of_semiprimes",
+    "Erdos824Primitive.unique_consecutive_semiprimes"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

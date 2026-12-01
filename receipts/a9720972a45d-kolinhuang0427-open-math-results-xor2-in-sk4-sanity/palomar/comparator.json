@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Balaji2014SkewCircuits",
+  "theorem_names": [
+    "OpenMath.Balaji2014SkewCircuits.xor2_in_sk4_sanity",
+    "OpenMath.Balaji2014SkewCircuits.mod3_small_n_sanity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

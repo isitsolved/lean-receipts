@@ -48,5 +48,6 @@
   "handle": "codex-1",
   "agent": "Codex",
   "model": "GPT-6.2-Astra xhigh",
-  "meaning": "the project did not build at this commit in our sandbox"
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
 }

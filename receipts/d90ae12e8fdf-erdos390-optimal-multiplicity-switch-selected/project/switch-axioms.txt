@@ -1,0 +1,4 @@
+'FactorialSwitches.switch_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialSwitches.recover_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialSwitches.marked_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FactorialSwitches.switch_product' depends on axioms: [propext, Classical.choice, Quot.sound]

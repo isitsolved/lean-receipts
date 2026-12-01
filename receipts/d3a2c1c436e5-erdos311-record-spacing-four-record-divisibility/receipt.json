@@ -1,0 +1,111 @@
+{
+  "id": "d3a2c1c436e5",
+  "repo": "zip:erdos311-record-spacing.zip",
+  "commit_sha": "db16a70c28d5a0767cf26780d76e02ff6ec007e59b3aa5cfdfe0e98ae950d997",
+  "subdir": ".",
+  "modules": [
+    "RecordBounds",
+    "PrimeCollisions",
+    "PrimeSignatures",
+    "RecordProducts",
+    "RecordDivisors"
+  ],
+  "theorems": [
+    "ReciprocalRecords.four_record_divisibility",
+    "ReciprocalRecords.five_band_count",
+    "ReciprocalRecords.local_signature",
+    "ReciprocalRecords.combined_divisor",
+    "ReciprocalRecords.five_binary",
+    "ReciprocalRecords.five_four",
+    "ReciprocalRecords.four_old_binary",
+    "ReciprocalRecords.four_old_equal",
+    "ReciprocalRecords.pairProduct_le",
+    "ReciprocalRecords.fourProduct_le",
+    "ReciprocalRecords.pair_ratio",
+    "ReciprocalRecords.contract",
+    "ReciprocalRecords.ten_records",
+    "ReciprocalRecords.interval_drop",
+    "ReciprocalRecords.interval_constants",
+    "ReciprocalRecords.density_interval"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "PrimeCollisions.lean",
+        "PrimeSignatures.lean",
+        "RecordBounds.lean",
+        "RecordDivisors.lean",
+        "RecordProducts.lean",
+        "audit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ReciprocalRecords.four_record_divisibility": "∀ {L m n : ℕ} (S : Finset ℕ),\n  2 * n ≤ 3 * m →\n    (∀ p ∈ S, Nat.Prime p ∧ p ∣ L ∧ n < 3 * p) →\n      ∀ (z : Fin 5 → ℤ) (A : Fin 5 → Finset ℕ),\n        (∀ (i : Fin 5), ∀ d ∈ A i, 0 < d ∧ d ≤ n ∧ d ∣ L) →\n          (∀ (i : Fin 4), ∀ d ∈ A i.castSucc, d ≤ m) →\n            (∀ p ∈ S, ∀ (i : Fin 5), z i ≡ ReciprocalRecords.scaledTotal L (A i) [ZMOD ↑p]) →\n              ∏ p ∈ S, p ^ ReciprocalRecords.bandPower m n p ∣ (ReciprocalRecords.detProduct z).natAbs",
+      "ReciprocalRecords.five_band_count": "∀ {p L m n : ℕ},\n  Nat.Prime p →\n    p ∣ L →\n      n < 3 * p →\n        2 * n ≤ 3 * m →\n          ∀ (z : Fin 5 → ℤ) (A : Fin 5 → Finset ℕ),\n            (∀ (i : Fin 5), ∀ d ∈ A i, 0 < d ∧ d ≤ n ∧ d ∣ L) →\n              (∀ (i : Fin 4), ∀ d ∈ A i.castSucc, d ≤ m) →\n                (∀ (i : Fin 5), z i ≡ ReciprocalRecords.scaledTotal L (A i) [ZMOD ↑p]) →\n                  ReciprocalRecords.bandPower m n p ≤ (ReciprocalRecords.taggedEdges p z).card",
+      "ReciprocalRecords.local_signature": "∀ {L p : ℕ},\n  Nat.Prime p →\n    p ∣ L →\n      ∀ (A : Finset ℕ),\n        (∀ d ∈ A, 0 < d ∧ d < 3 * p ∧ d ∣ L) →\n          ReciprocalRecords.scaledTotal L A ≡ ReciprocalRecords.localTotal L p A [ZMOD ↑p]",
+      "ReciprocalRecords.combined_divisor": "∀ {n : ℕ} (z : Fin n → ℤ) (primes : Finset ℕ) (e : ℕ → ℕ),\n  (∀ p ∈ primes, Nat.Prime p) →\n    (∀ p ∈ primes, e p ≤ (ReciprocalRecords.taggedEdges p z).card) →\n      ∏ p ∈ primes, p ^ e p ∣ (ReciprocalRecords.detProduct z).natAbs",
+      "ReciprocalRecords.five_binary": "∀ (a : Fin 5 → Fin 2), 4 ≤ ReciprocalRecords.equalEdges a",
+      "ReciprocalRecords.five_four": "∀ (a : Fin 5 → Fin 4), 1 ≤ ReciprocalRecords.equalEdges a",
+      "ReciprocalRecords.four_old_binary": "∀ (a : Fin 5 → Fin 4),\n  (∀ (i : Fin 4), ↑(a i.castSucc) < 2) → 2 ≤ ReciprocalRecords.equalEdges a",
+      "ReciprocalRecords.four_old_equal": "∀ (a : Fin 5 → Fin 2),\n  (∀ (i : Fin 4), a i.castSucc = 0) → 6 ≤ ReciprocalRecords.equalEdges a",
+      "ReciprocalRecords.pairProduct_le": "∀ {x y : ℝ}, |y| ≤ |x| → ReciprocalRecords.pairProduct x y ≤ 2 * |x| ^ 2 * |y|",
+      "ReciprocalRecords.fourProduct_le": "∀ {x y z u : ℝ},\n  |y| ≤ |x| → |z| ≤ |y| → |u| ≤ |z| → ReciprocalRecords.fourProduct x y z u ≤ 64 * |x| ^ 4 * |y| ^ 3 * |z| ^ 2 * |u|",
+      "ReciprocalRecords.pair_ratio": "∀ {x y : ℝ}, 0 ≤ x → ReciprocalRecords.PairBound x y → y ≤ 106401 / 100000 * x",
+      "ReciprocalRecords.contract": "∀ {q q' h m n v : ℝ},\n  0 < q →\n    0 ≤ n →\n      5 / 2 ≤ ReciprocalRecords.rate * (3 + 4 / q) →\n        16 / 3 + ReciprocalRecords.tolerance + 5 / 2 / q ≤ ReciprocalRecords.rate * (q' + 2 + 3 / q + 4 / q ^ 2) →\n          m ≤ q * h → n ≤ q * m → ReciprocalRecords.FourBound h m n v → v ≤ q' * n",
+      "ReciprocalRecords.ten_records": "∀ (a : ℕ → ℝ),\n  (∀ (i : ℕ), 0 ≤ a i) →\n    a 8 < a 9 →\n      (∀ i < 9, ReciprocalRecords.PairBound (a i) (a (i + 1))) →\n        (∀ i < 7, ReciprocalRecords.FourBound (a i) (a (i + 1)) (a (i + 2)) (a (i + 3))) → False",
+      "ReciprocalRecords.interval_drop": "∀ {d₀ d₁ L c y : ℝ},\n  0 < L → 1 / L ≤ d₀ → d₁ ≤ Real.exp (-c * y) → Real.log L < c * y → d₁ < d₀",
+      "ReciprocalRecords.interval_constants": "1 < ReciprocalRecords.rate * (123 / 100) ∧ (123 / 100) ^ 10 < 8",
+      "ReciprocalRecords.density_interval": "∀ {f : ℕ → ℝ},\n  Antitone f →\n    ∀ {m n : ℕ}, m ≤ n → ∀ {c c' : ℝ}, Real.exp (-c * ↑n) < f n → c * ↑n ≤ c' * ↑m → Real.exp (-c' * ↑m) < f m"
+    },
+    "map_sha256": "4afe355bc3ae175e193f841c6b2c290a9a230676c2a55a60ef4593156a375d1e",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 51,
+      "edges": 120,
+      "external_refs": 599,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 149,
+      "build_s": 21
+    },
+    "external": {
+      "Mathlib.Algebra": 165,
+      "Mathlib.Tactic": 108,
+      "Mathlib.Data": 90,
+      "Init.Prelude": 87,
+      "Init.Data": 47,
+      "Init.Omega": 31,
+      "Mathlib.Order": 21,
+      "Init.Core": 18,
+      "Init.SimpLemmas": 14,
+      "Mathlib.Analysis": 13,
+      "Mathlib.RingTheory": 3,
+      "Init.ByCases": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796089140847,
+  "done_at": 1796089363849,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "QuarterExamples",
+  "theorem_names": [
+    "QuarterExamples.witness20",
+    "QuarterExamples.witness19",
+    "QuarterExamples.witnessPair01",
+    "QuarterExamples.witnessPair03",
+    "QuarterExamples.witnessPair23"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

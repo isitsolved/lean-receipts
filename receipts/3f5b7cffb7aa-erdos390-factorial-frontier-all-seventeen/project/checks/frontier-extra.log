@@ -1,0 +1,2 @@
+All 1,479 intermediate logarithmic offsets checked with exact rationals. Last crossing for 1/20 is 566.
+The sharp lower bound excludes every fixed offset 0..16 for every n >= 2046.

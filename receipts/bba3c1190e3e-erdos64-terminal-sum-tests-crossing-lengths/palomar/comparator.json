@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FullCutTest",
+  "theorem_names": [
+    "TerminalCycles.RootedBlock.crossing_lengths",
+    "TerminalCycles.RootedBlock.adjacent_dyadic",
+    "TerminalCycles.RootedBlock.positive_offsets",
+    "TerminalCycles.RootedBlock.full_cut_test",
+    "TerminalCycles.RootedBlock.trimmed_two_and_five"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

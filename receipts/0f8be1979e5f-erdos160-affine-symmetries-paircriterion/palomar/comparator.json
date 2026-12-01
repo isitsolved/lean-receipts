@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AffineColours",
+  "theorem_names": [
+    "AffineColours.pairCriterion",
+    "AffineColours.tenRange",
+    "AffineColours.tenEquivariant",
+    "AffineColours.rotateOrderThree",
+    "AffineColours.tenCheck",
+    "AffineColours.tenValid",
+    "AffineColours.affineCubeParameters",
+    "AffineColours.affineThirteenthMultiplier",
+    "AffineColours.thirteenthShift",
+    "AffineColours.paletteOrderThirteen",
+    "AffineColours.noThirteenPrime",
+    "AffineColours.noThirteenShift",
+    "AffineColours.fourthOrderParameters",
+    "AffineColours.exponentTwoCommutes"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

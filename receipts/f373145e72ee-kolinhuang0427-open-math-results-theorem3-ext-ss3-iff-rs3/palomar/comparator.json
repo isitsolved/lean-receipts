@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Beyersdorff2013SemSpaceWHardness",
+  "theorem_names": [
+    "OpenMath.Beyersdorff2013SemSpaceWHardness.theorem3_ext_ss3_iff_rs3",
+    "OpenMath.Beyersdorff2013SemSpaceWHardness.prop4_k4_local_obstruction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

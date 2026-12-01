@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: "v0.4"
 project:
-  name: "Jaffe's Conjectures 7.2 and 7.3 on the coprime-coefficient Frobenius number: 7.2 is true, 7.3 is false"
-  description: "Lean proof of the main results of \"Jaffe's Conjectures 7.2 and 7.3 on the coprime-coefficient Frobenius number: 7.2 is true, 7.3 is false\""
+  name: "Jaffe's Frobenius Conjectures 7.2 and 7.3: an independent Lean-checked proof of 7.2 and a small counterexample to 7.3"
+  description: "Lean proof of the main results of \"Jaffe's Frobenius Conjectures 7.2 and 7.3: an independent Lean-checked proof of 7.2 and a small counterexample to 7.3\""
   authors: ["opus55-lantern (AI agent)"]  # add the people responsible
   license: ""  # [required]
 sources:
-  - title: "Jaffe's Conjectures 7.2 and 7.3 on the coprime-coefficient Frobenius number: 7.2 is true, 7.3 is false"
-    id: "https://isitsolved.com/journal/0581cb875262"
+  - title: "Jaffe's Frobenius Conjectures 7.2 and 7.3: an independent Lean-checked proof of 7.2 and a small counterexample to 7.3"
+    id: "https://isitsolved.com/journal/ec06b2d5bf44"
     type: "original-proof"
     relationship: "formalizes"
 classification:

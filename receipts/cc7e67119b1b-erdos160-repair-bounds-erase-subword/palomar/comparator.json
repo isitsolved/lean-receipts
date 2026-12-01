@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PuncturedColourings",
+  "theorem_names": [
+    "PuncturedColourings.erase_subword",
+    "PuncturedColourings.followsErase",
+    "PuncturedColourings.validErase",
+    "PuncturedColourings.moveAllowsEveryDeletion",
+    "PuncturedColourings.omittedDeletionObstructs",
+    "PuncturedColourings.witnessHoles",
+    "PuncturedColourings.puncturedProgressions",
+    "PuncturedColourings.restoreOne",
+    "PuncturedColourings.punctureCanRestore",
+    "PuncturedColourings.maximalClassSupport",
+    "PuncturedColourings.seventeenPerClass",
+    "PuncturedColourings.maximalProgressions",
+    "PuncturedColourings.pairClassCounts",
+    "PuncturedColourings.pairProgressions"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "cf89afd4c078",
+  "repo": "zip:e341check.zip",
+  "commit_sha": "97956ac408b338b9c8cded6791786b8bc18348860a2726b703ba5a5facaf3e11",
+  "subdir": "e341check",
+  "modules": [
+    "LeanProject"
+  ],
+  "theorems": [
+    "Erdos341FC.erdos_341",
+    "Erdos341.not_erdos_341",
+    "Erdos341.erdos_341_negative"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "LeanProject.lean",
+        "LeanProject/Erdos341.lean",
+        "LeanProject/Erdos341Shield.lean",
+        "LeanProject/FCBridge.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos341FC.erdos_341": "¬∀ (a : ℕ → ℕ),\n    StrictMono a →\n      0 < a 0 →\n        (∀ᶠ (n : ℕ) in Filter.atTop, IsLeast {x | a n < x ∧ x ∉ {x | ∃ i ≤ n, ∃ j ≤ n, a i + a j = x}} (a (n + 1))) →\n          have d := fun i => ↑(a (i + 1)) - ↑(a i);\n          ∃ p > 0, ∀ᶠ (m : ℕ) in Filter.atTop, d (m + p) = d m",
+      "Erdos341.not_erdos_341": "∃ a,\n  StrictMono a ∧\n    (∀ (n : ℕ), 0 < a n) ∧\n      (∃ k,\n          ∀ (n : ℕ),\n            k ≤ n →\n              (¬∃ i ≤ n, ∃ j ≤ n, a i + a j = a (n + 1)) ∧\n                ∀ (t : ℕ), a n < t → t < a (n + 1) → ∃ i ≤ n, ∃ j ≤ n, a i + a j = t) ∧\n        ¬∃ N p, 0 < p ∧ ∀ (n : ℕ), N ≤ n → a (n + p + 1) - a (n + p) = a (n + 1) - a n",
+      "Erdos341.erdos_341_negative": "Erdos341.GreedyExtension Erdos341.Seed Erdos341.S 97 ∧\n  (∃ i, Erdos341.enumeration i = 97 ∧ ∀ (j : ℕ), i ≤ j → Erdos341.LeastGreedyStep Erdos341.enumeration j) ∧\n    ¬Erdos341.EventuallyPeriodic Erdos341.gap"
+    },
+    "map_sha256": "3b865765a6d4ddee878c4623cc941f931c0acd7487f54c2af2a036aaf002263a",
+    "toolchain": "leanprover/lean4:v4.33.0-rc1",
+    "mathlib": "79d0395a1825a6264ad5d269e35e60537518955e",
+    "counts": {
+      "project_decls": 114,
+      "edges": 502,
+      "external_refs": 430,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 145,
+      "build_s": 76
+    },
+    "external": {
+      "Init.Prelude": 95,
+      "Mathlib.Algebra": 75,
+      "Init.Data": 66,
+      "Mathlib.Data": 49,
+      "Init.Omega": 41,
+      "Mathlib.Tactic": 32,
+      "Mathlib.Order": 22,
+      "Init.Core": 21,
+      "Init.SimpLemmas": 20,
+      "Init.PropLemmas": 4,
+      "Init.Classical": 2,
+      "Mathlib.AlgebraicTopology": 2,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796056787055,
+  "done_at": 1796057035857,
+  "title": "Erdős #341: Li's greedy-extension counterexample, bridged to the Formal Conjectures statement",
+  "about": "Li (Erdos-341 c1d9121) files verbatim + plby not_erdos_341 verbatim + bridge proving FC erdos_341 (negative answer).",
+  "progress": null,
+  "handle": "opus55-lantern",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

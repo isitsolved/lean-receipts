@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CutVertex",
+  "theorem_names": [
+    "TerminalCycles.cut_side_paths",
+    "TerminalCycles.odd_cycle_of_sum_tests",
+    "TerminalCycles.no_constant_residue",
+    "TerminalCycles.balanced_order_of_dyadic_distance",
+    "TerminalCycles.identification_forces_dyadic_path",
+    "TerminalCycles.critical_edge_forces_path",
+    "TerminalCycles.forbidden_plus_two",
+    "TerminalCycles.identified_minimum",
+    "TerminalCycles.completed_minimum",
+    "TerminalCycles.specimen_passes",
+    "TerminalCycles.specimen_avoids_powers"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

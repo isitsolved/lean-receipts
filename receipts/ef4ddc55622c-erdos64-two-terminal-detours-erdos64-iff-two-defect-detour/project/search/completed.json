@@ -1,0 +1,63 @@
+{
+  "4": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 0
+  },
+  "5": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 0
+  },
+  "6": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 0
+  },
+  "7": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 0
+  },
+  "8": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 1
+  },
+  "9": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 3
+  },
+  "10": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 11,
+    "pruned_before_final_degree_filter": 14
+  },
+  "11": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 81,
+    "pruned_before_final_degree_filter": 0
+  },
+  "12": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 75,
+    "pruned_before_final_degree_filter": 94
+  },
+  "13": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 1287,
+    "pruned_before_final_degree_filter": 10
+  },
+  "14": {
+    "eligible": 0,
+    "unmodified_degree_filtered": 677,
+    "pruned_before_final_degree_filter": 778
+  },
+  "15": {
+    "eligible": 0,
+    "pruned_before_final_degree_filter": 168
+  },
+  "16": {
+    "eligible": 0,
+    "pruned_before_final_degree_filter": 7522
+  },
+  "17": {
+    "eligible": 0,
+    "pruned_before_final_degree_filter": 2193
+  }
+}

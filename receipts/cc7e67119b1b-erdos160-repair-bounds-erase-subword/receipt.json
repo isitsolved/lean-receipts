@@ -1,0 +1,93 @@
+{
+  "id": "cc7e67119b1b",
+  "repo": "zip:erdos160-repair-bounds.zip",
+  "commit_sha": "55d5e9524afee9dacb2887c5f976a2874868625207cafa0a7251c90cf9ced575",
+  "subdir": ".",
+  "modules": [
+    "PuncturedColourings"
+  ],
+  "theorems": [
+    "PuncturedColourings.erase_subword",
+    "PuncturedColourings.followsErase",
+    "PuncturedColourings.validErase",
+    "PuncturedColourings.moveAllowsEveryDeletion",
+    "PuncturedColourings.omittedDeletionObstructs",
+    "PuncturedColourings.witnessHoles",
+    "PuncturedColourings.puncturedProgressions",
+    "PuncturedColourings.restoreOne",
+    "PuncturedColourings.punctureCanRestore",
+    "PuncturedColourings.maximalClassSupport",
+    "PuncturedColourings.seventeenPerClass",
+    "PuncturedColourings.maximalProgressions",
+    "PuncturedColourings.pairClassCounts",
+    "PuncturedColourings.pairProgressions"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "PuncturedColourings.lean",
+        "audit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "PuncturedColourings.erase_subword": "∀ {ι : Type u_1} {C : Type u_2} [inst : DecidableEq ι] [DecidableEq C]\n  {w : ι → Option C} {p i : ι} {c : C}, PuncturedColourings.erase p w i = some c → w i = some c",
+      "PuncturedColourings.followsErase": "∀ {ι : Type u_1} {C : Type u_2} [inst : DecidableEq ι] [inst_1 : DecidableEq C]\n  {S : Finset C} {u w : ι → Option C},\n  PuncturedColourings.follows S u w → ∀ (p : ι), PuncturedColourings.follows S u (PuncturedColourings.erase p w)",
+      "PuncturedColourings.validErase": "∀ {ι : Type u_1} {C : Type u_2} [inst : DecidableEq ι] [DecidableEq C]\n  {rows : Set (Fin 4 → ι)} {good : (Fin 4 → C) → Prop} {w : ι → Option C},\n  PuncturedColourings.valid rows good w → ∀ (p : ι), PuncturedColourings.valid rows good (PuncturedColourings.erase p w)",
+      "PuncturedColourings.moveAllowsEveryDeletion": "∀ {ι : Type u_1} {C : Type u_2} [inst : DecidableEq ι]\n  [inst_1 : DecidableEq C] {rows : Set (Fin 4 → ι)} {good : (Fin 4 → C) → Prop} {k : ℕ} {u w : ι → Option C},\n  PuncturedColourings.move rows good k u w →\n    (∀ (i : ι), w i ≠ none) → ∀ (p : ι), PuncturedColourings.move rows good k u (PuncturedColourings.erase p w)",
+      "PuncturedColourings.omittedDeletionObstructs": "∀ {ι : Type u_1} {C : Type u_2} [inst : DecidableEq ι]\n  [inst_1 : DecidableEq C] {rows : Set (Fin 4 → ι)} {good : (Fin 4 → C) → Prop} {k : ℕ} {states : Set (ι → Option C)},\n  (∀ u ∈ states, ∀ (v : ι → Option C), (∃ i, v i = none) → PuncturedColourings.move rows good k u v → v ∈ states) →\n    ∀ {u w : ι → Option C},\n      u ∈ states →\n        (∀ (i : ι), w i ≠ none) →\n          ∀ {p : ι}, PuncturedColourings.erase p w ∉ states → ¬PuncturedColourings.move rows good k u w",
+      "PuncturedColourings.witnessHoles": "∀ (s : Fin 22) (i : Fin 78),\n  PuncturedColourings.atPos ↑s ↑i = 7 ↔ ↑i = PuncturedColourings.holeList[↑s]?.getD 78",
+      "PuncturedColourings.puncturedProgressions": "∀ (s : Fin 22) (a : Fin 78) (d : Fin 26),\n  0 < ↑d →\n    ↑a + 3 * ↑d < 78 →\n      have u := PuncturedColourings.atPos ↑s ↑a;\n      have v := PuncturedColourings.atPos (↑s) (↑a + ↑d);\n      have w := PuncturedColourings.atPos (↑s) (↑a + 2 * ↑d);\n      have z := PuncturedColourings.atPos (↑s) (↑a + 3 * ↑d);\n      u = 7 ∨ v = 7 ∨ w = 7 ∨ z = 7 ∨ PuncturedColourings.equalPairs u v w z ≤ 1",
+      "PuncturedColourings.restoreOne": "∀ {ι : Type u_1} {C : Type u_2} [inst : DecidableEq ι] [inst_1 : DecidableEq C]\n  (p : ι) (w : ι → C),\n  PuncturedColourings.follows {w p} (PuncturedColourings.erase p (PuncturedColourings.total w))\n    (PuncturedColourings.total w)",
+      "PuncturedColourings.punctureCanRestore": "∀ {ι : Type u_1} {C : Type u_2} [inst : DecidableEq ι]\n  [inst_1 : DecidableEq C] {rows : Set (Fin 4 → ι)} {good : (Fin 4 → C) → Prop} {k : ℕ},\n  1 ≤ k →\n    ∀ (p : ι) (w : ι → C),\n      PuncturedColourings.valid rows good (PuncturedColourings.total w) →\n        PuncturedColourings.move rows good k (PuncturedColourings.erase p (PuncturedColourings.total w))\n          (PuncturedColourings.total w)",
+      "PuncturedColourings.maximalClassSupport": "∀ (s : Fin 22) (i : Fin 78),\n  PuncturedColourings.fullColour ↑s ↑i = 0 ↔ PuncturedColourings.inClass ↑s ↑i",
+      "PuncturedColourings.seventeenPerClass": "∀ (s : Fin 22), {i | PuncturedColourings.fullColour ↑s ↑i = 0}.card = 17",
+      "PuncturedColourings.maximalProgressions": "∀ (s : Fin 22) (a : Fin 78) (d : Fin 26),\n  0 < ↑d →\n    ↑a + 3 * ↑d < 78 →\n      PuncturedColourings.equalPairs (PuncturedColourings.fullColour ↑s ↑a)\n          (PuncturedColourings.fullColour (↑s) (↑a + ↑d)) (PuncturedColourings.fullColour (↑s) (↑a + 2 * ↑d))\n          (PuncturedColourings.fullColour (↑s) (↑a + 3 * ↑d)) ≤\n        1",
+      "PuncturedColourings.pairClassCounts": "{i | PuncturedColourings.pairShade ↑i = 0}.card = 17 ∧\n  {i | PuncturedColourings.pairShade ↑i = 1}.card = 14",
+      "PuncturedColourings.pairProgressions": "∀ (a : Fin 78) (d : Fin 26),\n  0 < ↑d →\n    ↑a + 3 * ↑d < 78 →\n      PuncturedColourings.equalPairs (PuncturedColourings.pairShade ↑a) (PuncturedColourings.pairShade (↑a + ↑d))\n          (PuncturedColourings.pairShade (↑a + 2 * ↑d)) (PuncturedColourings.pairShade (↑a + 3 * ↑d)) ≤\n        1"
+    },
+    "map_sha256": "9b5d7d5af8bd7a8a4e20a6cf3a7d54d9b60062b25a328c19017777c04a3e4a0e",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 31,
+      "edges": 62,
+      "external_refs": 98,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 119,
+      "build_s": 131
+    },
+    "external": {
+      "Init.Prelude": 61,
+      "Mathlib.Data": 12,
+      "Init.Core": 11,
+      "Init.SimpLemmas": 8,
+      "Init.Data": 2,
+      "Init.GetElem": 2,
+      "Init.PropLemmas": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796097023117,
+  "done_at": 1796097293050,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

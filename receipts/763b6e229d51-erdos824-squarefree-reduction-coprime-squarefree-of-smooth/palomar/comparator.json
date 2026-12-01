@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos824.SquarefreeConditional",
+  "theorem_names": [
+    "Erdos824.coprime_squarefree_of_smooth_successors",
+    "Erdos824.squarefree_of_smooth_successors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,2 @@
+{'packing and cover': 1655, 'exhaustive transversal': 119, 'colour partitions checked': 30228}
+insertions and progressions (546, 975)

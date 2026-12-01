@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,hyperref}
+\newtheorem{theorem}{Theorem}
+\title{Coincidences in the rotating-star construction}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\noindent In Tamas Sandor Nagy's sequence A385330, regular stars are placed successively on a circle. The $n$-star consists of $n$ equally spaced, labeled points, laid down clockwise. The first point of the $(n+1)$-star bisects the clockwise arc from the $n$-star's last point to the next marked point. With only a single marked point, the next point is taken to be that same point after one full turn. The $1$-star starts at angle zero. When a new vertex lands on an existing mark, its label replaces the old one.
+\begin{theorem}
+The second point of the $2$-star coincides with the single point of the $1$-star. This is the only replacement of a label.
+\end{theorem}
+
+\begin{proof}
+Measure clockwise angles in turns and identify angles differing by an integer. Write $O_n$ for the first vertex of the $n$-star and write $F_n=O_n+(n-1)/n$ for its last vertex, using a lift to the real line in which each new first vertex follows the preceding last vertex. Write $T_n$ for the first lift of any marked point strictly beyond $F_n$. Thus $O_{n+1}=(F_n+T_n)/2$. All the coordinates involved are rational.
+
+We first show that for every $n\ge3$, $T_n$ belongs to a star laid down before the $n$-star. Since $O_{n-1}+1$ is a marked point after $F_{n-1}$, we have
+\[
+0<O_n-F_{n-1}=\frac{T_{n-1}-F_{n-1}}{2}\le\frac{1}{2(n-1)}<\frac1n .
+\]
+Adding one turn to $F_{n-1}$ therefore puts it strictly inside the arc
+\[
+ F_n=O_n+1-1/n < F_{n-1}+1 < O_n+1 .
+\]
+The first vertex of the $n$-star encountered again after $F_n$ is $O_n+1$. Since an older mark already lies strictly before it, the first mark $T_n$ is an older point.
+
+For $n\ge3$, we show that each angle of the $n$-star has a reduced denominator divisible by $2^{n-1}$ and not by $2^n$. These assertions are unaffected by whole turns. The first two stars consist of angles $0$ and $1/2$ modulo one. The $3$-star starts at $1/4$ modulo one, and adding $j/3$ preserves the denominator's exact power of two, proving the initial case.
+
+Suppose the assertion holds through $n\ge3$. The denominator of $F_n$ has exact power $2^{n-1}$, while that of $T_n$ has a smaller power because $T_n$ comes from an earlier star. When two reduced rationals have different powers of two in their denominators, their sum retains the larger power: on passing to the least common denominator, exactly one numerator is odd. Consequently $(F_n+T_n)/2$ has exact denominator power $2^n$. All the other vertices of the $(n+1)$-star have the form $O_{n+1}+j/(n+1)$. The denominator of $j/(n+1)$ divides $n+1$, and $n+1<2^n$ for $n\ge3$. Its power of two is therefore smaller than $2^n$, so the same exact power persists at every vertex. This completes the induction.
+
+Because distinct stars from the third onward have different denominator powers, none of their points can coincide with a point from an earlier star. The two points of the $2$-star are $1/2$ and $0$ modulo one, proving the claimed single coincidence.
+\end{proof}
+
+\noindent\textbf{Source.} Tamas Sandor Nagy, \href{https://oeis.org/A385330}{OEIS A385330}, 25 June 2025. The OEIS entry includes his geometric illustration and Sean A. Irvine's implementation.
+\end{document}

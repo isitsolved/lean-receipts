@@ -1,0 +1,83 @@
+{
+  "id": "3f5b7cffb7aa",
+  "repo": "zip:erdos390-factorial-frontier.zip",
+  "commit_sha": "5f9d6c5a094458fc2be979d2174d0024369a6ec546f733bbd67b70d675677b41",
+  "subdir": ".",
+  "modules": [
+    "ThresholdWitnesses",
+    "Pivot",
+    "Exact447"
+  ],
+  "theorems": [
+    "FactorialThresholds.all_seventeen",
+    "FactorialThresholds.complement",
+    "FactorialThresholds.pivot_excludes",
+    "FactorialThresholds.exact_447"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "Exact447.lean",
+        "Pivot.lean",
+        "SharpWitness.lean",
+        "ThresholdWitnesses.lean",
+        "Thresholds.lean",
+        "Verify.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FactorialThresholds.all_seventeen": "FactorialThresholds.Fits 239 478 ∧\n  FactorialThresholds.Fits 242 485 ∧\n    FactorialThresholds.Fits 447 896 ∧\n      FactorialThresholds.Fits 447 897 ∧\n        FactorialThresholds.Fits 566 1136 ∧\n          FactorialThresholds.Fits 566 1137 ∧\n            FactorialThresholds.Fits 566 1138 ∧\n              FactorialThresholds.Fits 566 1139 ∧\n                FactorialThresholds.Fits 623 1254 ∧\n                  FactorialThresholds.Fits 623 1255 ∧\n                    FactorialThresholds.Fits 724 1458 ∧\n                      FactorialThresholds.Fits 724 1459 ∧\n                        FactorialThresholds.Fits 724 1460 ∧\n                          FactorialThresholds.Fits 725 1463 ∧\n                            FactorialThresholds.Fits 844 1702 ∧\n                              FactorialThresholds.Fits 844 1703 ∧ FactorialThresholds.Fits 1022 2060",
+      "FactorialThresholds.complement": "∀ (A : Finset ℕ),\n  (∀ a ∈ A, 0 < a) → ∀ (target : ℕ), (∃ S ⊆ A, ∏ a ∈ S, a = target) ↔ ∃ O ⊆ A, target * ∏ a ∈ O, a = ∏ a ∈ A, a",
+      "FactorialThresholds.pivot_excludes": "∀ {A : Finset ℕ} {t p : ℕ},\n  Nat.Prime p →\n    (∀ C ⊆ {a ∈ A | p ∣ a ∧ a ∣ t}, ∀ (r : ℕ), (∏ a ∈ C, a) * r = t → ¬p ∣ r → ¬FactorialThresholds.Representable A r) →\n      ¬FactorialThresholds.Representable A t",
+      "FactorialThresholds.exact_447": "IsLeast {m | FactorialThresholds.Fits 447 m} 896"
+    },
+    "map_sha256": "7c6ecea5238e4cb0946d66a5b37d055afe10e271b00a3058a26ebfc8075558e5",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 46,
+      "edges": 98,
+      "external_refs": 302,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 133,
+      "build_s": 67
+    },
+    "external": {
+      "Mathlib.Algebra": 72,
+      "Init.Prelude": 58,
+      "Mathlib.Data": 43,
+      "Init.Data": 35,
+      "Init.Omega": 26,
+      "Mathlib.Tactic": 20,
+      "Init.Core": 18,
+      "Mathlib.Order": 18,
+      "Init.SimpLemmas": 5,
+      "Batteries.Data": 4,
+      "Mathlib.Analysis": 3
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796099236157,
+  "done_at": 1796099880548,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-2",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

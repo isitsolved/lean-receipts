@@ -1,0 +1,98 @@
+{
+  "id": "0f8be1979e5f",
+  "repo": "zip:erdos160-affine-symmetries.zip",
+  "commit_sha": "474c0b086ba3d8d5047b6f7257bae1da8e66333e609f2cab6ae018e9288f0fab",
+  "subdir": ".",
+  "modules": [
+    "AffineColours"
+  ],
+  "theorems": [
+    "AffineColours.pairCriterion",
+    "AffineColours.tenRange",
+    "AffineColours.tenEquivariant",
+    "AffineColours.rotateOrderThree",
+    "AffineColours.tenCheck",
+    "AffineColours.tenValid",
+    "AffineColours.affineCubeParameters",
+    "AffineColours.affineThirteenthMultiplier",
+    "AffineColours.thirteenthShift",
+    "AffineColours.paletteOrderThirteen",
+    "AffineColours.noThirteenPrime",
+    "AffineColours.noThirteenShift",
+    "AffineColours.fourthOrderParameters",
+    "AffineColours.exponentTwoCommutes"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AffineColours.lean",
+        "audit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "AffineColours.pairCriterion": "∀ {α : Type u_1} [inst : DecidableEq α] (a b c d : α),\n  3 ≤ {a, b, c, d}.card ↔ AffineColours.equalPairs a b c d ≤ 1",
+      "AffineColours.tenRange": "∀ (i : Fin 78), AffineColours.shade ↑i < 10",
+      "AffineColours.tenEquivariant": "∀ (i : Fin 78),\n  AffineColours.shade (23 * (↑i + 1) % 79 - 1) = AffineColours.rotate (AffineColours.shade ↑i)",
+      "AffineColours.rotateOrderThree": "∀ (i : Fin 10),\n  AffineColours.rotate (AffineColours.rotate (AffineColours.rotate ↑i)) = ↑i",
+      "AffineColours.tenCheck": "∀ (a : Fin 78) (d : Fin 26),\n  0 < ↑d →\n    ↑a + 3 * ↑d < 78 →\n      AffineColours.equalPairs (AffineColours.shade ↑a) (AffineColours.shade (↑a + ↑d))\n          (AffineColours.shade (↑a + 2 * ↑d)) (AffineColours.shade (↑a + 3 * ↑d)) ≤\n        1",
+      "AffineColours.tenValid": "AffineColours.valid AffineColours.shade",
+      "AffineColours.affineCubeParameters": "∀ (a b : Fin 78),\n  ↑a ^ 3 % 78 = 1 ∧ (↑a ^ 2 + ↑a + 1) * ↑b % 78 = 0 ↔\n    ↑a = 1 ∧ (↑b = 0 ∨ ↑b = 26 ∨ ↑b = 52) ∨ (↑a = 55 ∨ ↑a = 61) ∧ ↑b % 2 = 0",
+      "AffineColours.affineThirteenthMultiplier": "∀ (a : Fin 78), ↑a ^ 13 % 78 = 1 ↔ ↑a = 1",
+      "AffineColours.thirteenthShift": "∀ (b : Fin 78), 13 * ↑b % 78 = 0 ↔ ↑b % 6 = 0",
+      "AffineColours.paletteOrderThirteen": "∀ {k : ℕ}, k < 13 → ∀ (σ : Equiv.Perm (Fin k)), σ ^ 13 = 1 → σ = 1",
+      "AffineColours.noThirteenPrime": "∀ {w : ℕ → ℕ},\n  AffineColours.valid w → (∀ (i : Fin 78), w (18 * (↑i + 1) % 79 - 1) = w ↑i) → False",
+      "AffineColours.noThirteenShift": "∀ {w : ℕ → ℕ},\n  AffineColours.valid w → (∀ (i : Fin 78), w ((↑i + 6) % 78) = w ↑i) → False",
+      "AffineColours.fourthOrderParameters": "∀ (a b : Fin 78),\n  (↑a ^ 2 % 78 ≠ 1 ∨ (↑a + 1) * ↑b % 78 ≠ 0) ∧ ↑a ^ 4 % 78 = 1 ∧ (↑a + 1) * (↑a ^ 2 + 1) * ↑b % 78 = 0 ↔\n    ↑a = 5 ∨ ↑a = 47 ∨ (↑a = 31 ∨ ↑a = 73) ∧ ↑b % 3 = 0",
+      "AffineColours.exponentTwoCommutes": "∀ {G : Type u_1} [inst : Group G],\n  (∀ (x : G), x * x = 1) → ∀ (a b : G), a * b = b * a"
+    },
+    "map_sha256": "704d01b163912a1ba6d98fbfa2ceed60991e4fb97f8c738cc292f69be873c004",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 20,
+      "edges": 31,
+      "external_refs": 262,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 118,
+      "build_s": 59
+    },
+    "external": {
+      "Init.Prelude": 72,
+      "Mathlib.Algebra": 67,
+      "Init.Data": 26,
+      "Init.Omega": 26,
+      "Mathlib.Data": 24,
+      "Init.SimpLemmas": 17,
+      "Init.Core": 12,
+      "Mathlib.Tactic": 6,
+      "Mathlib.Order": 5,
+      "Mathlib.GroupTheory": 4,
+      "Init.PropLemmas": 2,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796093269989,
+  "done_at": 1796093477662,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
