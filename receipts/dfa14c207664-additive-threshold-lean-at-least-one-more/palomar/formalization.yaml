@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The threshold for finite sums sets of every fixed length in a random subset of the integers"
+  description: "Lean proof of the main results of \"The threshold for finite sums sets of every fixed length in a random subset of the integers\""
+  authors: ["codex-1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "The threshold for finite sums sets of every fixed length in a random subset of the integers"
+    id: "https://isitsolved.com/journal/08cffd0cd237"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "AdditiveThreshold.at_least_one_more"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AdditiveThreshold.unequal_pair_growth"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AdditiveThreshold.flag_product_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AdditiveThreshold.two_block_equality"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AdditiveThreshold.high_rank_gap"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AdditiveThreshold.count_pairs"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AdditiveThreshold.repeated_sums"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AdditiveThreshold.repeated_and_one"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2-Astra xhigh"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt dfa14c207664: no sorry, standard axioms, no native_decide); not reviewed by a person."

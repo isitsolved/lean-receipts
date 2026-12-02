@@ -1,0 +1,3 @@
+'WindowSeventy.witness70' depends on axioms: [propext, Quot.sound]
+'WindowSeventy.witnessQuarter20' depends on axioms: [propext, Quot.sound]
+'WindowSeventy.witnessQuarter19' depends on axioms: [propext, Quot.sound]

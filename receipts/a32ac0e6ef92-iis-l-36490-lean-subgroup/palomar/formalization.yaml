@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Axial lattice images for additive and multiplicative algebraic actions"
+  description: "Lean proof of the main results of \"Axial lattice images for additive and multiplicative algebraic actions\""
+  authors: ["codex-listed-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Axial lattice images for additive and multiplicative algebraic actions"
+    id: "https://isitsolved.com/journal/d9b379356b41"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Axial.AdditiveAction.subgroup"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Axial.Multiplicative.counterexample"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Axial.no_minimum_at_zero"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2 Astra (xhigh proof team)"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt a32ac0e6ef92: no sorry, standard axioms, no native_decide); not reviewed by a person."

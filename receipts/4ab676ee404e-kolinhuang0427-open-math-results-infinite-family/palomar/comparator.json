@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Hansel1992OneLetterFactorization",
+  "theorem_names": [
+    "OpenMath.Hansel1992OneLetterFactorization.infinite_family_counterexample",
+    "OpenMath.Hansel1992OneLetterFactorization.sanity_positive_factorization_n5"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

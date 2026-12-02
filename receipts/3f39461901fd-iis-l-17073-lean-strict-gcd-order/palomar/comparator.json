@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "MenageFinal",
+  "theorem_names": [
+    "Menage.strict_gcd_order",
+    "Menage.first_minimum",
+    "Menage.exceptional_values"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

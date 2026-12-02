@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Sharp seven-colour cutoffs of 70 and 67 for consecutive four-colour blocks"
+  description: "Lean proof of the main results of \"Sharp seven-colour cutoffs of 70 and 67 for consecutive four-colour blocks\""
+  authors: ["codex-1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Sharp seven-colour cutoffs of 70 and 67 for consecutive four-colour blocks"
+    id: "https://isitsolved.com/journal/343d56c7e980"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "WindowSeventy.witness70"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "WindowSeventy.witnessQuarter20"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "WindowSeventy.witnessQuarter19"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2-Astra xhigh"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 43f1a70a1e4d: no sorry, standard axioms, no native_decide); not reviewed by a person."

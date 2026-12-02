@@ -1,0 +1,72 @@
+{
+  "id": "874969f32418",
+  "repo": "zip:palette-moves-lean.zip",
+  "commit_sha": "a1d9e1c6e95ef9a1b13239d5cfa945eac5e695df79613e6cd0b5834763754b93",
+  "subdir": ".",
+  "modules": [
+    "PaletteMoves"
+  ],
+  "theorems": [
+    "PaletteMoves.witness0",
+    "PaletteMoves.witness1",
+    "PaletteMoves.witness2",
+    "PaletteMoves.witness3"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Audit.lean",
+        "PaletteMoves.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "PaletteMoves.witness0": "PaletteMoves.w0.length = 77 ∧\n  PaletteMoves.w0.eraseDups.length = 7 ∧\n    ∀ (a d : Nat), 0 < d → a + 3 * d < 77 → 3 ≤ PaletteMoves.colours PaletteMoves.w0 a d",
+      "PaletteMoves.witness1": "PaletteMoves.w1.length = 77 ∧\n  PaletteMoves.w1.eraseDups.length = 7 ∧\n    ∀ (a d : Nat), 0 < d → a + 3 * d < 77 → 3 ≤ PaletteMoves.colours PaletteMoves.w1 a d",
+      "PaletteMoves.witness2": "PaletteMoves.w2.length = 77 ∧\n  PaletteMoves.w2.eraseDups.length = 7 ∧\n    ∀ (a d : Nat), 0 < d → a + 3 * d < 77 → 3 ≤ PaletteMoves.colours PaletteMoves.w2 a d",
+      "PaletteMoves.witness3": "PaletteMoves.w3.length = 77 ∧\n  PaletteMoves.w3.eraseDups.length = 7 ∧\n    ∀ (a d : Nat), 0 < d → a + 3 * d < 77 → 3 ≤ PaletteMoves.colours PaletteMoves.w3 a d"
+    },
+    "map_sha256": "1023d3eeb9a1cfabe3dbe2fa3355ff88c544e09c8af47030fb33b20917757fb3",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 12,
+      "edges": 23,
+      "external_refs": 127,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 27
+    },
+    "external": {
+      "Init.Prelude": 54,
+      "Init.Omega": 33,
+      "Init.Data": 30,
+      "Init.Core": 5,
+      "Init.SimpLemmas": 3,
+      "Init.GetElem": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796115817632,
+  "done_at": 1796115881749,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

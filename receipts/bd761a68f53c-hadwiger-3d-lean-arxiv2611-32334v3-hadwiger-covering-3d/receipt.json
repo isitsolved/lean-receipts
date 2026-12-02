@@ -1,0 +1,113 @@
+{
+  "id": "bd761a68f53c",
+  "repo": "zip:hadwiger_3d_lean-arXiv2611.32334v3.zip",
+  "commit_sha": "6f767f83786f3db416c04dd4c2819baf8f4850f2fd3ce715a7ffb303277b47d3",
+  "subdir": "hadwiger_3d_lean",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "hadwiger_covering_3d",
+    "Hadwiger3D.hadwiger_main_theorem"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 30,
+      "n_without_module": 29,
+      "without_module": [
+        "Challenge.lean",
+        "ChallengeAudit.lean",
+        "Solution.lean",
+        "Solution/AppendixA1_IlluminationEquiv.lean",
+        "Solution/AppendixA2_John.lean",
+        "Solution/AppendixA3_MeanWidth.lean",
+        "Solution/Background/ELR/ConvexHelpers.lean",
+        "Solution/Background/ELR/MeasureZero.lean",
+        "Solution/Background/ELR/SegmentFree.lean",
+        "Solution/Background/ELR/Slice.lean",
+        "Solution/Background/ELR/SliceProfile.lean",
+        "Solution/Background/Polytope/Approx.lean",
+        "Solution/Background/Polytope/Cauchy2D.lean",
+        "Solution/Background/Polytope/Combinatorics.lean",
+        "Solution/Background/Polytope/GoodDirs.lean",
+        "Solution/Background/Polytope/Planar2D.lean",
+        "Solution/Background/Polytope/ShadowCurve.lean",
+        "Solution/Background/SphericalApplications.lean",
+        "Solution/Background/SphericalBasic.lean",
+        "Solution/Background/SphericalCoords.lean",
+        "Solution/Background/SphericalDihedral.lean",
+        "Solution/Background/SphericalGreatCircle.lean",
+        "Solution/Background/Sym3.lean",
+        "Solution/Section2_Prelims.lean",
+        "Solution/Section3_1_CurveCovering.lean",
+        "Solution/Section3_2_ShadowBoundary.lean",
+        "Solution/Section3_3_JohnMeanWidth.lean",
+        "Solution/Section3_4_PolyhedralCrofton.lean",
+        "Solution/Section3_5_MainProof.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "hadwiger_covering_3d": "∀ (K : Set (EuclideanSpace ℝ (Fin 3))),\n  IsCompact K → Convex ℝ K → (interior K).Nonempty → ∃ r, 0 < r ∧ r < 1 ∧ ∃ v, K ⊆ ⋃ i, (fun x => r • x + v i) '' K",
+      "Hadwiger3D.hadwiger_main_theorem": "∀ {K : Set Hadwiger3D.R3},\n  Hadwiger3D.IsConvexBody K → Hadwiger3D.coveringNumber K ≤ 8 ∧ Hadwiger3D.Prop215_ii K 8"
+    },
+    "map_sha256": "1cbb0a16cdaa1f814d4282e133346eda8df137d5c66838fd95b56b670d0b5e6e",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 528,
+      "edges": 2936,
+      "external_refs": 3083,
+      "modules": 28
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 112,
+      "build_s": 132
+    },
+    "external": {
+      "Mathlib.Algebra": 669,
+      "Mathlib.Data": 444,
+      "Mathlib.Analysis": 408,
+      "Mathlib.Topology": 358,
+      "Mathlib.MeasureTheory": 248,
+      "Mathlib.Order": 239,
+      "Mathlib.Tactic": 215,
+      "Init.Prelude": 140,
+      "Init.Data": 90,
+      "Mathlib.LinearAlgebra": 78,
+      "Init.Core": 42,
+      "Init.Omega": 34,
+      "Init.SimpLemmas": 34,
+      "Mathlib.Logic": 31,
+      "Init.Classical": 13,
+      "Mathlib.RingTheory": 13,
+      "Init.PropLemmas": 10,
+      "Mathlib.Dynamics": 6,
+      "Mathlib.GroupTheory": 4,
+      "Batteries.Logic": 3,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796170993880,
+  "done_at": 1796171263488,
+  "title": "Hadwiger covering conjecture in R^3 (Aiger, Har-Peled, Zuzic)",
+  "about": "The Lean 4 formalization in the arXiv ancillary files of 2611.32334v3, repacked as a zip unchanged. Statement: every convex body in R^3 is covered by eight smaller homothetic copies of itself.",
+  "progress": "{\"files\":8741,\"at\":1796171256307,\"prev\":null}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

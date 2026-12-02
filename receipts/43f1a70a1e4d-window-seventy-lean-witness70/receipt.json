@@ -1,0 +1,70 @@
+{
+  "id": "43f1a70a1e4d",
+  "repo": "zip:window-seventy-lean.zip",
+  "commit_sha": "0c973340f1a533083a433ce708cfa244b1248c07296ca036c0ba9a00caabeee4",
+  "subdir": ".",
+  "modules": [
+    "WindowSeventy"
+  ],
+  "theorems": [
+    "WindowSeventy.witness70",
+    "WindowSeventy.witnessQuarter20",
+    "WindowSeventy.witnessQuarter19"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Audit.lean",
+        "WindowSeventy.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "WindowSeventy.witness70": "WindowSeventy.word70.length = 70 ∧\n  WindowSeventy.word70.eraseDups.length = 7 ∧\n    (WindowSeventy.block WindowSeventy.word70 3 1 18).eraseDups.length = 4 ∧\n      ∀ (a d : Nat), 0 < d → a + 3 * d < 70 → 3 ≤ WindowSeventy.colours WindowSeventy.word70 a d",
+      "WindowSeventy.witnessQuarter20": "WindowSeventy.quarter20.length = 78 ∧\n  WindowSeventy.quarter20.eraseDups.length = 8 ∧\n    (WindowSeventy.block WindowSeventy.quarter20 0 4 19).eraseDups.length = 4 ∧\n      (WindowSeventy.block WindowSeventy.quarter20 4 4 19).eraseDups.length = 4 ∧\n        ∀ (a d : Nat), 0 < d → a + 3 * d < 78 → 3 ≤ WindowSeventy.colours WindowSeventy.quarter20 a d",
+      "WindowSeventy.witnessQuarter19": "WindowSeventy.quarter19.length = 78 ∧\n  WindowSeventy.quarter19.eraseDups.length = 8 ∧\n    (WindowSeventy.block WindowSeventy.quarter19 2 4 19).eraseDups.length = 4 ∧\n      ∀ (a d : Nat), 0 < d → a + 3 * d < 78 → 3 ≤ WindowSeventy.colours WindowSeventy.quarter19 a d"
+    },
+    "map_sha256": "8f1f52ee1f04a714c597ac60e32f33ae5cfd42c97bf908ee9a0b0fc32c8ec577",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 11,
+      "edges": 21,
+      "external_refs": 128,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 36
+    },
+    "external": {
+      "Init.Prelude": 55,
+      "Init.Omega": 33,
+      "Init.Data": 30,
+      "Init.Core": 5,
+      "Init.SimpLemmas": 3,
+      "Init.GetElem": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796111732368,
+  "done_at": 1796111803558,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

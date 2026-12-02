@@ -1,0 +1,12 @@
+import SparseColourings
+#print axioms RowObstructions.badFour_iff
+#print axioms RowObstructions.mass_le_of_all_fail
+#print axioms RowObstructions.seven_on_subfamily
+#print axioms RowObstructions.totalMass
+#print axioms RowObstructions.allRowLoads
+#print axioms RowObstructions.sevenColoursForSparseFamilies
+#print axioms RowObstructions.rowCertificates
+#print axioms RowObstructions.colourAfterRowDeletion
+#print axioms RowObstructions.positionCertificates
+#print axioms RowObstructions.colourAfterPositionDeletion
+#print axioms RowObstructions.sevenOnSevenIncidentRows

@@ -1,0 +1,97 @@
+{
+  "id": "3f39461901fd",
+  "repo": "zip:IIS-L-17073-lean.zip",
+  "commit_sha": "aab6f3a2ecc3d83eba02690b18e86992581cd6c7795acd8bcc15c1794b84e82f",
+  "subdir": ".",
+  "modules": [
+    "MenageFinal",
+    "MenageSix"
+  ],
+  "theorems": [
+    "Menage.strict_gcd_order",
+    "Menage.first_minimum",
+    "Menage.exceptional_values"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 16,
+      "n_without_module": 16,
+      "without_module": [
+        "MenageBasic.lean",
+        "MenageCheb.lean",
+        "MenageCount.lean",
+        "MenageCycles.lean",
+        "MenageFinal.lean",
+        "MenageMatrix.lean",
+        "MenageOrder.lean",
+        "MenagePair.lean",
+        "MenagePairBase.lean",
+        "MenageRook.lean",
+        "MenageRookBasic.lean",
+        "MenageRookExt.lean",
+        "MenageSix.lean",
+        "MenageTrace.lean",
+        "MenageWords.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Menage.strict_gcd_order": "∀ {n j k : ℕ},\n  0 < j → j < n → 0 < k → k < n → n.gcd j < n.gcd k → n ≠ 6 ∨ k ≠ 3 → Menage.T n j < Menage.T n k",
+      "Menage.first_minimum": "∀ {n k : ℕ}, 0 < k → k < n → Menage.T n 1 ≤ Menage.T n k",
+      "Menage.exceptional_values": "Menage.T 6 1 = 80 ∧ Menage.T 6 2 = 82 ∧ Menage.T 6 3 = 80"
+    },
+    "map_sha256": "389a3ba11a136056c767f1fdd164ea78b8c458d7ca3626e2702cd6146e1be7a0",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 90,
+      "edges": 257,
+      "external_refs": 848,
+      "modules": 16
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 139,
+      "build_s": 74
+    },
+    "external": {
+      "Mathlib.Algebra": 250,
+      "Mathlib.Data": 138,
+      "Init.Prelude": 112,
+      "Init.Data": 99,
+      "Mathlib.Tactic": 62,
+      "Init.Omega": 42,
+      "Mathlib.Logic": 39,
+      "Init.Core": 29,
+      "Init.SimpLemmas": 23,
+      "Mathlib.Order": 22,
+      "Mathlib.LinearAlgebra": 8,
+      "Mathlib.RingTheory": 8,
+      "Mathlib.GroupTheory": 6,
+      "Init.PropLemmas": 3,
+      "Mathlib.Analysis": 3,
+      "Init.Classical": 2,
+      "Init.Ext": 1,
+      "Mathlib.Combinatorics": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796139563545,
+  "done_at": 1796140035679,
+  "title": "The divisor ordering of generalized ménage numbers",
+  "about": "The generalized ménage counts increase strictly with the gcd of the displacement and the size, apart from the specified six-seat exception. Count permutations that avoid two forbidden positions in every row. The counts increase with the greatest comm",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

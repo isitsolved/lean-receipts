@@ -1,0 +1,43 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\title{Eventual periodicity of the minimum polycube orbit count}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+Let $a(n)$ be the least number of cell orbits among face-connected polycubes with $n$ cells, where the symmetry group includes reflections. Pontus von Brömssen proved that $a(n)-n/48$ is positive and bounded and conjectured that it is eventually periodic with period $48$. We prove the conjecture. See \href{https://oeis.org/A376798}{OEIS A376798} and the author's \href{https://oeis.org/A376798/a376798.pdf}{October 2024 proof of boundedness}.
+
+\paragraph{Theorem.}
+For all sufficiently large $n$,
+\[
+a(n+48)=a(n)+1.
+\]
+In particular, $48$ is the least positive eventual period of $a(n)-n/48$.
+
+\paragraph{Symmetries and full orbits.}
+Represent each cell by its center, and take the centroid of these centers as the coordinate origin. A symmetry mapping one cube onto another has a signed coordinate permutation as its linear part. It preserves the centroid, so every symmetry acts in these coordinates by a signed permutation. Conversely, each such map preserving the center set preserves the polycube. There are $2^3\cdot3!=48$ signed permutations. Consequently $n\le48a(n)$. If $47a(n)<n$, every minimizing polycube has a 48-cell orbit. Such an orbit requires the whole 48-element group to act.
+
+Call a cell \emph{free} if the full group of signed permutations gives it 48 distinct images. This happens just when the three absolute coordinates are nonzero and pairwise distinct. Indeed, a zero coordinate admits a sign change fixing the point. Equal absolute coordinates allow a signed swap fixing it. When all three absolute coordinates are positive and distinct, the point's image determines both the permutation and its signs.
+
+\paragraph{Extension.}
+Suppose a finite polycube $P$ has the full group of symmetries and a free cell. Among the free cells $x$ and coordinate indices $i$, choose a pair maximizing $|x_i|$. Increase $|x_i|$ by $1$, keeping its sign and the other two coordinates. The new cell $y$ is still free, since the chosen coordinate was largest in absolute value. The maximality of $|x_i|$ shows that $y$ lies outside $P$. Every point in its 48-point orbit is outside $P$, since $P$ is invariant. Each new cell shares a face with the corresponding image of $x$. Adding the orbit preserves connectivity and all 48 symmetries, and the new orbit contributes exactly one more class. The enlarged polycube still has a free cell.
+
+\paragraph{Stabilization.}
+The published bound gives $a(n)\le n/48+C$ with an absolute constant $C$. For $n>48\cdot47C$, this implies $47a(n)<n$, so the extension applies to a minimizer. Thus $a(n+48)\le a(n)+1$ eventually. In each residue class modulo 48, the nonnegative integer $48a(n)-n$ is now nonincreasing. It is eventually constant in that class. Taking the maximum of the 48 stabilization thresholds proves the recurrence. If $p$ is any eventual period of $a(n)-n/48$, then $p/48=a(n+p)-a(n)$ is an integer. Hence $48\mid p$.
+
+\paragraph{An independent boundedness construction.}
+The accompanying Lean proof also establishes the boundedness it needs. For a triple of digits $ijk$, write $O(ijk)$ for the full signed-permutation orbit of $(i,j,k)$. Start with the six orbits
+\[
+O(100),\;O(110),\;O(120),\;O(121),\;O(122),\;O(123).
+\]
+Their sizes are $6,12,24,24,24,48$, for a total of $138$ cells. The first two orbits form a connected set. The remaining displayed representatives attach successively by unit coordinate steps, and symmetry attaches every member of each new orbit. The last orbit is free.
+
+Add zero, one, or both of $O(111)$ and $O(222)$, each of size $8$. Each attaches to $O(110)$ or $O(122)$ respectively. Optionally add the center, adjacent to $O(100)$. Finally add $k$ cells in each positive and negative axial direction, extending $O(100)$ by six straight arms. With $0\le k\le7$, the sizes
+\[
+138+8j+b+6k,\qquad 0\le j\le2,\quad b\in\{0,1\},
+\]
+cover all residues modulo $48$. Indeed $8j+b$ covers all residues modulo $6$, and the eight choices of $k$ cover each such class modulo $48$. Repeated extension from one seed in each residue gives $a(n)\le n/48+C$ for all sufficiently large $n$. Thus the stabilization proof is independent of any external geometric computation.
+\end{document}

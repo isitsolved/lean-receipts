@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GcdThresholds",
+  "theorem_names": [
+    "GcdThresholds.threshold80",
+    "GcdThresholds.threshold96",
+    "GcdThresholds.threshold108",
+    "GcdThresholds.threshold125",
+    "GcdThresholds.threshold147",
+    "GcdThresholds.threshold160",
+    "GcdThresholds.threshold192"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

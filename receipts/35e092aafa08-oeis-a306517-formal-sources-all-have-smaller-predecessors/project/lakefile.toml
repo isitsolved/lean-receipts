@@ -1,0 +1,6 @@
+name = "paper_check"
+defaultTargets = ["Proofs"]
+
+[[lean_lib]]
+name = "Proofs"
+roots = ["Counterexample"]

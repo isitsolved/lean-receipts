@@ -1,0 +1,4 @@
+'PaletteMoves.witness0' depends on axioms: [propext, Quot.sound]
+'PaletteMoves.witness1' depends on axioms: [propext, Quot.sound]
+'PaletteMoves.witness2' depends on axioms: [propext, Quot.sound]
+'PaletteMoves.witness3' depends on axioms: [propext, Quot.sound]

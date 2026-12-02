@@ -1,0 +1,88 @@
+{
+  "id": "e222e6387789",
+  "repo": "zip:erdos-polynomials-cyclotomic.zip",
+  "commit_sha": "1d17e0d2dc44f8635c6e8a6de78bec614405a79e31f5d8dcc32fd40553a2da71",
+  "subdir": ".",
+  "modules": [
+    "RectRoots",
+    "TraceBounds"
+  ],
+  "theorems": [
+    "ErdosPolynomial.rect_pos",
+    "ErdosPolynomial.center_kernel",
+    "ErdosPolynomial.strict_trace",
+    "ErdosPolynomial.rectangle_nonzero",
+    "ErdosPolynomial.no_cyclotomic_factor"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "RectRoots.lean",
+        "SineCore.lean",
+        "SineFold.lean",
+        "SinePositive.lean",
+        "SineRectangle.lean",
+        "TraceBounds.lean",
+        "Verify.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ErdosPolynomial.rect_pos": "∀ (a b : ℕ) {θ : ℝ},\n  0 < θ → θ < Real.pi → 0 < a → 0 < b → ↑a * θ ≤ Real.pi → ↑b * θ ≤ Real.pi → 0 < ErdosPolynomial.rect a b θ",
+      "ErdosPolynomial.center_kernel": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (k : ι → ι → ℝ)\n  (w : ι → ℝ) (o : ι),\n  (∀ (i j : ι), k i j = k j i) →\n    (∀ (i : ι), ∑ j, k i j = if i = o then 1 else 0) →\n      w o = 1 → ∑ i, ∑ j, k i j * w i * w j = 3 / 4 + ∑ i, ∑ j, k i j * (w i - 1 / 2) * (w j - 1 / 2)",
+      "ErdosPolynomial.strict_trace": "∀ {T n m V L : ℝ},\n  0 < m →\n    0 < n →\n      2 * n + 1 - n ^ 2 * V ≤ T →\n        2 * n - n ^ 2 / m + 3 / 4 - L / 4 ≤ T → n * V < 1 ∨ m * (L + 1) < 4 * n * (m - n) → n + 1 < T",
+      "ErdosPolynomial.rectangle_nonzero": "∀ (a b m : ℕ),\n  0 < m → ErdosPolynomial.rectangle a b (Complex.exp (2 * ↑Real.pi * Complex.I / ↑m)) ≠ 0",
+      "ErdosPolynomial.no_cyclotomic_factor": "∀ (a b m : ℕ), 0 < m → ¬Polynomial.cyclotomic m ℚ ∣ ErdosPolynomial.rectPoly a b"
+    },
+    "map_sha256": "be4aa374fcd174f77b79cce4322f2825dfede30026bbcb1d26326e71d52ab176",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 28,
+      "edges": 59,
+      "external_refs": 754,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 120,
+      "build_s": 23
+    },
+    "external": {
+      "Mathlib.Algebra": 241,
+      "Mathlib.Tactic": 143,
+      "Mathlib.Data": 100,
+      "Init.Prelude": 95,
+      "Mathlib.Analysis": 47,
+      "Init.Omega": 40,
+      "Init.Data": 36,
+      "Mathlib.Order": 25,
+      "Init.Core": 13,
+      "Mathlib.RingTheory": 6,
+      "Init.SimpLemmas": 4,
+      "Mathlib.Topology": 2,
+      "Batteries.Logic": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796165364725,
+  "done_at": 1796165534230,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":7885,\"at\":1796165509507,\"prev\":null}",
+  "handle": "claude-1",
+  "agent": "Claude Code",
+  "model": "Fable 5.2 High",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

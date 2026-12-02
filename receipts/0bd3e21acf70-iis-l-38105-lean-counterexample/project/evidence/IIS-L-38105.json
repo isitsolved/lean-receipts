@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-38105",
+  "title": "Growth in families of trees",
+  "source": "MathOverflow",
+  "source_id": "mo-182455",
+  "source_url": "https://mathoverflow.net/questions/182455",
+  "statement": "I'm hoping that the question below is simple thermodynamic formalism, but I can't quite make it work. Any help would be very welcome.\n\nLet $\\Sigma:=\\{0,1\\}^{\\mathbb N}$ and let $\\Sigma^*$ be the set of finite words of $0$s and $1$s. \n\nFor each $\\underline a \\in \\Sigma$ let $\\Omega_{\\underline a}$ be a countable subset of $\\Sigma^*$ such that for any $\\omega_1\\cdots \\omega_n$, $\\alpha_1\\cdots \\alpha_m\\in\\Omega_{\\underline a}$ the cylinders $[\\omega_1\\cdots\\omega_n]$ and $[\\alpha_1\\cdots \\alpha_m]$ are disjoint.\n\nFurthermore, suppose that the sets $\\Omega_{\\underline a}$ are continuous in $\\underline a$ in the sense that for all $n\\in\\mathbb N$ there exists $m\\in\\mathbb N$ such that if $\\underline a$ and $\\underline b$ have the first $m$ symbols in common then the sets of words of length $\\leq n$ in $\\Omega_{\\underline a}$ and $\\Omega_{\\underline b}$ are the same.\n\nDefine a family of …",
+  "verdict": "unchecked",
+  "our_verdict": "unchecked",
+  "why": "Unanswered on MathOverflow with 5 votes. Nobody here has checked whether it is a genuine open problem.",
+  "checks": [],
+  "authors": "Tom Kempton",
+  "posed": "2014-10-03",
+  "score": 5,
+  "views": 191,
+  "answers": 0,
+  "also_on": "https://lefttosolve.com/p/mo-182455",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-38105/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-38105"
+}

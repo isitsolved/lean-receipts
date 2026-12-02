@@ -1,0 +1,80 @@
+{
+  "id": "3ca5f26843cd",
+  "repo": "zip:IIS-L-17075-lean.zip",
+  "commit_sha": "da7adf3319dcb223a5c4a8268d4cdd2765288d5d75d37bb05032da23664b6212",
+  "subdir": ".",
+  "modules": [
+    "KatsumotoStatement"
+  ],
+  "theorems": [
+    "Katsumoto.A354414",
+    "Katsumoto.difference_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "KatsumotoCoin.lean",
+        "KatsumotoLucas.lean",
+        "KatsumotoStatement.lean",
+        "KatsumotoStrip.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Katsumoto.A354414": "∀ {n k : ℕ},\n  2 ≤ k →\n    Nat.fib k ≤ n →\n      n < Nat.fib (k + 1) → Katsumoto.leastMissing n = (n + 1) * Nat.fib (k + 2) - Nat.fib k * Nat.fib (k + 1)",
+      "Katsumoto.difference_iff": "∀ {k n : ℕ},\n  2 ≤ k →\n    0 < n →\n      (↑(Katsumoto.leastMissing n) - ↑(Katsumoto.leastMissing (n - 1)) = ↑(Nat.fib (k + 2)) ↔\n        Nat.fib k ≤ n ∧ n < Nat.fib (k + 1))"
+    },
+    "map_sha256": "49da2c84e80949fddafa0dc8c96619ae598f35723e9f5bcd98c29986979e682b",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 33,
+      "edges": 76,
+      "external_refs": 465,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 136,
+      "build_s": 67
+    },
+    "external": {
+      "Mathlib.Algebra": 103,
+      "Init.Prelude": 87,
+      "Mathlib.Tactic": 69,
+      "Init.Data": 55,
+      "Init.Omega": 46,
+      "Mathlib.Data": 39,
+      "Mathlib.Order": 29,
+      "Init.Core": 21,
+      "Init.WF": 4,
+      "Mathlib.Analysis": 3,
+      "Init.Classical": 2,
+      "Init.SimpLemmas": 2,
+      "Mathlib.Logic": 2,
+      "Mathlib.RingTheory": 2,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796139560113,
+  "done_at": 1796139817584,
+  "title": "The least missing value among bounded-start Lucas sequences",
+  "about": "If Fₖ ≤ n < Fₖ₊₁, the smallest missing value in the Lucas sequences with bounded initial pair is (n+1)Fₖ₊₂ − FₖFₖ₊₁. Start a Fibonacci-type sequence from each allowed pair and collect all the values reached. The smallest integer missed by every seque",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

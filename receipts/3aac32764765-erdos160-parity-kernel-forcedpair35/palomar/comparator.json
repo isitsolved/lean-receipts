@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ParityPalettes",
+  "theorem_names": [
+    "ParityPalettes.forcedPair35",
+    "ParityPalettes.forcedPair37",
+    "ParityPalettes.witness34",
+    "ParityPalettes.witness36"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

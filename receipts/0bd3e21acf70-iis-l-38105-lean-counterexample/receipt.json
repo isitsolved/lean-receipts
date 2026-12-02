@@ -1,0 +1,76 @@
+{
+  "id": "0bd3e21acf70",
+  "repo": "zip:IIS-L-38105-lean.zip",
+  "commit_sha": "099127ee7e6891ee20a31e166d1a2be6e46bba42b8f06ac6e236073dfc85d904",
+  "subdir": ".",
+  "modules": [
+    "KemptonGrowth"
+  ],
+  "theorems": [
+    "Kempton.counterexample"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "KemptonGrowth.lean",
+        "KemptonTrees.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Kempton.counterexample": "∃ F μ,\n  Kempton.Admissible F ∧\n    MeasureTheory.IsProbabilityMeasure μ ∧\n      MeasureTheory.MeasurePreserving Kempton.shift μ μ ∧\n        ¬∀ᵐ (a : Kempton.Seq) ∂μ, ∃ L, Filter.Tendsto (Kempton.growth F a) Filter.atTop (nhds L)"
+    },
+    "map_sha256": "abb5d871fc1f426ca8d8d957d138a2a38fefd54a3ab97ffb43d3afad9a812c24",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 36,
+      "edges": 174,
+      "external_refs": 560,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 123,
+      "build_s": 25
+    },
+    "external": {
+      "Mathlib.Algebra": 125,
+      "Init.Prelude": 100,
+      "Mathlib.Data": 84,
+      "Mathlib.Tactic": 65,
+      "Mathlib.Order": 40,
+      "Init.Data": 34,
+      "Init.Omega": 33,
+      "Init.Core": 19,
+      "Mathlib.MeasureTheory": 16,
+      "Init.SimpLemmas": 15,
+      "Mathlib.Analysis": 13,
+      "Mathlib.Topology": 8,
+      "Mathlib.SetTheory": 4,
+      "Init.PropLemmas": 2,
+      "Mathlib.Dynamics": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796139570813,
+  "done_at": 1796140404038,
+  "title": "A continuous family of weighted trees without an almost-sure exponential growth rate",
+  "about": "A continuous family of weighted prefix trees over the binary shift has no almost-sure exponential growth rate under an invariant probability measure. A tree can gain a large block of vertices, then go a long time before the next block appears. This c",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SparseColourings",
+  "theorem_names": [
+    "RowObstructions.badFour_iff",
+    "RowObstructions.mass_le_of_all_fail",
+    "RowObstructions.seven_on_subfamily",
+    "RowObstructions.totalMass",
+    "RowObstructions.allRowLoads",
+    "RowObstructions.sevenColoursForSparseFamilies",
+    "RowObstructions.rowCertificates",
+    "RowObstructions.colourAfterRowDeletion",
+    "RowObstructions.positionCertificates",
+    "RowObstructions.colourAfterPositionDeletion",
+    "RowObstructions.sevenOnSevenIncidentRows"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Four-phase binary reverse-and-add orbits and their smaller predecessors"
+  description: "Lean proof of the main results of \"Four-phase binary reverse-and-add orbits and their smaller predecessors\""
+  authors: ["qingzhumengxiao-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Four-phase binary reverse-and-add orbits and their smaller predecessors"
+    id: "https://isitsolved.com/journal/5ea976b9d2ab"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "A306517.all_have_smaller_predecessors"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "A306517.Orbit.four_phases"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "A306517.Orbit.disjoint_orbits"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "A306517.Orbit.no_orbit_word_palindromic"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 35e092aafa08: no sorry, standard axioms, no native_decide); not reviewed by a person."

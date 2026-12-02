@@ -1,0 +1,29 @@
+{
+  "id": "d869d6cd4dde",
+  "repo": "zip:mo-52886-formal-sources.zip",
+  "commit_sha": "2cc7216e9e210da683d178de723a82604f6d3aa6f631de0149a0c5ea34f8275b",
+  "subdir": ".",
+  "modules": [
+    "Proof"
+  ],
+  "theorems": [
+    "OMA.solution"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "ges/proofwidgets/.lake/build/lib/lean:/work/src/d869d6cd4dde/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/d869d6cd4dde/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/d869d6cd4dde/.lake/packages/plausible/.lake/build/lib/lean:/work/src/d869d6cd4dde/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/d869d6cd4dde/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean /work/src/d869d6cd4dde/Proof.lean -o /work/src/d869d6cd4dde/.lake/build/lib/lean/Proof.olean -i /work/src/d869d6cd4dde/.lake/build/lib/lean/Proof.ilean -c /work/src/d869d6cd4dde/.lake/build/ir/Proof.c --setup /work/src/d869d6cd4dde/.lake/build/ir/Proof.setup.json --json\nerror: Proof.lean:1:0: unknown module prefix 'OMAStatements'\n\nNo directory 'OMAStatements' or file 'OMAStatements.olean' in the search path entries:\n/work/src/d869d6cd4dde/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\nerror: Lean exited with code 1\nSome required targets logged failures:\n- Proof\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Proof'\n\nNo directory 'Proof' or file 'Proof.olean' in the search path entries:\n/work/src/d869d6cd4dde/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/novalis78/proofmap/logs/d869d6cd4dde.log\n/work/src/d869d6cd4dde/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/d869d6cd4dde/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1796169942400,
+  "done_at": 1796170052678,
+  "title": "Counting mixed axial and diagonal self-avoiding walks up to square symmetry",
+  "about": "In a polymer with both axial and diagonal bonds, eight rotated or reflected drawings represent each shape when the chain order and starting point are fixed.",
+  "progress": null,
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

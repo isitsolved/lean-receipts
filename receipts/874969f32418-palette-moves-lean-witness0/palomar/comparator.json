@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PaletteMoves",
+  "theorem_names": [
+    "PaletteMoves.witness0",
+    "PaletteMoves.witness1",
+    "PaletteMoves.witness2",
+    "PaletteMoves.witness3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

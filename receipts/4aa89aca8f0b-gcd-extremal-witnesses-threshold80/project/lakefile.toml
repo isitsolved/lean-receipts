@@ -1,0 +1,7 @@
+name = "GcdThresholds"
+version = "1.0.0"
+defaultTargets = ["GcdThresholds"]
+moreLeanArgs = ["-s", "131072"]
+
+[[lean_lib]]
+name = "GcdThresholds"

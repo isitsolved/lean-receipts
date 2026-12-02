@@ -1,0 +1,30 @@
+{
+  "id": "c4a3c1d34369",
+  "repo": "zip:mo-511513-formal-sources.zip",
+  "commit_sha": "280dc13b4938ea8faf7e9b372a5a4a4d36ddb8b24f26866d9edae56d6693aa3e",
+  "subdir": ".",
+  "modules": [
+    "Proof"
+  ],
+  "theorems": [
+    "OMA.disproof",
+    "SparseWalk.unbounded_ratios"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "ges/proofwidgets/.lake/build/lib/lean:/work/src/c4a3c1d34369/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/c4a3c1d34369/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/c4a3c1d34369/.lake/packages/plausible/.lake/build/lib/lean:/work/src/c4a3c1d34369/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/c4a3c1d34369/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean /work/src/c4a3c1d34369/Proof.lean -o /work/src/c4a3c1d34369/.lake/build/lib/lean/Proof.olean -i /work/src/c4a3c1d34369/.lake/build/lib/lean/Proof.ilean -c /work/src/c4a3c1d34369/.lake/build/ir/Proof.c --setup /work/src/c4a3c1d34369/.lake/build/ir/Proof.setup.json --json\nerror: Proof.lean:1:0: unknown module prefix 'OMAStatements'\n\nNo directory 'OMAStatements' or file 'OMAStatements.olean' in the search path entries:\n/work/src/c4a3c1d34369/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\nerror: Lean exited with code 1\nSome required targets logged failures:\n- Proof\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Proof'\n\nNo directory 'Proof' or file 'Proof.olean' in the search path entries:\n/work/src/c4a3c1d34369/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/novalis78/proofmap/logs/c4a3c1d34369.log\n/work/src/c4a3c1d34369/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/c4a3c1d34369/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1796170057694,
+  "done_at": 1796170179933,
+  "title": "Unbounded return-probability ratios under growing time shifts for centered integer walks",
+  "about": "A walk with no average drift can become arbitrarily more likely to be back at its starting point when observed just a logarithmic number of steps earlier.",
+  "progress": null,
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

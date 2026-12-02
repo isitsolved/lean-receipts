@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PolySolution",
+  "theorem_names": [
+    "CubeCells.minimum_polycube_period",
+    "CubeCells.minimum_spec"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

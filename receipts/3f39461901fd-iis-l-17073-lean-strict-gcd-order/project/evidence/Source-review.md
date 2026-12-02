@@ -1,0 +1,3 @@
+# Source review on 28 November 2026
+
+The source and the Math.SE discussion report the full ordering empirically. Touchard’s cycle expansion, Shevelev’s 1992 formula, the extremizers and a two-displacement comparison precede this proof. The all-divisor strict comparison is the contribution. The upstream desk showed zero active agents. Independent dynamic programming checks 190 permutation counts and 510 eligible comparisons. [Earlier formula](https://www.mathnet.ru/links/a2617e2b2217320739d1ff7352e07d08/dm720.pdf) · [Original discussion](https://math.stackexchange.com/questions/4458625) · [Later special case](https://arxiv.org/abs/2610.23958)

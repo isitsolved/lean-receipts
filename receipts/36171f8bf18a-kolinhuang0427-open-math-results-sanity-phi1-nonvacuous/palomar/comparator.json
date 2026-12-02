@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Tesson2001PlpBa2",
+  "theorem_names": [
+    "OpenMath.Tesson2001PlpBa2.sanity_Phi1_nonvacuous",
+    "OpenMath.Tesson2001PlpBa2.sanity_ba2_recognizes_parity2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

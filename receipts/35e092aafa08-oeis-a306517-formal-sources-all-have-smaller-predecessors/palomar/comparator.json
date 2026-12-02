@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Counterexample",
+  "theorem_names": [
+    "A306517.all_have_smaller_predecessors",
+    "A306517.Orbit.four_phases",
+    "A306517.Orbit.disjoint_orbits",
+    "A306517.Orbit.no_orbit_word_palindromic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "35e092aafa08",
+  "repo": "zip:oeis-a306517-formal-sources.zip",
+  "commit_sha": "69b20a12842eddf901925354ec3a52f77b81ee43828cbc6a8d28ce07879dba31",
+  "subdir": ".",
+  "modules": [
+    "Counterexample"
+  ],
+  "theorems": [
+    "A306517.all_have_smaller_predecessors",
+    "A306517.Orbit.four_phases",
+    "A306517.Orbit.disjoint_orbits",
+    "A306517.Orbit.no_orbit_word_palindromic"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Counterexample.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "A306517.all_have_smaller_predecessors": "∀ (k : Nat),\n  A306517.value (A306517.spaced A306517.prior 1 k) < A306517.value (A306517.candidate k) ∧\n    A306517.Step (A306517.spaced A306517.prior 1 k) (A306517.candidate k)",
+      "A306517.Orbit.four_phases": "∀ (m j : Nat),\n  A306517.Step (A306517.Orbit.a m j) (A306517.Orbit.b m j) ∧\n    A306517.Step (A306517.Orbit.b m j) (A306517.Orbit.c m j) ∧\n      A306517.Step (A306517.Orbit.c m j) (A306517.Orbit.d m j) ∧\n        A306517.Step (A306517.Orbit.d m j) (A306517.Orbit.a m (j + 1))",
+      "A306517.Orbit.disjoint_orbits": "∀ {m n : Nat} {w : A306517.Word},\n  m ≠ n → A306517.Orbit.InOrbit m w → A306517.Orbit.InOrbit n w → False",
+      "A306517.Orbit.no_orbit_word_palindromic": "∀ {m : Nat} {w : A306517.Word},\n  A306517.Orbit.InOrbit m w → List.reverse w ≠ w"
+    },
+    "map_sha256": "fb9b872613689a1ec210d31be40e5c1600215c4eb8acfbfb3decea55ceedc05d",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 72,
+      "edges": 283,
+      "external_refs": 244,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 4
+    },
+    "external": {
+      "Init.Prelude": 88,
+      "Init.Data": 76,
+      "Init.Omega": 33,
+      "Init.Grind": 17,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 10,
+      "Init.ByCases": 2,
+      "Init.Classical": 1,
+      "Init.GrindInstances": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796169944389,
+  "done_at": 1796170058223,
+  "title": "Four-phase binary reverse-and-add orbits and their smaller predecessors",
+  "about": "Each proposed starting word generates a different endless sequence with a regular digit pattern. Every one of these sequences can nevertheless be entered from a smaller number.",
+  "progress": null,
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

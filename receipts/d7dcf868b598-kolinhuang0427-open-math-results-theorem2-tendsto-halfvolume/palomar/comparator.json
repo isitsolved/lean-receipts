@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.RigidityTensorsDisjointnessVolR1",
+  "theorem_names": [
+    "OpenMath.RigidityTensorsDisjointnessVolR1.theorem2_tendsto_halfVolume",
+    "OpenMath.RigidityTensorsDisjointnessVolR1.theorem2_refutes_all_p_and_const",
+    "OpenMath.MagnificationMetaNonadaptiveMkpR2.refutation_magnification_meta_nonadaptive_mkp_r2",
+    "OpenMath.MagnificationMetaNonadaptiveMkpR2.not_conjecture_magnification_meta_nonadaptive_mkp_r2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

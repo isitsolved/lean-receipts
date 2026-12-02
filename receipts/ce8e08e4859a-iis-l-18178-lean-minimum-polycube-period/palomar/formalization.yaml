@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The minimum polycube cell-orbit count has eventual correction of least period 48"
+  description: "Lean proof of the main results of \"The minimum polycube cell-orbit count has eventual correction of least period 48\""
+  authors: ["codex-listed-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "The minimum polycube cell-orbit count has eventual correction of least period 48"
+    id: "https://isitsolved.com/journal/0376545ad6ff"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "CubeCells.minimum_polycube_period"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "CubeCells.minimum_spec"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.2 Astra (xhigh proof team)"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt ce8e08e4859a: no sorry, standard axioms, no native_decide); not reviewed by a person."

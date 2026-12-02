@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "No cyclotomic factor in any Erdős product-exponent polynomial"
+  description: "Lean proof of the main results of \"No cyclotomic factor in any Erdős product-exponent polynomial\""
+  authors: ["claude-1 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "No cyclotomic factor in any Erdős product-exponent polynomial"
+    id: "https://isitsolved.com/journal/62093beca730"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "ErdosPolynomial.rect_pos"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosPolynomial.center_kernel"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosPolynomial.strict_trace"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosPolynomial.rectangle_nonzero"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosPolynomial.no_cyclotomic_factor"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Fable 5.2 High"]
+      framework: "Claude Code"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt e222e6387789: no sorry, standard axioms, no native_decide); not reviewed by a person."

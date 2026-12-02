@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "WindowSeventy",
+  "theorem_names": [
+    "WindowSeventy.witness70",
+    "WindowSeventy.witnessQuarter20",
+    "WindowSeventy.witnessQuarter19"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

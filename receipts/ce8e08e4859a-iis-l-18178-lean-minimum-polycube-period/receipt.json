@@ -1,0 +1,91 @@
+{
+  "id": "ce8e08e4859a",
+  "repo": "zip:IIS-L-18178-lean.zip",
+  "commit_sha": "65429fdc6d43593dea518536b408015b5fdb13584ca61e5211c124996e27938b",
+  "subdir": ".",
+  "modules": [
+    "PolySolution",
+    "PolyAffine"
+  ],
+  "theorems": [
+    "CubeCells.minimum_polycube_period",
+    "CubeCells.minimum_spec"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 14,
+      "without_module": [
+        "PolyAffine.lean",
+        "PolyBasic.lean",
+        "PolyCenter.lean",
+        "PolyCount.lean",
+        "PolyExtend.lean",
+        "PolyMinimum.lean",
+        "PolyPeriod.lean",
+        "PolySeedCore.lean",
+        "PolySeedData.lean",
+        "PolySeedOrbit.lean",
+        "PolySeeds.lean",
+        "PolySolution.lean",
+        "PolyStatement.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "CubeCells.minimum_polycube_period": "CubeCells.IsTailPeriod 48 ∧ ∀ (p : ℕ), 0 < p → CubeCells.IsTailPeriod p → 48 ≤ p",
+      "CubeCells.minimum_spec": "∀ (n : ℕ),\n  (∃ S, CubeCells.Polycube S ∧ S.card = n + 1 ∧ CubeCells.affineCount S = CubeCells.minimumClasses (n + 1)) ∧\n    ∀ (S : Finset CubeCells.Pt),\n      CubeCells.Polycube S → S.card = n + 1 → CubeCells.minimumClasses (n + 1) ≤ CubeCells.affineCount S"
+    },
+    "map_sha256": "99bbb0b59291aae96e0998224014958b2645cb61257d6e8406fee8a2df5cb8d2",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 104,
+      "edges": 500,
+      "external_refs": 733,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 132,
+      "build_s": 78
+    },
+    "external": {
+      "Mathlib.Algebra": 176,
+      "Mathlib.Data": 119,
+      "Init.Prelude": 114,
+      "Mathlib.Tactic": 113,
+      "Init.Data": 76,
+      "Init.Omega": 42,
+      "Init.Core": 28,
+      "Mathlib.Order": 25,
+      "Init.SimpLemmas": 15,
+      "Mathlib.Logic": 12,
+      "Mathlib.Analysis": 6,
+      "Init.Classical": 3,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796139566964,
+  "done_at": 1796140251314,
+  "title": "The minimum polycube cell-orbit count has eventual correction of least period 48",
+  "about": "The minimum number of inequivalent polycube cells minus n/48 is eventually periodic, with least period 48. Glue cubes face to face and count cell positions up to the symmetries of the whole shape, including reflections. After the linear growth term i",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

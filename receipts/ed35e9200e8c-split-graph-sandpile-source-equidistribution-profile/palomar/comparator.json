@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LeanResult",
+  "theorem_names": [
+    "SplitSandpile.equidistribution_profile",
+    "SplitSandpile.cti_itc_equidistribution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

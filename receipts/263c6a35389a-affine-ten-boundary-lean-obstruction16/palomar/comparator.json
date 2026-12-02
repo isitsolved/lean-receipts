@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SparsePalettes",
+  "theorem_names": [
+    "SparsePalettes.obstruction16",
+    "SparsePalettes.obstruction18",
+    "SparsePalettes.boundaryWorks"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "ed35e9200e8c",
+  "repo": "zip:split-graph-sandpile-source.zip",
+  "commit_sha": "78117d99ea8f44cb98cc9ce62018590cddb08fa1b9c8bd2f3f7d1fe5fec3a3c4",
+  "subdir": ".",
+  "modules": [
+    "LeanResult"
+  ],
+  "theorems": [
+    "SplitSandpile.equidistribution_profile",
+    "SplitSandpile.cti_itc_equidistribution"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 15,
+      "n_without_module": 15,
+      "without_module": [
+        "Audit.lean",
+        "LeanAlgebra.lean",
+        "LeanBoxes.lean",
+        "LeanColored.lean",
+        "LeanFixedSum.lean",
+        "LeanGaussianBoxes.lean",
+        "LeanProfile.lean",
+        "LeanResult.lean",
+        "LeanTerminal.lean",
+        "LeanTrace.lean",
+        "LeanTraceFiber.lean",
+        "LeanTraceProduct.lean",
+        "LeanWaves.lean",
+        "Model.lean",
+        "UniversalAlgebra.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SplitSandpile.equidistribution_profile": "∀ (n d ell : ℕ) (w : List ℕ),\n  {g ∈ SplitSandpile.profileSet SplitSandpile.Order.cti n d w | SplitSandpile.level g = ell}.card =\n    {g ∈ SplitSandpile.profileSet SplitSandpile.Order.itc n d w | SplitSandpile.level g = ell}.card",
+      "SplitSandpile.cti_itc_equidistribution": "∀ (n d ell r : ℕ),\n  SplitSandpile.joint SplitSandpile.Order.cti n d ell r = SplitSandpile.joint SplitSandpile.Order.itc n d ell r"
+    },
+    "map_sha256": "3f4fb061fa2a15707c8e4f891bb578c21c811afdc3c41fcdeab69f5917fcbd86",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 208,
+      "edges": 997,
+      "external_refs": 886,
+      "modules": 13
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 217,
+      "build_s": 37
+    },
+    "external": {
+      "Mathlib.Algebra": 256,
+      "Init.Prelude": 133,
+      "Mathlib.Data": 128,
+      "Init.Data": 111,
+      "Mathlib.Tactic": 79,
+      "Mathlib.Order": 47,
+      "Init.Core": 44,
+      "Init.Omega": 40,
+      "Init.SimpLemmas": 18,
+      "Mathlib.Logic": 15,
+      "Init.GetElem": 7,
+      "Init.PropLemmas": 3,
+      "Batteries.Logic": 2,
+      "Init.Classical": 1,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796169685913,
+  "done_at": 1796169945237,
+  "title": "Wave-profile and level-delay equidistribution for complete split-graph sandpiles",
+  "about": "Checks the distribution theorems for both toppling orders at every size. The explicit configuration bijection is proved separately in the paper.",
+  "progress": "{\"files\":8725,\"at\":1796169928368,\"prev\":null}",
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

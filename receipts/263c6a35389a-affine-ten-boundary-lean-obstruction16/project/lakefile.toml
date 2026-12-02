@@ -1,0 +1,7 @@
+name = "SparsePalettes"
+version = "1.0.0"
+defaultTargets = ["SparsePalettes"]
+moreLeanArgs = ["-s","131072"]
+
+[[lean_lib]]
+name = "SparsePalettes"

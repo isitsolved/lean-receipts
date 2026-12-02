@@ -1,0 +1,77 @@
+{
+  "id": "4aa89aca8f0b",
+  "repo": "zip:gcd-extremal-witnesses.zip",
+  "commit_sha": "c23946af88d1f93805d9775dfd71d4064cd7fcf62d51d2d258275e07d9ddf300",
+  "subdir": ".",
+  "modules": [
+    "GcdThresholds"
+  ],
+  "theorems": [
+    "GcdThresholds.threshold80",
+    "GcdThresholds.threshold96",
+    "GcdThresholds.threshold108",
+    "GcdThresholds.threshold125",
+    "GcdThresholds.threshold147",
+    "GcdThresholds.threshold160",
+    "GcdThresholds.threshold192"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Audit.lean",
+        "GcdThresholds.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "GcdThresholds.threshold80": "GcdThresholds.w80.length = 13 ∧\n  GcdThresholds.w80.Nodup ∧\n    (∀ (a : Nat), a ∈ GcdThresholds.w80 → 1 ≤ a ∧ a ≤ 80) ∧\n      ∀ (a : Nat),\n        a ∈ GcdThresholds.w80 →\n          ∀ (b : Nat),\n            b ∈ GcdThresholds.w80 →\n              ∀ (c : Nat), c ∈ GcdThresholds.w80 → a < b → b < c → ¬(a.gcd b = a.gcd c ∧ a.gcd b = b.gcd c)",
+      "GcdThresholds.threshold96": "GcdThresholds.w96.length = 14 ∧\n  GcdThresholds.w96.Nodup ∧\n    (∀ (a : Nat), a ∈ GcdThresholds.w96 → 1 ≤ a ∧ a ≤ 96) ∧\n      ∀ (a : Nat),\n        a ∈ GcdThresholds.w96 →\n          ∀ (b : Nat),\n            b ∈ GcdThresholds.w96 →\n              ∀ (c : Nat), c ∈ GcdThresholds.w96 → a < b → b < c → ¬(a.gcd b = a.gcd c ∧ a.gcd b = b.gcd c)",
+      "GcdThresholds.threshold108": "GcdThresholds.w108.length = 15 ∧\n  GcdThresholds.w108.Nodup ∧\n    (∀ (a : Nat), a ∈ GcdThresholds.w108 → 1 ≤ a ∧ a ≤ 108) ∧\n      ∀ (a : Nat),\n        a ∈ GcdThresholds.w108 →\n          ∀ (b : Nat),\n            b ∈ GcdThresholds.w108 →\n              ∀ (c : Nat), c ∈ GcdThresholds.w108 → a < b → b < c → ¬(a.gcd b = a.gcd c ∧ a.gcd b = b.gcd c)",
+      "GcdThresholds.threshold125": "GcdThresholds.w125.length = 16 ∧\n  GcdThresholds.w125.Nodup ∧\n    (∀ (a : Nat), a ∈ GcdThresholds.w125 → 1 ≤ a ∧ a ≤ 125) ∧\n      ∀ (a : Nat),\n        a ∈ GcdThresholds.w125 →\n          ∀ (b : Nat),\n            b ∈ GcdThresholds.w125 →\n              ∀ (c : Nat), c ∈ GcdThresholds.w125 → a < b → b < c → ¬(a.gcd b = a.gcd c ∧ a.gcd b = b.gcd c)",
+      "GcdThresholds.threshold147": "GcdThresholds.w147.length = 17 ∧\n  GcdThresholds.w147.Nodup ∧\n    (∀ (a : Nat), a ∈ GcdThresholds.w147 → 1 ≤ a ∧ a ≤ 147) ∧\n      ∀ (a : Nat),\n        a ∈ GcdThresholds.w147 →\n          ∀ (b : Nat),\n            b ∈ GcdThresholds.w147 →\n              ∀ (c : Nat), c ∈ GcdThresholds.w147 → a < b → b < c → ¬(a.gcd b = a.gcd c ∧ a.gcd b = b.gcd c)",
+      "GcdThresholds.threshold160": "GcdThresholds.w160.length = 18 ∧\n  GcdThresholds.w160.Nodup ∧\n    (∀ (a : Nat), a ∈ GcdThresholds.w160 → 1 ≤ a ∧ a ≤ 160) ∧\n      ∀ (a : Nat),\n        a ∈ GcdThresholds.w160 →\n          ∀ (b : Nat),\n            b ∈ GcdThresholds.w160 →\n              ∀ (c : Nat), c ∈ GcdThresholds.w160 → a < b → b < c → ¬(a.gcd b = a.gcd c ∧ a.gcd b = b.gcd c)",
+      "GcdThresholds.threshold192": "GcdThresholds.w192.length = 19 ∧\n  GcdThresholds.w192.Nodup ∧\n    (∀ (a : Nat), a ∈ GcdThresholds.w192 → 1 ≤ a ∧ a ≤ 192) ∧\n      ∀ (a : Nat),\n        a ∈ GcdThresholds.w192 →\n          ∀ (b : Nat),\n            b ∈ GcdThresholds.w192 →\n              ∀ (c : Nat), c ∈ GcdThresholds.w192 → a < b → b < c → ¬(a.gcd b = a.gcd c ∧ a.gcd b = b.gcd c)"
+    },
+    "map_sha256": "7c5e688d3285fa6aaf644dd5571ccd37dd79f43f096635fe974f6a7af1f4cc1f",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 17,
+      "edges": 29,
+      "external_refs": 42,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 5
+    },
+    "external": {
+      "Init.Prelude": 29,
+      "Init.Data": 7,
+      "Init.SimpLemmas": 3,
+      "Init.Core": 2,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796112359832,
+  "done_at": 1796112431604,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

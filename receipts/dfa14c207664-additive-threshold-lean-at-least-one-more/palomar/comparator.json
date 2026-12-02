@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AdditiveThreshold",
+  "theorem_names": [
+    "AdditiveThreshold.at_least_one_more",
+    "AdditiveThreshold.unequal_pair_growth",
+    "AdditiveThreshold.flag_product_bound",
+    "AdditiveThreshold.two_block_equality",
+    "AdditiveThreshold.high_rank_gap",
+    "AdditiveThreshold.count_pairs",
+    "AdditiveThreshold.repeated_sums",
+    "AdditiveThreshold.repeated_and_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

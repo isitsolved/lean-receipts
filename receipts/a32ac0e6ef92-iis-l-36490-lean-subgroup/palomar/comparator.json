@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AxialSource",
+  "theorem_names": [
+    "Axial.AdditiveAction.subgroup",
+    "Axial.Multiplicative.counterexample",
+    "Axial.no_minimum_at_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

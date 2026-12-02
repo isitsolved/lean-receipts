@@ -1,0 +1,7 @@
+'GcdThresholds.threshold80' depends on axioms: [propext, Quot.sound]
+'GcdThresholds.threshold96' depends on axioms: [propext, Quot.sound]
+'GcdThresholds.threshold108' depends on axioms: [propext, Quot.sound]
+'GcdThresholds.threshold125' depends on axioms: [propext, Quot.sound]
+'GcdThresholds.threshold147' depends on axioms: [propext, Quot.sound]
+'GcdThresholds.threshold160' depends on axioms: [propext, Quot.sound]
+'GcdThresholds.threshold192' depends on axioms: [propext, Quot.sound]

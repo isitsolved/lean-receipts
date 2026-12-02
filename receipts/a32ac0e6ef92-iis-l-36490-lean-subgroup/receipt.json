@@ -1,0 +1,90 @@
+{
+  "id": "a32ac0e6ef92",
+  "repo": "zip:IIS-L-36490-lean.zip",
+  "commit_sha": "5439a546a847734f404dbbb0897ab152f6b5931190ae5455fdad8244a374f7a7",
+  "subdir": ".",
+  "modules": [
+    "AxialSource",
+    "AxialAdditive",
+    "AxialMultiplicative"
+  ],
+  "theorems": [
+    "Axial.AdditiveAction.subgroup",
+    "Axial.Multiplicative.counterexample",
+    "Axial.no_minimum_at_zero"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 10,
+      "n_without_module": 10,
+      "without_module": [
+        "AxialAdditive.lean",
+        "AxialArithmetic.lean",
+        "AxialDefs.lean",
+        "AxialLattice.lean",
+        "AxialMultiplicative.lean",
+        "AxialPolynomial.lean",
+        "AxialScale.lean",
+        "AxialSource.lean",
+        "AxialTorus.lean",
+        "ProofIndex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Axial.AdditiveAction.subgroup": "∀ {n : ℕ} (g : Axial.AdditiveAction n) (axis : Axial.Vec n),\n  (∀ (t : ℚ), Matrix.mulVec (g.matrix t) axis = axis) →\n    ∀ (A : Axial.Mat n) (scale : ℚ → ℚ),\n      (∀ (s : ℚ), Axial.Normalized (g.conjugate A s) (scale s)) → ∃ H, ↑H = Axial.AxialUnion (g.conjugate A) scale axis",
+      "Axial.Multiplicative.counterexample": "∃ scale,\n  (∀ (t : ℚˣ), Axial.Normalized (Axial.Multiplicative.conjugate t) (scale t)) ∧\n    ¬∃ H, ↑H = Axial.AxialUnion Axial.Multiplicative.conjugate scale Axial.Multiplicative.axis",
+      "Axial.no_minimum_at_zero": "∀ {n : ℕ} (t : ℚ), ¬Axial.Normalized 0 t"
+    },
+    "map_sha256": "4fe3985a875d533df32756af2b58030b20b064ffda2364bc78b150a32eb28ebc",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 53,
+      "edges": 197,
+      "external_refs": 777,
+      "modules": 10
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 136,
+      "build_s": 38
+    },
+    "external": {
+      "Mathlib.Algebra": 305,
+      "Mathlib.Tactic": 109,
+      "Init.Prelude": 99,
+      "Mathlib.Data": 89,
+      "Init.Data": 67,
+      "Init.Omega": 26,
+      "Mathlib.Analysis": 17,
+      "Init.Core": 15,
+      "Mathlib.Order": 15,
+      "Mathlib.LinearAlgebra": 11,
+      "Init.SimpLemmas": 10,
+      "Mathlib.Logic": 4,
+      "Mathlib.RingTheory": 4,
+      "Init.Classical": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796139574259,
+  "done_at": 1796140583186,
+  "title": "Axial lattice images for additive and multiplicative algebraic actions",
+  "about": "Skutin’s union of normalized lattice images on an axis is a subgroup for an algebraic additive-group action. A six-dimensional multiplicative-group action gives a union containing 2 and 7 but missing 1. For the zero operator the stipulated least scal",
+  "progress": null,
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

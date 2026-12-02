@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos824.Squarefree",
+  "theorem_names": [
+    "Erdos824.erdos_824.variants.squarefree",
+    "Erdos824.erdos_824_coprime_squarefree"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

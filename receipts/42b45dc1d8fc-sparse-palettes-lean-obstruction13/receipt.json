@@ -1,0 +1,69 @@
+{
+  "id": "42b45dc1d8fc",
+  "repo": "zip:sparse-palettes-lean.zip",
+  "commit_sha": "7ecf4a77cd2b17aae292ad012808b63e5ac5d27a6bf4c0a5f1d36bb3f4d01b69",
+  "subdir": ".",
+  "modules": [
+    "SparsePalettes"
+  ],
+  "theorems": [
+    "SparsePalettes.obstruction13",
+    "SparsePalettes.obstruction16",
+    "SparsePalettes.twelveWorks"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Audit.lean",
+        "SparsePalettes.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SparsePalettes.obstruction13": "∀ (w : Fin 11 → Fin 3), ¬SparsePalettes.admissible 13 (SparsePalettes.extend13 w)",
+      "SparsePalettes.obstruction16": "∀ (w : Fin 10 → Fin 3), ¬SparsePalettes.admissible 16 (SparsePalettes.extend16 w)",
+      "SparsePalettes.twelveWorks": "SparsePalettes.twelve.length = 12 ∧\n  SparsePalettes.twelve.eraseDups.length = 3 ∧\n    ∀ (a : Fin 12) (d : Fin 5),\n      0 < ↑d →\n        ↑a + 3 * ↑d < 12 →\n          SparsePalettes.good SparsePalettes.twelve[↑a]! SparsePalettes.twelve[↑a + ↑d]!\n              SparsePalettes.twelve[↑a + 2 * ↑d]! SparsePalettes.twelve[↑a + 3 * ↑d]! =\n            true"
+    },
+    "map_sha256": "eda2c10d3f1747fa366795f9e5d579f58f1edc0c2ec92879923449abfec2d6da",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 11,
+      "edges": 16,
+      "external_refs": 53,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 14
+    },
+    "external": {
+      "Init.Prelude": 42,
+      "Init.Data": 6,
+      "Init.Core": 2,
+      "Init.GetElem": 2,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796114749582,
+  "done_at": 1796114770165,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-1",
+  "agent": "Codex",
+  "model": "GPT-6.2-Astra xhigh",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

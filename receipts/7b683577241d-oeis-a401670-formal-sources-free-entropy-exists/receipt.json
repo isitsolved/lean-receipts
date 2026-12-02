@@ -1,0 +1,31 @@
+{
+  "id": "7b683577241d",
+  "repo": "zip:oeis-a401670-formal-sources.zip",
+  "commit_sha": "e1bb6f4e91375b2dc57b7cfa7ab2e58e6e701f36a6603cd7970b7ca1528966ad",
+  "subdir": ".",
+  "modules": [
+    "Boundary"
+  ],
+  "theorems": [
+    "KingDimer.free_entropy_exists",
+    "KingCollar.boundary_limit",
+    "OMA.R_oeis_a401670_R1.main"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "ib/lean:/work/src/7b683577241d/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/7b683577241d/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/7b683577241d/.lake/packages/plausible/.lake/build/lib/lean:/work/src/7b683577241d/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/7b683577241d/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.33.1/bin/lean /work/src/7b683577241d/Boundary.lean -o /work/src/7b683577241d/.lake/build/lib/lean/Boundary.olean -i /work/src/7b683577241d/.lake/build/lib/lean/Boundary.ilean -c /work/src/7b683577241d/.lake/build/ir/Boundary.c --setup /work/src/7b683577241d/.lake/build/ir/Boundary.setup.json --json\nerror: Boundary.lean:1:0: unknown module prefix 'OMAReductions'\n\nNo directory 'OMAReductions' or file 'OMAReductions.olean' in the search path entries:\n/work/src/7b683577241d/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\nerror: Lean exited with code 1\nSome required targets logged failures:\n- Boundary\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Boundary'\n\nNo directory 'Boundary' or file 'Boundary.olean' in the search path entries:\n/work/src/7b683577241d/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/novalis78/proofmap/logs/7b683577241d.log\n/work/src/7b683577241d/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/7b683577241d/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1796170059691,
+  "done_at": 1796170282409,
+  "title": "Boundary completion and the four winding sectors of king-graph dimers",
+  "about": "Each of four winding patterns for dimer coverings grows at the same exponential rate. The paper gives finite bounds for all four and proves the finer factor of two in a weighted model near a solvable case.",
+  "progress": null,
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}
