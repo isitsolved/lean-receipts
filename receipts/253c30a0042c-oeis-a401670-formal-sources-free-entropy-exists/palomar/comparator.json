@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Boundary",
+  "theorem_names": [
+    "KingDimer.free_entropy_exists",
+    "KingCollar.boundary_limit",
+    "OMA.R_oeis_a401670_R1.main"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

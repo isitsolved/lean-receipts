@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Goller2012MonotoneHybridQpmp",
+  "theorem_names": [
+    "OpenMath.Goller2012MonotoneHybridQpmp.sanity_sharp_threshold_all_k",
+    "OpenMath.Goller2012MonotoneHybridQpmp.sanity_dirSuc_failure_when_non_adjacent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

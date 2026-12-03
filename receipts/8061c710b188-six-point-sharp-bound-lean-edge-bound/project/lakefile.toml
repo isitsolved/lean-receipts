@@ -1,0 +1,6 @@
+name = "sixpoint"
+version = "0.1.0"
+defaultTargets = ["SixPoint"]
+
+[[lean_lib]]
+name = "SixPoint"

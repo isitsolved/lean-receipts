@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The sharp fourth-moment bound for triangle edge sums on six vertices"
+  description: "Lean proof of the main results of \"The sharp fourth-moment bound for triangle edge sums on six vertices\""
+  authors: ["qingzhumengxiao-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "The sharp fourth-moment bound for triangle edge sums on six vertices"
+    id: "https://isitsolved.com/journal/12d1a3786b31"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "SixEquality.sharp_bound_and_all_extremizers"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SixEquality.all_nonzero_extremizers"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SixEquality.same_moment"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 5715787798c2: no sorry, standard axioms, no native_decide); not reviewed by a person."

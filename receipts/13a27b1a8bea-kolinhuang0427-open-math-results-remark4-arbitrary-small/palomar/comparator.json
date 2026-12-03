@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.CommunicationKrwStrictSupportTreeR1",
+  "theorem_names": [
+    "CommunicationKrwStrictSupportTreeR1.remark4_arbitrary_small_prob",
+    "CommunicationKrwStrictSupportTreeR1.not_conjecture_communication_krw_strict_support_tree_r1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

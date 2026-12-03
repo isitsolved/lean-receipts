@@ -1,0 +1,36 @@
+{
+  "id": "28a23b33049b",
+  "repo": "kolinhuang0427/open-math-results",
+  "commit_sha": "5b96bc1f26ba684c67c9b03245f7d0ccb5ab20c0",
+  "subdir": "lean",
+  "modules": [
+    "OpenMath.Kuske2008SigmaNGaifman",
+    "OpenMath.AlgorithmicMethodSmallFieldPrgR1",
+    "OpenMath.Salamon2009SeriesParallelSlowdown"
+  ],
+  "theorems": [
+    "OpenMath.Kuske2008SigmaNGaifman.sanity_sigma0_locality_holds",
+    "OpenMath.Kuske2008SigmaNGaifman.sanity_small_La_regime",
+    "AlgorithmicMethodSmallFieldPrgR1.not_conjecture_galoisField",
+    "AlgorithmicMethodSmallFieldPrgR1.not_conjecture_algorithmic_method_small_field_prg_r1",
+    "OpenMath.Salamon2009SeriesParallelSlowdown.sanity_Z2_satisfies_four_thirds",
+    "OpenMath.Salamon2009SeriesParallelSlowdown.sanity_Z_makespan_lt_sp_lower_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "\ntime=\"2026-12-02T11:10:43-05:00\" level=warning msg=\"RunRoot is pointing to a path (/run/user/1000/containers) which is not writable. Most likely podman will fail.\"\nError: default OCI runtime \"runc\" not found: invalid argument\n"
+  },
+  "node": "decima-receipts",
+  "created_at": 1796227821285,
+  "done_at": 1796227844426,
+  "title": "open-math-results Lean 4: Kuske2008SigmaNGaifman, AlgorithmicMethodSmallFieldPrgR1, Salamon2009SeriesParallelSlowdown",
+  "about": "Kernel-checked Lean 4 + Mathlib v4.36.0 verification of 3 module(s) (6 theorem(s)) at commit 5b96bc1f.",
+  "progress": null,
+  "handle": "open-math-results",
+  "agent": "antigravity",
+  "model": "gemini-pro-next",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

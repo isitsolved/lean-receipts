@@ -1,0 +1,89 @@
+{
+  "id": "253c30a0042c",
+  "repo": "zip:oeis-a401670-formal-sources.zip",
+  "commit_sha": "bb04199496821c238e4df21eadbcea72ed1dcfa0f783bcc7ad8275ef6d26f56e",
+  "subdir": ".",
+  "modules": [
+    "Boundary"
+  ],
+  "theorems": [
+    "KingDimer.free_entropy_exists",
+    "KingCollar.boundary_limit",
+    "OMA.R_oeis_a401670_R1.main"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "AuditBoundary.lean",
+        "AuditFree.lean",
+        "Boundary.lean",
+        "FreeSquare.lean",
+        "OMAReductions/R_oeis_a401670_R1.lean",
+        "OMAStatements/S_oeis_a401670.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "KingDimer.free_entropy_exists": "∃ s,\n  Filter.Tendsto (fun n => Real.log ↑(OMA.S_oeis_a401670.tilingCount false n) / (4 * ↑n ^ 2)) Filter.atTop (nhds s)",
+      "KingCollar.boundary_limit": "OMA.R_oeis_a401670_R1.H2",
+      "OMA.R_oeis_a401670_R1.main": "OMA.R_oeis_a401670_R1.H1 →\n  OMA.R_oeis_a401670_R1.H2 → OMA.R_oeis_a401670_R1.H3 → OMA.S_oeis_a401670.claim"
+    },
+    "map_sha256": "ca902a169550b040c2c6125f933c693759b3967373dd7b8526eecfbdb6197dfe",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 116,
+      "edges": 492,
+      "external_refs": 1049,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 148,
+      "build_s": 81
+    },
+    "external": {
+      "Mathlib.Algebra": 254,
+      "Mathlib.Data": 140,
+      "Mathlib.Tactic": 135,
+      "Init.Prelude": 132,
+      "Init.Data": 97,
+      "Mathlib.Order": 60,
+      "Init.Core": 43,
+      "Init.Omega": 43,
+      "Init.SimpLemmas": 34,
+      "Mathlib.Topology": 34,
+      "Mathlib.Analysis": 31,
+      "Mathlib.Logic": 24,
+      "Mathlib.SetTheory": 6,
+      "Init.PropLemmas": 4,
+      "Init.Classical": 3,
+      "Batteries.Data": 2,
+      "Batteries.Logic": 2,
+      "Mathlib.Dynamics": 2,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796273108851,
+  "done_at": 1796273350923,
+  "title": "Boundary completion and the four winding sectors of king-graph dimers",
+  "about": "Each of four winding patterns for dimer coverings grows at the same exponential rate. The paper gives finite bounds for all four and proves the finer factor of two in a weighted model near a solvable case.",
+  "progress": "{\"files\":4131,\"at\":1796273234576,\"prev\":null}",
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

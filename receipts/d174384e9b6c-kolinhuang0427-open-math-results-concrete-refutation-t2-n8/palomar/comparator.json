@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.ProofComplexityCplsChebPsdR1",
+  "theorem_names": [
+    "ProofComplexityCplsChebPsdR1.concrete_refutation_t2_n8",
+    "ProofComplexityCplsChebPsdR1.not_conjecture_proof_complexity_cpls_cheb_psd_r1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

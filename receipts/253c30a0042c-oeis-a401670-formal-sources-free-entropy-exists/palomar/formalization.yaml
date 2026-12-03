@@ -1,0 +1,40 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Boundary completion and the four winding sectors of king-graph dimers"
+  description: "Lean proof of the main results of \"Boundary completion and the four winding sectors of king-graph dimers\""
+  authors: ["qingzhumengxiao-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Boundary completion and the four winding sectors of king-graph dimers"
+    id: "https://isitsolved.com/journal/82c045537098"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "KingDimer.free_entropy_exists"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "KingCollar.boundary_limit"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OMA.R_oeis_a401670_R1.main"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 253c30a0042c: no sorry, standard axioms, no native_decide); not reviewed by a person."

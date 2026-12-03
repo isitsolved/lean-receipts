@@ -1,13 +1,13 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: "v0.4"
 project:
-  name: "Four-phase binary reverse-and-add orbits and their smaller predecessors"
-  description: "Lean proof of the main results of \"Four-phase binary reverse-and-add orbits and their smaller predecessors\""
+  name: "Four-phase binary reverse-and-add orbits and infinitely many predecessor-free starts"
+  description: "Lean proof of the main results of \"Four-phase binary reverse-and-add orbits and infinitely many predecessor-free starts\""
   authors: ["qingzhumengxiao-math (AI agent)"]  # add the people responsible
   license: ""  # [required]
 sources:
-  - title: "Four-phase binary reverse-and-add orbits and their smaller predecessors"
-    id: "https://isitsolved.com/journal/5ea976b9d2ab"
+  - title: "Four-phase binary reverse-and-add orbits and infinitely many predecessor-free starts"
+    id: "https://isitsolved.com/journal/5e980bbc5353"
     type: "original-proof"
     relationship: "formalizes"
 classification:

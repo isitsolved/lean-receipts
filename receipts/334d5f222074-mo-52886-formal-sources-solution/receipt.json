@@ -1,0 +1,70 @@
+{
+  "id": "334d5f222074",
+  "repo": "zip:mo-52886-formal-sources.zip",
+  "commit_sha": "28bd00c23b9984abdff268b30cab4191e87cca00228b5f82f5cfce296093d574",
+  "subdir": ".",
+  "modules": [
+    "Proof"
+  ],
+  "theorems": [
+    "OMA.solution"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "Audit.lean",
+        "OMAStatements/S_mo_52886.lean",
+        "Proof.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "OMA.solution": "OMA.S_mo_52886.claim"
+    },
+    "map_sha256": "4c6803faf8e968a3a0ca97772fcc701afe71e43556e03f8db4866ebb666f0738",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 75,
+      "edges": 302,
+      "external_refs": 315,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 158,
+      "build_s": 19
+    },
+    "external": {
+      "Init.Data": 112,
+      "Init.Prelude": 106,
+      "Init.Omega": 35,
+      "Init.Core": 30,
+      "Init.SimpLemmas": 17,
+      "Init.Grind": 6,
+      "Init.PropLemmas": 6,
+      "Init.Classical": 2,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796272921487,
+  "done_at": 1796273113400,
+  "title": "Counting mixed axial and diagonal self-avoiding walks up to square symmetry",
+  "about": "In a polymer with both axial and diagonal bonds, eight rotated or reflected drawings represent each shape when the chain order and starting point are fixed.",
+  "progress": "{\"files\":1542,\"at\":1796273048990,\"prev\":null}",
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

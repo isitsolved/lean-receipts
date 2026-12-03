@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Research.PvsNP.Tau.PureSquaringCollapse",
+  "theorem_names": [
+    "Research.PvsNP.Tau.slp_pure_squaring_collapse_deg",
+    "Research.PvsNP.Tau.canonicalPowerCircuit_root_mem_three",
+    "Research.PvsNP.Tau.rojas_bug1_counterexample",
+    "Research.PvsNP.Tau.rojas_bug2_counterexample",
+    "Research.PvsNP.Tau.real_roots_pow_add_le",
+    "Research.PvsNP.Tau.int_roots_pow_add_le",
+    "Research.PvsNP.Tau.one_add_block_preimage_le_six",
+    "Research.PvsNP.Tau.nonlinearPowerSpine_intRootCount_le",
+    "Research.PvsNP.Tau.oddLinearSpine_intRootCount_le_three",
+    "Research.PvsNP.Tau.equalExpCanonicalPowerCircuit_root_mem_five",
+    "Research.PvsNP.Tau.slp_intRootCount_o_two_pow",
+    "Research.PvsNP.Tau.triangular_monic_lift",
+    "Research.PvsNP.Tau.parallel_logistic_monic_ode",
+    "Research.PvsNP.Tau.depth3_universal_monic_ode",
+    "Research.PvsNP.Tau.depth4_F3_order6_annihilator",
+    "Research.PvsNP.Tau.bautin_taylor_domination"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

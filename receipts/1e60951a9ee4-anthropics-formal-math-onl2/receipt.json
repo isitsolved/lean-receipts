@@ -1,0 +1,99 @@
+{
+  "id": "1e60951a9ee4",
+  "repo": "anthropics/formal-math",
+  "commit_sha": "9d13dac5bac6f5906b044da4b0d7fb114271117b",
+  "subdir": "isp-hilbert-spaces",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "Solution.onL2",
+    "Solution.not_ISP",
+    "Solution.hilbert_space_form"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 16,
+      "n_without_module": 16,
+      "without_module": [
+        "Challenge.lean",
+        "Minimal.lean",
+        "Minimal/Blocks.lean",
+        "Minimal/Construction.lean",
+        "Minimal/Lemma1.lean",
+        "Minimal/Lemma2.lean",
+        "Minimal/Lemma2Reach.lean",
+        "Minimal/Lemma2Setup.lean",
+        "Minimal/Lemma2Split.lean",
+        "Minimal/Limit.lean",
+        "Minimal/Main.lean",
+        "Minimal/Slots.lean",
+        "Minimal/Tower.lean",
+        "Solution.lean",
+        "Statement.lean",
+        "scripts/PrintAxioms.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Solution.onL2": "Statement.OnL2",
+      "Solution.not_ISP": "¬Statement.ISP",
+      "Solution.hilbert_space_form": "Statement.HilbertSpaceForm"
+    },
+    "map_sha256": "1da83bd2d125b04e875e119e33816939c6ebb60c411d059cdf9e6fe0df168acc",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 265,
+      "edges": 902,
+      "external_refs": 1900,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 142,
+      "build_s": 113
+    },
+    "external": {
+      "Mathlib.Algebra": 627,
+      "Mathlib.Analysis": 247,
+      "Mathlib.Tactic": 175,
+      "Mathlib.Topology": 141,
+      "Init.Prelude": 140,
+      "Mathlib.Data": 126,
+      "Mathlib.Basic": 93,
+      "Mathlib.Order": 77,
+      "Init.Data": 76,
+      "Mathlib.RingTheory": 57,
+      "Init.Omega": 36,
+      "Mathlib.LinearAlgebra": 33,
+      "Init.Core": 32,
+      "Init.SimpLemmas": 18,
+      "Mathlib.Logic": 7,
+      "Init.Classical": 4,
+      "Batteries.Logic": 3,
+      "Init.GetElem": 3,
+      "Mathlib.GroupTheory": 3,
+      "Init.PropLemmas": 1,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796242287267,
+  "done_at": 1796242568446,
+  "title": "A bounded operator on ℓ² with no non-trivial closed invariant subspace (Anthropic, 2 Dec 2026)",
+  "about": "The three theorems of anthropics/formal-math/isp-hilbert-spaces: such an operator on ℓ²(ℕ, ℂ) exists (onL2), the invariant subspace problem as usually posed is false (not_ISP), and the existential form on a separable infinite-dimensional complex Hilbert space (hilbert_space_form). Statements in Statement.lean import Mathlib only. Requested by the editors.",
+  "progress": "{\"files\":8952,\"at\":1796242547154,\"prev\":null}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

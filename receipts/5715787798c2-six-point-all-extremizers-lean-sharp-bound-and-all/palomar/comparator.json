@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SixPoint",
+  "theorem_names": [
+    "SixEquality.sharp_bound_and_all_extremizers",
+    "SixEquality.all_nonzero_extremizers",
+    "SixEquality.same_moment"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

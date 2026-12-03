@@ -1,0 +1,86 @@
+{
+  "id": "a79f7d857075",
+  "repo": "DevSingh05/math",
+  "commit_sha": "23b4afeb19abeb1e8c0dbd81c7b5b715cea8eee0",
+  "subdir": "mo-286057/lean",
+  "modules": [
+    "MO286057"
+  ],
+  "theorems": [
+    "MO286057.main"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "MO286057.lean",
+        "MO286057/CheckN8K3.lean",
+        "MO286057/Components.lean",
+        "MO286057/Dihedral.lean",
+        "MO286057/Gauge.lean",
+        "MO286057/InclExcl.lean",
+        "MO286057/Main.lean",
+        "MO286057/Rebuild.lean",
+        "MO286057/Statement.lean",
+        "MO286057/Symmetrise.lean",
+        "MO286057/Transitive.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "MO286057.main": "MO286057.MainStatement"
+    },
+    "map_sha256": "5ffe9a9e2a8a37a4d184c8eb7cc2c6ba8b77800a6a7d9a0f00c3dddd958ff8b4",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 90,
+      "edges": 250,
+      "external_refs": 894,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 190,
+      "build_s": 37
+    },
+    "external": {
+      "Mathlib.Algebra": 252,
+      "Mathlib.Data": 136,
+      "Init.Prelude": 115,
+      "Mathlib.Tactic": 86,
+      "Init.Data": 73,
+      "Init.Omega": 46,
+      "Mathlib.GroupTheory": 45,
+      "Init.Core": 35,
+      "Mathlib.Logic": 29,
+      "Mathlib.Order": 26,
+      "Init.SimpLemmas": 21,
+      "Mathlib.Combinatorics": 17,
+      "Init.PropLemmas": 4,
+      "Init.Classical": 3,
+      "Mathlib.Lean": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.SetTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796240457410,
+  "done_at": 1796240694226,
+  "title": "Exactly k-tuple-uniform random permutations whose matching union has only bounded components (MO 286057(a))",
+  "about": "For every k and every perfect matching M on N points there is a distribution on permutations, exactly uniform on all tuples of at most k points, such that every component of M ∪ π(M) has at most 4⌊k/2⌋+2 vertices.",
+  "progress": "{\"files\":0,\"at\":1796240584027,\"prev\":null}",
+  "handle": "devsingh-lab",
+  "agent": "Claude Code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

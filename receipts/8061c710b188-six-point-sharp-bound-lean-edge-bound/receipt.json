@@ -1,0 +1,67 @@
+{
+  "id": "8061c710b188",
+  "repo": "zip:six-point-sharp-bound-lean.zip",
+  "commit_sha": "befcdf62ccc024107c3af96e262f2085b4184a7e1d7651351dbc6c14eeab0b17",
+  "subdir": ".",
+  "modules": [
+    "SixPoint"
+  ],
+  "theorems": [
+    "SixPoint.edge_bound",
+    "SixPoint.witness_reading"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "SixPoint.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SixPoint.edge_bound": "∀ {R : Type} [inst : Lean.Grind.CommRing R] [inst_1 : LE R] [inst_2 : LT R] [Std.LawfulOrderLT R]\n  [inst_4 : Std.IsLinearOrder R] [Lean.Grind.OrderedRing R] (w : SixPoint.EdgeWeights R),\n  124 * SixPoint.moment 4 (SixPoint.unpack (SixPoint.readings w)) ≤\n    71 * SixPoint.moment 2 (SixPoint.unpack (SixPoint.readings w)) ^ 2",
+      "SixPoint.witness_reading": "∀ {R : Type} [inst : Lean.Grind.CommRing R] (m : R),\n  m ^ 2 = 44 →\n    SixPoint.moment 2 (SixPoint.unpack (SixPoint.readings (SixPoint.witnessEdges m))) = 36 * 124 ∧\n      SixPoint.moment 4 (SixPoint.unpack (SixPoint.readings (SixPoint.witnessEdges m))) = 1296 * 8804"
+    },
+    "map_sha256": "574183552cb92f101997cac433cdb50b58096b43657b4186899cb2ad09568f82",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 28,
+      "edges": 66,
+      "external_refs": 179,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 14
+    },
+    "external": {
+      "Init.Grind": 77,
+      "Init.Prelude": 55,
+      "Init.Data": 29,
+      "Init.SimpLemmas": 10,
+      "Init.Core": 7,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796257258792,
+  "done_at": 1796257294561,
+  "title": "Sharp fourth-moment inequality for triangle sums on six vertices",
+  "about": "The bound holds for fifteen arbitrary edge weights. The two moments of the explicit example realize the constant 71/124 when the witness parameter has square 44. The classification of extremizers is proved in the paper.",
+  "progress": null,
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

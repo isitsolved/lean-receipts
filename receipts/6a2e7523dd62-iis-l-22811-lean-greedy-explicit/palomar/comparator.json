@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "QuarticStatement",
+  "theorem_names": [
+    "QuarticGreedy.greedy_explicit",
+    "QuarticGreedy.greedy_doubling"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

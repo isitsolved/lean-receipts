@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SixPoint",
+  "theorem_names": [
+    "SixPoint.edge_bound",
+    "SixPoint.witness_reading"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

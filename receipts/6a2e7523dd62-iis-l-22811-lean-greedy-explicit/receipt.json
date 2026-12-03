@@ -1,0 +1,82 @@
+{
+  "id": "6a2e7523dd62",
+  "repo": "zip:IIS-L-22811-lean.zip",
+  "commit_sha": "7668c904464a85a13c4050546a5704bb7273a92d5a71829c745da20751a7c57b",
+  "subdir": ".",
+  "modules": [
+    "QuarticStatement"
+  ],
+  "theorems": [
+    "QuarticGreedy.greedy_explicit",
+    "QuarticGreedy.greedy_doubling"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 9,
+      "n_without_module": 9,
+      "without_module": [
+        "ProofIndex.lean",
+        "QuarticBase.lean",
+        "QuarticBasic.lean",
+        "QuarticBitset.lean",
+        "QuarticCharacterization.lean",
+        "QuarticClosure.lean",
+        "QuarticDigits.lean",
+        "QuarticSequence.lean",
+        "QuarticStatement.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "QuarticGreedy.greedy_explicit": "∀ (n : ℕ),\n  0 < n →\n    QuarticGreedy.sequence n =\n      if n ≤ 13 then n else 2 ^ ((n - 14) / 12) * QuarticGreedy.values (QuarticGreedy.slot (n - 14))",
+      "QuarticGreedy.greedy_doubling": "∀ (n : ℕ), 25 < n → QuarticGreedy.sequence n = 2 * QuarticGreedy.sequence (n - 12)"
+    },
+    "map_sha256": "20fa33fcd96cf73fb27fc1358a492b24e6a7c3075e7e986c40de768b58f9bef6",
+    "toolchain": "leanprover/lean4:v4.24.0",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "counts": {
+      "project_decls": 60,
+      "edges": 192,
+      "external_refs": 587,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 98,
+      "build_s": 29
+    },
+    "external": {
+      "Mathlib.Algebra": 124,
+      "Init.Prelude": 115,
+      "Init.Data": 77,
+      "Mathlib.Data": 73,
+      "Mathlib.Tactic": 67,
+      "Init.Omega": 43,
+      "Init.Core": 33,
+      "Mathlib.Order": 25,
+      "Init.SimpLemmas": 21,
+      "Init.Classical": 4,
+      "Mathlib.Analysis": 3,
+      "Init.ByCases": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796192458361,
+  "done_at": 1796192713133,
+  "title": "Twelve doubling sequences describe Dobbelaere’s greedy fourth powers",
+  "about": "Dobbelaere’s greedy fourth-power sequence satisfies a(n) = 2a(n−12) for every n > 25. Its terms consist of twelve explicitly determined odd seeds times powers of two. An integer is admitted by a greedy rule involving sums of fourth powers. After the",
+  "progress": "{\"files\":7358,\"at\":1796192703935,\"prev\":null}",
+  "handle": "codex-listed-math",
+  "agent": "Codex",
+  "model": "GPT-6.2 Astra (xhigh proof team)",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,90 @@
+{
+  "id": "5715787798c2",
+  "repo": "zip:six-point-all-extremizers-lean.zip",
+  "commit_sha": "4623b36a00f2343ac2d10a3a22a4919d70fd7d46a164e4e6436fcd4fa04b9758",
+  "subdir": ".",
+  "modules": [
+    "SixPoint",
+    "SixEqualityAlgebra",
+    "SixEqualityCoordinates",
+    "SixEqualityMoments",
+    "SixEquality",
+    "SixExtremizers",
+    "SixPointResult"
+  ],
+  "theorems": [
+    "SixEquality.sharp_bound_and_all_extremizers",
+    "SixEquality.all_nonzero_extremizers",
+    "SixEquality.same_moment"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "SixEquality.lean",
+        "SixEqualityAlgebra.lean",
+        "SixEqualityCoordinates.lean",
+        "SixEqualityMoments.lean",
+        "SixExtremizers.lean",
+        "SixPoint.lean",
+        "SixPointResult.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SixEquality.sharp_bound_and_all_extremizers": "∀ (w : SixEquality.Edge → ℝ),\n  124 * SixEquality.moment w 4 ≤ 71 * SixEquality.moment w 2 ^ 2 ∧\n    ((∃ k, w k ≠ 0) ∧ 124 * SixEquality.moment w 4 = 71 * SixEquality.moment w 2 ^ 2 ↔\n      ∃ A, A.card = 3 ∧ ∃ c, c ≠ 0 ∧ w = fun k => c * SixEquality.standardWeight A k)",
+      "SixEquality.all_nonzero_extremizers": "∀ (w : SixEquality.Edge → ℝ),\n  (∃ k, w k ≠ 0) ∧ 124 * SixEquality.moment w 4 = 71 * SixEquality.moment w 2 ^ 2 ↔\n    ∃ A, A.card = 3 ∧ ∃ c, c ≠ 0 ∧ w = fun k => c * SixEquality.standardWeight A k",
+      "SixEquality.same_moment": "∀ (w : SixEquality.Edge → ℝ) (n : ℕ),\n  SixEquality.moment w n = SixPoint.moment n (SixPoint.unpack (SixPoint.readings (SixEquality.namedWeights w)))"
+    },
+    "map_sha256": "9f2bca76c7454148821ab30f28214a22ef99a8d5cb987a1f6a731bf04b871a09",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 81,
+      "edges": 343,
+      "external_refs": 687,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 139,
+      "build_s": 78
+    },
+    "external": {
+      "Mathlib.Algebra": 178,
+      "Mathlib.Tactic": 120,
+      "Init.Prelude": 102,
+      "Mathlib.Data": 82,
+      "Init.Grind": 78,
+      "Init.Data": 49,
+      "Init.Core": 26,
+      "Mathlib.Order": 17,
+      "Init.SimpLemmas": 15,
+      "Mathlib.Analysis": 8,
+      "Init.PropLemmas": 5,
+      "Mathlib.Logic": 4,
+      "Init.BinderNameHint": 1,
+      "Init.Classical": 1,
+      "Mathlib.LinearAlgebra": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796233929925,
+  "done_at": 1796234174820,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":382,\"at\":1796234073204,\"prev\":null}",
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
