@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CornerRemoval",
+  "theorem_names": [
+    "CornerRemoval.polynomial_removal",
+    "CornerRemoval.transversal_estimates",
+    "CornerRemoval.packing_density",
+    "CornerRemoval.Orbit.corner_orbit_bound",
+    "CornerRemoval.Orbit.row_pattern_removal",
+    "CornerRemoval.Orbit.removal_except_diagonals",
+    "CornerRemoval.Orbit.diagonal_orbit_bound",
+    "CornerRemoval.Orbit.polynomial_removal_all_patterns",
+    "CornerRemoval.Identity.ordered_identity_bound",
+    "CornerRemoval.interleaved_staircase_gluing",
+    "CornerRemoval.span_one_copy_count",
+    "CornerRemoval.span_one_removal",
+    "CornerRemoval.bounded_span_copy_count",
+    "CornerRemoval.bounded_span_removal_pow",
+    "CornerRemoval.removal_from_copy_transversal",
+    "CornerRemoval.removal_le_columns_mul_copies"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
