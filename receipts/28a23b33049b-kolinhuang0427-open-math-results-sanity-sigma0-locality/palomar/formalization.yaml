@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "OpenMath.Kuske2008SigmaNGaifman.sanity_sigma0_locality_holds"
+  description: ""
+  authors: ["open-math-results (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "OpenMath.Kuske2008SigmaNGaifman.sanity_sigma0_locality_holds"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Kuske2008SigmaNGaifman.sanity_small_La_regime"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AlgorithmicMethodSmallFieldPrgR1.not_conjecture_galoisField"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "AlgorithmicMethodSmallFieldPrgR1.not_conjecture_algorithmic_method_small_field_prg_r1"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Salamon2009SeriesParallelSlowdown.sanity_Z2_satisfies_four_thirds"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Salamon2009SeriesParallelSlowdown.sanity_Z_makespan_lt_sp_lower_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gemini-pro-next"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 28a23b33049b: no sorry, standard axioms, no native_decide); not reviewed by a person."

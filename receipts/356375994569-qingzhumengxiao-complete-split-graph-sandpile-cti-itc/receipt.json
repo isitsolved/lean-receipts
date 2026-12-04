@@ -1,0 +1,92 @@
+{
+  "id": "356375994569",
+  "repo": "qingzhumengxiao/complete-split-graph-sandpile-cti-itc-bijection",
+  "commit_sha": "9f9d4e58588c06aed9f09d034979cc964247c637",
+  "subdir": ".",
+  "modules": [
+    "RankBijection"
+  ],
+  "theorems": [
+    "SplitSandpile.height_wtopple_bijection",
+    "SplitSandpile.wave_preserving_bijection"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 16,
+      "n_without_module": 16,
+      "without_module": [
+        "Audit.lean",
+        "LeanAlgebra.lean",
+        "LeanBoxes.lean",
+        "LeanColored.lean",
+        "LeanFixedSum.lean",
+        "LeanGaussianBoxes.lean",
+        "LeanProfile.lean",
+        "LeanResult.lean",
+        "LeanTerminal.lean",
+        "LeanTrace.lean",
+        "LeanTraceFiber.lean",
+        "LeanTraceProduct.lean",
+        "LeanWaves.lean",
+        "Model.lean",
+        "RankBijection.lean",
+        "UniversalAlgebra.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SplitSandpile.height_wtopple_bijection": "∀ (n d : ℕ),\n  ∃ e,\n    ∀ (x : SplitSandpile.RecConfig n d),\n      SplitSandpile.sandHeight ↑(e x) = SplitSandpile.sandHeight ↑x ∧\n        SplitSandpile.delay SplitSandpile.Order.itc ↑(e x) + (n + d) =\n          SplitSandpile.delay SplitSandpile.Order.cti ↑x + (n + d)",
+      "SplitSandpile.wave_preserving_bijection": "∀ (n d : ℕ),\n  ∃ e,\n    ∀ (x : SplitSandpile.RecConfig n d),\n      SplitSandpile.level ↑(e x) = SplitSandpile.level ↑x ∧\n        SplitSandpile.uncolored SplitSandpile.Order.itc ↑(e x) = SplitSandpile.uncolored SplitSandpile.Order.cti ↑x ∧\n          SplitSandpile.delay SplitSandpile.Order.itc ↑(e x) = SplitSandpile.delay SplitSandpile.Order.cti ↑x"
+    },
+    "map_sha256": "91771502232dbcfbb4fec75aafeecdee2d3c2411d3e4057c20ef5abf51affab7",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 224,
+      "edges": 1118,
+      "external_refs": 897,
+      "modules": 15
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 148,
+      "build_s": 94
+    },
+    "external": {
+      "Mathlib.Algebra": 255,
+      "Init.Prelude": 136,
+      "Mathlib.Data": 124,
+      "Init.Data": 112,
+      "Mathlib.Tactic": 81,
+      "Mathlib.Order": 51,
+      "Init.Core": 44,
+      "Init.Omega": 40,
+      "Mathlib.Logic": 21,
+      "Init.SimpLemmas": 18,
+      "Init.GetElem": 7,
+      "Init.PropLemmas": 3,
+      "Batteries.Logic": 2,
+      "Init.Classical": 1,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796360458537,
+  "done_at": 1796360738225,
+  "title": "A height- and wave-preserving bijection for complete split-graph sandpiles",
+  "about": "Conjecture 6.3, via rank pairing within equal profile fibers. The separate local word algorithm received written review in 47d90f941586.",
+  "progress": "{\"files\":8727,\"at\":1796360729905,\"prev\":null}",
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

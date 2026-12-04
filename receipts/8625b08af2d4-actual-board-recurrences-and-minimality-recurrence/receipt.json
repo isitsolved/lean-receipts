@@ -1,0 +1,97 @@
+{
+  "id": "8625b08af2d4",
+  "repo": "zip:actual-board-recurrences-and-minimality.zip",
+  "commit_sha": "27ecd58a4787bd7d9571a1cea1056f20ac1154d10571d525891d9f2408d1d020",
+  "subdir": ".",
+  "modules": [
+    "FiveColumnBoardsMinimum",
+    "SixColumnBoardsMinimum",
+    "NarrowWheels"
+  ],
+  "theorems": [
+    "FiveColumnBoards.recurrence",
+    "FiveColumnBoards.initial",
+    "FiveColumnBoards.generating_function_coefficients",
+    "FiveColumnBoards.eventual_shift_independence",
+    "SixColumnBoards.recurrence",
+    "SixColumnBoards.initial",
+    "SixColumnBoards.generating_function_coefficients",
+    "SixColumnBoards.eventual_shift_independence",
+    "Strip.Wheels.wheels_up_to_six",
+    "Strip.Wheels.width_seven_failure"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 9,
+      "n_without_module": 9,
+      "without_module": [
+        "BoardPaths.lean",
+        "FiveColumnBoards.lean",
+        "FiveColumnBoardsMinimum.lean",
+        "FiveColumnWheels.lean",
+        "NarrowWheels.lean",
+        "SixColumnBoards.lean",
+        "SixColumnBoardsMinimum.lean",
+        "SixColumnWheels.lean",
+        "WheelWindows.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FiveColumnBoards.recurrence": "∀ (n : Nat),\n  Strip.count 5 (n + 10) =\n    Strip.count 5 (n + 9) + 3 * Strip.count 5 (n + 6) + Strip.count 5 (n + 4) + 3 * Strip.count 5 (n + 3) +\n      Strip.count 5 n",
+      "FiveColumnBoards.initial": "List.map (Strip.count 5) (List.range 10) = [1, 1, 1, 4, 7, 11, 18, 34, 59, 100]",
+      "FiveColumnBoards.generating_function_coefficients": "∀ (n : Nat),\n  FiveColumnBoards.positiveOf (Strip.count 5) n =\n    FiveColumnBoards.shiftedOf (Strip.count 5) 1 n + 3 * FiveColumnBoards.shiftedOf (Strip.count 5) 4 n +\n            FiveColumnBoards.shiftedOf (Strip.count 5) 6 n +\n          3 * FiveColumnBoards.shiftedOf (Strip.count 5) 7 n +\n        FiveColumnBoards.shiftedOf (Strip.count 5) 10 n +\n      FiveColumnBoards.numerator n",
+      "FiveColumnBoards.eventual_shift_independence": "∀ (p0 p1 p2 p3 p4 p5 p6 p7 p8 p9 : Rat) (N : Nat),\n  (∀ (n : Nat),\n      N ≤ n →\n        p0 * ↑(Strip.count 5 n) + p1 * ↑(Strip.count 5 (n + 1)) + p2 * ↑(Strip.count 5 (n + 2)) +\n                        p3 * ↑(Strip.count 5 (n + 3)) +\n                      p4 * ↑(Strip.count 5 (n + 4)) +\n                    p5 * ↑(Strip.count 5 (n + 5)) +\n                  p6 * ↑(Strip.count 5 (n + 6)) +\n                p7 * ↑(Strip.count 5 (n + 7)) +\n              p8 * ↑(Strip.count 5 (n + 8)) +\n            p9 * ↑(Strip.count 5 (n + 9)) =\n          0) →\n    p0 = 0 ∧ p1 = 0 ∧ p2 = 0 ∧ p3 = 0 ∧ p4 = 0 ∧ p5 = 0 ∧ p6 = 0 ∧ p7 = 0 ∧ p8 = 0 ∧ p9 = 0",
+      "SixColumnBoards.recurrence": "∀ (n : Nat),\n  Strip.count 6 (n + 13) =\n    Strip.count 6 (n + 12) + 4 * Strip.count 6 (n + 9) + Strip.count 6 (n + 8) + 3 * Strip.count 6 (n + 7) +\n            6 * Strip.count 6 (n + 6) +\n          2 * Strip.count 6 (n + 4) +\n        4 * Strip.count 6 (n + 3) +\n      Strip.count 6 n",
+      "SixColumnBoards.initial": "List.map (Strip.count 6) (List.range 13) =\n  [1, 1, 1, 5, 10, 18, 32, 62, 118, 227, 439, 839, 1592]",
+      "SixColumnBoards.generating_function_coefficients": "∀ (n : Nat),\n  SixColumnBoards.positiveOf (Strip.count 6) n =\n    SixColumnBoards.shiftedOf (Strip.count 6) 1 n + 4 * SixColumnBoards.shiftedOf (Strip.count 6) 4 n +\n                  SixColumnBoards.shiftedOf (Strip.count 6) 5 n +\n                3 * SixColumnBoards.shiftedOf (Strip.count 6) 6 n +\n              6 * SixColumnBoards.shiftedOf (Strip.count 6) 7 n +\n            2 * SixColumnBoards.shiftedOf (Strip.count 6) 9 n +\n          4 * SixColumnBoards.shiftedOf (Strip.count 6) 10 n +\n        SixColumnBoards.shiftedOf (Strip.count 6) 13 n +\n      SixColumnBoards.numerator n",
+      "SixColumnBoards.eventual_shift_independence": "∀ (p0 p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 : Rat) (N : Nat),\n  (∀ (n : Nat),\n      N ≤ n →\n        p0 * ↑(Strip.count 6 n) + p1 * ↑(Strip.count 6 (n + 1)) + p2 * ↑(Strip.count 6 (n + 2)) +\n                              p3 * ↑(Strip.count 6 (n + 3)) +\n                            p4 * ↑(Strip.count 6 (n + 4)) +\n                          p5 * ↑(Strip.count 6 (n + 5)) +\n                        p6 * ↑(Strip.count 6 (n + 6)) +\n                      p7 * ↑(Strip.count 6 (n + 7)) +\n                    p8 * ↑(Strip.count 6 (n + 8)) +\n                  p9 * ↑(Strip.count 6 (n + 9)) +\n                p10 * ↑(Strip.count 6 (n + 10)) +\n              p11 * ↑(Strip.count 6 (n + 11)) +\n            p12 * ↑(Strip.count 6 (n + 12)) =\n          0) →\n    p0 = 0 ∧\n      p1 = 0 ∧ p2 = 0 ∧ p3 = 0 ∧ p4 = 0 ∧ p5 = 0 ∧ p6 = 0 ∧ p7 = 0 ∧ p8 = 0 ∧ p9 = 0 ∧ p10 = 0 ∧ p11 = 0 ∧ p12 = 0",
+      "Strip.Wheels.wheels_up_to_six": "∀ (w : Nat),\n  1 ≤ w →\n    w ≤ 6 →\n      ∀ (xs : List (Strip.Row w)),\n        Strip.legalFrom (Strip.blank w) (Strip.blank w) xs = true →\n          Strip.Wheels.allWindows (Strip.blank w :: Strip.blank w :: (xs ++ [Strip.blank w, Strip.blank w]))",
+      "Strip.Wheels.width_seven_failure": "∃ xs,\n  xs.length = 7 ∧\n    Strip.legalFrom (Strip.blank 7) (Strip.blank 7) xs = true ∧\n      ¬Strip.Wheels.allWindows (Strip.blank 7 :: Strip.blank 7 :: (xs ++ [Strip.blank 7, Strip.blank 7]))"
+    },
+    "map_sha256": "ffd770b15f29824b17b7936708b038299871705b029256dc3d3bb0bb471716bc",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 422,
+      "edges": 1702,
+      "external_refs": 352,
+      "modules": 10
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 179
+    },
+    "external": {
+      "Init.Prelude": 127,
+      "Init.Data": 94,
+      "Init.Grind": 47,
+      "Init.Omega": 38,
+      "Init.SimpLemmas": 21,
+      "Init.Core": 16,
+      "Init.GetElem": 4,
+      "Init.GrindInstances": 3,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796320858691,
+  "done_at": 1796321049900,
+  "title": "Wheel decomposition and minimal recurrences for triangular-lattice strips",
+  "about": "Checks the degree-three-or-six rule on actual boards, the unique wheel cover through width six, its width-seven obstruction, and the order-ten and order-thirteen counting formulas.",
+  "progress": "{\"files\":5,\"at\":1796320986579,\"prev\":null}",
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

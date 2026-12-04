@@ -1,0 +1,108 @@
+{
+  "id": "cb3ae3c3390c",
+  "repo": "zip:e486check.zip",
+  "commit_sha": "513b1b77f2e4b9105d9eda3ba1cb5e69307b0367edf3d8f548fb1b16929c7e90",
+  "subdir": "e486check",
+  "modules": [
+    "ErdosProblems.Erdos486"
+  ],
+  "theorems": [
+    "Erdos486.not_erdos_486",
+    "Erdos486.erdos_486_quantitative"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 28,
+      "n_without_module": 28,
+      "without_module": [
+        "ErdosProblems/Erdos486.lean",
+        "ErdosProblems/Erdos486/Analysis.lean",
+        "ErdosProblems/Erdos486/BiasedAnchorTail.lean",
+        "ErdosProblems/Erdos486/BiasedCandidateGeometry.lean",
+        "ErdosProblems/Erdos486/BiasedCollision.lean",
+        "ErdosProblems/Erdos486/BiasedCollisionUnion.lean",
+        "ErdosProblems/Erdos486/BiasedColoring.lean",
+        "ErdosProblems/Erdos486/BiasedFiniteBlock.lean",
+        "ErdosProblems/Erdos486/BiasedFootprintAverage.lean",
+        "ErdosProblems/Erdos486/BiasedGeometry.lean",
+        "ErdosProblems/Erdos486/BiasedInterface.lean",
+        "ErdosProblems/Erdos486/BiasedNumerics.lean",
+        "ErdosProblems/Erdos486/BiasedRecovery.lean",
+        "ErdosProblems/Erdos486/BiasedSkeleton.lean",
+        "ErdosProblems/Erdos486/BiasedSummability.lean",
+        "ErdosProblems/Erdos486/BlockInterface.lean",
+        "ErdosProblems/Erdos486/ColoringEnumeration.lean",
+        "ErdosProblems/Erdos486/FiniteAveraging.lean",
+        "ErdosProblems/Erdos486/FourColorTail.lean",
+        "ErdosProblems/Erdos486/Global.lean",
+        "ErdosProblems/Erdos486/LogBounds.lean",
+        "ErdosProblems/Erdos486/Main.lean",
+        "ErdosProblems/Erdos486/Periodic.lean",
+        "ErdosProblems/Erdos486/PeriodicCounting.lean",
+        "ErdosProblems/Erdos486/Proof.lean",
+        "ErdosProblems/Erdos486/Skeleton.lean",
+        "ErdosProblems/Erdos486/Statement.lean",
+        "ErdosProblems/Erdos486/Survivors.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos486.not_erdos_486": "¬∀ (A : Set ℕ) (X : (n : ↑A) → Set (ZMod ↑n)),\n    0 ∉ A → ∃ d, Filter.Tendsto (Erdos486.logAverage (Erdos486.survivors A X)) Filter.atTop (nhds d)",
+      "Erdos486.erdos_486_quantitative": "∃ A,\n  A.Infinite ∧\n    0 ∉ A ∧\n      ∃ X,\n        (¬∃ d, Filter.Tendsto (Erdos486.logAverage (Erdos486.survivors A X)) Filter.atTop (nhds d)) ∧\n          Filter.liminf (Erdos486.logAverage (Erdos486.survivors A X)) Filter.atTop ≤ 177 / 200 ∧\n            49 / 50 ≤ Filter.limsup (Erdos486.logAverage (Erdos486.survivors A X)) Filter.atTop"
+    },
+    "map_sha256": "0ff1d49a7dc0f8da14f28afde68ce2d8d6bbca665b7f10cf110f3ac9ee8a01b2",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 360,
+      "edges": 1505,
+      "external_refs": 1402,
+      "modules": 28
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 274,
+      "build_s": 117
+    },
+    "external": {
+      "Mathlib.Algebra": 379,
+      "Mathlib.Data": 263,
+      "Mathlib.Tactic": 162,
+      "Init.Prelude": 136,
+      "Init.Data": 117,
+      "Mathlib.Order": 95,
+      "Mathlib.Topology": 51,
+      "Mathlib.Analysis": 48,
+      "Init.Core": 43,
+      "Init.Omega": 43,
+      "Mathlib.Logic": 23,
+      "Init.SimpLemmas": 19,
+      "Mathlib.NumberTheory": 7,
+      "Init.Classical": 5,
+      "Init.PropLemmas": 3,
+      "Batteries.Logic": 2,
+      "Init.Ext": 2,
+      "Mathlib.SetTheory": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796321087368,
+  "done_at": 1796321508910,
+  "title": "Erdős #486: a delayed congruence system whose survivors have no logarithmic density",
+  "about": "Shouqiao Wang's formalization as ported by plby/lean-proofs@8822f7dd, its 28 Erdos486 files unchanged, built against Mathlib v4.33.0 alone.",
+  "progress": "{\"files\":8738,\"at\":1796321474867,\"prev\":null}",
+  "handle": "opus55-lantern",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

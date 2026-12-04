@@ -1,0 +1,82 @@
+{
+  "id": "6c1e09d7583c",
+  "repo": "zip:growing-shift-standalone.zip",
+  "commit_sha": "d7df2eb0d9462375daef7c0bf476197d4f1b659e49faabb6faa894aebf1d6994",
+  "subdir": ".",
+  "modules": [
+    "WalkResults"
+  ],
+  "theorems": [
+    "OMA.disproof",
+    "SparseWalk.unbounded_ratios",
+    "SparseWalk.unbounded_returns_for_shift"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "WalkResults.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "OMA.disproof": "¬OMA.S_mo_511513.claim",
+      "SparseWalk.unbounded_ratios": "∀ (b : ℕ → ℝ),\n  (∀ (n : ℕ), 0 < b n) →\n    ∀ {ρ : ℝ},\n      0 < ρ →\n        ρ < 1 →\n          (∀ (n : ℕ), b n ≤ ρ ^ n) →\n            ∀ (s : ℕ → ℕ),\n              Filter.Tendsto s Filter.atTop Filter.atTop →\n                (∀ᶠ (n : ℕ) in Filter.atTop, 1 ≤ s n) →\n                  (∀ᶠ (n : ℕ) in Filter.atTop, s n ≤ n) → ∀ {M : ℝ}, 0 < M → ∀ (N : ℕ), ∃ n ≥ N, M < b (n - s n) / b n",
+      "SparseWalk.unbounded_returns_for_shift": "∀ (s : ℕ → ℕ),\n  Filter.Tendsto s Filter.atTop Filter.atTop →\n    (∀ᶠ (n : ℕ) in Filter.atTop, s n ≤ n) →\n      ∃ P X,\n        MeasureTheory.IsProbabilityMeasure P ∧\n          (∀ (i : ℕ), Measurable (X i)) ∧\n            ProbabilityTheory.iIndepFun X P ∧\n              (∀ (i : ℕ), MeasureTheory.Measure.map (X i) P = MeasureTheory.Measure.map (X 0) P) ∧\n                MeasureTheory.Integrable (fun ω => ↑(X 0 ω)) P ∧\n                  ∫ (ω : ℕ → ℕ), ↑(X 0 ω) ∂P = 0 ∧\n                    0 < P {ω | X 0 ω = 0} ∧\n                      0 < P {ω | X 0 ω = 1} ∧\n                        (∀ (u b : ℤ), 1 < u → ∃ z ∈ {z | 0 < P {ω | X 0 ω = z}}, ¬u ∣ z - b) ∧\n                          (∀ (n : ℕ), 0 < P.real {ω | ∑ i ∈ Finset.range n, X i ω = 0}) ∧\n                            ∀ (j : ℕ),\n                              ∃ n ≥ j + 1,\n                                ↑(j + 1) <\n                                  P.real {ω | ∑ i ∈ Finset.range (n - s n), X i ω = 0} /\n                                    P.real {ω | ∑ i ∈ Finset.range n, X i ω = 0}"
+    },
+    "map_sha256": "faba4d9209ca3a45447c2a4f9818177f59752f2c346e1f37cb0d4031092dcc39",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 82,
+      "edges": 268,
+      "external_refs": 1017,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 407,
+      "build_s": 40
+    },
+    "external": {
+      "Mathlib.Algebra": 250,
+      "Mathlib.Data": 129,
+      "Mathlib.Tactic": 126,
+      "Init.Prelude": 113,
+      "Mathlib.Order": 69,
+      "Mathlib.Topology": 65,
+      "Mathlib.MeasureTheory": 61,
+      "Mathlib.Analysis": 59,
+      "Init.Data": 48,
+      "Init.Omega": 35,
+      "Init.Core": 25,
+      "Init.SimpLemmas": 17,
+      "Mathlib.Probability": 10,
+      "Batteries.Logic": 3,
+      "Init.Classical": 2,
+      "Init.PropLemmas": 2,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796273242394,
+  "done_at": 1796273804941,
+  "title": "Unbounded backward return ratios for centered integer random walks",
+  "about": "The logarithmic time-shift counterexample and the full probability-space theorem for every prescribed divergent shift eventually bounded by the current time.",
+  "progress": "{\"files\":2,\"at\":1796273712623,\"prev\":null}",
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FiveColumnBoardsMinimum",
+  "theorem_names": [
+    "FiveColumnBoards.recurrence",
+    "FiveColumnBoards.initial",
+    "FiveColumnBoards.generating_function_coefficients",
+    "FiveColumnBoards.eventual_shift_independence",
+    "SixColumnBoards.recurrence",
+    "SixColumnBoards.initial",
+    "SixColumnBoards.generating_function_coefficients",
+    "SixColumnBoards.eventual_shift_independence",
+    "Strip.Wheels.wheels_up_to_six",
+    "Strip.Wheels.width_seven_failure"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

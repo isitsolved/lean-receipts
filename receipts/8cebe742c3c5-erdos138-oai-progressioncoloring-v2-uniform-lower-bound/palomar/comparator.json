@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.Combinatorics.ProgressionColoring.Main",
+  "theorem_names": [
+    "OAI.QuantitativeVanDerWaerden.uniform_lower_bound",
+    "OAI.QuantitativeVanDerWaerden.kthRoot_tendsto",
+    "OAI.QuantitativeVanDerWaerden.exists_uniform_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

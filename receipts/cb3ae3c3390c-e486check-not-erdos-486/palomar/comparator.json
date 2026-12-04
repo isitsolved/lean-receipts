@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ErdosProblems.Erdos486",
+  "theorem_names": [
+    "Erdos486.not_erdos_486",
+    "Erdos486.erdos_486_quantitative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

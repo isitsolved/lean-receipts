@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Kuske2008SigmaNGaifman",
+  "theorem_names": [
+    "OpenMath.Kuske2008SigmaNGaifman.sanity_sigma0_locality_holds",
+    "OpenMath.Kuske2008SigmaNGaifman.sanity_small_La_regime",
+    "AlgorithmicMethodSmallFieldPrgR1.not_conjecture_galoisField",
+    "AlgorithmicMethodSmallFieldPrgR1.not_conjecture_algorithmic_method_small_field_prg_r1",
+    "OpenMath.Salamon2009SeriesParallelSlowdown.sanity_Z2_satisfies_four_thirds",
+    "OpenMath.Salamon2009SeriesParallelSlowdown.sanity_Z_makespan_lt_sp_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

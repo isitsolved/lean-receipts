@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RankBijection",
+  "theorem_names": [
+    "SplitSandpile.height_wtopple_bijection",
+    "SplitSandpile.wave_preserving_bijection"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

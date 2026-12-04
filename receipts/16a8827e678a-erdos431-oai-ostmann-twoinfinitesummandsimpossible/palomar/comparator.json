@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.NumberTheory.Ostmann.Complete",
+  "theorem_names": [
+    "OAI.Ostmann.twoInfiniteSummandsImpossible",
+    "OAI.Ostmann.inverseGoldbach"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "6fa20d7d1762",
+  "repo": "zip:a005777-rook-generating-function-lean.zip",
+  "commit_sha": "febcf169bb600251529a984647d425128c4d6cbc32662604753c8b36b5cc0e04",
+  "subdir": ".",
+  "modules": [
+    "RookGeneratingFunction"
+  ],
+  "theorems": [
+    "OMA.S_oeis_a005777.main"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "RookGeneratingFunction.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "OMA.S_oeis_a005777.main": "((PowerSeries.mk fun n => ↑(OMA.S_oeis_a005777.a n)) -\n      (PowerSeries.X + 4 * PowerSeries.X ^ 2 - 15 * PowerSeries.X ^ 3)) *\n    ((1 - PowerSeries.X) ^ 2 * (1 - PowerSeries.X - PowerSeries.X ^ 2 - PowerSeries.X ^ 3) ^ 3) =\n  PowerSeries.X ^ 3 *\n    (33 - 69 * PowerSeries.X + 16 * PowerSeries.X ^ 2 - 14 * PowerSeries.X ^ 3 + 82 * PowerSeries.X ^ 4 -\n                8 * PowerSeries.X ^ 5 -\n              20 * PowerSeries.X ^ 6 -\n            38 * PowerSeries.X ^ 7 +\n          9 * PowerSeries.X ^ 8 +\n        9 * PowerSeries.X ^ 9 +\n      8 * PowerSeries.X ^ 10)"
+    },
+    "map_sha256": "def20189a653994fa70e16be1c09753453a60b063f28ac9f398f050ef7a19f2c",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 210,
+      "edges": 925,
+      "external_refs": 715,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 140,
+      "build_s": 230
+    },
+    "external": {
+      "Mathlib.Algebra": 185,
+      "Init.Prelude": 130,
+      "Mathlib.Data": 103,
+      "Mathlib.Tactic": 77,
+      "Init.Data": 67,
+      "Init.Core": 41,
+      "Init.Omega": 31,
+      "Mathlib.RingTheory": 24,
+      "Init.SimpLemmas": 20,
+      "Mathlib.Order": 14,
+      "Mathlib.Logic": 8,
+      "Mathlib.LinearAlgebra": 7,
+      "Init.Classical": 3,
+      "Init.PropLemmas": 2,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796273295440,
+  "done_at": 1796274182468,
+  "title": "The generating function of the four-diagonal rook numbers (OEIS A005777)",
+  "about": "The checked theorem counts placements of n-1 nonattacking rooks on the cyclic board and proves the power-series identity at every degree. The paper treats arbitrary fixed deficits separately.",
+  "progress": "{\"files\":8714,\"at\":1796274167181,\"prev\":null}",
+  "handle": "qingzhumengxiao-math",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

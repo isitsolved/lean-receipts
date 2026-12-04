@@ -1,0 +1,23 @@
+name = "Erdos520Check"
+version = "0.1.0"
+defaultTargets = ["ErdosProblems", "PrimeNumberTheoremAnd"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.0"
+
+[[lean_lib]]
+name = "ErdosProblems"
+roots = ["ErdosProblems.Erdos520"]
+globs = ["ErdosProblems.Erdos520", "ErdosProblems.Erdos49.+", "ErdosProblems.Erdos896.+"]
+
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+globs = ["PrimeNumberTheoremAnd.+"]

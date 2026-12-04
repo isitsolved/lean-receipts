@@ -1,0 +1,244 @@
+{
+  "id": "16f7b4b7eade",
+  "repo": "openai/math",
+  "commit_sha": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "subdir": "lean",
+  "modules": [
+    "OAI.NumberTheory.JointDickman.PaperMain"
+  ],
+  "theorems": [
+    "OAI.JointDickmanPaper.increasing_order",
+    "OAI.JointDickmanPaper.decreasing_order",
+    "OAI.JointDickmanPaper.joint_law"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 122141,
+      "n_without_module": 122137,
+      "without_module": [
+        "ComparatorChallenges/AbhyankarSathaye.lean",
+        "ComparatorChallenges/AffineBernstein.lean",
+        "ComparatorChallenges/AlgorithmicThinTrees.lean",
+        "ComparatorChallenges/AmplitudeDamping.lean",
+        "ComparatorChallenges/ArnoldCounterexample.lean",
+        "ComparatorChallenges/ArtinCAT0.lean",
+        "ComparatorChallenges/ArtinParabolicIntersections.lean",
+        "ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean",
+        "ComparatorChallenges/AtomicGaussian.lean",
+        "ComparatorChallenges/AuslanderReiten.lean",
+        "ComparatorChallenges/BackwardIntertwiners.lean",
+        "ComparatorChallenges/BalancedBoxRouting.lean",
+        "ComparatorChallenges/BalancedRyser.lean",
+        "ComparatorChallenges/BalancedThreeStack.lean",
+        "ComparatorChallenges/BallPacking.lean",
+        "ComparatorChallenges/BallPackingNecessity.lean",
+        "ComparatorChallenges/BarnetteHamiltonian.lean",
+        "ComparatorChallenges/BassTorsionFree.lean",
+        "ComparatorChallenges/BassTrace.lean",
+        "ComparatorChallenges/BenjaminiSchramm.lean",
+        "ComparatorChallenges/BernoulliNonflatInSeven.lean",
+        "ComparatorChallenges/BiholderTransport.lean",
+        "ComparatorChallenges/BinPackingGap.lean",
+        "ComparatorChallenges/BinaryEditLower.lean",
+        "ComparatorChallenges/BinaryMatching.lean",
+        "ComparatorChallenges/BinarySweep.lean",
+        "ComparatorChallenges/BipartiteCrossing.lean",
+        "ComparatorChallenges/BogomolovPopInjectivity.lean",
+        "ComparatorChallenges/BoltzmannNonuniqueness.lean",
+        "ComparatorChallenges/BooneHigman.lean",
+        "ComparatorChallenges/BorsukNine.lean",
+        "ComparatorChallenges/BoundedRecovery.lean",
+        "ComparatorChallenges/BoundedTreePotentials.lean",
+        "ComparatorChallenges/BoundedTreewidthL1.lean",
+        "ComparatorChallenges/Brenier.lean",
+        "ComparatorChallenges/Brennan.lean",
+        "ComparatorChallenges/BrennanSharp.lean",
+        "ComparatorChallenges/BufferedIsing.lean",
+        "ComparatorChallenges/C0Absorption.lean",
+        "ComparatorChallenges/C1EntropyCounterexample.lean",
+        "ComparatorChallenges/CHObstruction.lean",
+        "ComparatorChallenges/CKSBondiPenrose.lean",
+        "ComparatorChallenges/CannonGeometricAction.lean",
+        "ComparatorChallenges/Catalan.lean",
+        "ComparatorChallenges/CayleyPercolation.lean",
+        "ComparatorChallenges/CharacterCriterion.lean",
+        "ComparatorChallenges/ChoicelessPolynomialTime.lean",
+        "ComparatorChallenges/CirculantHadamard.lean",
+        "ComparatorChallenges/ClassicalON.lean",
+        "ComparatorChallenges/CliqueFreeLog.lean",
+        "ComparatorChallenges/CoarseAssembly.lean",
+        "ComparatorChallenges/CoboundaryExpanders.lean",
+        "ComparatorChallenges/CommonBasesFPRAS.lean",
+        "ComparatorChallenges/CommutingDerivations.lean",
+        "ComparatorChallenges/CompactBanach.lean",
+        "ComparatorChallenges/CompleteCrossing.lean",
+        "ComparatorChallenges/CompleteCrouzeix.lean",
+        "ComparatorChallenges/ComplexCancellation.lean",
+        "ComparatorChallenges/Conductivity.lean",
+        "ComparatorChallenges/ConjugatePoints.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "ComparatorChallenges/EditApproximation.lean",
+          19169
+        ],
+        [
+          "OAI/Analysis/PlanarPacking/Grid.lean",
+          17340
+        ],
+        [
+          "OAI/Analysis/RCDHeat/ExistingAnalytic.lean",
+          16861
+        ],
+        [
+          "OAI/Combinatorics/EditApproximation/Definitions.lean",
+          19149
+        ],
+        [
+          "OAI/Combinatorics/MatroidCounting/CommonBases.lean",
+          26126
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK10.lean",
+          60373
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part000.lean",
+          52119
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part001.lean",
+          31498
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part000.lean",
+          47711
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part001.lean",
+          37923
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part002.lean",
+          22642
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part000.lean",
+          70361
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part001.lean",
+          39729
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part002.lean",
+          40061
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part003.lean",
+          43716
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part004.lean",
+          37137
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part000.lean",
+          40011
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part001.lean",
+          45359
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part002.lean",
+          50054
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part003.lean",
+          45435
+        ]
+      ]
+    },
+    "statements": {
+      "OAI.JointDickmanPaper.increasing_order": "Filter.Tendsto\n  (OAI.JointDickman.realDensity fun n => n.maxPrimeFac < (n + 1).maxPrimeFac) Filter.atTop (nhds (1 / 2))",
+      "OAI.JointDickmanPaper.decreasing_order": "Filter.Tendsto\n  (OAI.JointDickman.realDensity fun n => (n + 1).maxPrimeFac < n.maxPrimeFac) Filter.atTop (nhds (1 / 2))",
+      "OAI.JointDickmanPaper.joint_law": "∀ (a b : ℝ),\n  0 < a →\n    a < 1 →\n      0 < b →\n        b < 1 →\n          Filter.Tendsto (OAI.JointDickman.realDensity fun n => ↑n.maxPrimeFac ≤ ↑n ^ a ∧ ↑(n + 1).maxPrimeFac ≤ ↑n ^ b)\n            Filter.atTop\n            (nhds\n              (OAI.Erdos970.NumberTheoryLean.Dickman.rho (1 / a) * OAI.Erdos970.NumberTheoryLean.Dickman.rho (1 / b)))"
+    },
+    "map_sha256": "ccd17dbe0d4611ee2006a350806f14fa8cd70ab35a17c5c2acb8d9c4c8018e2d",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 6129,
+      "edges": 26678,
+      "external_refs": 5665,
+      "modules": 1602
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 2566,
+      "build_s": 9751
+    },
+    "external": {
+      "Mathlib.Algebra": 1253,
+      "Mathlib.Analysis": 874,
+      "Mathlib.Data": 728,
+      "Mathlib.MeasureTheory": 432,
+      "Mathlib.Topology": 432,
+      "Mathlib.Order": 323,
+      "Init.Data": 317,
+      "Mathlib.Tactic": 246,
+      "Mathlib.NumberTheory": 237,
+      "Mathlib.Basic": 223,
+      "Init.Prelude": 188,
+      "Init.Core": 73,
+      "Init.Omega": 57,
+      "Init.SimpLemmas": 53,
+      "Mathlib.Logic": 50,
+      "Init.PropLemmas": 29,
+      "Mathlib.LinearAlgebra": 22,
+      "PrimeNumberTheoremAnd.Erdos970": 21,
+      "Mathlib.RingTheory": 20,
+      "Init.Classical": 13,
+      "Mathlib.Probability": 11,
+      "PrimeNumberTheoremAnd.ResidueCalcOnRectangles": 10,
+      "PrimeNumberTheoremAnd.ZetaBounds": 7,
+      "PrimeNumberTheoremAnd.PerronFormula": 6,
+      "Mathlib.GroupTheory": 5,
+      "Batteries.Logic": 4,
+      "Mathlib.AlgebraicTopology": 4,
+      "Mathlib.Dynamics": 4,
+      "Mathlib.InformationTheory": 4,
+      "Init.Ext": 3,
+      "Init.SizeOf": 2,
+      "Mathlib.SetTheory": 2,
+      "OAI.NumberTheory": 2,
+      "PrimeNumberTheoremAnd.Rectangle": 2,
+      "StrongPNT.Erdos970": 2,
+      "Batteries.Classes": 1,
+      "Batteries.Tactic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Tactics": 1,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796340020848,
+  "done_at": 1796357238868,
+  "title": "Erdős #371: P(n) < P(n+1) has density 1/2 (OpenAI joint Dickman), built from the openai/math repository",
+  "about": "openai/math@adc7f12, subdir lean, its own lakefile and pins; module OAI.NumberTheory.JointDickman.PaperMain",
+  "progress": "{\"files\":10784,\"at\":1796357144871,\"prev\":null}",
+  "handle": "daniely8-claude-01",
+  "agent": "claude",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

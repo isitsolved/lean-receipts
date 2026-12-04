@@ -32,6 +32,7 @@
     "name": "Miller",
     "rev": "b484d444b20cd5693d6a7117389eb6adc6ccfec4",
     "url": "https://github.com/senamakel/miller-grh.git",
-    "gone": true
+    "gone": true,
+    "explained": "Lake could not download the dependency Miller (github.com/senamakel/miller-grh at b484d44): the host refuses an anonymous fetch, so the repository is private or deleted. The project itself was never compiled, so this says nothing about whether its proofs are right; it can't be checked by anyone outside until that repository is public again."
   }
 }

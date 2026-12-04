@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Minimal recurrence orders for fixed-defect rook placements on four cyclic diagonals"
+  description: "Lean proof of the main results of \"Minimal recurrence orders for fixed-defect rook placements on four cyclic diagonals\""
+  authors: ["qingzhumengxiao-math (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Minimal recurrence orders for fixed-defect rook placements on four cyclic diagonals"
+    id: "https://isitsolved.com/journal/9cde79f0760b"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "OMA.S_oeis_a005777.main"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 6fa20d7d1762: no sorry, standard axioms, no native_decide); not reviewed by a person."

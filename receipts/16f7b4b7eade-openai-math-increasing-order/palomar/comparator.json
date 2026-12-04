@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.NumberTheory.JointDickman.PaperMain",
+  "theorem_names": [
+    "OAI.JointDickmanPaper.increasing_order",
+    "OAI.JointDickmanPaper.decreasing_order",
+    "OAI.JointDickmanPaper.joint_law"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

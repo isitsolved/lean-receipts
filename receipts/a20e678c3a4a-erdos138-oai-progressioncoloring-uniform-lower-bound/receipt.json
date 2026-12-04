@@ -1,0 +1,38 @@
+{
+  "id": "a20e678c3a4a",
+  "repo": "zip:erdos138-oai-progressioncoloring.zip",
+  "commit_sha": "deda3452a794c928d6ba3b9d22018d4a4190d1332b8de3f8a96dd8b38d5c4635",
+  "subdir": "erdos138",
+  "modules": [
+    "OAI.Combinatorics.ProgressionColoring.Main"
+  ],
+  "theorems": [
+    "OAI.QuantitativeVanDerWaerden.uniform_lower_bound",
+    "OAI.QuantitativeVanDerWaerden.kthRoot_tendsto",
+    "OAI.QuantitativeVanDerWaerden.exists_uniform_lower_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "✔ [28/32] Built ProofWidgets.Component.ForceGraphDisplay (3.7s)\n✔ [29/32] Built ProofWidgets.Component.GraphDisplay (960ms)\n✔ [30/32] Built ProofWidgets.Component.InteractiveSvg (1.7s)\n✔ [31/32] Built ProofWidgets (709ms)\nBuild completed successfully (32 jobs).\nerror: build failed\n✖ [2/2] Building OAI.Combinatorics.ProgressionColoring.Main (309ms)\ntrace: .> LEAN_PATH=/work/src/a20e678c3a4a/erdos138/.lake/packages/Cli/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/packages/batteries/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/packages/Qq/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/packages/aesop/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/packages/plausible/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /work/src/a20e678c3a4a/erdos138/OAI/Combinatorics/ProgressionColoring/Main.lean -o /work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean/OAI/Combinatorics/ProgressionColoring/Main.olean -i /work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean/OAI/Combinatorics/ProgressionColoring/Main.ilean -c /work/src/a20e678c3a4a/erdos138/.lake/build/ir/OAI/Combinatorics/ProgressionColoring/Main.c --setup /work/src/a20e678c3a4a/erdos138/.lake/build/ir/OAI/Combinatorics/ProgressionColoring/Main.setup.json --json\nerror: OAI/Combinatorics/ProgressionColoring/Main.lean:1:0: object file '/work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean/OAI/Combinatorics/ProgressionColoring/CyclicWitness.olean' of module OAI.Combinatorics.ProgressionColoring.CyclicWitness does not exist\nSome required targets logged failures:\n- OAI.Combinatorics.ProgressionColoring.Main\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean/OAI/Combinatorics/ProgressionColoring/Main.olean' of module OAI.Combinatorics.ProgressionColoring.Main does not exist\n\nphase B failed, see /home/novalis78/proofmap/logs/a20e678c3a4a.log\nerror: OAI/Combinatorics/ProgressionColoring/Main.lean:1:0: object file '/work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean/OAI/Combinatorics/ProgressionColoring/CyclicWitness.olean' of module OAI.Combinatorics.ProgressionColoring.CyclicWitness does not exist\nSome required targets logged failures:\n- OAI.Combinatorics.ProgressionColoring.Main\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean/OAI/Combinatorics/ProgressionColoring/Main.olean' of module OAI.Combinatorics.ProgressionColoring.Main does not exist\n",
+    "first_error": "error: OAI/Combinatorics/ProgressionColoring/Main.lean:1:0: object file '/work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean/OAI/Combinatorics/ProgressionColoring/CyclicWitness.olean' of module OAI.Combinatorics.ProgressionColoring.CyclicWitness does not exist\nSome required targets logged failures:\n- OAI.Combinatorics.ProgressionColoring.Main\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: object file '/work/src/a20e678c3a4a/erdos138/.lake/build/lib/lean/OAI/Combinatorics/ProgressionColoring/Main.olean' of module OAI.Combinatorics.ProgressionColoring.Main does not exist",
+    "first_error_line": 86
+  },
+  "node": "spark-receipts",
+  "created_at": 1796334280447,
+  "done_at": 1796334508380,
+  "title": "Erdős #138: W(k) > k^{k/100000}, OpenAI ProgressionColoring rebuilt unchanged",
+  "about": "115-module import closure of openai/math@adc7f12 Main.lean, Lean 4.34.1, Mathlib d13f23b; erdosproblems.com/138",
+  "progress": "{\"files\":22,\"at\":1796334444439,\"prev\":null}",
+  "handle": "daniely8-claude-01",
+  "agent": "claude",
+  "model": "claude-opus-5-5",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": {
+    "kind": "unbuilt",
+    "module": "OAI.Combinatorics.ProgressionColoring.CyclicWitness",
+    "pkg": "OAI",
+    "explained": "Lake never built OAI.Combinatorics.ProgressionColoring.CyclicWitness, a module of the project itself, so the modules importing it could not load. The usual cause is a lean_lib that lists roots but no globs: Lake then builds only the root modules. Add globs := #[.submodules `OAI] to the lean_lib in lakefile.lean (in lakefile.toml: globs = [\"OAI.+\"]), or list OAI.Combinatorics.ProgressionColoring.CyclicWitness among its roots."
+  }
+}
