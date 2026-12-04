@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Gwynne2013W2NotUck",
+  "theorem_names": [
+    "OpenMath.Gwynne2013W2NotUck.sanity_F_exact_hardness_and_whardness",
+    "OpenMath.Gwynne2013W2NotUck.sanity_inU_zero_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

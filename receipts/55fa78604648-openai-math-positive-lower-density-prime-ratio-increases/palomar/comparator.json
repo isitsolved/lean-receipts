@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.NumberTheory.PrimeGaps.RatioCorollary",
+  "theorem_names": [
+    "OAI.Problem344.positive_lower_density_prime_ratio_increases",
+    "OAI.Erdos970.Erdos970Final.erdos_970_quadratic",
+    "OAI.GaussianMoat.fullMain",
+    "OAI.AsymptoticallyMinimalLittlewood.main"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

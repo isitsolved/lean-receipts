@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Research.SparseAsymptotic",
+  "theorem_names": [
+    "Research.erdos1188_loglog_ratio_tendsto_one"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

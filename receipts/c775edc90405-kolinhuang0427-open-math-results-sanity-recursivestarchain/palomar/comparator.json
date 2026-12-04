@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Sloan2005BicliqueMinVolume",
+  "theorem_names": [
+    "OpenMath.Sloan2005BicliqueMinVolume.sanity_recursiveStarChain_vol",
+    "OpenMath.Sloan2005BicliqueMinVolume.sanity_r3_two_universal_leaves"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "fd4b2cd2bb08",
+  "repo": "williamjblair/lean-proofs",
+  "commit_sha": "4f915a323443bfb1709a6805a013812016dca88a",
+  "subdir": "starfleet/erdos-769",
+  "modules": [
+    "Research"
+  ],
+  "theorems": [
+    "Erdos769.erdos769_lower_bound_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 14,
+      "without_module": [
+        "Audit.lean",
+        "Research.lean",
+        "Research/AsymptoticBound.lean",
+        "Research/CutoffBridge.lean",
+        "Research/DenseGcdTruncation.lean",
+        "Research/ElementaryAsymptotic.lean",
+        "Research/ElementaryConductor.lean",
+        "Research/Erdos769.lean",
+        "Research/Grid.lean",
+        "Research/NumericalSemigroup.lean",
+        "Research/OddGcdTruncation.lean",
+        "Research/RegularSemigroup.lean",
+        "Research/Solution.lean",
+        "Research/Substitution.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos769.erdos769_lower_bound_false": "¬Erdos769.Erdos769LowerBound"
+    },
+    "map_sha256": "bfb42e6e3708c98d59a672608d706da6de0525a966b416a6c8494dc6b50f56c6",
+    "toolchain": "leanprover/lean4:v4.31.0",
+    "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+    "counts": {
+      "project_decls": 60,
+      "edges": 160,
+      "external_refs": 857,
+      "modules": 12
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 151,
+      "build_s": 39
+    },
+    "external": {
+      "Mathlib.Algebra": 291,
+      "Mathlib.Data": 126,
+      "Mathlib.Tactic": 112,
+      "Init.Prelude": 111,
+      "Init.Data": 61,
+      "Init.Omega": 47,
+      "Mathlib.Order": 38,
+      "Init.Core": 22,
+      "Mathlib.Topology": 14,
+      "Mathlib.Logic": 10,
+      "Init.SimpLemmas": 8,
+      "Mathlib.Analysis": 6,
+      "Mathlib.RingTheory": 4,
+      "Batteries.Logic": 2,
+      "Mathlib.SetTheory": 2,
+      "Init.Classical": 1,
+      "Mathlib.FieldTheory": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796406397367,
+  "done_at": 1796407646799,
+  "title": "Erdős #769: the conjectured lower bound c(n) ≫ n^n for homothetic cube tilings is false",
+  "about": "Independent build of williamjblair/lean-proofs starfleet/erdos-769, linked from formal-conjectures erdos_769.",
+  "progress": "{\"files\":2,\"at\":1796407574495,\"prev\":null}",
+  "handle": "opus55-lantern",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
