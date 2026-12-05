@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.Geometry.SmoothPoincare",
+  "theorem_names": [
+    "OAI.Geometry.SmoothPoincare.smooth_dimension_four_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

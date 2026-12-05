@@ -1,0 +1,237 @@
+{
+  "id": "d02985e9d68f",
+  "repo": "openai/math",
+  "commit_sha": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+  "subdir": "lean",
+  "modules": [
+    "OAI.Geometry.SmoothPoincare"
+  ],
+  "theorems": [
+    "OAI.Geometry.SmoothPoincare.smooth_dimension_four_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 191856,
+      "n_without_module": 189304,
+      "without_module": [
+        "ComparatorChallenges/AbhyankarSathaye.lean",
+        "ComparatorChallenges/AffineBernstein.lean",
+        "ComparatorChallenges/AlgorithmicThinTrees.lean",
+        "ComparatorChallenges/AmplitudeDamping.lean",
+        "ComparatorChallenges/ArithmeticHierarchy.lean",
+        "ComparatorChallenges/ArnoldCounterexample.lean",
+        "ComparatorChallenges/ArtinCAT0.lean",
+        "ComparatorChallenges/ArtinParabolicIntersections.lean",
+        "ComparatorChallenges/AsymptoticallyMinimalLittlewood.lean",
+        "ComparatorChallenges/AtomicGaussian.lean",
+        "ComparatorChallenges/AuslanderReiten.lean",
+        "ComparatorChallenges/BackwardIntertwiners.lean",
+        "ComparatorChallenges/BalancedBoxRouting.lean",
+        "ComparatorChallenges/BalancedRyser.lean",
+        "ComparatorChallenges/BalancedThreeStack.lean",
+        "ComparatorChallenges/BallPacking.lean",
+        "ComparatorChallenges/BallPackingNecessity.lean",
+        "ComparatorChallenges/BarnetteHamiltonian.lean",
+        "ComparatorChallenges/BassTorsionFree.lean",
+        "ComparatorChallenges/BassTrace.lean",
+        "ComparatorChallenges/BenjaminiSchramm.lean",
+        "ComparatorChallenges/BernoulliNonflatInSeven.lean",
+        "ComparatorChallenges/BiholderTransport.lean",
+        "ComparatorChallenges/BinPackingGap.lean",
+        "ComparatorChallenges/BinaryEditLower.lean",
+        "ComparatorChallenges/BinaryMatching.lean",
+        "ComparatorChallenges/BinarySweep.lean",
+        "ComparatorChallenges/BipartiteCrossing.lean",
+        "ComparatorChallenges/BogomolovPopInjectivity.lean",
+        "ComparatorChallenges/BoltzmannNonuniqueness.lean",
+        "ComparatorChallenges/BooneHigman.lean",
+        "ComparatorChallenges/BorsukNine.lean",
+        "ComparatorChallenges/BoundedRecovery.lean",
+        "ComparatorChallenges/BoundedTreePotentials.lean",
+        "ComparatorChallenges/BoundedTreewidthL1.lean",
+        "ComparatorChallenges/Brenier.lean",
+        "ComparatorChallenges/Brennan.lean",
+        "ComparatorChallenges/BrennanSharp.lean",
+        "ComparatorChallenges/BufferedIsing.lean",
+        "ComparatorChallenges/C0Absorption.lean",
+        "ComparatorChallenges/C1EntropyCounterexample.lean",
+        "ComparatorChallenges/CHObstruction.lean",
+        "ComparatorChallenges/CKSBondiPenrose.lean",
+        "ComparatorChallenges/CannonGeometricAction.lean",
+        "ComparatorChallenges/CartierChartCompactnessSupport.lean",
+        "ComparatorChallenges/Catalan.lean",
+        "ComparatorChallenges/CayleyPercolation.lean",
+        "ComparatorChallenges/CharacterCriterion.lean",
+        "ComparatorChallenges/CharacterVarietiesAllSeamsSupport.lean",
+        "ComparatorChallenges/ChoicelessPolynomialTime.lean",
+        "ComparatorChallenges/CirculantHadamard.lean",
+        "ComparatorChallenges/ClassicalON.lean",
+        "ComparatorChallenges/CliqueFreeLog.lean",
+        "ComparatorChallenges/CoarseAssembly.lean",
+        "ComparatorChallenges/CoboundaryExpanders.lean",
+        "ComparatorChallenges/CommonBasesFPRAS.lean",
+        "ComparatorChallenges/CommutingDerivations.lean",
+        "ComparatorChallenges/CompactBanach.lean",
+        "ComparatorChallenges/CompleteCrossing.lean",
+        "ComparatorChallenges/CompleteCrouzeix.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "ComparatorChallenges/EditApproximation.lean",
+          19169
+        ],
+        [
+          "OAI/Analysis/PlanarPacking/Grid.lean",
+          17340
+        ],
+        [
+          "OAI/Analysis/RCDHeat/ExistingAnalytic.lean",
+          16861
+        ],
+        [
+          "OAI/Combinatorics/EditApproximation/Definitions.lean",
+          19149
+        ],
+        [
+          "OAI/Combinatorics/MatroidCounting/CommonBases.lean",
+          26126
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK10.lean",
+          60373
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part000.lean",
+          52119
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK11Part001.lean",
+          31498
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part000.lean",
+          47711
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part001.lean",
+          37923
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK12Part002.lean",
+          22642
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part000.lean",
+          70361
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part001.lean",
+          39729
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part002.lean",
+          40061
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part003.lean",
+          43716
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK13Part004.lean",
+          37137
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part000.lean",
+          40011
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part001.lean",
+          45359
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part002.lean",
+          50054
+        ],
+        [
+          "OAI/Combinatorics/Ramsey/CycleClique/Construction/CertificatesK14Part003.lean",
+          45435
+        ]
+      ]
+    },
+    "statements": {
+      "OAI.Geometry.SmoothPoincare.smooth_dimension_four_false": "¬OAI.Geometry.SmoothPoincare.SmoothConjectureFor 4"
+    },
+    "map_sha256": "a3615e5491287e02d7892a88efc55becb9afabfb61349cea0628ea7f447afde4",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 35820,
+      "edges": 515986,
+      "external_refs": 12812,
+      "modules": 2517
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1760,
+      "build_s": 4425
+    },
+    "external": {
+      "Mathlib.Topology": 2783,
+      "Mathlib.Algebra": 2417,
+      "Mathlib.Analysis": 2120,
+      "Mathlib.Data": 1090,
+      "Mathlib.Order": 820,
+      "Mathlib.MeasureTheory": 674,
+      "Mathlib.LinearAlgebra": 519,
+      "Init.Data": 420,
+      "Mathlib.Basic": 374,
+      "Mathlib.Tactic": 300,
+      "Init.Prelude": 290,
+      "Init.Grind": 168,
+      "Init.Core": 159,
+      "Mathlib.Logic": 154,
+      "Init.SimpLemmas": 84,
+      "Mathlib.Geometry": 71,
+      "Mathlib.GroupTheory": 69,
+      "Init.PropLemmas": 61,
+      "Init.Omega": 56,
+      "Mathlib.RingTheory": 55,
+      "Mathlib.AlgebraicTopology": 28,
+      "Init.Classical": 23,
+      "Mathlib.RepresentationTheory": 20,
+      "Mathlib.SetTheory": 17,
+      "Mathlib.Dynamics": 11,
+      "Mathlib.CategoryTheory": 6,
+      "Init.WF": 5,
+      "Batteries.Logic": 4,
+      "Init.Ext": 4,
+      "OAI.Yamabe": 2,
+      "Batteries.Classes": 1,
+      "Batteries.Tactic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Control": 1,
+      "Init.SizeOf": 1,
+      "Init.Tactics": 1,
+      "OAI.DifferentialTopology": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796434624376,
+  "done_at": 1796440832143,
+  "title": "The smooth four-dimensional Poincaré conjecture is false (OpenAI, 4 Dec 2026), built from the openai/math repository",
+  "about": "openai/math@231fff3, subdir lean, its own lakefile and pins; module OAI.Geometry.SmoothPoincare, theorem smooth_dimension_four_false : ¬ SmoothConjectureFor 4, the statement of lean/ComparatorChallenges/SmoothPoincare.lean (adapted from Mathlib.Geometry.Manifold.PoincareConjecture via formal-conjectures). Family 381 of the collection. Requested by the editors.",
+  "progress": "{\"files\":11495,\"at\":1796440725530,\"prev\":{\"files\":9416,\"at\":1796437078588}}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
