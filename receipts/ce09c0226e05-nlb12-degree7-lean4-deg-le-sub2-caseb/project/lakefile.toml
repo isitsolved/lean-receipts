@@ -1,0 +1,17 @@
+name = "nlb12_degree7"
+version = "0.1.0"
+defaultTargets = ["NLB12Degree7"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "E9Elimination"
+
+[[lean_lib]]
+name = "NLB12Unrestricted"
+
+[[lean_lib]]
+name = "NLB12Degree7"

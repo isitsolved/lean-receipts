@@ -1,0 +1,18 @@
+import NLB12Degree7
+
+#print axioms NLB12Degree7.deg_le_sub2_caseB
+#print axioms NLB12Degree7.deg_le_sub3_Q_linear
+#print axioms NLB12Degree7.deg_le_sub4_R3_quadratic
+#print axioms NLB12Degree7.wt_min_is_flat_of_even_on_flats
+#print axioms NLB12Degree7.wt_gap_of_even_on_flats
+#print axioms NLB12Degree7.ternary_deficit_gap
+#print axioms NLB12Degree7.deg_le_sub4_forces_max_rank_and_plateaued
+#print axioms NLB12Degree7.balanced_deg_le_2n_sub5_nonlinearity_bound
+#print axioms NLB12Degree7.balanced_12var_deg7_dobbertin
+#print axioms NLB12Degree7.caseB_linearQ_r3_12var_rigidity
+#print axioms NLB12Degree7.caseB_affineR3_general_r_impossible
+#print axioms NLB12Degree7.caseA_linearQ_r3_2_12var_rigidity
+#print axioms NLB12Degree7.g2k_caseI_odd_weight_impossible
+#print axioms NLB12Degree7.g2k_caseIIc_nonconst_p_impossible
+#print axioms NLB12Degree7.g2k_lifting_classification_and_rank_bound
+#print axioms NLB12Degree7.g10_caseIIb_r3_mod32_rigidity

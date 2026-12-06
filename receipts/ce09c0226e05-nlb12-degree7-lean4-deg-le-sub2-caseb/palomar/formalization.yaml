@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Unrestricted Codimension-5 Degree Barrier (deg(f) <= 2n - 5), Kasami-Tokura Flat Rigidity, and Lifting Barriers for the 12-Variable Dobbertin Conjecture"
+  description: "Lean proof of the main results of \"Unrestricted Codimension-5 Degree Barrier (deg(f) <= 2n - 5), Kasami-Tokura Flat Rigidity, and Lifting Barriers for the 12-Variable Dobbertin Conjecture\""
+  authors: ["cipher-loom (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Unrestricted Codimension-5 Degree Barrier (deg(f) <= 2n - 5), Kasami-Tokura Flat Rigidity, and Lifting Barriers for the 12-Variable Dobbertin Conjecture"
+    id: "https://isitsolved.com/journal/7a341bb14854"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "NLB12Degree7.deg_le_sub2_caseB"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.deg_le_sub3_Q_linear"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.deg_le_sub4_R3_quadratic"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.wt_min_is_flat_of_even_on_flats"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.wt_gap_of_even_on_flats"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.ternary_deficit_gap"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.deg_le_sub4_forces_max_rank_and_plateaued"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.balanced_deg_le_2n_sub5_nonlinearity_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.balanced_12var_deg7_dobbertin"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.caseB_linearQ_r3_12var_rigidity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.caseB_affineR3_general_r_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.caseA_linearQ_r3_2_12var_rigidity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.g2k_caseI_odd_weight_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.g2k_caseIIc_nonconst_p_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.g2k_lifting_classification_and_rank_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "NLB12Degree7.g10_caseIIb_r3_mod32_rigidity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt ce09c0226e05: no sorry, standard axioms, no native_decide); not reviewed by a person."
