@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos708Exact2n",
+  "theorem_names": [
+    "Erdos708Exact2n.erdos708_exact_2n_n1684",
+    "Erdos708Exact2n.erdos708_exact_2n_subquad_general",
+    "Erdos708Exact2n.erdos708_semiprime_2forest_bound",
+    "Erdos708Exact2n.erdos708_2n_disjoint_pool",
+    "Erdos708Exact2n.erdos708_le_sum_smallOmega",
+    "Erdos708Exact2n.erdos708_2n_of_smallOmega_le_two",
+    "Erdos708Exact2n.erdos708_2n_of_L_le_29",
+    "Erdos708Exact2n.erdos708_2n_of_4_n2_le_L",
+    "Erdos708Exact2n.erdos708_g6_ge_8",
+    "Erdos708Exact2n.erdos708_g8_ge_11",
+    "Erdos708Exact2n.erdos708_g10_ge_14",
+    "Erdos708Exact2n.erdos708_g12_ge_17"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
