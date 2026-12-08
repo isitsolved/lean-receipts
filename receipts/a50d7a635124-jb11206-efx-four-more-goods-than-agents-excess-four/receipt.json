@@ -1,0 +1,85 @@
+{
+  "id": "a50d7a635124",
+  "repo": "jb11206/EFX_four-more-goods-than-agents",
+  "commit_sha": "b1fc0737e66fdfd7d786b3e364358065dec322f4",
+  "subdir": "lean",
+  "modules": [
+    "EFXExcessFour.MainProof"
+  ],
+  "theorems": [
+    "EFXExcessFour.excess_four"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 195,
+      "n_without_module": 2,
+      "without_module": [
+        "AuditModular.lean",
+        "AuditStandalone.lean"
+      ],
+      "over_10000_lines": [
+        [
+          "Playground.lean",
+          45610
+        ]
+      ]
+    },
+    "statements": {
+      "EFXExcessFour.excess_four": "EFXExcessFour.ExcessFourStatement"
+    },
+    "map_sha256": "b1ea0d714b8845950f407f4ef8dfdc3db5448c223397fdb4ec13dc926bce1bc8",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 1122,
+      "edges": 14852,
+      "external_refs": 927,
+      "modules": 187
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 67,
+      "build_s": 327
+    },
+    "external": {
+      "Mathlib.Data": 180,
+      "Mathlib.Algebra": 166,
+      "Init.Prelude": 128,
+      "Init.Data": 90,
+      "Mathlib.Order": 85,
+      "Mathlib.Tactic": 66,
+      "Mathlib.Basic": 44,
+      "Init.Core": 38,
+      "Init.Omega": 36,
+      "Init.SimpLemmas": 31,
+      "Mathlib.Logic": 24,
+      "Init.PropLemmas": 10,
+      "Init.Classical": 8,
+      "Mathlib.GroupTheory": 7,
+      "Batteries.Data": 5,
+      "Init.GetElem": 4,
+      "Mathlib.Combinatorics": 2,
+      "Aesop.BuiltinRules": 1,
+      "Init.BinderNameHint": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796694829229,
+  "done_at": 1796695264926,
+  "title": "Complete EFX allocations with four more goods than agents (J. Bratby)",
+  "about": "For every n ≥ 1 and any nonnegative additive valuations of n agents over n + 4 indivisible goods, a complete EFX allocation exists. Lean formalisation by J. Bratby (GPT-6.2 Astra assisted) of the Zenodo preprint cited on IIS-O-7395 (https://isitsolved.com/open/IIS-O-7395).",
+  "progress": "{\"files\":9331,\"at\":1796695228250,\"prev\":null}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
