@@ -1,0 +1,87 @@
+{
+  "id": "5aa6100a2013",
+  "repo": "RBarish-UTokyo/Durer-Counterexample-Lean4",
+  "commit_sha": "02aa6aaba14b1159a0e1bb9f40023bb4fba7ea71",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "FlatDurer.not_durerConjecture",
+    "FlatDurer.not_weakFlatDurer",
+    "FlatDurer.not_strongFlatDurer"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 167,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FlatDurer.not_durerConjecture": "¬FlatDurer.DurerConjecture",
+      "FlatDurer.not_weakFlatDurer": "¬FlatDurer.WeakFlatDurer",
+      "FlatDurer.not_strongFlatDurer": "¬FlatDurer.StrongFlatDurer"
+    },
+    "map_sha256": "d066acd016c46360265a4ec94d6b85a3b4278edf5458f1254a563025b9b3b6e6",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 2194,
+      "edges": 11781,
+      "external_refs": 2313,
+      "modules": 159
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 62,
+      "build_s": 431
+    },
+    "external": {
+      "Mathlib.Algebra": 616,
+      "Mathlib.Data": 276,
+      "Init.Data": 266,
+      "Mathlib.Tactic": 237,
+      "Init.Prelude": 200,
+      "Mathlib.Analysis": 173,
+      "Mathlib.Basic": 113,
+      "Mathlib.Order": 85,
+      "Init.Core": 76,
+      "Init.SimpLemmas": 62,
+      "Mathlib.Topology": 59,
+      "Init.Omega": 52,
+      "Mathlib.Logic": 30,
+      "Mathlib.Combinatorics": 22,
+      "Init.PropLemmas": 13,
+      "Init.Classical": 8,
+      "Init.GetElem": 7,
+      "Mathlib.SetTheory": 6,
+      "Batteries.Logic": 2,
+      "Init.Ext": 2,
+      "Mathlib.GroupTheory": 2,
+      "Mathlib.LinearAlgebra": 2,
+      "Batteries.Classes": 1,
+      "Batteries.Data": 1,
+      "Init.BinderNameHint": 1,
+      "Init.GrindInstances": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796779119375,
+  "done_at": 1796779658811,
+  "title": "Dürer conjecture counterexample: convex polyhedra with no edge unfolding (Barish)",
+  "about": "Independent rebuild of PALOMAR-2026-11-27-000021 (lead IIS-C-1810).",
+  "progress": "{\"files\":9113,\"at\":1796779643380,\"prev\":null}",
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

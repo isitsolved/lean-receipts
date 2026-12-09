@@ -1,0 +1,86 @@
+{
+  "id": "b6f393c2b573",
+  "repo": "peterburton1728/hyperlinear-not-sofic",
+  "commit_sha": "5aab82506f6a044e7034a625f7701a721e1283b5",
+  "subdir": "lean",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "HyperlinearNotSofic.exists_countable_hyperlinear_not_sofic"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 172,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HyperlinearNotSofic.exists_countable_hyperlinear_not_sofic": "∃ G x,\n  Countable G ∧ HyperlinearNotSofic.IsHyperlinearGroup G ∧ ¬HyperlinearNotSofic.IsSoficGroup G"
+    },
+    "map_sha256": "5d53474b05709b857affba3dbb25f27f93e2ce4c2e24645bb4e7d9d2fbd6835d",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 1890,
+      "edges": 11151,
+      "external_refs": 3941,
+      "modules": 111
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 87,
+      "build_s": 455
+    },
+    "external": {
+      "Mathlib.Algebra": 1252,
+      "Mathlib.Analysis": 460,
+      "Mathlib.Data": 427,
+      "Mathlib.Topology": 312,
+      "Mathlib.Tactic": 221,
+      "Mathlib.Order": 204,
+      "Init.Prelude": 190,
+      "Mathlib.Basic": 174,
+      "Init.Data": 160,
+      "Mathlib.MeasureTheory": 129,
+      "Mathlib.GroupTheory": 87,
+      "Init.Core": 79,
+      "Init.Omega": 52,
+      "Mathlib.LinearAlgebra": 48,
+      "Mathlib.Logic": 45,
+      "Init.SimpLemmas": 29,
+      "Init.Grind": 22,
+      "Mathlib.RingTheory": 21,
+      "Init.Classical": 7,
+      "Mathlib.InformationTheory": 6,
+      "Init.PropLemmas": 5,
+      "Batteries.Logic": 2,
+      "Init.GetElem": 2,
+      "Init.SizeOf": 2,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Ext": 1,
+      "Init.Tactics": 1,
+      "NonSoficSlice.Part2": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796779368715,
+  "done_at": 1796780462538,
+  "title": "A countable hyperlinear non-sofic group (Burton): Pestov Q3.4",
+  "about": "Independent rebuild of PALOMAR-2026-11-26-000010 (leads IIS-C-2431, IIS-C-1566).",
+  "progress": "{\"files\":9217,\"at\":1796780397187,\"prev\":null}",
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

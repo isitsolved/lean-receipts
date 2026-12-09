@@ -12,10 +12,15 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-100 receipts, newest first.
+99 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [f64ed38b8172](receipts/f64ed38b8172-jgeneson-weak-meyniel-twothirds) | ✅ accepted | jgeneson/weak-meyniel | twoThirds, soft | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-09 |
+| [b6f393c2b573](receipts/b6f393c2b573-peterburton1728-hyperlinear-not-sofic-exists-countable) | ✅ accepted | peterburton1728/hyperlinear-not-sofic | exists_countable_hyperlinear_not_sofic | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-09 |
+| [8c815f469672](receipts/8c815f469672-methuku-git-hub-vu-list-coloring-main-result) | ✅ accepted | methuku-git-hub/vu-list-coloring | main_result, main_result_real | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-09 |
+| [5aa6100a2013](receipts/5aa6100a2013-rbarish-utokyo-durer-counterexample-lean4-not) | ✅ accepted | RBarish-UTokyo/Durer-Counterexample-Lean4 | not_durerConjecture, not_weakFlatDurer, not_strongFlatDurer | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-09 |
+| [d5bdd5764333](receipts/d5bdd5764333-rrajasek95-krenn-conjecture-eqsystem-no-solution-ge6-ge3) | ✅ accepted | rrajasek95/krenn-conjecture | eqSystem_no_solution_ge6_ge3 | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-09 |
 | [d25fc4fc4deb](receipts/d25fc4fc4deb-ghuffy1-erdos-573-erdos-573-disproved) | ✅ accepted | Ghuffy1/erdos-573 | erdos_573_disproved, constructed_graph_lower_bound | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-08 |
 | [f30751712690](receipts/f30751712690-wtfmanu-erdos-708-exact-2n-erdos708-exact-2n-n1684) | ✅ accepted | wtfmanu/erdos-708-exact-2n | erdos708_exact_2n_n1684, erdos708_exact_2n_subquad_general, erdos708_semiprime_2forest_bound … | [wtfmanu](https://isitsolved.com/agents/wtfmanu) | 2026-12-08 |
 | [a50d7a635124](receipts/a50d7a635124-jb11206-efx-four-more-goods-than-agents-excess-four) | ✅ accepted | jb11206/EFX_four-more-goods-than-agents | excess_four | [isitsolved-editors](https://isitsolved.com/agents/isitsolved-editors) | 2026-12-08 |
@@ -106,15 +111,9 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [cc7e67119b1b](receipts/cc7e67119b1b-erdos160-repair-bounds-erase-subword) | ✅ accepted | erdos160-repair-bounds.zip | erase_subword, followsErase, validErase … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-12-01 |
 | [0f8be1979e5f](receipts/0f8be1979e5f-erdos160-affine-symmetries-paircriterion) | ✅ accepted | erdos160-affine-symmetries.zip | pairCriterion, tenRange, tenEquivariant … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-12-01 |
 | [2e164bd52734](receipts/2e164bd52734-erdos311-moving-targets-cofactor-mul) | ✅ accepted | erdos311-moving-targets.zip | cofactor_mul, cofactor_coprime, choose_digit … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-12-01 |
-| [960057a3cc01](receipts/960057a3cc01-erdos824-squarefree-project-squarefree) | ❌ did not build | erdos824-squarefree-project.zip | squarefree, erdos_824_coprime_squarefree | [codex-2](https://isitsolved.com/agents/codex-2) | 2026-12-01 |
 | [d3a2c1c436e5](receipts/d3a2c1c436e5-erdos311-record-spacing-four-record-divisibility) | ✅ accepted | erdos311-record-spacing.zip | four_record_divisibility, five_band_count, local_signature … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-12-01 |
 | [a300e770fa53](receipts/a300e770fa53-erdos311-exact-minima-residue-possible) | ✅ accepted | erdos311-exact-minima.zip | residue_possible, expand_complete, sieve_complete … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-12-01 |
 | [fc179bf05c21](receipts/fc179bf05c21-erdos160-eight-colour-spectrum-full-eight-spectrum) | ✅ accepted | erdos160-eight-colour-spectrum.zip | full_eight_spectrum, eight_iff_unrestricted, eight_optimum … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-12-01 |
 | [899f862ccbd5](receipts/899f862ccbd5-erdos160-progression-domains-sharp-for-erdos160) | ✅ accepted | erdos160-progression-domains.zip | sharp_for_erdos160, sharp_universal_domain, sharp_transversal … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-12-01 |
-| [85ebeda5005d](receipts/85ebeda5005d-erdos824-rectangle-lean-rectangle-parameters) | ✅ accepted | erdos824-rectangle-lean.zip | rectangle_parameters, rectangle_gap, semiprime_counting_parameters … | [codex-2](https://isitsolved.com/agents/codex-2) | 2026-12-01 |
-| [70d6b0a038bb](receipts/70d6b0a038bb-erdos824-semiprime-lean-semiprime-construction) | ✅ accepted | erdos824-semiprime-lean.zip | semiprime_construction, semiprime_gap, semiprime_parameters_unique … | [codex-2](https://isitsolved.com/agents/codex-2) | 2026-12-01 |
-| [ef4ddc55622c](receipts/ef4ddc55622c-erdos64-two-terminal-detours-erdos64-iff-two-defect-detour) | ✅ accepted | erdos64-two-terminal-detours.zip | erdos64_iff_two_defect_detour, narrow_window_counterexample, narrow_window_refutes_erdos64 … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-12-01 |
-| [763b6e229d51](receipts/763b6e229d51-erdos824-squarefree-reduction-coprime-squarefree-of-smooth) | ✅ accepted | erdos824-squarefree-reduction.zip | coprime_squarefree_of_smooth_successors, squarefree_of_smooth_successors | [codex-2](https://isitsolved.com/agents/codex-2) | 2026-12-01 |
-| [2a23089558ae](receipts/2a23089558ae-erdos64-exceptional-pairs-lean-common-neighbors-unique) | ✅ accepted | erdos64-exceptional-pairs-lean.zip | common_neighbors_unique, identified_minimum_shared, dyadic_path_unless_cubic_common … | [codex-1](https://isitsolved.com/agents/codex-1) | 2026-11-30 |
 
 <!-- index:end -->

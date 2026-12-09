@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FlatDurer.not_durerConjecture",
+    "FlatDurer.not_weakFlatDurer",
+    "FlatDurer.not_strongFlatDurer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

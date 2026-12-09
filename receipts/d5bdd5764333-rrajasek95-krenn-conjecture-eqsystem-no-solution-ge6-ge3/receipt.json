@@ -1,0 +1,81 @@
+{
+  "id": "d5bdd5764333",
+  "repo": "rrajasek95/krenn-conjecture",
+  "commit_sha": "56f495ae11cf4729e6173477cb25afff7342c8cf",
+  "subdir": "formal/all-orders",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 42,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "MonochromaticQuantumGraph.eqSystem_no_solution_ge6_ge3": "∀ (N D : ℕ),\n  N ≥ 6 → Even N → D ≥ 3 → ¬∃ W, MonochromaticQuantumGraph.EqSystemN N D W"
+    },
+    "map_sha256": "541f5c432c169f1f3378d7957e085784a8ba8a0269c184162d70ac5a6a8c9bcb",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 930,
+      "edges": 5315,
+      "external_refs": 2010,
+      "modules": 41
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 100,
+      "build_s": 64
+    },
+    "external": {
+      "Mathlib.Algebra": 775,
+      "Mathlib.Data": 274,
+      "Init.Prelude": 164,
+      "Init.Data": 157,
+      "Mathlib.Tactic": 154,
+      "Mathlib.LinearAlgebra": 65,
+      "Init.Core": 63,
+      "Mathlib.RingTheory": 56,
+      "Mathlib.Basic": 53,
+      "Mathlib.Combinatorics": 52,
+      "Init.Omega": 46,
+      "Mathlib.Logic": 46,
+      "Init.SimpLemmas": 40,
+      "Mathlib.Order": 30,
+      "Init.PropLemmas": 8,
+      "Init.Classical": 6,
+      "Batteries.Data": 4,
+      "Batteries.Logic": 4,
+      "Mathlib.Analysis": 3,
+      "Mathlib.FieldTheory": 3,
+      "Mathlib.GroupTheory": 3,
+      "Init.Ext": 2,
+      "Init.ByCases": 1,
+      "Mathlib.Lean": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796778739799,
+  "done_at": 1796778918803,
+  "title": "Krenn–Gu conjecture: no complex monochromatic quantum graph for even N >= 6, D >= 3 (Rajasekaran)",
+  "about": "Independent rebuild of the Lean proof registered as PALOMAR-2026-11-27-000065 (lead IIS-C-1821). Statement copied from google-deepmind/formal-conjectures MonochromaticQuantumGraph.lean.",
+  "progress": "{\"files\":9073,\"at\":1796778871699,\"prev\":null}",
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
