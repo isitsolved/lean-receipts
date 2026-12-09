@@ -1,0 +1,84 @@
+{
+  "id": "d25fc4fc4deb",
+  "repo": "Ghuffy1/erdos-573",
+  "commit_sha": "75b87c642d5800f5ce45564236ecf065820c9eb1",
+  "subdir": ".",
+  "modules": [
+    "Erdos573"
+  ],
+  "theorems": [
+    "Erdos573.erdos_573_disproved",
+    "Erdos573.constructed_graph_lower_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Erdos573.lean",
+        "verification/StatementCheck.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos573.erdos_573_disproved": "¬Asymptotics.IsEquivalent Filter.atTop\n    (fun n => ↑(Erdos573.cycleExtremalNumber {3, 4} n)) fun n => (↑n / 2) ^ (3 / 2)",
+      "Erdos573.constructed_graph_lower_bound": "∀ (h : ℕ),\n  Erdos573.Asymptotic.constructionEdges h ≤\n    Erdos573.cycleExtremalNumber {3, 4} (Erdos573.Asymptotic.constructionOrder h)"
+    },
+    "map_sha256": "7ac09775bb6abb04106f044e4f46f33fd1c76dca4761a1d207cb5ad940c1cf8c",
+    "toolchain": "leanprover/lean4:v4.34.0",
+    "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+    "counts": {
+      "project_decls": 105,
+      "edges": 499,
+      "external_refs": 813,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 115,
+      "build_s": 12
+    },
+    "external": {
+      "Mathlib.Algebra": 233,
+      "Mathlib.Tactic": 138,
+      "Init.Prelude": 108,
+      "Mathlib.Data": 83,
+      "Init.Data": 50,
+      "Mathlib.Basic": 33,
+      "Init.Core": 32,
+      "Init.Omega": 32,
+      "Mathlib.Order": 26,
+      "Mathlib.Combinatorics": 24,
+      "Mathlib.Analysis": 19,
+      "Init.SimpLemmas": 9,
+      "Mathlib.Topology": 6,
+      "Mathlib.FieldTheory": 5,
+      "Mathlib.Logic": 4,
+      "Batteries.Logic": 2,
+      "Mathlib.LinearAlgebra": 2,
+      "Mathlib.RingTheory": 2,
+      "Mathlib.SetTheory": 2,
+      "Init.Classical": 1,
+      "Init.Ext": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1796770266521,
+  "done_at": 1796770412208,
+  "title": "Erdős Problem 573 disproved: a {C3,C4}-free family beating (n/2)^{3/2} by a factor 1.0000452",
+  "about": "Builds the Howe–Huffman–Kohlmeyer–Kruer formalization (Hexagon 2611.00749) and records axioms; requested as part of an independent check of lead IIS-C-2521.",
+  "progress": "{\"files\":8940,\"at\":1796770401832,\"prev\":null}",
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

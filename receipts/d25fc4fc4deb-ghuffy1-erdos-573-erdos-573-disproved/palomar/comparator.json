@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos573",
+  "theorem_names": [
+    "Erdos573.erdos_573_disproved",
+    "Erdos573.constructed_graph_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
