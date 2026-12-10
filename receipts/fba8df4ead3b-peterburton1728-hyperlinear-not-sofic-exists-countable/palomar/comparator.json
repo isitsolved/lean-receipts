@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ModelTests",
+  "theorem_names": [
+    "HyperlinearNotSofic.ModelTests.exists_countable_pestovHyperlinear_not_pestovSofic",
+    "HyperlinearNotSofic.ModelTests.isSoficGroup_iff_isPestovSofic",
+    "HyperlinearNotSofic.ModelTests.isPestovHyperlinear_of_isHyperlinearGroup"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

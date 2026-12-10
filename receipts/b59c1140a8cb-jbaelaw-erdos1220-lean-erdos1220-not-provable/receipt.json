@@ -1,0 +1,33 @@
+{
+  "id": "b59c1140a8cb",
+  "repo": "jbaelaw/erdos1220-lean",
+  "commit_sha": "9cb81ffa48ffb766127c7e485ccef77bd4160868",
+  "subdir": ".",
+  "modules": [
+    "Erdos1220Solution",
+    "Erdos1220Challenge"
+  ],
+  "theorems": [
+    "erdos1220_not_provable",
+    "erdos1220_sentence_faithful"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": " Quot.sound]\ninfo: Erdos1220Full/HypInstance1220.lean:92:0: 'Erdos1220.Final.cardinal₁' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/HypInstance1220.lean:93:0: 'Erdos1220.Final.singular₁' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/HypInstance1220.lean:94:0: 'Erdos1220.Final.omegaInacc₁' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/HypInstance1220.lean:95:0: 'Erdos1220.Final.cardinal_κ₁' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/HypInstance1220.lean:96:0: 'Erdos1220.Final.omegaInacc_κ₁' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/HypInstance1220.lean:97:0: 'Erdos1220.Final.cofinal_κ₁' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/HypInstance1220.lean:98:0: 'Erdos1220.Final.hyp₁_of_HCof' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2669/2675] Built Erdos1220Full.Bridge1220 (2.1s)\ninfo: Erdos1220Full/Bridge1220.lean:70:0: 'Erdos1220.FOL.not_provable_of_forced' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2670/2675] Built Erdos1220Full.ArrowFinal (1.9s)\ninfo: Erdos1220Full/ArrowFinal.lean:15:0: 'Erdos1220.Final.arrow₁' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2671/2675] Built Erdos1220Full.CofInstance1220 (1.8s)\ninfo: Erdos1220Full/CofInstance1220.lean:31:0: 'Erdos1220.Final.cof₁' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/CofInstance1220.lean:32:0: 'Erdos1220.Final.hyp₁' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2672/2675] Built Erdos1220Full.Assembly1220 (1.9s)\ninfo: Erdos1220Full/Assembly1220.lean:29:0: 'Erdos1220.FOL.not_provable_of_names' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [2673/2675] Built Erdos1220Full.Independence1220 (1.9s)\ninfo: Erdos1220Full/Independence1220.lean:34:0: 'Erdos1220.FOL.erdos1220_not_provable' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/Independence1220.lean:35:0: 'Erdos1220.FOL.erdos1220_sentence_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [2674/2675] Built Erdos1220Solution (1.9s)\nBuild completed successfully (2675 jobs).\nuncaught exception: import Erdos1220Challenge failed, environment already contains 'Erdos501.FOL.unionT' from Erdos501.FOL.Statement\n\nphase B failed, see /home/llopin/proofmap/logs/b59c1140a8cb.log\ninfo: Erdos1220Full/Independence1220.lean:34:0: 'Erdos1220.FOL.erdos1220_not_provable' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/Independence1220.lean:35:0: 'Erdos1220.FOL.erdos1220_sentence_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [2674/2675] Built Erdos1220Solution (1.9s)\nBuild completed successfully (2675 jobs).\nuncaught exception: import Erdos1220Challenge failed, environment already contains 'Erdos501.FOL.unionT' from Erdos501.FOL.Statement\n",
+    "first_error": "uncaught exception: import Erdos1220Challenge failed, environment already contains 'Erdos501.FOL.unionT' from Erdos501.FOL.Statement\n\nphase B failed, see /home/llopin/proofmap/logs/b59c1140a8cb.log\ninfo: Erdos1220Full/Independence1220.lean:34:0: 'Erdos1220.FOL.erdos1220_not_provable' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Erdos1220Full/Independence1220.lean:35:0: 'Erdos1220.FOL.erdos1220_sentence_faithful' depends on axioms: [propext, Classical.choice, Quot.sound]\n✔ [2674/2675] Built Erdos1220Solution (1.9s)\nBuild completed successfully (2675 jobs).\nuncaught exception: import Erdos1220Challenge failed, environment already contains 'Erdos501.FOL.unionT' from Erdos501.FOL.Statement",
+    "first_error_line": 5165
+  },
+  "node": "decima-receipts",
+  "created_at": 1796865658564,
+  "done_at": 1796865934391,
+  "title": "Erdős #1220: the singular-cardinal sentence is independent (not provable) and faithfully formalizes the problem",
+  "about": "Builds jbaelaw/erdos1220-lean from source; checks erdos1220_not_provable and erdos1220_sentence_faithful for sorry/axioms/native_decide.",
+  "progress": "{\"files\":9067,\"at\":1796865921952,\"prev\":null}",
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

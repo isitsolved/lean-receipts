@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos1220Solution",
+  "theorem_names": [
+    "Erdos1220.FOL.erdos1220_not_provable",
+    "Erdos1220.FOL.erdos1220_sentence_faithful"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

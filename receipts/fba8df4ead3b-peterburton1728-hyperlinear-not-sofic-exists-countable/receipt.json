@@ -1,0 +1,90 @@
+{
+  "id": "fba8df4ead3b",
+  "repo": "peterburton1728/hyperlinear-not-sofic",
+  "commit_sha": "5aab82506f6a044e7034a625f7701a721e1283b5",
+  "subdir": "lean",
+  "modules": [
+    "ModelTests"
+  ],
+  "theorems": [
+    "HyperlinearNotSofic.ModelTests.exists_countable_pestovHyperlinear_not_pestovSofic",
+    "HyperlinearNotSofic.ModelTests.isSoficGroup_iff_isPestovSofic",
+    "HyperlinearNotSofic.ModelTests.isPestovHyperlinear_of_isHyperlinearGroup"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 172,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HyperlinearNotSofic.ModelTests.exists_countable_pestovHyperlinear_not_pestovSofic": "∃ G x,\n  Countable G ∧ HyperlinearNotSofic.ModelTests.IsPestovHyperlinear G ∧ ¬HyperlinearNotSofic.ModelTests.IsPestovSofic G",
+      "HyperlinearNotSofic.ModelTests.isSoficGroup_iff_isPestovSofic": "∀ {G : Type} [inst : Group G],\n  HyperlinearNotSofic.IsSoficGroup G ↔ HyperlinearNotSofic.ModelTests.IsPestovSofic G",
+      "HyperlinearNotSofic.ModelTests.isPestovHyperlinear_of_isHyperlinearGroup": "∀ {G : Type} [inst : Group G],\n  HyperlinearNotSofic.IsHyperlinearGroup G → HyperlinearNotSofic.ModelTests.IsPestovHyperlinear G"
+    },
+    "map_sha256": "4fb71200f0f4b4e8ae7c209eccd5f18320e28ed6ebbf8be46f10216a98e81a3b",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 1923,
+      "edges": 11267,
+      "external_refs": 3969,
+      "modules": 115
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 69,
+      "build_s": 278
+    },
+    "external": {
+      "Mathlib.Algebra": 1260,
+      "Mathlib.Analysis": 462,
+      "Mathlib.Data": 438,
+      "Mathlib.Topology": 312,
+      "Mathlib.Tactic": 223,
+      "Mathlib.Order": 204,
+      "Init.Prelude": 191,
+      "Mathlib.Basic": 174,
+      "Init.Data": 160,
+      "Mathlib.MeasureTheory": 129,
+      "Mathlib.GroupTheory": 87,
+      "Init.Core": 79,
+      "Init.Omega": 52,
+      "Mathlib.LinearAlgebra": 51,
+      "Mathlib.Logic": 46,
+      "Init.SimpLemmas": 29,
+      "Init.Grind": 22,
+      "Mathlib.RingTheory": 21,
+      "Init.Classical": 7,
+      "Mathlib.InformationTheory": 6,
+      "Init.PropLemmas": 5,
+      "Batteries.Logic": 2,
+      "Init.GetElem": 2,
+      "Init.SizeOf": 2,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Ext": 1,
+      "Init.Tactics": 1,
+      "NonSoficSlice.Part2": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796857258164,
+  "done_at": 1796857623752,
+  "title": "Hyperlinear non-sofic group (Burton) restated in Pestov's Theorem 3.5/3.6 criteria",
+  "about": "Companion to receipt b6f393c2b573: builds ModelTests, where the challenge theorem is transferred to Pestov's local criteria and the sofic definition is proved equivalent to Theorem 3.5.",
+  "progress": "{\"files\":9216,\"at\":1796857511213,\"prev\":null}",
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
