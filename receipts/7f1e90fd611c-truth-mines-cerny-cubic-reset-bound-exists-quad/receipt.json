@@ -1,0 +1,86 @@
+{
+  "id": "7f1e90fd611c",
+  "repo": "truth-mines/cerny-cubic-reset-bound",
+  "commit_sha": "3427bf9c95cf3b2d7391edabf170f303bfe48bd4",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "CernyCubicResetBound.exists_quad_resetThreshold_le_sub_121_ten_pow_fifteen",
+    "CernyCubicResetBound.exists_threshold_resetThreshold_le_sub_ten_pow_thirteen",
+    "CernyCubicResetBound.Automaton.stronglyConnected_resetThreshold_le_fortyOne_twoFifty",
+    "CernyCubicResetBound.Automaton.resetThreshold_le_fortyOne_twoFifty",
+    "CernyCubicResetBound.Automaton.corankGap_le_minCorankLength_add_sub_sourceDefect",
+    "CernyCubicResetBound.exists_automaton_strict_sourceDefect_improvement",
+    "CernyCubicResetBound.Automaton.corankGap_le_minCorankLength_add_nonSingletonDefect"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 10,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "CernyCubicResetBound.exists_quad_resetThreshold_le_sub_121_ten_pow_fifteen": "∃ quadConst,\n  ∀ {Q : Type u_1} {α : Type u_2} [inst : Fintype Q] [inst_1 : DecidableEq Q] [Nonempty Q]\n    (A : CernyCubicResetBound.Automaton Q α),\n    A.IsSynchronizing →\n      ↑A.resetThreshold ≤ (7 / 48 - 121 / 10 ^ 15) * ↑(Fintype.card Q) ^ 3 + ↑quadConst * ↑(Fintype.card Q) ^ 2",
+      "CernyCubicResetBound.exists_threshold_resetThreshold_le_sub_ten_pow_thirteen": "∃ thresholdStates,\n  ∀ {Q : Type u_1} {α : Type u_2} [inst : Fintype Q] [inst_1 : DecidableEq Q] [Nonempty Q]\n    (A : CernyCubicResetBound.Automaton Q α),\n    A.IsSynchronizing →\n      thresholdStates ≤ Fintype.card Q → ↑A.resetThreshold ≤ (7 / 48 - 1 / 10 ^ 13) * ↑(Fintype.card Q) ^ 3",
+      "CernyCubicResetBound.Automaton.stronglyConnected_resetThreshold_le_fortyOne_twoFifty": "∀ {Q : Type u_1} {α : Type u_2}\n  [inst : Fintype Q] [inst_1 : DecidableEq Q] [Nonempty Q] (A : CernyCubicResetBound.Automaton Q α),\n  A.IsStronglyConnected →\n    A.IsSynchronizing → ↑A.resetThreshold ≤ 41 / 250 * ↑(Fintype.card Q) ^ 3 + 41 * ↑(Fintype.card Q) ^ 2",
+      "CernyCubicResetBound.Automaton.resetThreshold_le_fortyOne_twoFifty": "∀ {Q : Type u_1} {α : Type u_2} [inst : Fintype Q]\n  [inst_1 : DecidableEq Q] [Nonempty Q] (A : CernyCubicResetBound.Automaton Q α),\n  A.IsSynchronizing → ↑A.resetThreshold ≤ 41 / 250 * ↑(Fintype.card Q) ^ 3 + 42 * ↑(Fintype.card Q) ^ 2",
+      "CernyCubicResetBound.Automaton.corankGap_le_minCorankLength_add_sub_sourceDefect": "∀ {Q : Type u_1} {α : Type u_2}\n  [inst : Fintype Q] [inst_1 : DecidableEq Q] [Nonempty Q] (A : CernyCubicResetBound.Automaton Q α),\n  A.IsSynchronizing →\n    ∀ {r : ℕ}, 1 ≤ r → r + 1 < Fintype.card Q → A.corankGap r ≤ A.minCorankLength r + (r - A.sourceDefect) + 1",
+      "CernyCubicResetBound.exists_automaton_strict_sourceDefect_improvement": "∀ (d : ℕ),\n  1 ≤ d →\n    have A := CernyCubicResetBound.sourceExtendedCernyFour d;\n    have r := d + 1;\n    A.IsSynchronizing ∧\n      1 ≤ r ∧\n        r + 1 < Fintype.card (Fin (d + 4)) ∧\n          A.sourceDefect = d ∧\n            A.minCorankLength r = 1 ∧\n              A.corankGap r = 3 ∧\n                A.corankGap r = A.minCorankLength r + (r - A.sourceDefect) + 1 ∧\n                  A.minCorankLength r + (r - A.sourceDefect) + 1 + d = A.minCorankLength r + r + 1 ∧\n                    A.minCorankLength r + (r - A.sourceDefect) + 1 < A.minCorankLength r + r + 1",
+      "CernyCubicResetBound.Automaton.corankGap_le_minCorankLength_add_nonSingletonDefect": "∀ {Q : Type u_1} {α : Type u_2}\n  [inst : Fintype Q] [inst_1 : DecidableEq Q] [Nonempty Q] (A : CernyCubicResetBound.Automaton Q α),\n  A.IsSynchronizing →\n    ∀ {r tau : ℕ},\n      1 ≤ r →\n        r + 1 < Fintype.card Q →\n          tau + 1 < Fintype.card Q →\n            ∀ (targetWord : List α),\n              targetWord.length = A.minCorankLength r →\n                (A.image Finset.univ targetWord).card + r ≤ Fintype.card Q →\n                  2 ≤ (A.singletonFibers targetWord).card →\n                    Fintype.card Q - (A.singletonFibers targetWord).card < A.corankGap tau →\n                      A.corankGap r ≤ A.minCorankLength tau + (Fintype.card Q - (A.singletonFibers targetWord).card)"
+    },
+    "map_sha256": "67e8fc7319e9f903798920f7969978b89591b6e515af96d1f0ba7f2c6966ac8a",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 243,
+      "edges": 1347,
+      "external_refs": 1270,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 60,
+      "build_s": 115
+    },
+    "external": {
+      "Mathlib.Algebra": 398,
+      "Mathlib.Data": 188,
+      "Mathlib.Tactic": 173,
+      "Init.Prelude": 148,
+      "Init.Data": 135,
+      "Mathlib.Order": 76,
+      "Init.Omega": 48,
+      "Init.Core": 27,
+      "Mathlib.LinearAlgebra": 25,
+      "Init.SimpLemmas": 23,
+      "Mathlib.Logic": 8,
+      "Mathlib.Basic": 7,
+      "Init.Classical": 5,
+      "Init.PropLemmas": 4,
+      "Batteries.Logic": 2,
+      "Mathlib.GroupTheory": 2,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796922099083,
+  "done_at": 1796922624531,
+  "title": "Sub-7/48 asymptotic, explicit all-n, and corank-gap reset-threshold bounds for synchronizing automata",
+  "about": "Proves rt(A) <= (7/48 - 121/10^15) n^3 + C n^2, asymptotic rt(A) <= (7/48 - 10^-13) n^3, explicit all-n (41/250) n^3 + 42 n^2, and source-defect and fiber-multiplicity corank-gap bounds.",
+  "progress": "{\"files\":9067,\"at\":1796922562481,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

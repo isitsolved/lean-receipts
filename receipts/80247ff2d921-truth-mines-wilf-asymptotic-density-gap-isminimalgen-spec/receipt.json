@@ -1,0 +1,97 @@
+{
+  "id": "80247ff2d921",
+  "repo": "truth-mines/wilf-asymptotic-density-gap",
+  "commit_sha": "aa7f5881edacdd676a4834eaec435edde710855a",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "WilfDensityGap.isMinimalGen_spec",
+    "WilfDensityGap.exists_numericalSemigroup_with_embeddingDim_and_multiplicity",
+    "WilfDensityGap.wilfGap_pos",
+    "WilfDensityGap.wilf_of_multiplicity_eq_embeddingDim",
+    "WilfDensityGap.two_mul_leftCount_eq_conductor_of_embeddingDim_eq_two",
+    "WilfDensityGap.wilf_of_conductor_ge_quadratic_threshold",
+    "WilfDensityGap.strict_wilf_density_gap",
+    "WilfDensityGap.strict_wilf_density_gap_real",
+    "WilfDensityGap.finite_wilf_counterexamples_fixed_embedding_dim",
+    "WilfDensityGap.zhaiF_eq_half_of_dim_two",
+    "WilfDensityGap.zhai_limit_exists_and_ge",
+    "WilfDensityGap.zhai_limit_ne_inv"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 10,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "WilfDensityGap.isMinimalGen_spec": "∀ (S : AddSubmonoid ℕ),\n  WilfDensityGap.IsNumericalSemigroup S →\n    {x | WilfDensityGap.IsMinimalGen S x}.Finite ∧\n      AddSubmonoid.closure {x | WilfDensityGap.IsMinimalGen S x} = S ∧\n        ∀ (G : Set ℕ), AddSubmonoid.closure G = S → {x | WilfDensityGap.IsMinimalGen S x} ⊆ G",
+      "WilfDensityGap.exists_numericalSemigroup_with_embeddingDim_and_multiplicity": "∀ {e m : ℕ},\n  2 ≤ e →\n    e ≤ m →\n      ∃ S,\n        WilfDensityGap.IsNumericalSemigroup S ∧\n          WilfDensityGap.embeddingDim S = e ∧ WilfDensityGap.multiplicity S = m ∧ m ≤ WilfDensityGap.conductor S",
+      "WilfDensityGap.wilfGap_pos": "∀ {e : ℕ}, 3 ≤ e → 0 < WilfDensityGap.wilfGap e",
+      "WilfDensityGap.wilf_of_multiplicity_eq_embeddingDim": "∀ (S : AddSubmonoid ℕ),\n  WilfDensityGap.IsNumericalSemigroup S →\n    WilfDensityGap.multiplicity S = WilfDensityGap.embeddingDim S →\n      WilfDensityGap.conductor S ≤ WilfDensityGap.embeddingDim S * WilfDensityGap.leftCount S",
+      "WilfDensityGap.two_mul_leftCount_eq_conductor_of_embeddingDim_eq_two": "∀ (S : AddSubmonoid ℕ),\n  WilfDensityGap.IsNumericalSemigroup S →\n    WilfDensityGap.embeddingDim S = 2 → 2 * WilfDensityGap.leftCount S = WilfDensityGap.conductor S",
+      "WilfDensityGap.wilf_of_conductor_ge_quadratic_threshold": "∀ (S : AddSubmonoid ℕ),\n  WilfDensityGap.IsNumericalSemigroup S →\n    3 ≤ WilfDensityGap.embeddingDim S →\n      WilfDensityGap.multiplicity S * (WilfDensityGap.embeddingDim S - 2) * (WilfDensityGap.multiplicity S - 1) ≤\n          WilfDensityGap.conductor S + WilfDensityGap.multiplicity S - 1 →\n        WilfDensityGap.conductor S ≤ WilfDensityGap.embeddingDim S * WilfDensityGap.leftCount S",
+      "WilfDensityGap.strict_wilf_density_gap": "∀ (S : AddSubmonoid ℕ),\n  WilfDensityGap.IsNumericalSemigroup S →\n    3 ≤ WilfDensityGap.embeddingDim S →\n      WilfDensityGap.embeddingDim S < WilfDensityGap.multiplicity S →\n        WilfDensityGap.conductorCutoff (WilfDensityGap.embeddingDim S) < ↑(WilfDensityGap.conductor S) →\n          1 / ↑(WilfDensityGap.embeddingDim S) + WilfDensityGap.wilfGap (WilfDensityGap.embeddingDim S) <\n            ↑(WilfDensityGap.leftCount S) / ↑(WilfDensityGap.conductor S)",
+      "WilfDensityGap.strict_wilf_density_gap_real": "∀ (S : AddSubmonoid ℕ),\n  WilfDensityGap.IsNumericalSemigroup S →\n    3 ≤ WilfDensityGap.embeddingDim S →\n      WilfDensityGap.embeddingDim S < WilfDensityGap.multiplicity S →\n        ↑(WilfDensityGap.conductorCutoff (WilfDensityGap.embeddingDim S)) < ↑(WilfDensityGap.conductor S) →\n          1 / ↑(WilfDensityGap.embeddingDim S) + ↑(WilfDensityGap.wilfGap (WilfDensityGap.embeddingDim S)) <\n            ↑(WilfDensityGap.leftCount S) / ↑(WilfDensityGap.conductor S)",
+      "WilfDensityGap.finite_wilf_counterexamples_fixed_embedding_dim": "∀ (e : ℕ),\n  {S |\n      WilfDensityGap.IsNumericalSemigroup S ∧\n        WilfDensityGap.embeddingDim S = e ∧ e * WilfDensityGap.leftCount S < WilfDensityGap.conductor S}.Finite",
+      "WilfDensityGap.zhaiF_eq_half_of_dim_two": "∀ (M : ℕ), WilfDensityGap.zhaiF M 2 = 1 / 2",
+      "WilfDensityGap.zhai_limit_exists_and_ge": "∀ {e : ℕ},\n  3 ≤ e →\n    ∃ L,\n      Filter.Tendsto (fun M => WilfDensityGap.zhaiF M e) Filter.atTop (nhds L) ∧\n        1 / ↑e + ↑(WilfDensityGap.wilfGap e) ≤ L",
+      "WilfDensityGap.zhai_limit_ne_inv": "∀ {e : ℕ},\n  3 ≤ e → ∀ {L : ℝ}, Filter.Tendsto (fun M => WilfDensityGap.zhaiF M e) Filter.atTop (nhds L) → L ≠ 1 / ↑e"
+    },
+    "map_sha256": "56b9b1587a00bf7a4116a30cb0ee524717808950451b38c0d8ec0fc555420179",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 201,
+      "edges": 1045,
+      "external_refs": 1292,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 63,
+      "build_s": 60
+    },
+    "external": {
+      "Mathlib.Algebra": 348,
+      "Mathlib.Data": 243,
+      "Mathlib.Tactic": 155,
+      "Init.Prelude": 139,
+      "Init.Data": 131,
+      "Mathlib.Order": 83,
+      "Init.Omega": 52,
+      "Mathlib.Basic": 47,
+      "Init.Core": 36,
+      "Mathlib.Topology": 19,
+      "Init.SimpLemmas": 18,
+      "Mathlib.Logic": 13,
+      "Init.Classical": 3,
+      "Batteries.Classes": 1,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796922095745,
+  "done_at": 1796922230862,
+  "title": "Strict asymptotic Wilf density gap, finiteness at fixed embedding dimension, and refutation of Zhai's limit question",
+  "about": "Proves n(S)/c(S) > 1/e + b_e for numerical semigroups of embedding dimension e >= 3, multiplicity m > e, and large conductor c > C_e, implying finitely many Wilf counterexamples per fixed e and lim F(M, e) > 1/e.",
+  "progress": "{\"files\":9071,\"at\":1796922220644,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

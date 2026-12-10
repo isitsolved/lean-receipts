@@ -1,0 +1,82 @@
+{
+  "id": "e0674e64ca03",
+  "repo": "truth-mines/gallai-path-decomposition",
+  "commit_sha": "1b36fbf0ad31a5e9db1d01496f8999b07c3fd400",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "GallaiPathDecomposition.gallai_regular_path_bound",
+    "GallaiPathDecomposition.gallai_connected_regular_path_bound",
+    "GallaiPathDecomposition.gallai_connected_bounded_ratio_path_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "GallaiPathDecomposition.gallai_regular_path_bound": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]\n  (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] {d : ℕ},\n  4 ≤ d →\n    G.IsRegularOfDegree d →\n      ∃ parts, GallaiPathDecomposition.IsPathDecomp G parts ∧ 3456 * parts.length ≤ 2303 * Fintype.card V",
+      "GallaiPathDecomposition.gallai_connected_regular_path_bound": "∀ {V : Type u_1} [inst : Fintype V]\n  [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] {d : ℕ},\n  G.Connected →\n    4 ≤ Fintype.card V →\n      G.IsRegularOfDegree d →\n        ∃ parts, GallaiPathDecomposition.IsPathDecomp G parts ∧ 3456 * parts.length ≤ 2303 * Fintype.card V",
+      "GallaiPathDecomposition.gallai_connected_bounded_ratio_path_bound": "∀ {V : Type u_1} [inst : Fintype V]\n  [inst_1 : DecidableEq V] (G : SimpleGraph V) [inst_2 : DecidableRel G.Adj] {ratio : ℚ},\n  1 ≤ ratio →\n    G.Connected →\n      4 ≤ Fintype.card V →\n        ↑G.maxDegree * ↑(Fintype.card V) ≤ ratio * (2 * ↑G.edgeFinset.card) →\n          ∃ parts,\n            GallaiPathDecomposition.IsPathDecomp G parts ∧\n              ↑parts.length ≤ (2 / 3 - 1 / (120000 * ratio ^ 2)) * ↑(Fintype.card V) + 1"
+    },
+    "map_sha256": "d734645cc5f46240599793a95853bc1eff0a6beb05f3e42e06b2706d5c8703df",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 392,
+      "edges": 2356,
+      "external_refs": 1589,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 73,
+      "build_s": 109
+    },
+    "external": {
+      "Mathlib.Data": 296,
+      "Init.Data": 275,
+      "Mathlib.Algebra": 275,
+      "Init.Prelude": 169,
+      "Mathlib.Tactic": 155,
+      "Mathlib.Combinatorics": 135,
+      "Init.Core": 70,
+      "Mathlib.Order": 55,
+      "Init.Omega": 46,
+      "Init.SimpLemmas": 41,
+      "Init.PropLemmas": 20,
+      "Init.GetElem": 11,
+      "Mathlib.Logic": 11,
+      "Mathlib.Basic": 10,
+      "Batteries.Data": 7,
+      "Init.Classical": 7,
+      "Batteries.Logic": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.WF": 1,
+      "Mathlib.Lean": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796922102561,
+  "done_at": 1796924282095,
+  "title": "Uniform sub-2/3 path decomposition bounds for regular and bounded-ratio graphs",
+  "about": "Proves every d-regular graph (d >= 4) and every connected regular graph (n >= 4) decomposes into at most (2303/3456)n edge-disjoint simple paths, and connected bounded-ratio graphs into at most (2/3 - 1/(120000*ratio^2))n + 1 paths.",
+  "progress": "{\"files\":9065,\"at\":1796924213097,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

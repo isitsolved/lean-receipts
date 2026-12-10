@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TetrahedronPackingDensity.isRegularTetrahedron_std",
+    "TetrahedronPackingDensity.IsRegularTetrahedron.image_affineIsometryEquiv",
+    "TetrahedronPackingDensity.IsRegularTetrahedron.smul",
+    "TetrahedronPackingDensity.IsRegularTetrahedron.volume_eq",
+    "TetrahedronPackingDensity.volume_closedCube",
+    "TetrahedronPackingDensity.isTetrahedronPacking_of_pairwise_disjoint",
+    "TetrahedronPackingDensity.packingDensityUpperBound_lt_one_sub_ten_pow_neg_twelve",
+    "TetrahedronPackingDensity.uniformUpperBallPackingDensity_le",
+    "TetrahedronPackingDensity.upperBallPackingDensity_le",
+    "TetrahedronPackingDensity.uniformUpperCubePackingDensity_le",
+    "TetrahedronPackingDensity.upperCubePackingDensity_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

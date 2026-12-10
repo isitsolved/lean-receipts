@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Coverage",
+  "theorem_names": [
+    "HeZhang.FacialMap.GraphModel.RotationPlaneInput.he_zhang_original",
+    "Coverage.paper_theorem_one",
+    "HeZhang.FacialMap.GraphModel.he_zhang_original",
+    "HeZhang.FacialMap.Sphere.he_zhang_all_classes",
+    "Ver6.explicit_formula",
+    "HeZhang.FacialMap.GraphModel.WalkPlaneInput.he_zhang_original",
+    "HeZhang.FacialMap.Sphere.Branch222.complete",
+    "HeZhang.FacialMap.Sphere.Branch330.complete",
+    "HeZhang.FacialMap.Sphere.Branch411.complete",
+    "HeZhang.FacialMap.Sphere.Branch600.complete",
+    "Ver6.unified_bound",
+    "Ver6.example17_left",
+    "Ver6.example17_right"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

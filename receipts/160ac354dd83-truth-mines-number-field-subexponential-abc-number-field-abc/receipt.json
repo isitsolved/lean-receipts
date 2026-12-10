@@ -1,0 +1,84 @@
+{
+  "id": "160ac354dd83",
+  "repo": "truth-mines/number-field-subexponential-abc",
+  "commit_sha": "a18d63b54c1dfbe83c4f4d30acb89b5fe45e4d28",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "NumberFieldSubexponentialAbc.number_field_abc_subexponential_quantitative",
+    "NumberFieldSubexponentialAbc.number_field_abc_subexponential",
+    "NumberFieldSubexponentialAbc.number_field_abc_triple_subexponential"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 9,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "NumberFieldSubexponentialAbc.number_field_abc_subexponential_quantitative": "∀ (K : Type u_1) [inst : Field K]\n  [inst_1 : NumberField K],\n  ∃ C_K,\n    0 < C_K ∧\n      ∀ (x : K),\n        x ≠ 0 →\n          x ≠ 1 →\n            have W := max (NumberFieldSubexponentialAbc.logarithmicRadical x) 16;\n            (NumberFieldSubexponentialAbc.absoluteLogHeight x).posLog ≤ C_K * (W * Real.log (Real.log W) / Real.log W)",
+      "NumberFieldSubexponentialAbc.number_field_abc_subexponential": "∀ (K : Type u_1) [inst : Field K]\n  [inst_1 : NumberField K] (ε : ℝ),\n  0 < ε →\n    ∃ C,\n      0 < C ∧\n        ∀ (x : K),\n          x ≠ 0 →\n            x ≠ 1 →\n              NumberFieldSubexponentialAbc.absoluteLogHeight x ≤\n                C * Real.exp (ε * NumberFieldSubexponentialAbc.logarithmicRadical x)",
+      "NumberFieldSubexponentialAbc.number_field_abc_triple_subexponential": "∀ (K : Type u_1) [inst : Field K]\n  [inst_1 : NumberField K] (ε : ℝ),\n  0 < ε →\n    ∃ C,\n      0 < C ∧\n        ∀ (a b c : K),\n          a ≠ 0 →\n            b ≠ 0 →\n              c ≠ 0 →\n                a + b = c →\n                  Height.logHeight ![a, b, c] / ↑(Module.finrank ℚ K) ≤\n                    C * Real.exp (ε * NumberFieldSubexponentialAbc.logarithmicRadical (a / c))"
+    },
+    "map_sha256": "ac20527362ba0df23879907d489f8a15e76cf3849ccbd33f7bbb63d54a698caa",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 222,
+      "edges": 859,
+      "external_refs": 2302,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 70,
+      "build_s": 64
+    },
+    "external": {
+      "Mathlib.Algebra": 797,
+      "Mathlib.Data": 273,
+      "Mathlib.Tactic": 190,
+      "Init.Data": 153,
+      "Init.Prelude": 149,
+      "Mathlib.Analysis": 145,
+      "Mathlib.NumberTheory": 118,
+      "Mathlib.Order": 95,
+      "Mathlib.Basic": 92,
+      "Mathlib.RingTheory": 84,
+      "Init.Omega": 52,
+      "Mathlib.LinearAlgebra": 47,
+      "Init.Core": 45,
+      "Mathlib.Logic": 21,
+      "Init.SimpLemmas": 20,
+      "Init.Classical": 6,
+      "Mathlib.GroupTheory": 5,
+      "Batteries.Logic": 3,
+      "Init.PropLemmas": 2,
+      "Mathlib.SetTheory": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796921813002,
+  "done_at": 1796921977871,
+  "title": "Unconditional sub-exponential abc inequality over fixed algebraic number fields",
+  "about": "Proves log+(h_K(x)) <= C_K * W log(log W) / log W (W = max(r_K(x), 16)) and h_K(x) <= C * exp(eps * r_K(x)) for every fixed number field K, with field-dependent constants.",
+  "progress": "{\"files\":9070,\"at\":1796921957653,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

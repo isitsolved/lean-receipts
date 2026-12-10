@@ -1,0 +1,29 @@
+name = "he_zhang_receipt"
+version = "2.0.0"
+defaultTargets = ["HeZhang", "HeZhangSphere", "Bounds", "ExampleLeft", "ExampleRight", "Ver6", "Coverage"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "HeZhang"
+
+[[lean_lib]]
+name = "HeZhangSphere"
+
+[[lean_lib]]
+name = "Bounds"
+
+[[lean_lib]]
+name = "ExampleLeft"
+
+[[lean_lib]]
+name = "ExampleRight"
+
+[[lean_lib]]
+name = "Ver6"
+
+[[lean_lib]]
+name = "Coverage"
