@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PalisIdentity",
+  "theorem_names": [
+    "Palis.unitCircle_identityFlow_noFiniteFullMeasureBasinCover",
+    "Palis.identityFlowBasin_measure_zero",
+    "Palis.infinitelyManyStatisticalBasins_noFiniteFullBasinCover",
+    "PalisBasin.continuous_cesaro",
+    "PalisBasin.periodic_cesaro",
+    "PalisBasin.ae_finite_diracBasin_cover"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

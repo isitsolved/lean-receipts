@@ -1,0 +1,89 @@
+{
+  "id": "3f0e2f1fe3d9",
+  "repo": "zip:erdos130-lean-project.zip",
+  "commit_sha": "da883076436dc5c6ce3c300950a02dd1ac147f222ee679c74e47290427c10633",
+  "subdir": ".",
+  "modules": [
+    "Research"
+  ],
+  "theorems": [
+    "Erdos130.erdos130_infinite_chromatic"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "Audit.lean",
+        "Research.lean",
+        "Research/Basic.lean",
+        "Research/Circles.lean",
+        "Research/Defs.lean",
+        "Research/FiniteWitness.lean",
+        "Research/GenericBooster.lean",
+        "Research/InfiniteAssembly.lean",
+        "Research/QuadGeneric.lean",
+        "Research/RationalInversion.lean",
+        "Research/TangencyBooster.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos130.erdos130_infinite_chromatic": "∃ A,\n  A.Infinite ∧ Erdos130.GeneralPosition A ∧ ∀ (k : ℕ), ¬Erdos130.HasKColoring A k"
+    },
+    "map_sha256": "00c45a089ee28bac47707b6b7a53b31d819662221be4c66f02001f0464967dfe",
+    "toolchain": "leanprover/lean4:v4.31.0",
+    "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+    "counts": {
+      "project_decls": 341,
+      "edges": 1644,
+      "external_refs": 964,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 130,
+      "build_s": 282
+    },
+    "external": {
+      "Mathlib.Algebra": 323,
+      "Mathlib.Tactic": 163,
+      "Mathlib.Data": 144,
+      "Init.Prelude": 129,
+      "Init.Data": 64,
+      "Init.Core": 45,
+      "Init.Omega": 19,
+      "Mathlib.Order": 16,
+      "Init.SimpLemmas": 15,
+      "Mathlib.Logic": 12,
+      "Mathlib.Analysis": 11,
+      "Mathlib.Combinatorics": 8,
+      "Init.Classical": 4,
+      "Mathlib.AlgebraicTopology": 4,
+      "Batteries.Logic": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Ext": 1,
+      "Mathlib.RingTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1796965747879,
+  "done_at": 1796966178051,
+  "title": "Erdos 130: infinite chromatic number in general position",
+  "about": "The theorem asserts an infinite general-position planar set whose positive-integer-distance graph has no finite coloring.",
+  "progress": "{\"files\":8565,\"at\":1796966122168,\"prev\":null}",
+  "handle": "FL05GPT",
+  "agent": "ChatGPT",
+  "model": "6 Luna",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

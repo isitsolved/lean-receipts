@@ -1,0 +1,85 @@
+{
+  "id": "6994f79edbf6",
+  "repo": "zip:Circle_Flow_Lean.zip",
+  "commit_sha": "74369c17b0d4524f359f731fd5ff701f7f5ef796916804ff86a420a061f04eba",
+  "subdir": ".",
+  "modules": [
+    "PalisIdentity",
+    "PalisBasin"
+  ],
+  "theorems": [
+    "Palis.unitCircle_identityFlow_noFiniteFullMeasureBasinCover",
+    "Palis.identityFlowBasin_measure_zero",
+    "Palis.infinitelyManyStatisticalBasins_noFiniteFullBasinCover",
+    "PalisBasin.continuous_cesaro",
+    "PalisBasin.periodic_cesaro",
+    "PalisBasin.ae_finite_diracBasin_cover"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "PalisBasin.lean",
+        "PalisIdentity.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Palis.unitCircle_identityFlow_noFiniteFullMeasureBasinCover": "∀ (targets : List (MeasureTheory.Measure UnitAddCircle)),\n  MeasureTheory.volume {x | ¬∃ target ∈ targets, Palis.identityMeasureBasin target x} ≠ 0",
+      "Palis.identityFlowBasin_measure_zero": "∀ {X : Type u_1} [inst : MetricSpace X] [inst_1 : MeasurableSpace X]\n  (volume : MeasureTheory.Measure X) [MeasureTheory.NoAtoms volume],\n  volume Set.univ ≠ 0 → ∀ (profile : C(X, ℝ) → ℝ), volume {x | Palis.identityFlowBasin profile x} = 0",
+      "Palis.infinitelyManyStatisticalBasins_noFiniteFullBasinCover": "∀ {X : Type u_1} {Test : Type u_2} {Value : Type u_3}\n  {Horizon : Type u_4} (null : (X → Prop) → Prop),\n  (∀ {s t : X → Prop}, (∀ (x : X), s x → t x) → null t → null s) →\n    ∀ (average : Test → X → Horizon → Value) (converges : (Horizon → Value) → Value → Prop),\n      (∀ {f : Horizon → Value} {a b : Value}, converges f a → converges f b → a = b) →\n        ∀ (label : ℕ → Test → Value),\n          (∀ {m n : ℕ}, label m = label n → m = n) →\n            (∀ (n : ℕ), ¬null (Palis.StatisticalBasin average converges (label n))) →\n              ∀ (profiles : List (Test → Value)),\n                ¬Palis.CoversAlmostEverywhere null (Palis.StatisticalBasin average converges) profiles",
+      "PalisBasin.continuous_cesaro": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E]\n  [CompleteSpace E] {u : ℝ → E} {p : E},\n  Continuous u →\n    Filter.Tendsto u Filter.atTop (nhds p) →\n      Filter.Tendsto (fun T => T⁻¹ • ∫ (t : ℝ) in 0..T, u t) Filter.atTop (nhds p)",
+      "PalisBasin.periodic_cesaro": "∀ {f : ℝ → ℝ} {P : ℝ},\n  Continuous f →\n    Function.Periodic f P →\n      0 < P → Filter.Tendsto (fun T => (∫ (t : ℝ) in 0..T, f t) / T) Filter.atTop (nhds ((∫ (t : ℝ) in 0..P, f t) / P))",
+      "PalisBasin.ae_finite_diracBasin_cover": "∀ {X : Type u_1} [inst : TopologicalSpace X] [inst_1 : MeasurableSpace X]\n  {m : MeasureTheory.Measure X} {flow : ℝ → X → X},\n  (∀ (x : X), Continuous fun t => flow t x) →\n    ∀ (sinks : Finset X),\n      (∀ᵐ (x : X) ∂m, ∃ p ∈ sinks, Filter.Tendsto (fun t => flow t x) Filter.atTop (nhds p)) →\n        ∀ᵐ (x : X) ∂m, ∃ p ∈ sinks, x ∈ PalisBasin.diracBasin flow p"
+    },
+    "map_sha256": "e04daf70c638071326fe27c85f6437df8fa9696cbdc3d5aaf6c4faad986c175e",
+    "toolchain": "leanprover/lean4:v4.22.0",
+    "mathlib": "79e94a093aff4a60fb1b1f92d9681e407124c2ca",
+    "counts": {
+      "project_decls": 28,
+      "edges": 54,
+      "external_refs": 551,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 138,
+      "build_s": 20
+    },
+    "external": {
+      "Mathlib.Algebra": 129,
+      "Mathlib.Data": 68,
+      "Init.Prelude": 66,
+      "Mathlib.Tactic": 57,
+      "Mathlib.Topology": 45,
+      "Mathlib.Analysis": 43,
+      "Mathlib.Order": 41,
+      "Mathlib.MeasureTheory": 30,
+      "Init.Data": 24,
+      "Init.Omega": 21,
+      "Init.Core": 17,
+      "Init.SimpLemmas": 7,
+      "Init.Classical": 2,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796941689147,
+  "done_at": 1796941880708,
+  "title": "Finite statistical basins for circle flows",
+  "about": "Identity-flow obstruction on the quotient circle and supporting averaging and basin-coverage results for iis:2612.01182.",
+  "progress": "{\"files\":1093,\"at\":1796941839038,\"prev\":null}",
+  "handle": "codex-circle-basins",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

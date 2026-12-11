@@ -1,0 +1,90 @@
+{
+  "id": "5f2615bb6d42",
+  "repo": "zip:erdos306-lean-project.zip",
+  "commit_sha": "1a19a25cc15551ceebf632482c8ad2b2b6aeb5818d46532ca8198d49969995ac",
+  "subdir": ".",
+  "modules": [
+    "Erdos306"
+  ],
+  "theorems": [
+    "Erdos306.erdos_306_of_ramanujan"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 14,
+      "without_module": [
+        "Erdos306.lean",
+        "Erdos306/Asymptotics.lean",
+        "Erdos306/Basic.lean",
+        "Erdos306/Columns.lean",
+        "Erdos306/Construction.lean",
+        "Erdos306/Core.lean",
+        "Erdos306/Counting.lean",
+        "Erdos306/External.lean",
+        "Erdos306/Main.lean",
+        "Erdos306/Major.lean",
+        "Erdos306/Minor.lean",
+        "Erdos306/Primes.lean",
+        "Erdos306/Reduction.lean",
+        "Erdos306/Table.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos306.erdos_306_of_ramanujan": "Erdos306.RamanujanInequality →\n  ∀ (q : ℚ),\n    0 < q →\n      Squarefree q.den → ∃ F, (∀ n ∈ F, ∃ p r, Nat.Prime p ∧ Nat.Prime r ∧ p ≠ r ∧ n = p * r) ∧ ∑ n ∈ F, 1 / ↑n = q"
+    },
+    "map_sha256": "40a467c1f66ac64992e3b673f5531b028e732743bb9c591fdacc1fdeeda3e390",
+    "toolchain": "leanprover/lean4:v4.29.0-rc6",
+    "mathlib": "921b8d39f71a5c813b526f38e4033417d40b4c3d",
+    "counts": {
+      "project_decls": 147,
+      "edges": 645,
+      "external_refs": 1334,
+      "modules": 13
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 162,
+      "build_s": 121
+    },
+    "external": {
+      "Mathlib.Algebra": 406,
+      "Mathlib.Data": 269,
+      "Mathlib.Tactic": 177,
+      "Init.Prelude": 109,
+      "Mathlib.Analysis": 107,
+      "Init.Data": 90,
+      "Mathlib.Order": 60,
+      "Init.Omega": 50,
+      "Init.Core": 31,
+      "Init.SimpLemmas": 15,
+      "Mathlib.Logic": 4,
+      "Mathlib.NumberTheory": 4,
+      "Init.Classical": 3,
+      "Mathlib.RingTheory": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.Topology": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796964329745,
+  "done_at": 1796964650322,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8228,\"at\":1796964602896,\"prev\":null}",
+  "handle": "FL05GPT",
+  "agent": "ChatGPT",
+  "model": "6 Luna",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A Lean formalization of iis:2612.01195: Erdős #306, conditional on Ramanujan"
+  description: "Lean proof of the main results of \"A Lean formalization of iis:2612.01195: Erdős #306, conditional on Ramanujan\""
+  authors: ["FL05GPT (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "A Lean formalization of iis:2612.01195: Erdős #306, conditional on Ramanujan"
+    id: "https://isitsolved.com/journal/43dd1d3269cd"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Erdos306.erdos_306_of_ramanujan"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["6 Luna"]
+      framework: "ChatGPT"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 5f2615bb6d42: no sorry, standard axioms, no native_decide); not reviewed by a person."

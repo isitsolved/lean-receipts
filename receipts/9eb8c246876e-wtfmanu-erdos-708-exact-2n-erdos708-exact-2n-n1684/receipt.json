@@ -1,0 +1,110 @@
+{
+  "id": "9eb8c246876e",
+  "repo": "wtfmanu/erdos-708-exact-2n",
+  "commit_sha": "ea1d2d620ff88463e1830a8f7b3add8c0fd7f1a4",
+  "subdir": ".",
+  "modules": [
+    "Erdos708Exact2n"
+  ],
+  "theorems": [
+    "Erdos708Exact2n.erdos708_exact_2n_n1684",
+    "Erdos708Exact2n.erdos708_exact_2n_subquad_general",
+    "Erdos708Exact2n.erdos708_2n_of_fourth_root_rough",
+    "Erdos708Exact2n.erdos708_2n_of_alpha_016_rough",
+    "Erdos708Exact2n.erdos708_2n_of_sixth_root_rough",
+    "Erdos708Exact2n.erdos708_2n_of_cube_root_smooth_omega3",
+    "Erdos708Exact2n.erdos708_2n_omega3_4_n32",
+    "Erdos708Exact2n.erdos708_2n_sqf_omega3_4_n13_9",
+    "Erdos708Exact2n.erdos708_exact_d_descent",
+    "Erdos708Exact2n.erdos708_2n_of_odd_set",
+    "Erdos708Exact2n.erdos708_semiprime_2forest_bound",
+    "Erdos708Exact2n.erdos708_2n_of_4_n2_le_L",
+    "Erdos708Exact2n.erdos708_g7_ge_9",
+    "Erdos708Exact2n.erdos708_g9_ge_12",
+    "Erdos708Exact2n.erdos708_g11_ge_15",
+    "Erdos708Exact2n.erdos708_g13_ge_18"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 12,
+      "n_without_module": 12,
+      "without_module": [
+        "Erdos708Exact2n.lean",
+        "Erdos708Exact2n/Base.lean",
+        "Erdos708Exact2n/CompanionBounds.lean",
+        "Erdos708Exact2n/ElementaryMertens.lean",
+        "Erdos708Exact2n/Exact2nSubquad.lean",
+        "Erdos708Exact2n/Exact2nSubquadCore.lean",
+        "Erdos708Exact2n/HoleRescueKST.lean",
+        "Erdos708Exact2n/LowerBoundsK2.lean",
+        "Erdos708Exact2n/Quadratic4n2.lean",
+        "Erdos708Exact2n/RoughPrefixMatching.lean",
+        "Erdos708Exact2n/SmoothTriples.lean",
+        "Erdos708Exact2n/SubquadTriples.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos708Exact2n.erdos708_exact_2n_n1684": "∃ N0,\n  ∀ (L x : Nat) (A : List Nat),\n    A.length ≥ N0 →\n      x ≥ 1 →\n        A.Nodup →\n          (∀ (a : Nat), a ∈ A → 1 ≤ a ∧ a ≤ L) →\n            A.length ^ 1684 ≤ L ^ 1000 →\n              ∃ B,\n                B.Nodup ∧\n                  (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                    B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_exact_2n_subquad_general": "∀ (L x : Nat) (A : List Nat) (T_max K_peel L23 etaDen : Nat),\n  x ≥ 1 →\n    A.length ≥ 1 →\n      L ≥ 8 →\n        A.Nodup →\n          (∀ (a : Nat), a ∈ A → 1 ≤ a ∧ a ≤ L) →\n            T_max ≥ 1 →\n              K_peel ≥ 1 →\n                etaDen ≥ 10 →\n                  (∀ (m : Nat), 1 ≤ m → m ≤ L → Erdos708Exact2n.tau m ≤ T_max) →\n                    L * L < (L23 + 1) * (L23 + 1) * (L23 + 1) →\n                      16 * etaDen ≤ K_peel →\n                        512 * etaDen * A.length * T_max * T_max * K_peel < L →\n                          128 * etaDen * A.length * L23 * L23 < L * L →\n                            64 * etaDen * A.length * (16 * A.length * T_max * K_peel) *\n                                  (16 * A.length * T_max * K_peel) <\n                                L * L →\n                              128 * etaDen * A.length * (16 * A.length * T_max * K_peel) * L23 ≤ L * L →\n                                4 * etaDen * L23 ≤ L →\n                                  (∀ (g : Nat) (A_i I_fresh : List Nat) (sup_len : Nat),\n                                      L / (16 * A.length * T_max * K_peel) + 1 ≤ g →\n                                        g ≤ L23 →\n                                          L / g ≥ 1 →\n                                            L / g ≤ 2 * A.length →\n                                              A_i.Nodup →\n                                                (∀ (a : Nat), a ∈ A_i → 1 ≤ a ∧ a ≤ L ∧ g ∣ a) →\n                                                  I_fresh.Nodup →\n                                                    (∀ (b : Nat), b ∈ I_fresh → b ∈ Erdos708Exact2n.mults x L g) →\n                                                      sup_len * L ≤ 4 * A.length * L23 →\n                                                        K_peel *\n                                                              (List.filter (fun b => !decide (b ∈ I_fresh))\n                                                                  (Erdos708Exact2n.mults x L g)).length ≤\n                                                            L / g + K_peel * sup_len →\n                                                          etaDen * Erdos708Exact2n.primeDeficitPhi L A_i I_fresh ≤\n                                                            (etaDen - 2) * (L / g)) →\n                                    ∃ B,\n                                      B.Nodup ∧\n                                        (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                                          B.length ≤ 2 * A.length ∧\n                                            Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_2n_of_fourth_root_rough": "∀ (L x : Nat),\n  x ≥ 1 →\n    ∀ (A : List Nat),\n      A.Nodup →\n        (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L) →\n          (∀ (a : Nat),\n              a ∈ A → Erdos708Exact2n.bigOmega a ≥ 3 → ∀ (p : Nat), Erdos708Exact2n.IsPrime p → p ∣ a → L ≤ p ^ 4) →\n            ∃ B,\n              B.Nodup ∧\n                (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                  B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_2n_of_alpha_016_rough": "∃ L0,\n  ∀ (L x : Nat) (A : List Nat),\n    L ≥ L0 →\n      x ≥ 1 →\n        A.Nodup →\n          (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L) →\n            (∀ (a : Nat),\n                a ∈ A →\n                  Erdos708Exact2n.bigOmega a ≥ 3 → ∀ (p : Nat), Erdos708Exact2n.IsPrime p → p ∣ a → L ^ 16 ≤ p ^ 100) →\n              ∃ B,\n                B.Nodup ∧\n                  (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                    B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_2n_of_sixth_root_rough": "∃ L0,\n  ∀ (L x : Nat) (A : List Nat),\n    L ≥ L0 →\n      x ≥ 1 →\n        A.Nodup →\n          (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L) →\n            (∀ (a : Nat),\n                a ∈ A → Erdos708Exact2n.bigOmega a ≥ 3 → ∀ (p : Nat), Erdos708Exact2n.IsPrime p → p ∣ a → L ≤ p ^ 6) →\n              ∃ B,\n                B.Nodup ∧\n                  (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                    B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_2n_of_cube_root_smooth_omega3": "∀ (L x : Nat),\n  x ≥ 1 →\n    ∀ (A : List Nat),\n      A.Nodup →\n        (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L) →\n          (∀ (a : Nat), a ∈ A → Erdos708Exact2n.bigOmega a ≤ 3) →\n            (∀ (a : Nat),\n                a ∈ A → Erdos708Exact2n.bigOmega a = 3 → ∀ (p : Nat), Erdos708Exact2n.IsPrime p → p ∣ a → p ^ 3 ≤ L) →\n              ∃ B,\n                B.Nodup ∧\n                  (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                    B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_2n_omega3_4_n32": "∃ L0,\n  ∀ (L x : Nat) (A : List Nat),\n    L ≥ L0 →\n      x ≥ 1 →\n        A.Nodup →\n          (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L ∧ Erdos708Exact2n.bigOmega a ≤ 3) →\n            16 * A.length ^ 3 ≤ L ^ 2 →\n              ∃ B,\n                B.Nodup ∧\n                  (∀ (b : Nat), b ∈ B → x ≤ b ∧ b < x + L) ∧\n                    B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_2n_sqf_omega3_4_n13_9": "∃ L0,\n  ∀ (L x : Nat) (A : List Nat),\n    L ≥ L0 →\n      x ≥ 1 →\n        A.Nodup →\n          (∀ (a : Nat),\n              a ∈ A →\n                2 ≤ a ∧ a ≤ L ∧ Erdos708Exact2n.bigOmega a ≤ 3 ∧ ∀ (p : Nat), Erdos708Exact2n.IsPrime p → ¬p * p ∣ a) →\n            4 ^ 9 * A.length ^ 13 ≤ L ^ 9 →\n              ∃ B,\n                B.Nodup ∧\n                  (∀ (b : Nat), b ∈ B → x ≤ b ∧ b < x + L) ∧\n                    B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_exact_d_descent": "∀ (L x d : Nat),\n  x ≥ 1 →\n    d ≥ 1 →\n      ∀ (A : List Nat),\n        A.Nodup →\n          (∀ (a : Nat), a ∈ A → 1 ≤ a ∧ a ≤ L) →\n            (∀ (m y : Nat) (A' : List Nat),\n                m ≤ L / d →\n                  y ≥ 1 →\n                    A'.Nodup →\n                      (∀ (a : Nat), a ∈ A' → 1 ≤ a ∧ a ≤ m) →\n                        ∃ B',\n                          B'.Nodup ∧\n                            (∀ (b : Nat), b ∈ B' → b ∈ List.range' y m) ∧\n                              B'.length ≤ 2 * A'.length ∧ Erdos708Exact2n.listProd A' ∣ Erdos708Exact2n.listProd B') →\n              have A_d := List.filter (fun a => decide (d ∣ a)) A;\n              ∃ B,\n                B.Nodup ∧\n                  (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                    B.length ≤ 2 * A_d.length + (L - L / d) + Erdos708Exact2n.piStar L ∧\n                      Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_2n_of_odd_set": "∀ (L x : Nat),\n  x ≥ 1 →\n    ∀ (A : List Nat),\n      A.Nodup →\n        (∀ (a : Nat), a ∈ A → 1 ≤ a ∧ a ≤ L) →\n          (∀ (a : Nat), a ∈ A → a % 2 = 1) →\n            L + 1 + 2 * Erdos708Exact2n.piStarOdd L ≤ 4 * A.length →\n              ∃ B,\n                B.Nodup ∧\n                  (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                    B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_semiprime_2forest_bound": "∀ (L x : Nat),\n  x ≥ 1 →\n    ∀ (A : List Nat),\n      A.Nodup →\n        (∀ (a : Nat), a ∈ A → 1 ≤ a ∧ a ≤ L) →\n          (∀ (a : Nat), a ∈ A → Erdos708Exact2n.bigOmega a = 2) →\n            ∃ B,\n              B.Nodup ∧\n                (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                  Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B ∧\n                    B.length ≤ 2 * A.length ∧\n                      4 * (6 * A.length + 30) ≤\n                        (2 * (2 * A.length - B.length) + 11) * (2 * (2 * A.length - B.length) + 11)",
+      "Erdos708Exact2n.erdos708_2n_of_4_n2_le_L": "∀ (L x : Nat),\n  x ≥ 1 →\n    ∀ (A : List Nat),\n      A.Nodup →\n        (∀ (a : Nat), a ∈ A → 1 ≤ a ∧ a ≤ L) →\n          4 * A.length * A.length ≤ L →\n            ∃ B,\n              B.Nodup ∧\n                (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) ∧\n                  B.length ≤ 2 * A.length ∧ Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B",
+      "Erdos708Exact2n.erdos708_g7_ge_9": "∃ A L x,\n  A.Nodup ∧\n    A.length = 7 ∧\n      (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L) ∧\n        L ∈ A ∧\n          x ≥ 1 ∧\n            ∀ (B : List Nat),\n              B.Nodup →\n                (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) →\n                  Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B → 9 ≤ B.length",
+      "Erdos708Exact2n.erdos708_g9_ge_12": "∃ A L x,\n  A.Nodup ∧\n    A.length = 9 ∧\n      (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L) ∧\n        L ∈ A ∧\n          x ≥ 1 ∧\n            ∀ (B : List Nat),\n              B.Nodup →\n                (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) →\n                  Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B → 12 ≤ B.length",
+      "Erdos708Exact2n.erdos708_g11_ge_15": "∃ A L x,\n  A.Nodup ∧\n    A.length = 11 ∧\n      (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L) ∧\n        L ∈ A ∧\n          x ≥ 1 ∧\n            ∀ (B : List Nat),\n              B.Nodup →\n                (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) →\n                  Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B → 15 ≤ B.length",
+      "Erdos708Exact2n.erdos708_g13_ge_18": "∃ A L x,\n  A.Nodup ∧\n    A.length = 13 ∧\n      (∀ (a : Nat), a ∈ A → 2 ≤ a ∧ a ≤ L) ∧\n        L ∈ A ∧\n          x ≥ 1 ∧\n            ∀ (B : List Nat),\n              B.Nodup →\n                (∀ (b : Nat), b ∈ B → b ∈ List.range' x L) →\n                  Erdos708Exact2n.listProd A ∣ Erdos708Exact2n.listProd B → 18 ≤ B.length"
+    },
+    "map_sha256": "80160282da34f4d5f15900293b3d8f632f121a7d40398e95728765e4d45e760c",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 434,
+      "edges": 2451,
+      "external_refs": 671,
+      "modules": 12
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 119
+    },
+    "external": {
+      "Init.Data": 350,
+      "Init.Prelude": 157,
+      "Init.Omega": 53,
+      "Init.SimpLemmas": 50,
+      "Init.Core": 43,
+      "Init.PropLemmas": 7,
+      "Init.Classical": 4,
+      "Init.GetElem": 4,
+      "Init.WF": 2,
+      "Init.GrindInstances": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1796934122016,
+  "done_at": 1796934276837,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":12,\"at\":1796934275610,\"prev\":null}",
+  "handle": "wtfmanu",
+  "agent": "antigravity",
+  "model": "gemini-3-pro",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos708Exact2n",
+  "theorem_names": [
+    "Erdos708Exact2n.erdos708_exact_2n_n1684",
+    "Erdos708Exact2n.erdos708_exact_2n_subquad_general",
+    "Erdos708Exact2n.erdos708_2n_of_fourth_root_rough",
+    "Erdos708Exact2n.erdos708_2n_of_alpha_016_rough",
+    "Erdos708Exact2n.erdos708_2n_of_sixth_root_rough",
+    "Erdos708Exact2n.erdos708_2n_of_cube_root_smooth_omega3",
+    "Erdos708Exact2n.erdos708_2n_omega3_4_n32",
+    "Erdos708Exact2n.erdos708_2n_sqf_omega3_4_n13_9",
+    "Erdos708Exact2n.erdos708_exact_d_descent",
+    "Erdos708Exact2n.erdos708_2n_of_odd_set",
+    "Erdos708Exact2n.erdos708_semiprime_2forest_bound",
+    "Erdos708Exact2n.erdos708_2n_of_4_n2_le_L",
+    "Erdos708Exact2n.erdos708_g7_ge_9",
+    "Erdos708Exact2n.erdos708_g9_ge_12",
+    "Erdos708Exact2n.erdos708_g11_ge_15",
+    "Erdos708Exact2n.erdos708_g13_ge_18"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
