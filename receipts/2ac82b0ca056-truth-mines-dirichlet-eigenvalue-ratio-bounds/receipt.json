@@ -1,0 +1,98 @@
+{
+  "id": "2ac82b0ca056",
+  "repo": "truth-mines/dirichlet-eigenvalue-ratio-bounds",
+  "commit_sha": "d36b68c9cd458787a57cc3f803de7d9c19d349fc",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "DirichletEigenvalueRatioBounds.planarLaplacian_eq_mathlib_laplacian",
+    "DirichletEigenvalueRatioBounds.greens_first_identity_testFunction",
+    "DirichletEigenvalueRatioBounds.besselFirstZeroZero_mem_and_bounds",
+    "DirichletEigenvalueRatioBounds.besselFirstZeroOne_mem_and_bounds",
+    "DirichletEigenvalueRatioBounds.ashbaughBenguriaConstant_lt_rational",
+    "DirichletEigenvalueRatioBounds.yang_first_inequality_planar",
+    "DirichletEigenvalueRatioBounds.planar_dirichlet_certified_curve_lt",
+    "DirichletEigenvalueRatioBounds.planar_dirichlet_third_eigenvalue_ratio_lt",
+    "DirichletEigenvalueRatioBounds.planar_dirichlet_sum_eigenvalue_ratio_lt",
+    "DirichletEigenvalueRatioBounds.planar_dirichlet_reciprocal_gap_sum_ratio_lt"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 31,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "DirichletEigenvalueRatioBounds.planarLaplacian_eq_mathlib_laplacian": "∀ {u : DirichletEigenvalueRatioBounds.Plane → ℝ},\n  ContDiff ℝ 2 u →\n    ∀ (p : DirichletEigenvalueRatioBounds.Plane),\n      DirichletEigenvalueRatioBounds.planarLaplacian u p =\n        Laplacian.laplacian (u ∘ ⇑DirichletEigenvalueRatioBounds.planeEuclideanEquiv.symm)\n          (DirichletEigenvalueRatioBounds.planeEuclideanEquiv p)",
+      "DirichletEigenvalueRatioBounds.greens_first_identity_testFunction": "∀ {Ω : Set DirichletEigenvalueRatioBounds.Plane}\n  {u φ : DirichletEigenvalueRatioBounds.Plane → ℝ},\n  ContDiff ℝ 2 u →\n    DirichletEigenvalueRatioBounds.IsTestFunction Ω φ →\n      ∫ (p : DirichletEigenvalueRatioBounds.Plane),\n          DirichletEigenvalueRatioBounds.euclidDot (DirichletEigenvalueRatioBounds.planeGrad u p)\n            (DirichletEigenvalueRatioBounds.planeGrad φ p) =\n        ∫ (p : DirichletEigenvalueRatioBounds.Plane), -DirichletEigenvalueRatioBounds.planarLaplacian u p * φ p",
+      "DirichletEigenvalueRatioBounds.besselFirstZeroZero_mem_and_bounds": "0 <\n    DirichletEigenvalueRatioBounds.besselFirstZeroZero ∧\n  Complex.besselJ 0 ↑DirichletEigenvalueRatioBounds.besselFirstZeroZero = 0 ∧\n    24048 / 10000 < DirichletEigenvalueRatioBounds.besselFirstZeroZero ∧\n      DirichletEigenvalueRatioBounds.besselFirstZeroZero < 3 ∧\n        ∀ (x : ℝ), 0 < x → Complex.besselJ 0 ↑x = 0 → DirichletEigenvalueRatioBounds.besselFirstZeroZero ≤ x",
+      "DirichletEigenvalueRatioBounds.besselFirstZeroOne_mem_and_bounds": "0 <\n    DirichletEigenvalueRatioBounds.besselFirstZeroOne ∧\n  Complex.besselJ 1 ↑DirichletEigenvalueRatioBounds.besselFirstZeroOne = 0 ∧\n    2 < DirichletEigenvalueRatioBounds.besselFirstZeroOne ∧\n      DirichletEigenvalueRatioBounds.besselFirstZeroOne < 38318 / 10000 ∧\n        ∀ (x : ℝ), 0 < x → Complex.besselJ 1 ↑x = 0 → DirichletEigenvalueRatioBounds.besselFirstZeroOne ≤ x",
+      "DirichletEigenvalueRatioBounds.ashbaughBenguriaConstant_lt_rational": "DirichletEigenvalueRatioBounds.ashbaughBenguriaConstant <\n    367067281 / 144576576 ∧\n  367067281 / 144576576 < 2539 / 1000",
+      "DirichletEigenvalueRatioBounds.yang_first_inequality_planar": "∀ {Ω : Set DirichletEigenvalueRatioBounds.Plane}\n  (S : DirichletEigenvalueRatioBounds.DirichletFirstThreeSpectrum Ω),\n  (S.lam3 - S.lam1) * (S.lam3 - 3 * S.lam1) + (S.lam3 - S.lam2) * (S.lam3 - 3 * S.lam2) ≤ 0",
+      "DirichletEigenvalueRatioBounds.planar_dirichlet_certified_curve_lt": "∀ {Ω : Set DirichletEigenvalueRatioBounds.Plane}\n  (S : DirichletEigenvalueRatioBounds.DirichletFirstThreeSpectrum Ω)\n  {I : DirichletEigenvalueRatioBounds.AffineBoundSegment},\n  I ∈ DirichletEigenvalueRatioBounds.certifiedCurveSegments →\n    ↑I.xLo ≤ S.lam2 / S.lam1 → S.lam2 / S.lam1 ≤ ↑I.xHi → S.lam3 / S.lam1 < I.eval (S.lam2 / S.lam1)",
+      "DirichletEigenvalueRatioBounds.planar_dirichlet_third_eigenvalue_ratio_lt": "∀\n  {Ω : Set DirichletEigenvalueRatioBounds.Plane} (S : DirichletEigenvalueRatioBounds.DirichletFirstThreeSpectrum Ω),\n  S.lam2 / S.lam1 ≤ DirichletEigenvalueRatioBounds.ashbaughBenguriaConstant → S.lam3 / S.lam1 < 3775663 / 1024000",
+      "DirichletEigenvalueRatioBounds.planar_dirichlet_sum_eigenvalue_ratio_lt": "∀\n  {Ω : Set DirichletEigenvalueRatioBounds.Plane} (S : DirichletEigenvalueRatioBounds.DirichletFirstThreeSpectrum Ω),\n  S.lam2 / S.lam1 ≤ DirichletEigenvalueRatioBounds.ashbaughBenguriaConstant →\n    (S.lam2 + S.lam3) / S.lam1 < 5400747 / 1024000",
+      "DirichletEigenvalueRatioBounds.planar_dirichlet_reciprocal_gap_sum_ratio_lt": "∀\n  {Ω : Set DirichletEigenvalueRatioBounds.Plane} (S : DirichletEigenvalueRatioBounds.DirichletFirstThreeSpectrum Ω),\n  S.lam2 / S.lam1 ≤ DirichletEigenvalueRatioBounds.ashbaughBenguriaConstant →\n    2 / (DirichletEigenvalueRatioBounds.ashbaughBenguriaConstant - 1) ≤\n        S.lam1 / (S.lam2 - S.lam1) + S.lam1 / (S.lam3 - S.lam1) →\n      (S.lam2 + S.lam3) / S.lam1 < 1345251 / 256000"
+    },
+    "map_sha256": "d93d11502d9f118f6016b872f6c915227d0f644f6ec3a214f6f2f3ebfca4650e",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 818,
+      "edges": 5215,
+      "external_refs": 1840,
+      "modules": 29
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 51,
+      "build_s": 639
+    },
+    "external": {
+      "Mathlib.Algebra": 426,
+      "Mathlib.Analysis": 229,
+      "Mathlib.Topology": 192,
+      "Mathlib.Tactic": 178,
+      "Init.Prelude": 165,
+      "Init.Data": 152,
+      "Mathlib.Data": 110,
+      "Mathlib.Basic": 99,
+      "Mathlib.Order": 87,
+      "Mathlib.MeasureTheory": 73,
+      "Init.Omega": 44,
+      "Init.Core": 34,
+      "Init.SimpLemmas": 30,
+      "Init.GetElem": 8,
+      "Batteries.Logic": 2,
+      "Init.Classical": 2,
+      "Mathlib.LinearAlgebra": 2,
+      "Mathlib.Logic": 2,
+      "Batteries.Classes": 1,
+      "Init.Ext": 1,
+      "Init.Tactics": 1,
+      "Mathlib.GroupTheory": 1,
+      "Mathlib.RingTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797015369262,
+  "done_at": 1797017709531,
+  "title": "Improved upper bounds for planar Dirichlet Laplacian eigenvalue ratios",
+  "about": "Proves Yang's first inequality in R^2 and derives lambda_3/lambda_1 < 3.6872 and (lambda_2+lambda_3)/lambda_1 < 5.2742 (and < 5.2549 with reciprocal-gap) from Ashbaugh-Benguria.",
+  "progress": "{\"files\":9083,\"at\":1797017618333,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

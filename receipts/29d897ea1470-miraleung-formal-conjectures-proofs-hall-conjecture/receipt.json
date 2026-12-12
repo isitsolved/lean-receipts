@@ -1,0 +1,74 @@
+{
+  "id": "29d897ea1470",
+  "repo": "miraleung/formal-conjectures-proofs",
+  "commit_sha": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+  "subdir": "erdos-394-hall-conjecture",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "Erdos394.erdos_394.variants.hall_conjecture"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos394.erdos_394.variants.hall_conjecture": "¬∀ c < Real.log 2,\n    (fun x => ∑ n ∈ Finset.Icc 1 ⌊x⌋₊, ↑(Erdos394.t 2 n)) =o[Filter.atTop] fun x => x ^ 2 / Real.log x ^ c"
+    },
+    "map_sha256": "377b78a02eadbb04003da1a3dbb5b0c6b3ca23661f4fa10478c24199c3e25511",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 68,
+      "edges": 187,
+      "external_refs": 1255,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 80,
+      "build_s": 98
+    },
+    "external": {
+      "Mathlib.Algebra": 384,
+      "Mathlib.Data": 194,
+      "Mathlib.Tactic": 176,
+      "Init.Prelude": 115,
+      "Init.Data": 99,
+      "Mathlib.Analysis": 59,
+      "Mathlib.Order": 56,
+      "Mathlib.Basic": 47,
+      "Init.Omega": 44,
+      "Init.Core": 31,
+      "Mathlib.NumberTheory": 27,
+      "Init.SimpLemmas": 14,
+      "Batteries.Logic": 2,
+      "Init.Classical": 2,
+      "Init.Ext": 2,
+      "Mathlib.Logic": 2,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797011642271,
+  "done_at": 1797012165440,
+  "title": "Erdős 394: a disproof of the Erdős–Hall conjecture",
+  "about": "Registered in the Palomar registry by Mira Leung and flagged here by the paper pre-filter. Our own independent replay of the same commit, building the Solution library: the Challenge library holds the formal-conjectures statement, where the theorem is stated with sorry.",
+  "progress": "{\"files\":8948,\"at\":1797012101904,\"prev\":null}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

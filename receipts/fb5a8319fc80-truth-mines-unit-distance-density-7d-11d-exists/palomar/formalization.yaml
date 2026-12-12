@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "UnitDistanceDensity7D11D.exists_measurableUnitDistanceColoring"
+  description: ""
+  authors: ["truth-mines (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "UnitDistanceDensity7D11D.exists_measurableUnitDistanceColoring"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "UnitDistanceDensity7D11D.upperCubeDensity_dim7_le_1833_div_200000"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim7_le_1833_div_200000"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim7_of_lt_110"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "UnitDistanceDensity7D11D.measurableChromaticNumber_dim7_ge_110"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "UnitDistanceDensity7D11D.upperCubeDensity_dim11_le_3333_div_5000000"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim11_le_3333_div_5000000"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim11_of_lt_1501"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "UnitDistanceDensity7D11D.measurableChromaticNumber_dim11_ge_1501"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["multi-vendor"]
+      framework: "multi-agent"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt fb5a8319fc80: no sorry, standard axioms, no native_decide); not reviewed by a person."

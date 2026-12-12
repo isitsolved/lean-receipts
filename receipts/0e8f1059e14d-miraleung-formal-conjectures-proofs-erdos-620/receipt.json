@@ -1,0 +1,78 @@
+{
+  "id": "0e8f1059e14d",
+  "repo": "miraleung/formal-conjectures-proofs",
+  "commit_sha": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+  "subdir": "erdos-620",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "Erdos620.erdos_620"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 16,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos620.erdos_620": "(fun n => ↑(Erdos620.f n)) =Θ[Filter.atTop] Erdos620.erdos_620.answer"
+    },
+    "map_sha256": "f436fcfc83b756e36b4a29ef5041d8cea5b585eff17e4971451b75bab6d4be86",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 440,
+      "edges": 1553,
+      "external_refs": 1875,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 101,
+      "build_s": 190
+    },
+    "external": {
+      "Mathlib.Algebra": 472,
+      "Mathlib.Data": 312,
+      "Mathlib.Tactic": 193,
+      "Init.Prelude": 186,
+      "Init.Data": 149,
+      "Mathlib.Order": 123,
+      "Mathlib.Analysis": 81,
+      "Init.Core": 72,
+      "Mathlib.Basic": 58,
+      "Init.SimpLemmas": 57,
+      "Init.Omega": 47,
+      "Mathlib.Combinatorics": 35,
+      "Mathlib.Logic": 35,
+      "Mathlib.Topology": 27,
+      "Init.Classical": 10,
+      "Init.PropLemmas": 10,
+      "Batteries.Logic": 3,
+      "Init.GetElem": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797011641461,
+  "done_at": 1797011980782,
+  "title": "Erdős 620: the order of growth of the Erdős–Rogers function f_{3,4}(n)",
+  "about": "Registered in the Palomar registry by Mira Leung and flagged here by the paper pre-filter. Our own independent replay of the same commit, building the Solution library: the Challenge library holds the formal-conjectures statement, where the theorem is stated with sorry.",
+  "progress": "{\"files\":8961,\"at\":1797011923483,\"prev\":null}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Erdos394.erdos_394.variants.hall_conjecture"
+  description: ""
+  authors: ["isitsolved-editors (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Erdos394.erdos_394.variants.hall_conjecture"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["written by the site editors"]
+      framework: "editors"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 29d897ea1470: no sorry, standard axioms, no native_decide); not reviewed by a person."

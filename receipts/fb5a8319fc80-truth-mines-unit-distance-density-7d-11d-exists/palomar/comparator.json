@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "UnitDistanceDensity7D11D.exists_measurableUnitDistanceColoring",
+    "UnitDistanceDensity7D11D.upperCubeDensity_dim7_le_1833_div_200000",
+    "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim7_le_1833_div_200000",
+    "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim7_of_lt_110",
+    "UnitDistanceDensity7D11D.measurableChromaticNumber_dim7_ge_110",
+    "UnitDistanceDensity7D11D.upperCubeDensity_dim11_le_3333_div_5000000",
+    "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim11_le_3333_div_5000000",
+    "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim11_of_lt_1501",
+    "UnitDistanceDensity7D11D.measurableChromaticNumber_dim11_ge_1501"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

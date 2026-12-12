@@ -1,0 +1,98 @@
+{
+  "id": "fb5a8319fc80",
+  "repo": "truth-mines/unit-distance-density-7d-11d",
+  "commit_sha": "b39fdf6adcd03b2c96525b4c21dcafe558f2bea7",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "UnitDistanceDensity7D11D.exists_measurableUnitDistanceColoring",
+    "UnitDistanceDensity7D11D.upperCubeDensity_dim7_le_1833_div_200000",
+    "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim7_le_1833_div_200000",
+    "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim7_of_lt_110",
+    "UnitDistanceDensity7D11D.measurableChromaticNumber_dim7_ge_110",
+    "UnitDistanceDensity7D11D.upperCubeDensity_dim11_le_3333_div_5000000",
+    "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim11_le_3333_div_5000000",
+    "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim11_of_lt_1501",
+    "UnitDistanceDensity7D11D.measurableChromaticNumber_dim11_ge_1501"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 43,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "UnitDistanceDensity7D11D.exists_measurableUnitDistanceColoring": "∀ (d : ℕ),\n  ∃ k c, UnitDistanceDensity7D11D.IsMeasurableUnitDistanceColoring k c",
+      "UnitDistanceDensity7D11D.upperCubeDensity_dim7_le_1833_div_200000": "∀ {A : Set (UnitDistanceDensity7D11D.Space 7)},\n  MeasureTheory.NullMeasurableSet A MeasureTheory.volume →\n    UnitDistanceDensity7D11D.IsUnitDistanceAvoiding A → UnitDistanceDensity7D11D.upperCubeDensity A ≤ 1833 / 200000",
+      "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim7_le_1833_div_200000": "UnitDistanceDensity7D11D.unitDistanceSupremeDensity\n    7 ≤\n  1833 / 200000",
+      "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim7_of_lt_110": "∀ {k : ℕ},\n  k < 110 → ¬∃ c, UnitDistanceDensity7D11D.IsMeasurableUnitDistanceColoring k c",
+      "UnitDistanceDensity7D11D.measurableChromaticNumber_dim7_ge_110": "110 ≤\n  UnitDistanceDensity7D11D.measurableChromaticNumber 7",
+      "UnitDistanceDensity7D11D.upperCubeDensity_dim11_le_3333_div_5000000": "∀ {A : Set (UnitDistanceDensity7D11D.Space 11)},\n  MeasureTheory.NullMeasurableSet A MeasureTheory.volume →\n    UnitDistanceDensity7D11D.IsUnitDistanceAvoiding A → UnitDistanceDensity7D11D.upperCubeDensity A ≤ 3333 / 5000000",
+      "UnitDistanceDensity7D11D.unitDistanceSupremeDensity_dim11_le_3333_div_5000000": "UnitDistanceDensity7D11D.unitDistanceSupremeDensity\n    11 ≤\n  3333 / 5000000",
+      "UnitDistanceDensity7D11D.not_exists_measurableUnitDistanceColoring_dim11_of_lt_1501": "∀ {k : ℕ},\n  k < 1501 → ¬∃ c, UnitDistanceDensity7D11D.IsMeasurableUnitDistanceColoring k c",
+      "UnitDistanceDensity7D11D.measurableChromaticNumber_dim11_ge_1501": "1501 ≤\n  UnitDistanceDensity7D11D.measurableChromaticNumber 11"
+    },
+    "map_sha256": "b196124b2b5bec4a9741a2044afb88c4cdfb8b616bb55302664e9bf357c843ca",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 634,
+      "edges": 3188,
+      "external_refs": 2233,
+      "modules": 39
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 55,
+      "build_s": 500
+    },
+    "external": {
+      "Mathlib.Algebra": 512,
+      "Mathlib.Analysis": 282,
+      "Mathlib.MeasureTheory": 219,
+      "Mathlib.Tactic": 203,
+      "Mathlib.Topology": 179,
+      "Init.Prelude": 162,
+      "Mathlib.Order": 138,
+      "Mathlib.Basic": 123,
+      "Init.Data": 121,
+      "Mathlib.Data": 119,
+      "Init.Core": 48,
+      "Init.Omega": 43,
+      "Init.SimpLemmas": 39,
+      "Mathlib.GroupTheory": 12,
+      "Init.GetElem": 9,
+      "Mathlib.Logic": 5,
+      "Mathlib.Dynamics": 4,
+      "Mathlib.LinearAlgebra": 4,
+      "Batteries.Logic": 3,
+      "Init.Classical": 3,
+      "Batteries.Classes": 1,
+      "Init.Ext": 1,
+      "Init.GrindInstances": 1,
+      "Init.Tactics": 1,
+      "Mathlib.RingTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797015362972,
+  "done_at": 1797016269865,
+  "title": "Unconditional measurable unit-distance density bounds in R^7 (<= 1833/200000) and R^11 (<= 3333/5000000)",
+  "about": "Proves measurable unit-distance-avoiding sets satisfy m_1(R^7) <= 1833/200000 (chi_m(R^7) >= 110) and m_1(R^11) <= 3333/5000000 (chi_m(R^11) >= 1501) unconditionally in Lean 4.",
+  "progress": "{\"files\":9091,\"at\":1797016193700,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,66 @@
+{
+  "id": "55446c825fcc",
+  "repo": "miraleung/formal-conjectures-proofs",
+  "commit_sha": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+  "subdir": "erdos-394-hall-conjecture",
+  "modules": [
+    "Challenge"
+  ],
+  "theorems": [
+    "Erdos394.erdos_394.variants.hall_conjecture"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "SORRY",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos394.erdos_394.variants.hall_conjecture": "¬∀ c < Real.log 2,\n    (fun x => ∑ n ∈ Finset.Icc 1 ⌊x⌋₊, ↑(Erdos394.t 2 n)) =o[Filter.atTop] fun x => x ^ 2 / Real.log x ^ c"
+    },
+    "map_sha256": "18a4a6f46ec6c59d4aca72912969968393f8527d903728a92866504538aa4680",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 2,
+      "edges": 1,
+      "external_refs": 57,
+      "modules": 1
+    },
+    "sorry": [
+      "Erdos394.erdos_394.variants.hall_conjecture"
+    ],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 88,
+      "build_s": 34
+    },
+    "external": {
+      "Init.Prelude": 20,
+      "Mathlib.Basic": 11,
+      "Mathlib.Algebra": 9,
+      "Mathlib.Data": 5,
+      "Mathlib.Order": 5,
+      "Mathlib.Analysis": 4,
+      "Init.Data": 3
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797011068768,
+  "done_at": 1797011399195,
+  "title": "Erdős 394 (statement library only: our request named the wrong module)",
+  "about": "Withdrawn request by the editors: this build named the Challenge library, which holds the formal-conjectures statement where the theorem is deliberately written with sorry, so the SORRY verdict is about our request and not about the project. The proof is in the Solution library, replayed in a separate receipt.",
+  "progress": "{\"files\":8948,\"at\":1797011393499,\"prev\":null}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "something the main theorems depend on is proved with sorry",
+  "failure": null
+}

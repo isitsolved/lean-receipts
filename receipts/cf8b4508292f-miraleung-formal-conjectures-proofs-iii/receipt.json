@@ -1,0 +1,76 @@
+{
+  "id": "cf8b4508292f",
+  "repo": "miraleung/formal-conjectures-proofs",
+  "commit_sha": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+  "subdir": "erdos-1183-parts-iii",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "Erdos1183.erdos_1183.parts.iii"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos1183.erdos_1183.parts.iii": "(∀ (c : ℝ), ∀ᶠ (n : ℕ) in Filter.atTop, ↑n ^ c < ↑(Erdos1183.F n)) ∧\n  ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(Erdos1183.F n) < (1 + ε) ^ n"
+    },
+    "map_sha256": "33de31c9184535894a702316fb3d47f5c1de68390b3c790dba23b3afad761b3e",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 24,
+      "edges": 31,
+      "external_refs": 996,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 75,
+      "build_s": 77
+    },
+    "external": {
+      "Mathlib.Algebra": 244,
+      "Mathlib.Data": 179,
+      "Init.Prelude": 120,
+      "Mathlib.Tactic": 108,
+      "Mathlib.Order": 73,
+      "Init.Data": 68,
+      "Init.Omega": 44,
+      "Init.Core": 40,
+      "Mathlib.Basic": 37,
+      "Mathlib.Logic": 23,
+      "Init.SimpLemmas": 15,
+      "Mathlib.Topology": 15,
+      "Mathlib.Analysis": 12,
+      "Mathlib.Combinatorics": 7,
+      "Init.PropLemmas": 5,
+      "Init.Classical": 3,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797011643285,
+  "done_at": 1797012324039,
+  "title": "Erdős 1183 part (iii): monochromatic union-closed families",
+  "about": "Registered in the Palomar registry by Mira Leung and flagged here by the paper pre-filter. Our own independent replay of the same commit, building the Solution library: the Challenge library holds the formal-conjectures statement, where the theorem is stated with sorry.",
+  "progress": "{\"files\":8951,\"at\":1797012286496,\"prev\":null}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

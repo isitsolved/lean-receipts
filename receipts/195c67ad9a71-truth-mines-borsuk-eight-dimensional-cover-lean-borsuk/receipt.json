@@ -1,0 +1,76 @@
+{
+  "id": "195c67ad9a71",
+  "repo": "truth-mines/borsuk-eight-dimensional-cover-lean",
+  "commit_sha": "0ee3244a5dfa19f5c8caf400a40e759a1e125a5d",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "BorsukEightDimensionalCover.borsuk_partition",
+    "BorsukEightDimensionalCover.borsuk_partition_diam_lt"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 16,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BorsukEightDimensionalCover.borsuk_partition": "∀ (A : Set (EuclideanSpace ℝ (Fin 8))),\n  Bornology.IsBounded A →\n    0 < Metric.diam A →\n      ∃ P,\n        ⋃ i, P i = A ∧\n          (Pairwise fun i j => Disjoint (P i) (P j)) ∧\n            ∀ (i : Fin 86), Metric.diam (P i) ^ 2 ≤ 599677 / 600000 * Metric.diam A ^ 2",
+      "BorsukEightDimensionalCover.borsuk_partition_diam_lt": "∀ (A : Set (EuclideanSpace ℝ (Fin 8))),\n  Bornology.IsBounded A →\n    0 < Metric.diam A →\n      ∃ P, ⋃ i, P i = A ∧ (Pairwise fun i j => Disjoint (P i) (P j)) ∧ ∀ (i : Fin 86), Metric.diam (P i) < Metric.diam A"
+    },
+    "map_sha256": "bd7c6da6e2a726af2d551856c2c74fbae8b5c4177dde291d19dca20bdffd2097",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 85,
+      "edges": 201,
+      "external_refs": 1040,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 65,
+      "build_s": 25
+    },
+    "external": {
+      "Mathlib.Algebra": 279,
+      "Mathlib.Analysis": 145,
+      "Mathlib.Tactic": 131,
+      "Init.Prelude": 101,
+      "Mathlib.Data": 82,
+      "Mathlib.Topology": 64,
+      "Mathlib.Basic": 52,
+      "Mathlib.Order": 43,
+      "Init.Data": 40,
+      "Init.Core": 35,
+      "Init.Omega": 30,
+      "Init.SimpLemmas": 17,
+      "Mathlib.Geometry": 6,
+      "Mathlib.Logic": 6,
+      "Init.Classical": 4,
+      "Mathlib.LinearAlgebra": 4,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797015358422,
+  "done_at": 1797015462775,
+  "title": "86-part Borsuk partition in eight dimensions (b(8) <= 86)",
+  "about": "Proves every bounded subset of R^8 of positive diameter D partitions into 86 disjoint subsets of squared diameter at most (599677/600000) D^2 < D^2, improving b(8) <= 89 to b(8) <= 86.",
+  "progress": null,
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

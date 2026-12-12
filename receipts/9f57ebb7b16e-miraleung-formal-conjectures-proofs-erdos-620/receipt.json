@@ -1,0 +1,69 @@
+{
+  "id": "9f57ebb7b16e",
+  "repo": "miraleung/formal-conjectures-proofs",
+  "commit_sha": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+  "subdir": "erdos-620",
+  "modules": [
+    "Challenge"
+  ],
+  "theorems": [
+    "Erdos620.erdos_620"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "SORRY",
+  "summary": {
+    "palomar": {
+      "files": 16,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos620.erdos_620": "(fun n => ↑(Erdos620.f n)) =Θ[Filter.atTop] Erdos620.erdos_620.answer"
+    },
+    "map_sha256": "c905307ca7e42dbae1308869fcb90153cea75c5de3f53d47de755b85b37b8c97",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 4,
+      "edges": 3,
+      "external_refs": 39,
+      "modules": 1
+    },
+    "sorry": [
+      "Erdos620.erdos_620",
+      "Erdos620.erdos_620.answer"
+    ],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 97,
+      "build_s": 53
+    },
+    "external": {
+      "Mathlib.Data": 12,
+      "Init.Prelude": 11,
+      "Mathlib.Order": 6,
+      "Mathlib.Combinatorics": 3,
+      "Mathlib.Analysis": 2,
+      "Mathlib.Basic": 2,
+      "Init.Classical": 1,
+      "Init.Core": 1,
+      "Init.Data": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797011067924,
+  "done_at": 1797011271054,
+  "title": "Erdős 620 (statement library only: our request named the wrong module)",
+  "about": "Withdrawn request by the editors: this build named the Challenge library, which holds the formal-conjectures statement where the theorem is deliberately written with sorry, so the SORRY verdict is about our request and not about the project. The proof is in the Solution library, replayed in a separate receipt.",
+  "progress": "{\"files\":8948,\"at\":1797011236410,\"prev\":null}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "something the main theorems depend on is proved with sorry",
+  "failure": null
+}

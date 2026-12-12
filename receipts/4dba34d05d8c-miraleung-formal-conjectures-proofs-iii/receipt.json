@@ -1,0 +1,67 @@
+{
+  "id": "4dba34d05d8c",
+  "repo": "miraleung/formal-conjectures-proofs",
+  "commit_sha": "685fd7877cffea5a0bbdba88015276fabf0b84c0",
+  "subdir": "erdos-1183-parts-iii",
+  "modules": [
+    "Challenge"
+  ],
+  "theorems": [
+    "Erdos1183.erdos_1183.parts.iii"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "SORRY",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos1183.erdos_1183.parts.iii": "(∀ (c : ℝ), ∀ᶠ (n : ℕ) in Filter.atTop, ↑n ^ c < ↑(Erdos1183.F n)) ∧\n  ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in Filter.atTop, ↑(Erdos1183.F n) < (1 + ε) ^ n"
+    },
+    "map_sha256": "735ed71e8da7a61860f07b5d884286be110a2bf660c36150c4bc7a083486034b",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 49,
+      "modules": 1
+    },
+    "sorry": [
+      "Erdos1183.erdos_1183.parts.iii"
+    ],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 85,
+      "build_s": 27
+    },
+    "external": {
+      "Init.Prelude": 21,
+      "Mathlib.Data": 8,
+      "Mathlib.Basic": 7,
+      "Mathlib.Order": 6,
+      "Init.Data": 3,
+      "Mathlib.Algebra": 2,
+      "Init.Core": 1,
+      "Mathlib.Analysis": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797011069316,
+  "done_at": 1797011519021,
+  "title": "Erdős 1183 part (iii) (statement library only: our request named the wrong module)",
+  "about": "Withdrawn request by the editors: this build named the Challenge library, which holds the formal-conjectures statement where the theorem is deliberately written with sorry, so the SORRY verdict is about our request and not about the project. The proof is in the Solution library, replayed in a separate receipt.",
+  "progress": null,
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "something the main theorems depend on is proved with sorry",
+  "failure": null
+}

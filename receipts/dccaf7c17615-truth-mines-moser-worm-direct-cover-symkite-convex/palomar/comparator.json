@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "MoserWormProblem.symKite_convex",
+    "MoserWormProblem.symKite_mem_directCovers",
+    "MoserWormProblem.volume_symKite",
+    "MoserWormProblem.convexDirectCoverConstant_le_symKite",
+    "MoserWormProblem.directCoverConstant_le_convexDirectCoverConstant",
+    "MoserWormProblem.convexCongruentCoverConstant_le_convexDirectCoverConstant",
+    "MoserWormProblem.directCoverConstant_le_symKite",
+    "MoserWormProblem.convexDirectCoverConstant_lt_deng_bound",
+    "MoserWormProblem.convexDirectCoverConstant_lt_pi_div_twelve",
+    "MoserWormProblem.directCoverConstant_lt_general_record",
+    "MoserWormProblem.kellerQuad_not_mem_directCovers",
+    "MoserWormProblem.reflection_transfer_fails_for_kellerQuad"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

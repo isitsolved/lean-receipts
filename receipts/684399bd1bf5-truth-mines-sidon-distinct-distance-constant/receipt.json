@@ -1,0 +1,87 @@
+{
+  "id": "684399bd1bf5",
+  "repo": "truth-mines/sidon-distinct-distance-constant",
+  "commit_sha": "82d9a76f8cefa2e94e2c3f244c70db753b1bc5f3",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "SidonDistinctDistanceConstant.isPositiveSidonSet_iff_diff_inj",
+    "SidonDistinctDistanceConstant.finsetReciprocalSum_le_certified_bound",
+    "SidonDistinctDistanceConstant.summable_and_sidonReciprocalSum_le",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_eq_sSup_finset",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_le_certified_bound",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_lt_two_hundred_nineteen_div_hundred",
+    "SidonDistinctDistanceConstant.isPositiveSidonSet_doublingCompletion",
+    "SidonDistinctDistanceConstant.exists_infinite_positiveSidonSet_gt_lower_bound",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_gt_lower_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 13,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SidonDistinctDistanceConstant.isPositiveSidonSet_iff_diff_inj": "∀ (S : Set ℕ),\n  SidonDistinctDistanceConstant.IsPositiveSidonSet S ↔\n    (∀ s ∈ S, 1 ≤ s) ∧ ∀ ⦃a b c d : ℕ⦄, a ∈ S → b ∈ S → c ∈ S → d ∈ S → a < b → c < d → b - a = d - c → a = c ∧ b = d",
+      "SidonDistinctDistanceConstant.finsetReciprocalSum_le_certified_bound": "∀ (F : Finset ℕ),\n  SidonDistinctDistanceConstant.IsPositiveSidonFinset F →\n    SidonDistinctDistanceConstant.finsetReciprocalSum F ≤ 2189998999999 / 1000000000000",
+      "SidonDistinctDistanceConstant.summable_and_sidonReciprocalSum_le": "∀ {S : Set ℕ},\n  SidonDistinctDistanceConstant.IsPositiveSidonSet S →\n    (Summable fun s => 1 / ↑↑s) ∧ SidonDistinctDistanceConstant.sidonReciprocalSum S ≤ 2189998999999 / 1000000000000",
+      "SidonDistinctDistanceConstant.distinctDistanceConstant_eq_sSup_finset": "SidonDistinctDistanceConstant.distinctDistanceConstant =\n  sSup\n    {x |\n      ∃ F,\n        SidonDistinctDistanceConstant.IsPositiveSidonFinset F ∧ x = SidonDistinctDistanceConstant.finsetReciprocalSum F}",
+      "SidonDistinctDistanceConstant.distinctDistanceConstant_le_certified_bound": "SidonDistinctDistanceConstant.distinctDistanceConstant ≤\n  2189998999999 / 1000000000000",
+      "SidonDistinctDistanceConstant.distinctDistanceConstant_lt_two_hundred_nineteen_div_hundred": "SidonDistinctDistanceConstant.distinctDistanceConstant <\n  219 / 100",
+      "SidonDistinctDistanceConstant.isPositiveSidonSet_doublingCompletion": "∀ {K : Finset ℕ},\n  SidonDistinctDistanceConstant.IsPositiveSidonFinset K →\n    ∀ (hne : K.Nonempty),\n      SidonDistinctDistanceConstant.IsPositiveSidonSet\n          (SidonDistinctDistanceConstant.doublingCompletion K (K.max' hne)) ∧\n        (SidonDistinctDistanceConstant.doublingCompletion K (K.max' hne)).Infinite",
+      "SidonDistinctDistanceConstant.exists_infinite_positiveSidonSet_gt_lower_bound": "∃ S,\n  SidonDistinctDistanceConstant.IsPositiveSidonSet S ∧\n    S.Infinite ∧ 43201 / 20000 < SidonDistinctDistanceConstant.sidonReciprocalSum S",
+      "SidonDistinctDistanceConstant.distinctDistanceConstant_gt_lower_bound": "43201 / 20000 <\n  SidonDistinctDistanceConstant.distinctDistanceConstant"
+    },
+    "map_sha256": "45149d0c932f435a802bd6559582e4cd6cce38d985c72c130f5b7a561d4b095c",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 202,
+      "edges": 786,
+      "external_refs": 923,
+      "modules": 11
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 51,
+      "build_s": 107
+    },
+    "external": {
+      "Mathlib.Algebra": 215,
+      "Init.Prelude": 144,
+      "Init.Data": 123,
+      "Mathlib.Tactic": 118,
+      "Mathlib.Data": 105,
+      "Mathlib.Order": 62,
+      "Init.Omega": 43,
+      "Init.Core": 35,
+      "Mathlib.Basic": 32,
+      "Init.SimpLemmas": 24,
+      "Mathlib.Topology": 14,
+      "Init.Classical": 4,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797015367107,
+  "done_at": 1797017015212,
+  "title": "Two-sided bounds 2.16005 < DDC < 2.19 for the Sidon Distinct Distance Constant",
+  "about": "Proves every positive Sidon set has reciprocal sum strictly below 2.19 and constructs an explicit infinite positive Sidon set with reciprocal sum exceeding 2.16005.",
+  "progress": "{\"files\":9068,\"at\":1797016974629,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

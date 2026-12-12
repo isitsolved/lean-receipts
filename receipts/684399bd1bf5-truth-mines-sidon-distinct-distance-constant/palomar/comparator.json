@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SidonDistinctDistanceConstant.isPositiveSidonSet_iff_diff_inj",
+    "SidonDistinctDistanceConstant.finsetReciprocalSum_le_certified_bound",
+    "SidonDistinctDistanceConstant.summable_and_sidonReciprocalSum_le",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_eq_sSup_finset",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_le_certified_bound",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_lt_two_hundred_nineteen_div_hundred",
+    "SidonDistinctDistanceConstant.isPositiveSidonSet_doublingCompletion",
+    "SidonDistinctDistanceConstant.exists_infinite_positiveSidonSet_gt_lower_bound",
+    "SidonDistinctDistanceConstant.distinctDistanceConstant_gt_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
