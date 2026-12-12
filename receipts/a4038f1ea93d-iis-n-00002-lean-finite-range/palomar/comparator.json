@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "IIS",
+  "theorem_names": [
+    "IIS.finite_range",
+    "IIS.large_example",
+    "IIS.sharp",
+    "IIS.block",
+    "IIS.determinant",
+    "IIS.interpolation",
+    "IIS.chain_hit",
+    "IIS.local_gaps",
+    "IIS.of_windows",
+    "IIS.target_of_inputs"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

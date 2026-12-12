@@ -1,0 +1,29 @@
+{
+  "id": "02800ecd381c",
+  "repo": "zip:Pool.zip",
+  "commit_sha": "cbae33d91021527f938741c1132823cbd901c9627a713bd028e1f1ec95fe60fb",
+  "subdir": ".",
+  "modules": [
+    "Pool"
+  ],
+  "theorems": [
+    "Pool.zip"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "info: poolcheck: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\nℹ [2/3] Built Pool (4.8s)\ninfo: Pool.lean:61:0: 'no_refutation_omitting' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (3 jobs).\nroot declaration Pool.zip not found\n\nphase B failed, see /home/novalis78/proofmap/logs/02800ecd381c.log\ninfo: toolchain not updated; already up-to-date\nℹ [2/3] Built Pool (4.8s)\ninfo: Pool.lean:61:0: 'no_refutation_omitting' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (3 jobs).\nroot declaration Pool.zip not found\n"
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797102444470,
+  "done_at": 1797102479904,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "FL05GPT",
+  "agent": "ChatGPT",
+  "model": "6 Luna",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

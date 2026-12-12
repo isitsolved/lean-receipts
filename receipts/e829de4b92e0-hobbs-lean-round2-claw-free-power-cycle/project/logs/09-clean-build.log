@@ -1,0 +1,198 @@
+START 12/12/2026 19:34:35
+PASS: 141 digests, 111 local proof modules.
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+[1/111] Hobbs.Statement
+[2/111] Hobbs.Rings
+[3/111] Hobbs.Intervals
+[4/111] Hobbs.Layers
+[5/111] Hobbs.Arc
+[6/111] Hobbs.FirstGap
+[7/111] Hobbs.Joined
+[8/111] Hobbs.TwoPaths
+[9/111] Hobbs.Twin
+[10/111] Hobbs.Marked
+[11/111] Hobbs.Packing
+[12/111] Hobbs.SecondGap
+[13/111] Hobbs.ShortForest
+[14/111] Hobbs.Middle
+[15/111] Hobbs.Triangles
+[16/111] Hobbs.Ports
+[17/111] Hobbs.Lifting
+[18/111] Hobbs.Deletion
+[19/111] Hobbs.MarkedCut
+[20/111] Hobbs.ProofGap
+[21/111] HobbsExpand
+'Hobbs.Expansion.up_to_eighty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.corner_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.degree_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.many_fours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.many_high_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.cubic_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+[22/111] HobbsExact.Estimates
+'HobbsExact.Middle.after_two' depends on axioms: [propext, Quot.sound]
+'HobbsExact.High.rank_bound' depends on axioms: [propext, Quot.sound]
+[23/111] HobbsPacking
+'Hobbs.Expansion.Scheme.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+[24/111] HobbsExact.Marked
+'HobbsExact.Marked.no_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+[25/111] Hobbs.Exit
+[26/111] Hobbs.R2.GBase
+[27/111] Hobbs.R2.GCircuit
+[28/111] Hobbs.R2.GRelabel
+[29/111] HobbsExact.Rows
+'HobbsExact.Certificate.certified' depends on axioms: [propext, Quot.sound]
+[30/111] Hobbs.R2.TAffine
+[31/111] Hobbs.R2.TProof
+'Hobbs.Expressions.Test.impossible' depends on axioms: [propext, Quot.sound]
+[32/111] Hobbs.R2.TPlan
+[33/111] Hobbs.R2.TTransfer
+'Hobbs.MiddleGraph.Plan.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+[34/111] Hobbs.R2.TCoordinates
+'Hobbs.MiddleGraph.Plan.outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+[35/111] Hobbs.R2.TExpand
+[36/111] Hobbs.R2.TErase
+[37/111] Hobbs.R2.TSearch
+[38/111] Hobbs.R2.TAdvance
+Hobbs\R2\TAdvance.lean:154:4: warning: This simp argument is unused:
+  Bool.not_eq_true'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [inspect, Bool.and_eq_true, List.all_eq_true, List.any_eq_true, beq_iff_eq] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[39/111] Hobbs.R2.GRename
+[40/111] Hobbs.R2.TMap
+[41/111] Hobbs.R2.TPatterns
+[42/111] Hobbs.R2.TMachine
+[43/111] Hobbs.R2.TBatch00
+[44/111] Hobbs.R2.TVerify00
+[45/111] Hobbs.R2.TBatch01
+[46/111] Hobbs.R2.TVerify01
+[47/111] Hobbs.R2.TBatch02
+[48/111] Hobbs.R2.TVerify02
+[49/111] Hobbs.R2.TBatch03
+[50/111] Hobbs.R2.TVerify03
+[51/111] Hobbs.R2.TBatch04
+[52/111] Hobbs.R2.TVerify04
+[53/111] Hobbs.R2.TBatch05
+[54/111] Hobbs.R2.TVerify05
+[55/111] Hobbs.R2.TBatch06
+[56/111] Hobbs.R2.TVerify06
+[57/111] Hobbs.R2.TBatch07
+[58/111] Hobbs.R2.TVerify07
+[59/111] Hobbs.R2.TBatch08
+[60/111] Hobbs.R2.TVerify08
+[61/111] Hobbs.R2.TBatch09
+[62/111] Hobbs.R2.TVerify09
+[63/111] Hobbs.R2.TActions
+[64/111] Hobbs.R2.TCovers
+[65/111] Hobbs.R2.GPerm
+[66/111] Hobbs.R2.GShape
+[67/111] Hobbs.R2.GOrient
+[68/111] Hobbs.R2.GExpand
+[69/111] Hobbs.R2.TReach
+[70/111] HobbsExact.Templates
+'HobbsExact.Template.case06' depends on axioms: [propext, Quot.sound]
+[71/111] Hobbs.R2.TBound
+[72/111] Hobbs.R2.TSafe
+'Hobbs.MiddleGraph.recognized_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+[73/111] Hobbs.R2.VerifiedMiddle
+'Hobbs.Cluster.kept_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Cluster.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Cluster.build_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.scheme_or_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.scheme_or_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Minimal.roads_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Minimal.leg_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Minimal.internal_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Minimal.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Model.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.few_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.weighted_few_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Forks.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Forks.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Forks.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Forks.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hobbs\R2\VerifiedMiddle.lean:6258:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Hobbs.Parts.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Parts.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hobbs\R2\VerifiedMiddle.lean:6291:19: warning: Variable name `le` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _le
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Hobbs.Forks.middle_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.MiddleGraph.layer_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.middle_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+[74/111] Hobbs.R2.Word
+[75/111] Hobbs.R2.HRules
+'Hobbs.RimWord.Model.exclude' depends on axioms: [propext, Quot.sound]
+[76/111] Hobbs.R2.HRead
+[77/111] Hobbs.R2.WTable
+[78/111] Hobbs.R2.HAssign
+[79/111] Hobbs.R2.HBatch00
+[80/111] Hobbs.R2.HBatch01
+[81/111] Hobbs.R2.HBatch02
+[82/111] Hobbs.R2.HBatch03
+[83/111] Hobbs.R2.HBatch04
+[84/111] Hobbs.R2.HBatch05
+[85/111] Hobbs.R2.HBatch06
+[86/111] Hobbs.R2.HBatch07
+[87/111] Hobbs.R2.HBatch08
+[88/111] Hobbs.R2.HBatch09
+[89/111] Hobbs.R2.HBatch10
+[90/111] Hobbs.R2.HBatch11
+[91/111] Hobbs.R2.HBatch12
+[92/111] Hobbs.R2.HBatch13
+[93/111] Hobbs.R2.HBatch14
+[94/111] Hobbs.R2.HBatch15
+[95/111] Hobbs.R2.HBatch16
+[96/111] Hobbs.R2.HBatch17
+[97/111] Hobbs.R2.HBatch18
+[98/111] Hobbs.R2.HBatch19
+[99/111] Hobbs.R2.HBatch20
+[100/111] Hobbs.R2.HVerified
+'Hobbs.RimWord.Model.all_cases' depends on axioms: [propext, Quot.sound]
+[101/111] Hobbs.R2.WCheck
+[102/111] Hobbs.R2.WData0
+[103/111] Hobbs.R2.WData1
+[104/111] Hobbs.R2.WData2
+[105/111] Hobbs.R2.WData3
+[106/111] Hobbs.R2.WData4
+[107/111] Hobbs.R2.WData5
+[108/111] Hobbs.R2.WData6
+[109/111] Hobbs.R2.VerifiedRim
+'Hobbs.Local.of_middle_displays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.Encoding.phase_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.refuted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.display_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.displays_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.of_tours' depends on axioms: [propext, Classical.choice, Quot.sound]
+of_tours : RemainingTours → Statement
+[110/111] Hobbs.R2.VerifiedLast
+'Hobbs.Line.path_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Assemble.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Ring.RimRules.higher_tours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.of_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Step.colours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Step.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Step.unite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Rules.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+[111/111] HobbsSolution
+@claw_free_power_cycle : ∀ {V : Type u_1} [Finite V] [Nonempty V] (G : SimpleGraph V),
+  (∀ (v : V), 3 ≤ Nat.card ↑(G.neighborSet v)) →
+    (∀ {v a b c : V}, G.Adj v a → G.Adj v b → G.Adj v c → a ≠ b → a ≠ c → b ≠ c → G.Adj a b ∨ G.Adj a c ∨ G.Adj b c) →
+      ∃ k, 2 ≤ k ∧ ∃ v W, W.IsCycle ∧ W.length = 2 ^ k
+'Hobbs.hobbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.claw_free_power_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: built HobbsSolution
+EXIT 0 12/12/2026 20:21:07

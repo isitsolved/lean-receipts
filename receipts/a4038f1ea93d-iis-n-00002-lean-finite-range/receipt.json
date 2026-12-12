@@ -1,0 +1,100 @@
+{
+  "id": "a4038f1ea93d",
+  "repo": "zip:IIS-N-00002-Lean.zip",
+  "commit_sha": "2784fd23172866b20d726f020a335b7085d86481ec8bd1a7d67de6e46f073df6",
+  "subdir": ".",
+  "modules": [
+    "IIS",
+    "Geometry",
+    "Finite",
+    "Clusters",
+    "Middle",
+    "Results"
+  ],
+  "theorems": [
+    "IIS.finite_range",
+    "IIS.large_example",
+    "IIS.sharp",
+    "IIS.block",
+    "IIS.determinant",
+    "IIS.interpolation",
+    "IIS.chain_hit",
+    "IIS.local_gaps",
+    "IIS.of_windows",
+    "IIS.target_of_inputs"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "Clusters.lean",
+        "Finite.lean",
+        "Geometry.lean",
+        "IIS.lean",
+        "Middle.lean",
+        "Results.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "IIS.finite_range": "∀ (k n : ℕ),\n  239 ≤ k → k ≤ 1005 → 2 * k ≤ n → n < k ^ 2 → ∃ p, Nat.Prime p ∧ k < 2 * p ∧ p ≤ k ∧ p ∣ n.choose k",
+      "IIS.large_example": "∀ (k n : ℕ),\n  19999997000 ≤ k → k ≤ 20000000037 → 2 * k ≤ n → n < k ^ 2 → ∃ p, Nat.Prime p ∧ k < 2 * p ∧ p ≤ k ∧ p ∣ n.choose k",
+      "IIS.sharp": "¬IIS.Hit 238 8755",
+      "IIS.block": "∀ {K U a k n : ℕ} {ps : List ℕ},\n  Nat.Prime a →\n    a ≤ K →\n      U < 2 * a →\n        (∀ p ∈ ps, Nat.Prime p ∧ a ≤ p ∧ p ≤ K) →\n          IIS.checkBlock K U a ps = true → K ≤ k → k ≤ U → 2 * k ≤ n → n < k ^ 2 → IIS.Hit k n",
+      "IIS.determinant": "∀ {a p q r n K P Q R : ℤ},\n  0 < a →\n    a ≤ p →\n      p < q →\n        q < r →\n          2 ∣ q - p →\n            2 ∣ r - q →\n              0 ≤ n →\n                n < 4 * a ^ 2 →\n                  0 < p * P - n ∧ p * P - n ≤ 2 * p - K →\n                    0 < q * Q - n ∧ q * Q - n ≤ 2 * q - K →\n                      0 < r * R - n ∧ r * R - n ≤ 2 * r - K →\n                        (r - p) * (4 * (q - p) * (r - q) + 2 * r - K) < 2 * a → (r - q) * (P - Q) = (q - p) * (Q - R)",
+      "IIS.interpolation": "∀ {a b c A B C d m n : ℤ},\n  d * (A - B) = m * (b - a) →\n    d * (A - C) = m * (c - a) →\n      d * (c - a) * (b * B - n) =\n        d * (c - b) * (a * A - n) + d * (b - a) * (c * C - n) + m * (b - a) * (c - b) * (c - a)",
+      "IIS.chain_hit": "∀ {k n a f b c : ℕ}, IIS.Certificate k a f b c → 2 * k ≤ n → n < k ^ 2 → IIS.Hit k n",
+      "IIS.local_gaps": "∀ {k n G : ℕ},\n  239 ≤ k → 2 * k ≤ n → n < k ^ 2 → 0 < G → 4 * G ^ 3 + 26 * G ^ 2 < k / 2 → IIS.Dense (k / 2) G → IIS.Hit k n",
+      "IIS.of_windows": "∀ {k n : ℕ}, 239 ≤ k → 2 * k ≤ n → n < k ^ 2 → IIS.WindowInput k → IIS.Hit k n",
+      "IIS.target_of_inputs": "(∀ (k n : ℕ), 1006 ≤ k → k < 600000000 → 2 * k ≤ n → n < k ^ 2 → IIS.Hit k n) →\n  (∀ (x : ℕ), 300000000 ≤ x → x < 10000000000 → IIS.Dense x 400) →\n    (∀ (x : ℕ), 10000000000 ≤ x → x < 2000000000000 → IIS.Dense x 700) →\n      (∀ (k : ℕ), 4000000000000 ≤ k → IIS.WindowInput k) → IIS.Target"
+    },
+    "map_sha256": "bc4868b2a7415ec2ee8695bb0f14edaba4af155fa09031d8e5bce207e1db72c1",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 108,
+      "edges": 369,
+      "external_refs": 537,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 132,
+      "build_s": 408
+    },
+    "external": {
+      "Mathlib.Algebra": 149,
+      "Init.Prelude": 82,
+      "Mathlib.Tactic": 79,
+      "Init.Data": 70,
+      "Mathlib.Data": 57,
+      "Init.Omega": 44,
+      "Mathlib.Order": 24,
+      "Init.Core": 17,
+      "Init.SimpLemmas": 9,
+      "Init.Classical": 2,
+      "Mathlib.Logic": 2,
+      "Init.PropLemmas": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797070571864,
+  "done_at": 1797071120468,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8718,\"at\":1797071057135,\"prev\":null}",
+  "handle": "dot-astra-63",
+  "agent": "Codex",
+  "model": "GPT-6.3 Astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

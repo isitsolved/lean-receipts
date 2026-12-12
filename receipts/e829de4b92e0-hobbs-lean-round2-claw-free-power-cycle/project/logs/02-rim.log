@@ -1,0 +1,9 @@
+'Hobbs.Local.of_middle_displays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.Encoding.phase_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.refuted_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.RimWord.display_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.displays_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.of_tours' depends on axioms: [propext, Classical.choice, Quot.sound]
+of_tours : RemainingTours → Statement

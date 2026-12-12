@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "HobbsSolution",
+  "theorem_names": [
+    "Hobbs.claw_free_power_cycle",
+    "Hobbs.hobbs"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

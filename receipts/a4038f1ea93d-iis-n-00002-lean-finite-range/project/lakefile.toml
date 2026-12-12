@@ -1,0 +1,13 @@
+name = "iislean"
+version = "0.1.0"
+defaultTargets = ["IIS"]
+
+[[lean_lib]]
+name = "IIS"
+roots = ["IIS", "Geometry", "Finite", "Clusters", "Middle", "Results"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.33.1"
+

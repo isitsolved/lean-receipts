@@ -1,0 +1,80 @@
+{
+  "id": "ac5d2af2fc73",
+  "repo": "truth-mines/krzyz-uniform-bound",
+  "commit_sha": "dc36436d553c78cc494a7c00eac7384a62fc6f41",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "KrzyzUniformBound.krzyz_uniform_bound_multiband_lt"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "KrzyzUniformBound.krzyz_uniform_bound_multiband_lt": "∀ (f : ℂ → ℂ),\n  DifferentiableOn ℂ f (Metric.ball 0 1) →\n    (∀ z ∈ Metric.ball 0 1, f z ≠ 0) →\n      (∀ z ∈ Metric.ball 0 1, ‖f z‖ ≤ 1) → ∀ (n : ℕ), 1 ≤ n → ‖iteratedDeriv n f 0 / ↑n.factorial‖ < 85084 / 100000"
+    },
+    "map_sha256": "68782993c5d3cf69ab7cf9f9d85c5dae6662f56dce435da4c61d24515d3da2f4",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 153,
+      "edges": 560,
+      "external_refs": 2328,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 72,
+      "build_s": 104
+    },
+    "external": {
+      "Mathlib.Algebra": 519,
+      "Mathlib.Analysis": 357,
+      "Mathlib.Data": 208,
+      "Mathlib.Order": 197,
+      "Mathlib.Tactic": 182,
+      "Mathlib.MeasureTheory": 180,
+      "Mathlib.Topology": 147,
+      "Init.Prelude": 141,
+      "Mathlib.Basic": 136,
+      "Init.Data": 84,
+      "Mathlib.LinearAlgebra": 51,
+      "Init.Omega": 38,
+      "Init.Core": 34,
+      "Init.SimpLemmas": 23,
+      "Mathlib.Logic": 11,
+      "Init.Classical": 7,
+      "Batteries.Logic": 3,
+      "Init.PropLemmas": 3,
+      "Mathlib.GroupTheory": 3,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.SizeOf": 1,
+      "Mathlib.RingTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797102058408,
+  "done_at": 1797102245208,
+  "title": "Uniform all-index upper bound |a_n| < 85084/100000 for the Krzyz conjecture",
+  "about": "Proves every nonvanishing holomorphic function f on the unit disk with |f| <= 1 satisfies |a_n| < 85084/100000 = 0.85084 for all n >= 1 in Lean 4.",
+  "progress": "{\"files\":9070,\"at\":1797102187728,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

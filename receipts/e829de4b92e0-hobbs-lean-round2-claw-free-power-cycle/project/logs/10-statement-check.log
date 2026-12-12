@@ -1,0 +1,9 @@
+lean -o .lake/build/lib/lean/StatementCheck.olean StatementCheck.lean
+@hobbs_minDegree : ∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],
+  3 ≤ G.minDegree →
+    ¬Nonempty (completeBipartiteGraph (Fin 1) (Fin 3) ↪g G) → ∃ k, 2 ≤ k ∧ ∃ v W, W.IsCycle ∧ W.length = 2 ^ k
+'HobbsAudit.claw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HobbsAudit.hobbs_minDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v StatementCheck
+replaying StatementCheck
+Exit code 0

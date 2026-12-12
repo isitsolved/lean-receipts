@@ -1,0 +1,8 @@
+'Hobbs.Line.path_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Assemble.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Ring.RimRules.higher_tours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.of_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Step.colours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Step.ticket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Step.unite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Line.Rules.budget' depends on axioms: [propext, Classical.choice, Quot.sound]

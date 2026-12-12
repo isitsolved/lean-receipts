@@ -1,0 +1,33 @@
+'Hobbs.Cluster.kept_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Cluster.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Cluster.build_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.scheme_or_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.scheme_or_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Minimal.roads_separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Minimal.leg_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Minimal.internal_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Minimal.sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.Model.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.few_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Expansion.weighted_few_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Forks.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Forks.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Forks.at_most_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Forks.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hobbs/R2/VerifiedMiddle.lean:6258:54: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Hobbs.Parts.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Parts.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hobbs/R2/VerifiedMiddle.lean:6291:19: warning: Variable name `le` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _le
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Hobbs.Forks.middle_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.MiddleGraph.layer_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.middle_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.Local.of_large' depends on axioms: [propext, Classical.choice, Quot.sound]

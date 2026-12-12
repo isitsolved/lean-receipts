@@ -1,0 +1,25 @@
+PASS: exactly 111 transitive project proof modules across all three source sets.
+PASS: each module is byte-identical in the release, the clean build and the replay tree.
+Proof source lines: 35699 bytes: 3454799
+SHA-256 of the ordered module digest list (ASCII with LF): 6ac555bb5a1b3c3ba9457662baa545a09012f8da5639cecd30b481d38ee6da35
+PASS: 111 fresh oleans present and 111 replay inputs match the original build.
+PASS: matching toolchain, manifest, Lake configuration, dependency order and checking tools.
+PASS: regenerated the Lean witness files using the packaged inputs (53 files).
+PASS: plausible at b7eb3304aeae834b12dda98993a37f6a41f6f0bb, no tracked changes.
+PASS: LeanSearchClient at 5f4d51b81cbd3f6b32b156bfad9056621a040404, no tracked changes.
+PASS: importGraph at 16f02aa7642864af59f1ff0e384a015994db9118, no tracked changes.
+PASS: proofwidgets at 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957, no tracked changes.
+PASS: aesop at 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e, no tracked changes.
+PASS: Qq at 92c15be17b7caf78c2ad767ec40f89052d908d81, no tracked changes.
+PASS: batteries at 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d, no tracked changes.
+PASS: Cli at 6130a47896ce867c6a4a55373441e59e565bad0f, no tracked changes.
+PASS: mathlib at 0df444a360eaa60ab8c11dca51a86af692955474, no tracked changes.
+PASS: all local links in the three Markdown documents resolve.
+PASS: clean build covered the listed 111 modules in order and reached HobbsSolution.
+PASS: complete local replay ended at the target, starting from external dependencies.
+PASS: Hobbs.hobbs uses only propext, Classical.choice, Quot.sound.
+PASS: Hobbs.claw_free_power_cycle uses only propext, Classical.choice, Quot.sound.
+PASS: HobbsAudit.claw_iff uses only propext, Classical.choice, Quot.sound.
+PASS: HobbsAudit.hobbs_minDegree uses only propext, Classical.choice, Quot.sound.
+PASS: G has the 157 indexed transition checks. H has 840 indexed rows (393 true, 447 false).
+PASS: release audit complete.

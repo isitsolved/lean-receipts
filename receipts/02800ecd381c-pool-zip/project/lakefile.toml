@@ -1,0 +1,5 @@
+name = "poolcheck"
+version = "0.1.0"
+defaultTargets = ["Pool"]
+[[lean_lib]]
+name = "Pool"

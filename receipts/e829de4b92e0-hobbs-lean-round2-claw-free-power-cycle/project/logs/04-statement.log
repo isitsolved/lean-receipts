@@ -1,0 +1,6 @@
+@claw_free_power_cycle : ∀ {V : Type u_1} [Finite V] [Nonempty V] (G : SimpleGraph V),
+  (∀ (v : V), 3 ≤ Nat.card ↑(G.neighborSet v)) →
+    (∀ {v a b c : V}, G.Adj v a → G.Adj v b → G.Adj v c → a ≠ b → a ≠ c → b ≠ c → G.Adj a b ∨ G.Adj a c ∨ G.Adj b c) →
+      ∃ k, 2 ≤ k ∧ ∃ v W, W.IsCycle ∧ W.length = 2 ^ k
+'Hobbs.hobbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hobbs.claw_free_power_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
