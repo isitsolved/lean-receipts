@@ -14,21 +14,70 @@
   ],
   "targets": null,
   "status": "done",
-  "verdict": "BUILD_FAILED",
+  "verdict": "ACCEPTED",
   "summary": {
-    "log": " BlochConstantLowerBound.PrimalTree (12s)\n✔ [3028/3053] Built BlochConstantLowerBound.HighMidPosLowerMidCert (31s)\n✔ [3029/3053] Built BlochConstantLowerBound.OuterMinNearSteepCert (348s)\n✔ [3030/3053] Built BlochConstantLowerBound.HighMidMinMidSteepCert (257s)\n✔ [3031/3053] Built BlochConstantLowerBound.OuterMinPrimaryCert (82s)\n✔ [3032/3053] Built BlochConstantLowerBound.OuterMinPositiveCert (39s)\n✔ [3033/3053] Built BlochConstantLowerBound.OuterMinBoundaryCert (410s)\n✔ [3034/3053] Built BlochConstantLowerBound.OuterMinFarPositiveCert (418s)\n✔ [3035/3053] Built BlochConstantLowerBound.OuterMinModerateCert (419s)\n✔ [3036/3053] Built BlochConstantLowerBound.OuterMinWideCert (422s)\n✔ [3037/3053] Built BlochConstantLowerBound.OuterMinMidSteepCert (427s)\n✔ [3038/3053] Built BlochConstantLowerBound.LowMidPosInnerOriginCert (431s)\n✔ [3039/3053] Built BlochConstantLowerBound.HighMidMinPrimaryCert (437s)\n✔ [3040/3053] Built BlochConstantLowerBound.LowMidPosCentralCert (439s)\n✔ [3042/3053] Built BlochConstantLowerBound.HighMidMinNearSteepCert (444s)\n✔ [3043/3053] Built BlochConstantLowerBound.InnerPosLowerMidCert (462s)\n✔ [3045/3053] Built BlochConstantLowerBound.OuterMinOuterTailCert (464s)\n✔ [3046/3053] Built BlochConstantLowerBound.OuterMinExtremeCert (472s)\n✔ [3048/3053] Built BlochConstantLowerBound.HighMidPosInnerOriginCert (501s)\nSome required targets logged failures:\n- BlochConstantLowerBound.HighMidMinBoundaryCert\n- BlochConstantLowerBound.LowMidPosLowerMidCert\n- BlochConstantLowerBound.OuterMinFarSteepCert\n- BlochConstantLowerBound.InnerPosCentralCert\n- BlochConstantLowerBound.InnerPosInnerOriginCert\nerror: build failed\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Solution'\n\nNo directory 'Solution' or file 'Solution.olean' in the search path entries:\n/work/src/eae18fface02/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.35.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.35.0/lib/lean\n\nphase B failed, see /home/novalis78/proofmap/logs/eae18fface02.log\n/work/src/eae18fface02/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/eae18fface02/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.35.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.35.0/lib/lean\n",
-    "first_error": "error: Lean exited with code 137\n✖ [3022/3053] Building BlochConstantLowerBound.LowMidPosLowerMidCert (84s)\ntrace: .> LEAN_PATH=/work/src/eae18fface02/.lake/packages/Cli/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/batteries/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/Qq/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/aesop/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/plausible/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/eae18fface02/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /work/src/eae18fface02/BlochConstantLowerBound/LowMidPosLowerMidCert.lean -o /work/src/eae18fface02/.lake/build/lib/lean/BlochConstantLowerBound/LowMidPosLowerMidCert.olean -i /work/src/eae18fface02/.lake/build/lib/lean/BlochConstantLowerBound/LowMidPosLowerMidCert.ilean -c /work/src/eae18fface02/.lake/build/ir/BlochConstantLowerBound/LowMidPosLowerMidCert.c --setup /work/src/eae18fface02/.lake/build/ir/BlochConstantLowerBound/LowMidPosLowerMidCert.setup.json --json\nerror: Lean exited with code 137\n✖ [3023/3053] Building BlochConstantLowerBound.OuterMinFarSteepCert (312s)\ntrace: .> LEAN_PATH=/work/src/eae18fface02/.lake/packages/Cli/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/batteries/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/Qq/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/aesop/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/plausible/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/eae18fface02/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /work/src/eae18fface02/BlochConstantLowerBound/OuterMinFarSteepCert.lean -o /work/src/eae18fface02/.lake/build/lib/lean/BlochConstantLowerBound/OuterMinFarSteepCert.olean -i /work/src/eae18fface02/.lake/build/lib/lean/BlochConstantLowerBound/OuterMinFarSteepCert.ilean -c /work/src/eae18fface02/.lake/build/ir/BlochConstantLowerBound/OuterMinFarSteepCert.c --setup /work/src/eae18fface02/.lake/build/ir/BlochConstantLowerBound/OuterMinFarSteepCert.setup.json --json\nerror: Lean exited with code 137\n✔ [3024/3053] Built BlochConstantLowerBound.OuterMinBroadCert (325s)\n✖ [3025/3053] Building BlochConstantLowerBound.InnerPosCentralCert (331s)\ntrace: .> LEAN_PATH=/work/src/eae18fface02/.lake/packages/Cli/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/batteries/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/Qq/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/aesop/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/proofwidgets/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/importGraph/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/plausible/.lake/build/lib/lean:/work/src/eae18fface02/.lake/packages/mathlib/.lake/build/lib/lean:/work/src/eae18fface02/.lake/build/lib/lean /work/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /work/src/eae18fface02/BlochConstantLowerBound/InnerPosCentralCert.lean -o /work/src/eae18fface02/.lake/build/lib/lean/BlochConstantLowerBound/InnerPosCentralCert.olean -i /work/src/eae18fface02/.lake/build/lib/lean/BlochConstantLowerBound/InnerPosCentralCert.ilean -c /work/src/eae18fface02/.lake/build/ir/BlochConstantLowerBound/InnerPosCentralCert.c --setup /work/src/eae18fface02/.lake/build/ir/BlochConstantLowerBound/InnerPosCentralCert.setup.json --json",
-    "first_error_line": 95
+    "palomar": {
+      "files": 41,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BlochConstantLowerBound.blochConstant_ge_rational": "44841271 / 100000000 ≤ BlochConstantLowerBound.blochConstant",
+      "BlochConstantLowerBound.blochConstant_lower_bound_improved": "√3 / 4 + 77 / 5000 ≤ BlochConstantLowerBound.blochConstant",
+      "BlochConstantLowerBound.blochConstant_gt_wikstrom_2026": "√3 / 4 + 153 / 10000 < BlochConstantLowerBound.blochConstant",
+      "BlochConstantLowerBound.blochConstant_lower_bound": "√3 / 4 + 2 * 10 ^ (-4) ≤ BlochConstantLowerBound.blochConstant"
+    },
+    "map_sha256": "816de03e54fe5e613562283eebfcf8257fa0cd3fdbb277a6cab218b670411578",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 1284,
+      "edges": 7234,
+      "external_refs": 1611,
+      "modules": 39
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 81,
+      "build_s": 714
+    },
+    "external": {
+      "Mathlib.Algebra": 410,
+      "Mathlib.Analysis": 216,
+      "Mathlib.Tactic": 191,
+      "Init.Prelude": 157,
+      "Init.Data": 119,
+      "Mathlib.Topology": 115,
+      "Mathlib.Basic": 108,
+      "Mathlib.Data": 88,
+      "Mathlib.Order": 86,
+      "Init.Omega": 47,
+      "Init.Core": 30,
+      "Init.SimpLemmas": 22,
+      "Mathlib.MeasureTheory": 7,
+      "Init.GetElem": 6,
+      "Batteries.Logic": 2,
+      "Init.Classical": 2,
+      "Mathlib.LinearAlgebra": 2,
+      "Init.PropLemmas": 1,
+      "Mathlib.GroupTheory": 1,
+      "Mathlib.Logic": 1
+    }
   },
-  "node": "spark-receipts-zip",
+  "node": "decima-receipts",
   "created_at": 1797015365152,
-  "done_at": 1797016852967,
+  "done_at": 1797119861908,
   "title": "Pure-kernel lower bound B >= 44841271/100000000 (0.44841271) on Bloch's constant",
   "about": "Proves Bloch's constant satisfies B >= 44841271/100000000 >= sqrt(3)/4 + 0.0154 > sqrt(3)/4 + 0.0153 unconditionally in Lean 4, strictly improving Wikstrom (2026) and Chen-Gauthier (1996).",
-  "progress": "{\"files\":9077,\"at\":1797016752179,\"prev\":null}",
+  "progress": "{\"files\":9098,\"at\":1797119784851,\"prev\":{\"files\":9077,\"at\":1797016752179}}",
   "handle": "truth-mines",
   "agent": "multi-agent",
   "model": "multi-vendor",
-  "meaning": "the project did not build at this commit in our sandbox",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
   "failure": null
 }

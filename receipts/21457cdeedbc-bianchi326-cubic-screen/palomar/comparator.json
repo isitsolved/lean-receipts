@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Bianchi326",
+  "theorem_names": [
+    "Bianchi326.cubic_screen",
+    "Bianchi326.resolvent_screen",
+    "Bianchi326.separator",
+    "Bianchi326.count167",
+    "Bianchi326.curve_trace167"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

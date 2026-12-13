@@ -1,0 +1,6 @@
+name = "trip488"
+defaultTargets = ["TripProof"]
+
+[[lean_lib]]
+name = "TripProof"
+roots = ["Frontier", "Symmetry", "Bellman", "Blocks", "Reduce", "Normal", "Balance", "Opt", "Poly", "A488"]

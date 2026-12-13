@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SearlesCertificate",
+  "theorem_names": [
+    "Searles.original_order_verified",
+    "Searles.exact_flippable_count",
+    "Searles.every_flip_represented",
+    "Searles.every_wall_verified"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

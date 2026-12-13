@@ -1,0 +1,72 @@
+{
+  "id": "c648a44585e1",
+  "repo": "farilyaz/MathProofs",
+  "commit_sha": "ab93fe43b249774f6206ec4d03f1aace3b2da8af",
+  "subdir": ".",
+  "modules": [
+    "SearlesCertificate"
+  ],
+  "theorems": [
+    "Searles.original_order_verified",
+    "Searles.exact_flippable_count",
+    "Searles.every_flip_represented",
+    "Searles.every_wall_verified"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "conjectures/morse-link-valuations/PurePeriodCounterexample.lean",
+        "conjectures/morse-link-valuations/ThreeAdicCertificate.lean",
+        "conjectures/morse-link-valuations/ThreeAdicTransient.lean",
+        "conjectures/searles-counterexample/SearlesCertificate.lean",
+        "conjectures/searles-counterexample/SearlesSeven.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Searles.original_order_verified": "Searles.representedBy Searles.weights Searles.originalOrder = true",
+      "Searles.exact_flippable_count": "(Searles.flippablePairs Searles.originalOrder).length = 35",
+      "Searles.every_flip_represented": "(Searles.witnesses.all fun x =>\n    match x with\n    | (pair, w) => Searles.representedBy w (Searles.flippedOrder Searles.originalOrder pair)) =\n  true",
+      "Searles.every_wall_verified": "(Searles.witnesses.all fun x =>\n    match x with\n    | (pair, w) => Searles.wallVerified pair w) =\n  true"
+    },
+    "map_sha256": "be0c3428d7d03eb534328c15706c649204575377bb7a38668cc9377ee33082a3",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 20,
+      "edges": 50,
+      "external_refs": 77,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 5,
+      "build_s": 78
+    },
+    "external": {
+      "Init.Prelude": 63,
+      "Init.Data": 13,
+      "Init.Core": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797118426050,
+  "done_at": 1797118519387,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

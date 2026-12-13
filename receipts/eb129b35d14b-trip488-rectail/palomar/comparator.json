@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "A488",
+  "theorem_names": [
+    "Trip.A488.recTail",
+    "Trip.A488.exception55",
+    "Trip.A488.shape",
+    "Trip.mirror488",
+    "Trip.full_max"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

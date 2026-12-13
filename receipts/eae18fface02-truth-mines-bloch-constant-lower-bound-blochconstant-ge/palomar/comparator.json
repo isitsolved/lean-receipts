@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BlochConstantLowerBound.blochConstant_ge_rational",
+    "BlochConstantLowerBound.blochConstant_lower_bound_improved",
+    "BlochConstantLowerBound.blochConstant_gt_wikstrom_2026",
+    "BlochConstantLowerBound.blochConstant_lower_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RecordOrder",
+  "theorem_names": [
+    "Mismatch.recordOrder",
+    "Mismatch.profile",
+    "Mismatch.firstPassage",
+    "Mismatch.oddFirstPassage"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

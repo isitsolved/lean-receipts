@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Classification",
+  "theorem_names": [
+    "Trip.allMaxima",
+    "Trip.count96",
+    "Trip.distinct",
+    "Trip.initial_ok",
+    "Trip.A486.linear24",
+    "Trip.A486.ok23",
+    "Trip.A486.formula",
+    "Trip.A486.characterization",
+    "Trip.A488.recTail",
+    "Trip.A488.exception55",
+    "Trip.A485.recTail",
+    "Trip.A487.recTail",
+    "Trip.A489.recTail",
+    "Trip.exception13"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

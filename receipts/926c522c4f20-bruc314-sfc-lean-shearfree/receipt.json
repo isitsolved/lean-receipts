@@ -1,0 +1,84 @@
+{
+  "id": "926c522c4f20",
+  "repo": "bruc314/SFC-Lean",
+  "commit_sha": "72fe53059f5f13af21a32b8119e5c5b2a0d2842e",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "EllisAdversarialGoal.shearfree"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1543,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "EllisAdversarialGoal.shearfree": "EllisAdversarialGoal.Goal"
+    },
+    "map_sha256": "b10bb6e17ed99d77efe90eb861fe43a86279dc6faf50bc34f4dd78c6ec07060a",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 6719,
+      "edges": 96682,
+      "external_refs": 4534,
+      "modules": 1420
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 87,
+      "build_s": 1508
+    },
+    "external": {
+      "Mathlib.Algebra": 1497,
+      "Mathlib.Analysis": 543,
+      "Mathlib.Data": 442,
+      "Mathlib.Topology": 407,
+      "Mathlib.Order": 267,
+      "Mathlib.RingTheory": 228,
+      "Mathlib.Tactic": 227,
+      "Init.Prelude": 207,
+      "Init.Data": 188,
+      "Mathlib.Basic": 163,
+      "Mathlib.LinearAlgebra": 90,
+      "Init.Core": 70,
+      "Init.Omega": 52,
+      "Init.SimpLemmas": 39,
+      "Mathlib.Logic": 39,
+      "Mathlib.FieldTheory": 17,
+      "Init.PropLemmas": 16,
+      "Mathlib.GroupTheory": 13,
+      "Init.Classical": 9,
+      "Init.GetElem": 6,
+      "Init.WF": 5,
+      "Batteries.Logic": 4,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797106585492,
+  "done_at": 1797108188895,
+  "title": "Shear-Free Perfect Fluid Conjecture",
+  "about": "Pointwise shear-free perfect fluid theorem in a smooth four-dimensional Einstein–Euler chart with a barotropic equation of state and nonzero enthalpy.",
+  "progress": "{\"files\":10647,\"at\":1797108153247,\"prev\":null}",
+  "handle": "bruc314-sfc",
+  "agent": "codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

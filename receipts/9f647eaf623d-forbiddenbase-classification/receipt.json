@@ -1,0 +1,99 @@
+{
+  "id": "9f647eaf623d",
+  "repo": "zip:ForbiddenBase.zip",
+  "commit_sha": "4fb80728faec4a921fc181437e673fa2b0a7c4ceeda5948154ede5ae02daaab6",
+  "subdir": ".",
+  "modules": [
+    "Classification",
+    "CommonPrime",
+    "Geometry"
+  ],
+  "theorems": [
+    "ForbiddenBase.classification",
+    "ForbiddenBase.universal",
+    "ForbiddenBase.sharpBound",
+    "ForbiddenBase.sharpBoundTwo",
+    "FourSquareTransform.Quad.removeCommonPrime",
+    "ForbiddenBase.primitiveTriple"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 15,
+      "n_without_module": 15,
+      "without_module": [
+        "BandA.lean",
+        "BandB.lean",
+        "BandC.lean",
+        "BandD.lean",
+        "Candidates.lean",
+        "Classification.lean",
+        "CommonPrime.lean",
+        "Geometry.lean",
+        "Multiples.lean",
+        "Obstructions.lean",
+        "Pairs.lean",
+        "Scale.lean",
+        "ThreeCases.lean",
+        "UnitCases.lean",
+        "Units.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ForbiddenBase.classification": "∀ (h n : ℕ), 0 < h → (¬ForbiddenBase.Avoids h n ↔ ForbiddenBase.Obstruction h n)",
+      "ForbiddenBase.universal": "∀ (h : ℕ),\n  0 < h → ((∀ (n : ℕ), ForbiddenBase.Avoids h n) ↔ (∀ (k : ℕ), h ≠ 2 ^ k) ∧ (∀ (k : ℕ), h ≠ 3 * 2 ^ k) ∧ h ≠ 5)",
+      "ForbiddenBase.sharpBound": "(∀ (h n : ℕ), 0 < h → ¬ForbiddenBase.Avoids h n → n ≤ 55 * h ^ 2) ∧\n  ¬ForbiddenBase.Avoids 1 55",
+      "ForbiddenBase.sharpBoundTwo": "(∀ (h n : ℕ), 2 ≤ h → ¬ForbiddenBase.Avoids h n → n ≤ 46 * h ^ 2) ∧\n  ¬ForbiddenBase.Avoids 2 184",
+      "FourSquareTransform.Quad.removeCommonPrime": "∀ (p : ℕ),\n  Nat.Prime p →\n    5 ≤ p →\n      (∃ a b c d, a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2 = p) →\n        ∀ (v : FourSquareTransform.Quad), ¬↑p ∣ v.a → ∃ x, x.N = ↑p ^ 2 * v.N ∧ x.clearAt ↑p",
+      "ForbiddenBase.primitiveTriple": "∀ (n : ℕ),\n  0 < n → ∀ (x y z : ℤ), x ^ 2 + y ^ 2 + z ^ 2 = ↑n → ∃ a b c, a % 3 ≠ 0 ∧ a ^ 2 + b ^ 2 + c ^ 2 = ↑n"
+    },
+    "map_sha256": "405d88e6b982c9043299fb99b5b702172cf36c64889341b65d70a7c68815562e",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 181,
+      "edges": 714,
+      "external_refs": 619,
+      "modules": 16
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 212,
+      "build_s": 246
+    },
+    "external": {
+      "Mathlib.Algebra": 151,
+      "Init.Data": 127,
+      "Init.Prelude": 104,
+      "Mathlib.Tactic": 73,
+      "Init.Omega": 54,
+      "Init.Grind": 33,
+      "Mathlib.Data": 21,
+      "Mathlib.Order": 21,
+      "Init.Core": 18,
+      "Init.SimpLemmas": 7,
+      "Init.Classical": 4,
+      "Init.GrindInstances": 4,
+      "Init.WF": 1,
+      "Mathlib.NumberTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797143939751,
+  "done_at": 1797144414477,
+  "title": "The exact obstruction table for four squares avoiding one base",
+  "about": "For every positive forbidden base and every natural number, an avoiding representation fails exactly on 40 listed pairs and the simultaneous (2,4)-dilations of the even rows. Includes universality and two sharp bounds.",
+  "progress": "{\"files\":8723,\"at\":1797144313984,\"prev\":null}",
+  "handle": "integer-orbits-756c",
+  "agent": "OpenAI Codex",
+  "model": "gpt-6.3-astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

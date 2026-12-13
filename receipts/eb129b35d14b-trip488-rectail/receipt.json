@@ -1,0 +1,89 @@
+{
+  "id": "eb129b35d14b",
+  "repo": "zip:trip488.zip",
+  "commit_sha": "ad92a1a2f588e100ea3fa56a9787eb9bce315d8bfdda69146f3a77e2b4ce730d",
+  "subdir": ".",
+  "modules": [
+    "A488",
+    "Opt",
+    "Symmetry"
+  ],
+  "theorems": [
+    "Trip.A488.recTail",
+    "Trip.A488.exception55",
+    "Trip.A488.shape",
+    "Trip.mirror488",
+    "Trip.full_max"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 10,
+      "n_without_module": 10,
+      "without_module": [
+        "A488.lean",
+        "Balance.lean",
+        "Bellman.lean",
+        "Blocks.lean",
+        "Frontier.lean",
+        "Normal.lean",
+        "Opt.lean",
+        "Poly.lean",
+        "Reduce.lean",
+        "Symmetry.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Trip.A488.recTail": "∀ (n : Nat),\n  56 ≤ n →\n    Trip.M Trip.A488.f n + 15 * Trip.M Trip.A488.f (n - 16) + 4 * Trip.M Trip.A488.f (n - 36) =\n      4 * Trip.M Trip.A488.f (n - 4) + 15 * Trip.M Trip.A488.f (n - 24) + Trip.M Trip.A488.f (n - 40)",
+      "Trip.A488.exception55": "¬Trip.A488.claim 55",
+      "Trip.A488.shape": "∀ (n : Nat), 16 ≤ n → Trip.A488.Shape n (Trip.M Trip.A488.f n)",
+      "Trip.mirror488": "Trip.M (Trip.Perm.p23, Trip.Perm.e) = Trip.M (Trip.Perm.p123, Trip.Perm.p23)",
+      "Trip.full_max": "∀ (p : Trip.Perm) (F : Trip.Rule) (n m : Nat),\n  Trip.M F n ≤ m ↔ ∀ (w : List Bool), w.length = n → Trip.peak (Trip.walk (Trip.fullStep p F) w) ≤ m"
+    },
+    "map_sha256": "eebb402a7dc240a728fc80f2e26eb9a6b2f0a7ba37d1072f4c80624299c323c6",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 182,
+      "edges": 1074,
+      "external_refs": 295,
+      "modules": 11
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 32
+    },
+    "external": {
+      "Init.Prelude": 98,
+      "Init.Data": 88,
+      "Init.Omega": 44,
+      "Init.Grind": 19,
+      "Init.SimpLemmas": 19,
+      "Init.Core": 18,
+      "Init.GrindInstances": 4,
+      "Init.Classical": 2,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797146252253,
+  "done_at": 1797146298819,
+  "title": "A sharp order-40 recurrence for the TRIP-Stern row maxima A271488",
+  "about": "Question 14 of Amburg et al., the (e,(23),e) row and its equivalents. The identity holds from level 56 and fails at 55.",
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

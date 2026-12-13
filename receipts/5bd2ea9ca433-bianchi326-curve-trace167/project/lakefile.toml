@@ -1,0 +1,5 @@
+name = "bianchi326"
+version = "0.1.0"
+defaultTargets = ["Bianchi326"]
+[[lean_lib]]
+name = "Bianchi326"

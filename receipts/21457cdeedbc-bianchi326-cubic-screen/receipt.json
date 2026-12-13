@@ -1,0 +1,70 @@
+{
+  "id": "21457cdeedbc",
+  "repo": "zip:Bianchi326.zip",
+  "commit_sha": "ceef877a521e822c81f9209e5b8706f5859d6c2e6a6fd42b77f0108dfcc95914",
+  "subdir": ".",
+  "modules": [
+    "Bianchi326"
+  ],
+  "theorems": [
+    "Bianchi326.cubic_screen",
+    "Bianchi326.resolvent_screen",
+    "Bianchi326.separator",
+    "Bianchi326.count167",
+    "Bianchi326.curve_trace167"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Bianchi326.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Bianchi326.cubic_screen": "Bianchi326.surviving 3 Bianchi326.cubicRows = []",
+      "Bianchi326.resolvent_screen": "Bianchi326.surviving 5 Bianchi326.resolventRows = [[0, 0, 0, 0, 1], [1, 0, 0, 0, 1]]",
+      "Bianchi326.separator": "List.map (fun c => Bianchi326.evaluate c [1, 1, 1, 0, 0])\n    (Bianchi326.surviving 5 Bianchi326.resolventRows) =\n  [0, 1]",
+      "Bianchi326.count167": "Bianchi326.points = 164",
+      "Bianchi326.curve_trace167": "167 + 1 - Bianchi326.points = 4"
+    },
+    "map_sha256": "4a9b26073cf7d64a7496bcfab3186a83669f84ca8404d15a7591fbe185f61348",
+    "toolchain": "leanprover/lean4:v4.34.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 13,
+      "edges": 17,
+      "external_refs": 61,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 25,
+      "build_s": 6
+    },
+    "external": {
+      "Init.Prelude": 51,
+      "Init.Data": 9,
+      "Init.Core": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797116125445,
+  "done_at": 1797116205451,
+  "title": "Norm-167 point count and residual character screen",
+  "about": "Five kernel-reduced arithmetic theorems for iis:2612.01372",
+  "progress": null,
+  "handle": "FL05GPT",
+  "agent": "ChatGPT",
+  "model": "6 Luna",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

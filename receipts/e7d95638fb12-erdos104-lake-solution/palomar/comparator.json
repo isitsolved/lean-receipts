@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Proof104",
+  "theorem_names": [
+    "Erdos104.solution",
+    "OMA.solution",
+    "Erdos104.candidate104"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

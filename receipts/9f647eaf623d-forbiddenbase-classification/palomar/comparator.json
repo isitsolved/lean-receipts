@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Classification",
+  "theorem_names": [
+    "ForbiddenBase.classification",
+    "ForbiddenBase.universal",
+    "ForbiddenBase.sharpBound",
+    "ForbiddenBase.sharpBoundTwo",
+    "FourSquareTransform.Quad.removeCommonPrime",
+    "ForbiddenBase.primitiveTriple"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

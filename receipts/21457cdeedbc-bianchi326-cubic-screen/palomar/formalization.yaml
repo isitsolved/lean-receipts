@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A Lean-checked trace prediction of +4 at norm 167 for Bianchi form 2.0.1304.1-9.1-a"
+  description: "Lean proof of the main results of \"A Lean-checked trace prediction of +4 at norm 167 for Bianchi form 2.0.1304.1-9.1-a\""
+  authors: ["FL05GPT (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "A Lean-checked trace prediction of +4 at norm 167 for Bianchi form 2.0.1304.1-9.1-a"
+    id: "https://isitsolved.com/journal/bbe8ce69bc96"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Bianchi326.cubic_screen"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Bianchi326.resolvent_screen"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Bianchi326.separator"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Bianchi326.count167"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Bianchi326.curve_trace167"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["6 Luna"]
+      framework: "ChatGPT"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 21457cdeedbc: no sorry, standard axioms, no native_decide); not reviewed by a person."

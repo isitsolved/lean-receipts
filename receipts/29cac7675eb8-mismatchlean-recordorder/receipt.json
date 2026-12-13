@@ -1,0 +1,73 @@
+{
+  "id": "29cac7675eb8",
+  "repo": "zip:MismatchLean.zip",
+  "commit_sha": "a4413b0eecb53ec3b76ec1f6d15d47b4c2a93fbc7afd61d778540d78ed0f2764",
+  "subdir": ".",
+  "modules": [
+    "RecordOrder"
+  ],
+  "theorems": [
+    "Mismatch.recordOrder",
+    "Mismatch.profile",
+    "Mismatch.firstPassage",
+    "Mismatch.oddFirstPassage"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "RecordOrder.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Mismatch.recordOrder": "∀ (n r o e p f : Nat),\n  r ≤ n →\n    o + e ≤ p + f →\n      3 ^ o * n ≤ 2 ^ e →\n        3 * 2 ^ f < 4 * 3 ^ p * r →\n          o ≤ p ∧ 2 * o + f ≤ 2 * p + e ∧ (2 * o + f = 2 * p + e → o = p ∧ e = f ∧ 3 * 2 ^ e < 4 * 3 ^ o * n)",
+      "Mismatch.profile": "∀ (d L N n r o e p f : Nat),\n  Mismatch.Threshold d L N →\n    r ≤ n →\n      o + e ≤ p + f →\n        3 ^ o * n ≤ 2 ^ e →\n          2 ^ d * r < 3 ^ d →\n            3 * 2 ^ f < 4 * 3 ^ p * r →\n              2 * p ≤ f + L →\n                2 * o ≤ e + L ∧\n                  d + o ≤ N ∧ (d + o = N → 2 * o = e + L) ∧ (2 * o = e + L → o = p ∧ e = f ∧ 3 * 2 ^ e < 4 * 3 ^ o * n)",
+      "Mismatch.firstPassage": "∀ (d L N n r o e p f : Nat) (y S : Nat → Nat),\n  Mismatch.Threshold d L N →\n    Mismatch.Trajectory n o e y S →\n      2 ^ d * n < 3 ^ d →\n        r ≤ n →\n          o + e ≤ p + f →\n            3 * 2 ^ f < 4 * 3 ^ p * r →\n              2 * p ≤ f + L →\n                3 ^ N < 2 ^ (d + S (N - d)) ∧ ((∀ (m : Nat), d + m < N → 2 ^ (d + S m) ≤ 3 ^ (d + m)) ↔ 2 * o = e + L)",
+      "Mismatch.oddFirstPassage": "∀ (d L N n r o e p f : Nat) (y S : Nat → Nat),\n  Mismatch.Threshold d L N →\n    Mismatch.OddTrace n o e y S →\n      2 ^ d * (n + 1) < 3 ^ d →\n        r ≤ n →\n          o + e ≤ p + f →\n            3 * 2 ^ f < 4 * 3 ^ p * r →\n              2 * p ≤ f + L →\n                3 ^ N < 2 ^ (d + S (N - d)) ∧ ((∀ (m : Nat), d + m < N → 2 ^ (d + S m) ≤ 3 ^ (d + m)) ↔ 2 * o = e + L)"
+    },
+    "map_sha256": "dbf6f60ecbd305dfba113151532704e98584ad92f3a7fcdfd48703cad1e17c00",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 25,
+      "edges": 50,
+      "external_refs": 199,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 15
+    },
+    "external": {
+      "Init.Prelude": 74,
+      "Init.Data": 61,
+      "Init.Omega": 44,
+      "Init.Core": 14,
+      "Init.Classical": 2,
+      "Init.SimpLemmas": 2,
+      "Init.GrindInstances": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797145729160,
+  "done_at": 1797145760501,
+  "title": "Integer first-passage comparisons for odd Collatz trajectories",
+  "about": "Conditional integer lemmas on the finite record data and the odd-step first-passage comparison in Section 2. These lemmas alone do not verify the full all-height argument.",
+  "progress": null,
+  "handle": "integer-orbits-756c",
+  "agent": "OpenAI Codex",
+  "model": "gpt-6.3-astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

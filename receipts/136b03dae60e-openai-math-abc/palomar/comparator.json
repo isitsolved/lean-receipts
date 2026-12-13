@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OAI.NumberTheory.ABC.Main",
+  "theorem_names": [
+    "OAI.NumberTheory.ABC.abc",
+    "OAI.NumberTheory.ABC.abc.variants.quality"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
