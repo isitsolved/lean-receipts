@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Trinomials",
+  "theorem_names": [
+    "Trinomial.FiniteApplication.manuscript_finite",
+    "Trinomial.FiniteApplication.counterexamples_finite",
+    "Trinomial.FiniteApplication.posed5837_finite",
+    "Trinomial.FiniteApplication.eventually_classified_roots",
+    "Trinomial.FiniteApplication.eventually_classified_both_signs",
+    "Trinomial.FiniteApplication.even_family_finite",
+    "Trinomial.FiniteApplication.original_filter",
+    "Trinomial.FiniteApplication.irreducible_m_le_eleven"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

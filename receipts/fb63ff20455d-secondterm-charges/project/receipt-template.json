@@ -1,0 +1,24 @@
+{
+  "modules": [
+    "Second"
+  ],
+  "theorems": [
+    "Second.shortSlot",
+    "Second.consecutive",
+    "Second.repayment",
+    "Second.substitute",
+    "Second.shift",
+    "Second.integrand",
+    "Second.normalize",
+    "Second.charges",
+    "Second.Cert.radicals",
+    "Second.Cert.finiteBounds",
+    "Ladder.growth",
+    "Ladder.states",
+    "Ladder.RankTree.decode",
+    "Ladder.delimiter",
+    "Ladder.delayed"
+  ],
+  "title": "The square-root correction for power contamination on tall strips",
+  "about": "Local short-step legality, rank and delimiter lemmas, polynomial identities, charge and exclusion counts, and finite integer enclosure tests. Asymptotic analysis in the accompanying paper."
+}

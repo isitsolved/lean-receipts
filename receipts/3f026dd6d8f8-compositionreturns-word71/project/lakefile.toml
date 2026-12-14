@@ -1,0 +1,6 @@
+name = "composition_returns"
+defaultTargets = ["Returns"]
+
+[[lean_lib]]
+name = "Returns"
+roots = ["Contact","Switch","Ranks","Code","Split","Envelope","Bound","Bijection","Floors","Ceiling","Paths","Counts","Full","Classical","Walk","Returns"]

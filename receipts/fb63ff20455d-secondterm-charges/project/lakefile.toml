@@ -1,0 +1,5 @@
+name = "stripsecond"
+defaultTargets = ["Second"]
+[[lean_lib]]
+name = "Second"
+roots = ["Trace","Kernel","Cherry","Pressure","Quadrature","Second"]

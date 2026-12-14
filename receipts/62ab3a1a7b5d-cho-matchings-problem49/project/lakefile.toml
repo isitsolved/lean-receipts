@@ -1,0 +1,6 @@
+name = "cho_matchings"
+defaultTargets = ["Cho"]
+
+[[lean_lib]]
+name = "Cho"
+roots = ["Wire", "Rails", "Paths", "Point", "Bridge", "Turn", "Commute", "Matching", "Weights", "Sites", "Count", "Cho"]

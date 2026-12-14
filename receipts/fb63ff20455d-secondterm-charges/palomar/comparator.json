@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Cherry",
+  "theorem_names": [
+    "Second.charges",
+    "Second.shortSlot",
+    "Second.consecutive",
+    "Second.substitute",
+    "Second.normalize",
+    "Second.shift",
+    "Second.repayment",
+    "Second.integrand",
+    "Second.Cert.radicals",
+    "Second.Cert.finiteBounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

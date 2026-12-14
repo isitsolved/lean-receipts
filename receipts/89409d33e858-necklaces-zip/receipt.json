@@ -1,0 +1,32 @@
+{
+  "id": "89409d33e858",
+  "repo": "zip:Necklaces.zip",
+  "commit_sha": "bbc0f09568a7600fa17c26eba246ae136351d74a60b121a3b84cbaf01f9cca20",
+  "subdir": ".",
+  "modules": [
+    "Cases",
+    "Fourier",
+    "Minor",
+    "Necklaces"
+  ],
+  "theorems": [
+    "Necklaces.zip"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "[18 repeated lake dependency lines left out]\n✔ [1/5] Built Cache.Cli (200ms)\n✔ [2/5] Built Cache.Lean (226ms)\n✔ [6/26] Built Cache.Infra (241ms)\n✔ [7/26] Built Cache.Cli:c.o (320ms)\n✔ [8/26] Built Cache.Lean:c.o (320ms)\n✔ [9/26] Built Cache.Infra:c.o (112ms)\n✔ [10/26] Built Batteries.Tactic.OpenPrivate (497ms)\n✔ [11/26] Built Batteries.Tactic.OpenPrivate:c.o (593ms)\n✔ [12/26] Built Cache.IO (797ms)\n✔ [13/26] Built Cache.Hashing (475ms)\n✔ [14/26] Built Cache.Hashing:c.o (217ms)\n✔ [15/26] Built Cache.IO:c.o (758ms)\n✔ [16/26] Built Cache.Requests (1.1s)\n✔ [17/26] Built Cache.Marker (366ms)\n✔ [18/26] Built Cache.Marker:c.o (66ms)\n✔ [19/26] Built Cache.Query (422ms)\n✔ [20/26] Built Cache.Query:c.o (147ms)\n✔ [21/26] Built Cache.Warning (423ms)\n✔ [22/26] Built Cache.Requests:c.o (1.4s)\n✔ [23/26] Built Cache.Warning:c.o (128ms)\n✔ [24/26] Built Cache.Main (658ms)\n✔ [25/26] Built Cache.Main:c.o (490ms)\n✔ [26/26] Built cache:exe (1.9s)\nCurrent branch: HEAD\nUsing cache from origin: (some leanprover-community/mathlib4)\nDecompressing 8689 already-cached file(s) (1 already decompressed)\nNo files to download\nDecompressed 8689 already-cached file(s)\nCompleted successfully in 10521 ms!\n✔ [21/32] Built ProofWidgets.Component.Maximizable (653ms)\n✔ [22/32] Built ProofWidgets.Component.Panel.GoalTypePanel (646ms)\n✔ [23/32] Built ProofWidgets.Component.GraphvizDisplay (897ms)\n✔ [24/32] Built ProofWidgets.Component.Recharts (876ms)\n✔ [25/32] Built ProofWidgets.Component.Panel.SelectionPanel (960ms)\n✔ [26/32] Built ProofWidgets.Extra.CheckHighlight (949ms)\n✔ [27/32] Built ProofWidgets.Data.Svg (1.2s)\n✔ [28/32] Built ProofWidgets.Component.ForceGraphDisplay (1.2s)\n✔ [29/32] Built ProofWidgets.Component.GraphDisplay (294ms)\n✔ [30/32] Built ProofWidgets.Component.InteractiveSvg (527ms)\n✔ [31/32] Built ProofWidgets (271ms)\nBuild completed successfully (32 jobs).\n✔ [2815/2819] Built Minor (2.8s)\n✔ [2816/2819] Built Fourier (1.5s)\n✔ [2817/2819] Built Cases (1.9s)\n✔ [2818/2819] Built Necklaces (1.4s)\nBuild completed successfully (2819 jobs).\nroot declaration Necklaces.zip not found\n\nphase B failed, see /home/novalis78/proofmap/logs/89409d33e858.log\n✔ [2816/2819] Built Fourier (1.5s)\n✔ [2817/2819] Built Cases (1.9s)\n✔ [2818/2819] Built Necklaces (1.4s)\nBuild completed successfully (2819 jobs).\nroot declaration Necklaces.zip not found\n"
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797254061459,
+  "done_at": 1797254202114,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8717,\"at\":1797254195705,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

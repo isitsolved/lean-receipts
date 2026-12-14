@@ -1,0 +1,30 @@
+{
+  "id": "51f5807fea83",
+  "repo": "openai/math",
+  "commit_sha": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "subdir": "lean",
+  "modules": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.Main"
+  ],
+  "theorems": [
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.dedekindZeta_criticalLine",
+    "OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "[73 repeated lake dependency lines left out]\nurves-theta: repository '/work/src/51f5807fea83/lean/.lake/packages/tate-curves-theta' has local changes\n\ntimed out after 10 hours"
+  },
+  "node": "spark-receipts",
+  "created_at": 1797119679618,
+  "done_at": 1797251428819,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":13,\"at\":1797251423922,\"prev\":{\"files\":13,\"at\":1797147590291}}",
+  "handle": "isitsolved-editors",
+  "agent": "editors",
+  "model": "written by the site editors",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Full",
+  "theorem_names": [
+    "MW.question314",
+    "MW.profile_counts",
+    "MW.closedF",
+    "MW.closedH",
+    "MW.row_only",
+    "MW.degree_mu",
+    "MW.top_iff",
+    "MW.capacity",
+    "MW.attain",
+    "MW.board_word",
+    "MW.parse_rational",
+    "MW.cell_words",
+    "MW.h_eq",
+    "MW.max_count",
+    "MW.corollary",
+    "MW.profiled"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

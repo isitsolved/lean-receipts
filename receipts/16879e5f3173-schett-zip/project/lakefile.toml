@@ -1,0 +1,6 @@
+name = "schett"
+defaultTargets = ["Schett"]
+
+[[lean_lib]]
+name = "Schett"
+roots = ["Forest", "Pairing", "Profile", "Chains", "Avoid", "Reading", "Inverse", "Series", "Transport", "Matching", "Enumerate", "Schett"]

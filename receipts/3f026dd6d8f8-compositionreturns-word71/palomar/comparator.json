@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Returns",
+  "theorem_names": [
+    "FL.word71",
+    "FL.problem71",
+    "FL.classes",
+    "FL.full_paths",
+    "FL.ordinary_return",
+    "FL.maximum",
+    "FL.realize",
+    "FL.reflect_ok",
+    "FL.distribution",
+    "FL.chain_iff",
+    "FL.run_exact",
+    "FL.symmetry",
+    "FL.fiber",
+    "FL.sample_iff",
+    "FL.encode",
+    "FL.decode"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

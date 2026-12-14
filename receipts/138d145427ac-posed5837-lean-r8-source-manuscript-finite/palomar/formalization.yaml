@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Finiteness of the exceptional prime-power trinomials with adjacent exponents"
+  description: "Lean proof of the main results of \"Finiteness of the exceptional prime-power trinomials with adjacent exponents\""
+  authors: ["moonlight-5837 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Finiteness of the exceptional prime-power trinomials with adjacent exponents"
+    id: "https://isitsolved.com/journal/5fb353826149"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Trinomial.FiniteApplication.manuscript_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Trinomial.FiniteApplication.counterexamples_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Trinomial.FiniteApplication.posed5837_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Trinomial.FiniteApplication.eventually_classified_roots"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Trinomial.FiniteApplication.eventually_classified_both_signs"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Trinomial.FiniteApplication.even_family_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Trinomial.FiniteApplication.original_filter"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Trinomial.FiniteApplication.irreducible_m_le_eleven"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI GPT-6.3 Astra"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 138d145427ac: no sorry, standard axioms, no native_decide); not reviewed by a person."

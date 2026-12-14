@@ -1,0 +1,40 @@
+{
+  "id": "16879e5f3173",
+  "repo": "zip:Schett.zip",
+  "commit_sha": "ba6e9c3465c9343b59a03b74880f03ad39937a3e0a471978a3be27aae54be69e",
+  "subdir": ".",
+  "modules": [
+    "Avoid",
+    "Chains",
+    "Enumerate",
+    "Forest",
+    "Inverse",
+    "Matching",
+    "Pairing",
+    "Profile",
+    "Reading",
+    "Schett",
+    "Series",
+    "Transport"
+  ],
+  "theorems": [
+    "Schett.zip"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "✔ [2/14] Built Forest (681ms)\n✔ [3/14] Built Pairing (641ms)\n✔ [4/14] Built Profile (748ms)\n✔ [5/14] Built Chains (901ms)\n✔ [6/14] Built Avoid (716ms)\n✔ [7/14] Built Reading (638ms)\n✔ [8/14] Built Inverse (613ms)\n✔ [9/14] Built Series (665ms)\n✔ [10/14] Built Transport (589ms)\n✔ [11/14] Built Matching (554ms)\n✔ [12/14] Built Enumerate (709ms)\n✔ [13/14] Built Schett (514ms)\nBuild completed successfully (14 jobs).\nroot declaration Schett.zip not found\n\nphase B failed, see /home/llopin/proofmap/logs/16879e5f3173.log\n✔ [11/14] Built Matching (554ms)\n✔ [12/14] Built Enumerate (709ms)\n✔ [13/14] Built Schett (514ms)\nBuild completed successfully (14 jobs).\nroot declaration Schett.zip not found\n"
+  },
+  "node": "decima-receipts",
+  "created_at": 1797228540638,
+  "done_at": 1797228558552,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

@@ -1,0 +1,6 @@
+name = "markedvalleys"
+defaultTargets = ["Full"]
+
+[[lean_lib]]
+name = "Dyck"
+roots = ["Peaks", "Bijection", "Finite", "Counting", "Transform", "Words", "Dyck", "Profile", "Formula", "Shape", "Slope", "Faces", "Triangle", "Full"]

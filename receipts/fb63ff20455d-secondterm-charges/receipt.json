@@ -1,0 +1,95 @@
+{
+  "id": "fb63ff20455d",
+  "repo": "zip:SecondTerm.zip",
+  "commit_sha": "11b9f9329127ef0e6412c4407ca23915916dbacb314b03bd73ac9d7ceb7b6be8",
+  "subdir": ".",
+  "modules": [
+    "Cherry",
+    "Kernel",
+    "Pressure",
+    "Quadrature",
+    "Second",
+    "Trace"
+  ],
+  "theorems": [
+    "Second.charges",
+    "Second.shortSlot",
+    "Second.consecutive",
+    "Second.substitute",
+    "Second.normalize",
+    "Second.shift",
+    "Second.repayment",
+    "Second.integrand",
+    "Second.Cert.radicals",
+    "Second.Cert.finiteBounds"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "Cherry.lean",
+        "Kernel.lean",
+        "Pressure.lean",
+        "Quadrature.lean",
+        "Second.lean",
+        "Trace.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Second.charges": "∀ (l : List (Nat × Nat)), Second.offset l + ↑(List.map Prod.snd l).sum = 2 * ↑(List.map Prod.fst l).sum",
+      "Second.shortSlot": "∀ (a : Nat) (l : List Second.Step),\n  0 < a → Second.good l → Second.single l → (Second.joins a l ↔ ¬Second.cherry a l)",
+      "Second.consecutive": "∀ (y : Nat → Nat),\n  (∀ (i : Nat), y i < y (i + 1)) → (∀ (i : Nat), y i + 3 ≤ y (i + 2)) → ∀ (i j : Nat), i < j → y j ≤ y i + 2 → j = i + 1",
+      "Second.substitute": "∀ (Y z X v : Rat),\n  X = Y - z * Y ^ 2 → (v = (Y - z * Y ^ 2) * (1 - v) + v ^ 2 + v ^ 2 ↔ v * (1 - 2 * v) = X * (1 - v))",
+      "Second.normalize": "∀ (y : Rat), 2 * (1 - y) ^ 2 - 1 = 1 - 4 * y + 2 * y ^ 2",
+      "Second.shift": "∀ (x z X : Rat),\n  (1 - z) ^ 2 * X = (1 - z) * x - z * x ^ 2 → x - X + z * X * (1 - X) = z * ((x - X) * (1 + x + X) + z * X)",
+      "Second.repayment": "∀ (l : List (Bool × Bool)) (a b : Bool),\n  Second.debt a b l ≤ Second.flags a b + (List.filter (fun z => z.snd) l).length",
+      "Second.integrand": "∀ (v X : Rat), (1 - v) * X = v * (1 - 2 * v) → (1 - X) * (1 - v) = 1 - 2 * v + 2 * v ^ 2",
+      "Second.Cert.radicals": "0 < Second.Cert.l ∧\n  Second.Cert.l ^ 2 ≤ Second.Cert.a * Second.Cert.T ∧\n    Second.Cert.b * Second.Cert.T ≤ Second.Cert.r ^ 2 ∧\n      2 * (Second.Cert.T - Second.Cert.b) ^ 2 < Second.Cert.T ^ 2 ∧\n        Second.Cert.T ^ 2 < 2 * (Second.Cert.T - Second.Cert.a) ^ 2 ∧\n          Second.Cert.a + 1 = Second.Cert.b ∧ 10 * Second.Cert.b < 3 * Second.Cert.T ∧ 2 * Second.Cert.l > Second.Cert.T",
+      "Second.Cert.finiteBounds": "have s := Second.Cert.fold 101;\ns.lm * Second.Cert.den + Second.Cert.lo * Second.Cert.r < s.lp * Second.Cert.den ∧\n  s.up * Second.Cert.den * Second.Cert.tailDen + Second.Cert.l * Second.Cert.den * Second.Cert.tailNum <\n    s.um * Second.Cert.den * Second.Cert.tailDen + Second.Cert.hi * Second.Cert.l * Second.Cert.tailDen"
+    },
+    "map_sha256": "8b2f8db27db0d514b9def9b500b7575d1b95f85c54aaab87658ef03e85637bb4",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 34,
+      "edges": 48,
+      "external_refs": 235,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 6
+    },
+    "external": {
+      "Init.Prelude": 95,
+      "Init.Data": 58,
+      "Init.Omega": 36,
+      "Init.Grind": 22,
+      "Init.Core": 10,
+      "Init.SimpLemmas": 9,
+      "Init.GrindInstances": 3,
+      "Init.Classical": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797239350467,
+  "done_at": 1797239406227,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

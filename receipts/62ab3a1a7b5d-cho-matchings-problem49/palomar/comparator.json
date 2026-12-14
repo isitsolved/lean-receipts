@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Bridge",
+  "theorem_names": [
+    "Cho.problem49",
+    "Cho.symmetry",
+    "Cho.reciprocal",
+    "Cho.commuting",
+    "Cho.encode_decode",
+    "Cho.decode_encode",
+    "Cho.direct",
+    "Cho.point_weight",
+    "Cho.bridge_law",
+    "Cho.mirror_law",
+    "Cho.multivariate",
+    "Cho.parts_total",
+    "Cho.fixed_criterion",
+    "Cho.colors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
