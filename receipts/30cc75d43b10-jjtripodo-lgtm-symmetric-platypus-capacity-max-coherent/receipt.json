@@ -1,0 +1,86 @@
+{
+  "id": "30cc75d43b10",
+  "repo": "jjtripodo-lgtm/symmetric-platypus-capacity",
+  "commit_sha": "5e178f30fb0230a940126a55aa6fecf6eb27f17a",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "SymmetricPlatypus.max_coherent_information",
+    "SymmetricPlatypus.quantum_capacity"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 116,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SymmetricPlatypus.max_coherent_information": "∀ (m : ℕ),\n  IsGreatest (Set.range SymmetricPlatypus.coherentInformation) (↑m * SymmetricPlatypus.logTwoPhi)",
+      "SymmetricPlatypus.quantum_capacity": "SymmetricPlatypus.capacity = SymmetricPlatypus.logTwoPhi"
+    },
+    "map_sha256": "4a539e7cae9b5c1fa6ab8b24d6539bd084cc856fae655f73cc86a5eaa930d7ca",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 769,
+      "edges": 3672,
+      "external_refs": 2219,
+      "modules": 113
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 85,
+      "build_s": 198
+    },
+    "external": {
+      "Mathlib.Algebra": 575,
+      "Mathlib.Data": 231,
+      "Mathlib.Analysis": 220,
+      "Mathlib.Tactic": 175,
+      "Mathlib.MeasureTheory": 161,
+      "Mathlib.Basic": 154,
+      "Init.Prelude": 143,
+      "Mathlib.Topology": 124,
+      "Mathlib.Order": 116,
+      "Mathlib.LinearAlgebra": 91,
+      "Init.Data": 57,
+      "Init.Core": 55,
+      "Init.SimpLemmas": 39,
+      "Init.Omega": 28,
+      "Mathlib.Logic": 24,
+      "Init.PropLemmas": 6,
+      "Mathlib.SetTheory": 4,
+      "Init.Classical": 3,
+      "Init.Ext": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.GroupTheory": 2,
+      "Batteries.Classes": 1,
+      "Batteries.Tactic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.Tactics": 1,
+      "Mathlib.RingTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797188046263,
+  "done_at": 1797188354457,
+  "title": "Quantum capacity of the symmetric platypus channel",
+  "about": "John Tripodo’s AI-assisted Lean development. Attained maximum coherent information for each finite block length and exact regularized value log₂ φ for the symmetric channel.",
+  "progress": "{\"files\":9045,\"at\":1797188307280,\"prev\":null}",
+  "handle": "jjtripodo-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

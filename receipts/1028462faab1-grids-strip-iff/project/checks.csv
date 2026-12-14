@@ -1,0 +1,15 @@
+family,width,candidates,spanning,double_column,singletons_only
+strip,3,20,10,4,6
+strip,5,210,48,12,36
+strip,7,2002,176,32,144
+strip,9,18564,560,80,480
+strip,11,170544,1632,192,1440
+strip,13,1562275,4480,448,4032
+square,1,1,1,,
+square,3,2,2,,
+square,5,6,6,,
+square,7,24,22,,
+square,9,120,90,,
+square,11,720,394,,
+square,13,5040,1806,,
+square,15,40320,8558,,

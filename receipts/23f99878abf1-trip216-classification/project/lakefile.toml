@@ -1,0 +1,6 @@
+name = "trip216"
+defaultTargets = ["TripProof"]
+
+[[lean_lib]]
+name = "TripProof"
+roots = ["Frontier", "Symmetry", "Bellman", "Blocks", "Reduce", "Normal", "Balance", "Opt", "Poly", "A488", "Cone", "Cert", "Root486", "Seed", "Certificate", "EndGame", "Window0", "Window10", "Window20", "Window30", "Window40", "Window50", "Grammar", "Algebra", "Words", "Compare", "Optimal", "Rules", "Few", "Endpoints", "Skew", "Preference", "Edge", "Stage", "Arranged", "Formula", "Vanish", "Ann", "Linear", "Early", "Large", "A486", "Nar", "Fib", "PadA", "PadB", "PadC", "PadD", "A485", "A487", "A489", "Classification", "Extremal", "Total", "Series", "Minimal", "Packing", "Prefix", "SmallBez", "BigBez", "DirectGF", "LongGF", "Atlas", "Decimated", "Spectrum"]

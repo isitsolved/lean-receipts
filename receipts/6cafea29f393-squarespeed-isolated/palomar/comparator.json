@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Counts",
+  "theorem_names": [
+    "Wave.isolated",
+    "Wave.barrier",
+    "Wave.Shape.parallel",
+    "Wave.Shape.extremes",
+    "Wave.Shape.fast_count",
+    "Wave.Shape.slow_count",
+    "Wave.spectrum",
+    "Wave.eightHoles",
+    "Wave.run",
+    "Wave.bounded",
+    "Wave.clock"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

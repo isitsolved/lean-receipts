@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Posed5837",
+  "theorem_names": [
+    "Posed5837.smallExponent",
+    "Posed5837.trinomial_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

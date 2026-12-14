@@ -1,0 +1,25 @@
+{
+  "modules": [
+    "Kernel"
+  ],
+  "theorems": [
+    "Wave.Shape.extremes",
+    "Wave.Shape.fast_count",
+    "Wave.Shape.slow_count",
+    "Wave.spectrum",
+    "Wave.eightHoles",
+    "Wave.Shape.parallel",
+    "Wave.clock",
+    "Wave.isolated",
+    "Wave.barrier",
+    "Wave.spread",
+    "Wave.Shape.plot_unique",
+    "Wave.Shape.slowest",
+    "Wave.Shape.fastest",
+    "Wave.realize",
+    "Wave.gaps",
+    "Wave.bounded"
+  ],
+  "title": "Parallel filling times on odd squares: extremes, multiplicities and spectrum",
+  "about": "Eight synchronous rules on dilated separable plots. The extremal lists have no duplicate sets. The prior identification of optimal seeds with these plots is used separately."
+}

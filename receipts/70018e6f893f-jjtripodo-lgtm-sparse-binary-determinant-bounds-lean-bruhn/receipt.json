@@ -1,0 +1,90 @@
+{
+  "id": "70018e6f893f",
+  "repo": "jjtripodo-lgtm/sparse-binary-determinant-bounds-lean",
+  "commit_sha": "08a617e59bf0759ac97d20a3e35b14be9715e522",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "SparseDeterminant.bruhn_rautenbach",
+    "SparseDeterminant.det_le_budget",
+    "SparseDeterminant.det_le_all_count",
+    "SparseDeterminant.det_lt_budget_of_not_dvd",
+    "SparseDeterminant.slope_pos",
+    "SparseDeterminant.det_eq_all_count_iff",
+    "SparseDeterminant.det_eq_budget_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 101,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SparseDeterminant.bruhn_rautenbach": "∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) ℝ),\n  (∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) → ∑ i, ∑ j, A i j ≤ 3 * ↑n → |A.det| ≤ 24 ^ (↑n / 7)",
+      "SparseDeterminant.det_le_budget": "∀ (r : ℕ),\n  3 ≤ r →\n    r ≤ 14 →\n      ∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) ℝ),\n        (∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) →\n          ∑ i, ∑ j, A i j ≤ ↑r * ↑n → |A.det| ≤ (↑r * (↑r - 1) ^ ((↑r ^ 2 - ↑r) / 2)) ^ (↑n / (↑r ^ 2 - ↑r + 1))",
+      "SparseDeterminant.det_le_all_count": "∀ (r : ℕ),\n  3 ≤ r →\n    r ≤ 14 →\n      ∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) ℝ),\n        (∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) →\n          |A.det| ≤ Real.exp (↑n * SparseDeterminant.rate ↑r + SparseDeterminant.slope ↑r * (∑ i, ∑ j, A i j - ↑r * ↑n))",
+      "SparseDeterminant.det_lt_budget_of_not_dvd": "∀ (r : ℕ),\n  3 ≤ r →\n    r ≤ 14 →\n      ∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) ℝ),\n        (∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) →\n          ∑ i, ∑ j, A i j ≤ ↑r * ↑n →\n            ¬↑r ^ 2 - ↑r + 1 ∣ ↑n → |A.det| < (↑r * (↑r - 1) ^ ((↑r ^ 2 - ↑r) / 2)) ^ (↑n / (↑r ^ 2 - ↑r + 1))",
+      "SparseDeterminant.slope_pos": "∀ (r : ℝ), 2 < r → 0 < SparseDeterminant.slope r",
+      "SparseDeterminant.det_eq_all_count_iff": "∀ (r : ℕ),\n  3 ≤ r →\n    r ≤ 14 →\n      ∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) ℝ),\n        (∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) →\n          (|A.det| =\n              Real.exp (↑n * SparseDeterminant.rate ↑r + SparseDeterminant.slope ↑r * (∑ i, ∑ j, A i j - ↑r * ↑n)) ↔\n            SparseDeterminant.PlaneComponents (SparseDeterminant.binaryLift A) ↑r)",
+      "SparseDeterminant.det_eq_budget_iff": "∀ (r : ℕ),\n  3 ≤ r →\n    r ≤ 14 →\n      ∀ (n : ℕ) (A : Matrix (Fin n) (Fin n) ℝ),\n        (∀ (i j : Fin n), A i j = 0 ∨ A i j = 1) →\n          ∑ i, ∑ j, A i j ≤ ↑r * ↑n →\n            (|A.det| = (↑r * (↑r - 1) ^ ((↑r ^ 2 - ↑r) / 2)) ^ (↑n / (↑r ^ 2 - ↑r + 1)) ↔\n              SparseDeterminant.PlaneComponents (SparseDeterminant.binaryLift A) ↑r)"
+    },
+    "map_sha256": "d6eda48b870fffe8be2c4180af8d34372fb04a6853dc657d2aa46aff3be8b817",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 1781,
+      "edges": 8468,
+      "external_refs": 1387,
+      "modules": 94
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 85,
+      "build_s": 321
+    },
+    "external": {
+      "Mathlib.Algebra": 448,
+      "Mathlib.Tactic": 200,
+      "Mathlib.Data": 144,
+      "Mathlib.Analysis": 127,
+      "Init.Prelude": 120,
+      "Init.Data": 68,
+      "Mathlib.Basic": 58,
+      "Mathlib.Order": 55,
+      "Init.Omega": 42,
+      "Mathlib.LinearAlgebra": 37,
+      "Init.Core": 31,
+      "Init.SimpLemmas": 21,
+      "Mathlib.Logic": 10,
+      "Mathlib.Topology": 9,
+      "Init.Classical": 4,
+      "Init.PropLemmas": 4,
+      "Batteries.Logic": 3,
+      "Mathlib.GroupTheory": 3,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797188050663,
+  "done_at": 1797188767102,
+  "title": "Sharp determinant bounds for sparse binary matrices",
+  "about": "John Tripodo’s AI-assisted Lean development. Total ones budgets for integer densities 3 through 14, including the Bruhn–Rautenbach case and equality criteria.",
+  "progress": "{\"files\":9027,\"at\":1797188717375,\"prev\":null}",
+  "handle": "jjtripodo-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

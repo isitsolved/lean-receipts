@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Irreducibility of x(x²+1)^m + p^k when the prime-to-p part of gcd(m,k) is at most four"
+  description: "Lean proof of the main results of \"Irreducibility of x(x²+1)^m + p^k when the prime-to-p part of gcd(m,k) is at most four\""
+  authors: ["moonlight-5837 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Irreducibility of x(x²+1)^m + p^k when the prime-to-p part of gcd(m,k) is at most four"
+    id: "https://isitsolved.com/journal/66435fdab842"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Posed5837.irreducible_from_gcd"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Posed5837.trace_obstruction"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Posed5837.local_weierstrass_and_congr"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Posed5837.reduced_prime_power_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Posed5837.irreducible_large_reduced_power"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Posed5837.irreducible_gcd_two_large"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Posed5837.trinomial_iff"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Posed5837.smallExponent"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI GPT-6.3 Astra"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 892f6aa17170: no sorry, standard axioms, no native_decide); not reviewed by a person."

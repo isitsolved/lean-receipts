@@ -1,0 +1,148 @@
+import Frankl78.SixBoundaryV50
+
+/-! A small nonempty trace fibre absorbing at least 27 empty-trace
+rows has a rank budget of four per row, with a bonus for its top.
+The only potentially low rank is three. In that case we count the
+preimages of the map sending each empty-trace row to its join with
+a fixed row of rank three. -/
+namespace Frankl78
+variable {α : Type*} [DecidableEq α]
+set_option maxHeartbeats 3000000
+
+private theorem join_count_v50 {Z : Family α} {T S M : Finset α}
+    (ht : (T∩M).card=3) (hsub : ∀ B∈Z,B⊆M)
+    (hr : ∀ B∈Z,B≠∅→3≤B.card) (hs : 3≤(S∩M).card) :
+    let P := Z.filter (fun B=>B∪T=S)
+    P.card ≤ 8 ∧ P.card + 12 ≤ 4*(S∩M).card + (if T=S then 2 else 0) := by
+  let P := Z.filter (fun B=>B∪T=S)
+  let U := S∩M
+  let X := T∩M
+  have hX : X.card=3 := ht
+  have hor : ∀ B∈P, B⊆U ∧ T⊆S ∧ U\B⊆X := by
+    intro B hb
+    obtain ⟨hB,he⟩ := Finset.mem_filter.mp hb
+    refine ⟨Finset.subset_inter (he ▸ (Finset.subset_union_left : B⊆B∪T)) (hsub B hB),
+      he ▸ (Finset.subset_union_right : T⊆B∪T),?_⟩
+    intro x hx
+    obtain ⟨hxU,hxB⟩ := Finset.mem_sdiff.mp hx
+    obtain ⟨hxS,hxM⟩ := Finset.mem_inter.mp hxU
+    rw [←he] at hxS
+    exact Finset.mem_inter.mpr ⟨(Finset.mem_union.mp hxS).resolve_left hxB,hxM⟩
+  have hi : Set.InjOn (fun B=>U\B) (↑P : Set (Finset α)) := by
+    intro B hB C hC he
+    change U\B=U\C at he
+    have hbu := (hor B hB).1
+    have hcu := (hor C hC).1
+    ext x
+    have hx := congrArg (fun D : Finset α=>x∈D) he
+    simp only [Finset.mem_sdiff] at hx
+    constructor
+    · intro hb
+      by_contra hn
+      exact (Iff.of_eq hx).mpr ⟨hbu hb,hn⟩ |>.2 hb
+    · intro hc
+      by_contra hn
+      exact (Iff.of_eq hx).mp ⟨hcu hc,hn⟩ |>.2 hc
+  have h8 : P.card ≤ 8 := by
+    have h : P.card ≤ X.powerset.card := Finset.card_le_card_of_injOn (fun B=>U\B)
+      (fun B hb=>Finset.mem_powerset.mpr (hor B hb).2.2) hi
+    rw [Finset.card_powerset,hX] at h
+    exact h
+  change P.card ≤ 8 ∧ P.card + 12 ≤ 4*U.card + (if T=S then 2 else 0)
+  refine ⟨h8,?_⟩
+  change 3≤U.card at hs
+  by_cases h3 : U.card=3
+  · by_cases hp : P.Nonempty
+    · obtain ⟨B,hB⟩ := hp
+      have hTS := (hor B hB).2.1
+      have hXU : X ⊆ U := Finset.inter_subset_inter hTS (Finset.Subset.refl _)
+      have hXeq : X = U := Finset.eq_of_subset_of_card_le hXU (by omega)
+      have hUT : U⊆T := hXeq ▸ (show X⊆T from Finset.inter_subset_left)
+      have hBT := Finset.Subset.trans (hor B hB).1 hUT
+      have hEq := (Finset.mem_filter.mp hB).2
+      rw [Finset.union_eq_right.mpr hBT] at hEq
+      have hsub' : P ⊆ {∅,U} := by
+        intro C hc
+        by_cases h : C=∅
+        · exact Finset.mem_insert.mpr (Or.inl h)
+        have hC := hr C (Finset.mem_filter.mp hc).1 h
+        exact Finset.mem_insert.mpr (Or.inr (Finset.mem_singleton.mpr
+          (Finset.eq_of_subset_of_card_le (hor C hc).1 (by omega))))
+      have h2 := (Finset.card_le_card hsub').trans (Finset.card_insert_le _ _)
+      rw [Finset.card_singleton] at h2
+      rw [if_pos hEq]; omega
+    have hz := Finset.card_eq_zero.mpr (Finset.not_nonempty_iff_eq_empty.mp hp)
+    omega
+  by_cases h4 : U.card=4
+  · have h : P.card ≤ (insert ∅ (X.powersetCard 1)).card := by
+      apply Finset.card_le_card_of_injOn (fun B=>U\B) _ hi
+      intro B hb
+      have hne : B≠∅ := by
+        intro he
+        have h := (Finset.mem_filter.mp hb).2
+        rw [he,Finset.empty_union] at h
+        have heq : X=U := by unfold X U; rw [h]
+        rw [heq] at hX
+        omega
+      have hcard := hr B (Finset.mem_filter.mp hb).1 hne
+      have hdiff := Finset.card_sdiff_add_card_eq_card (hor B hb).1
+      by_cases h0 : (U\B).card=0
+      · exact Finset.mem_insert.mpr (Or.inl (Finset.card_eq_zero.mp h0))
+      exact Finset.mem_insert.mpr (Or.inr (Finset.mem_powersetCard.mpr
+        ⟨(hor B hb).2.2,by change (U\B).card=1;omega⟩))
+    have hc := h.trans (Finset.card_insert_le _ _)
+    rw [Finset.card_powersetCard,Nat.choose_one_right,hX] at hc
+    omega
+  omega
+
+theorem eight_balance_v50 {Y Z : Family α} {M : Finset α}
+    (hm : 6≤M.card) (h8 : M.card≤8) (h27 : 27≤Z.card) (h0 : ∅∈Z) (htop : M∈Z)
+    (hsub : ∀ B∈Z,B⊆M) (hr : ∀ B∈Z,B≠∅→3≤B.card)
+    (hjoin : ∀ T∈Y,∀ B∈Z,B∪T∈Y) (hcap : Y.card≤6) (hne : Y.Nonempty) :
+    4*Y.card + (M.card-4) ≤ ∑ T∈Y,(T∩M).card := by
+  classical
+  have hlo : ∀ T∈Y,3≤(T∩M).card := by
+    intro T hT
+    apply small_join_rank_bound_v50 h0 hsub hr (t:=5) (by omega)
+    apply le_trans _ hcap
+    apply Finset.card_le_card
+    intro S hS
+    obtain ⟨B,hB,rfl⟩ := Finset.mem_image.mp hS
+    exact hjoin T hT B hB
+  by_cases h4 : ∀ T∈Y,4≤(T∩M).card
+  · obtain ⟨T,hT⟩ := hne
+    have hu := hjoin T hT M htop
+    have h : (∑ S∈Y, (4+(if M∪T=S then M.card-4 else 0))) ≤ ∑ S∈Y,(S∩M).card := by
+      apply Finset.sum_le_sum
+      intro S hS
+      by_cases he : M∪T=S
+      · rw [if_pos he,←he,Finset.inter_eq_right.mpr Finset.subset_union_left];omega
+      rw [if_neg he,add_zero]
+      exact h4 S hS
+    rw [Finset.sum_add_distrib,Finset.sum_const,nsmul_eq_mul,Nat.cast_id,
+      Finset.sum_ite_eq,if_pos hu] at h
+    omega
+  push_neg at h4
+  obtain ⟨T,hT,h3⟩ := h4
+  have ht : (T∩M).card=3 := by have := hlo T hT;omega
+  let P := fun S : Finset α => Z.filter (fun B=>B∪T=S)
+  have hp : (∑ S∈Y,(P S).card)=Z.card :=
+    (Finset.card_eq_sum_card_fiberwise (hjoin T hT)).symm
+  have hu := hjoin T hT M htop
+  have hpay : ∀ S∈Y, (P S).card+12+(if M∪T=S then 4*(M.card-5) else 0) ≤
+      4*(S∩M).card+(if T=S then 2 else 0) := by
+    intro S hS
+    obtain ⟨h8',h⟩ := join_count_v50 ht hsub hr (hlo S hS)
+    by_cases he : M∪T=S
+    · change (P S).card≤8 at h8'
+      have heq : S∩M=M := by rw [←he,Finset.inter_eq_right.mpr Finset.subset_union_left]
+      rw [if_pos he,heq];omega
+    rw [if_neg he,add_zero]
+    exact h
+  have h := Finset.sum_le_sum hpay
+  simp only [Finset.sum_add_distrib,←Finset.mul_sum,Finset.sum_ite_eq,
+    if_pos hT,if_pos hu,Finset.sum_const,nsmul_eq_mul,Nat.cast_id,hp] at h
+  omega
+
+#print axioms eight_balance_v50
+end Frankl78

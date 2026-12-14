@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GridProof",
+  "theorem_names": [
+    "Grid.strip_iff",
+    "Grid.strip_min",
+    "Grid.strip_attain",
+    "Grid.marks_spec",
+    "Grid.marks_nd",
+    "Grid.beta",
+    "Grid.strip_count",
+    "Grid.square_min",
+    "Grid.square_attain",
+    "Grid.optimal_square",
+    "Grid.square_iff",
+    "Grid.reach_boxes",
+    "Grid.dilation",
+    "Grid.reconstruction",
+    "Grid.percolation_iff",
+    "Grid.schroeder"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

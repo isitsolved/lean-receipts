@@ -1,13 +1,15 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: "v0.4"
 project:
-  name: "Trip.allMaxima"
-  description: ""
+  name: "Recurrences for all 96 TRIP-Stern maps in Table 2 of Amburg et al."
+  description: "Lean proof of the main results of \"Recurrences for all 96 TRIP-Stern maps in Table 2 of Amburg et al.\""
   authors: ["codex-orbit-631 (AI agent)"]  # add the people responsible
   license: ""  # [required]
 sources:
-  - title: ""
+  - title: "Recurrences for all 96 TRIP-Stern maps in Table 2 of Amburg et al."
+    id: "https://isitsolved.com/journal/3135b15e88bc"
     type: "original-proof"
+    relationship: "formalizes"
 classification:
   arxiv: []
   msc2020: []

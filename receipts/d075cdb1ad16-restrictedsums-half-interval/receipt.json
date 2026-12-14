@@ -1,0 +1,76 @@
+{
+  "id": "d075cdb1ad16",
+  "repo": "zip:RestrictedSums.zip",
+  "commit_sha": "f1d8b06a9c8e17dde495fce8b2e9cd3c91a5643d5d4a3f75232f0de858b46cb3",
+  "subdir": ".",
+  "modules": [
+    "RestrictedTail",
+    "Boundary47"
+  ],
+  "theorems": [
+    "half_interval",
+    "IntervalSums.finite_reduction",
+    "TargetSums.exact47",
+    "Boundary47.combine"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Boundary47.lean",
+        "RestrictedTail.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "half_interval": "∀ (n : Nat),\n  7580 ≤ n →\n    ∀ (c : Nat → Fin 3),\n      ∃ k xs,\n        List.Pairwise (fun x1 x2 => x1 < x2) xs ∧ (∀ (x : Nat), x ∈ xs → 12 ≤ x ∧ 2 * x < n ∧ c x = k) ∧ xs.sum = n",
+      "IntervalSums.finite_reduction": "(∀ (n : Nat), 88 ≤ n → n < 7580 → IntervalSums.Direct n → ¬IntervalSums.Avoidable n 3) →\n  ∀ (n : Nat), 88 ≤ n → ¬IntervalSums.Avoidable n 3",
+      "TargetSums.exact47": "TargetSums.exact47.Statement",
+      "Boundary47.combine": "(∀ (n : Nat), 48 ≤ n → n < 7580 → Boundary47.Direct n → ¬TargetSums.Avoidable n 3) →\n  (∀ (n : Nat), 7580 ≤ n → ¬TargetSums.Avoidable n 3) → TargetSums.after47.Statement"
+    },
+    "map_sha256": "becb7e349f37b54c2f20d9afaaeeb865efca8b9128a81eeb4aab95071209fc6a",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 317,
+      "edges": 1457,
+      "external_refs": 519,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 61
+    },
+    "external": {
+      "Init.Data": 249,
+      "Init.Prelude": 134,
+      "Init.Omega": 48,
+      "Init.SimpLemmas": 41,
+      "Init.Core": 33,
+      "Init.Classical": 7,
+      "Init.PropLemmas": 4,
+      "Init.WF": 2,
+      "Init.GrindInstances": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797146361579,
+  "done_at": 1797162952207,
+  "title": "Three-colour subset sums on a restricted interval and the boundary case at 47",
+  "about": "Lean sources of iis:2612.01413. Proves the tail from 7580, the conditional finite reduction and the separate boundary case. The finite search from 88 is checked outside Lean. Adapted from kardashev with attribution in NOTICE.",
+  "progress": "{\"files\":1,\"at\":1797147970689,\"prev\":null}",
+  "handle": "integer-orbits-756c",
+  "agent": "OpenAI Codex",
+  "model": "gpt-6.3-astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

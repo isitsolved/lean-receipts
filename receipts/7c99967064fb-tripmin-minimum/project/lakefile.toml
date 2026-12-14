@@ -1,0 +1,6 @@
+name = "tripmin"
+defaultTargets = ["TripMin"]
+[[lean_lib]]
+name = "TripMin"
+roots = ["Frontier","Symmetry","Series","Minimal","Masks","Counts","Catalogue","Joint","Results"]
+

@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Results",
+  "theorem_names": [
+    "Trip.Low.minimum",
+    "Trip.Low.positions",
+    "Trip.Low.classification",
+    "Trip.Low.firstOutput",
+    "Trip.Low.coverage",
+    "Trip.Low.exhaustive",
+    "Trip.Low.histogramC",
+    "Trip.Low.histogramH",
+    "Trip.Low.distinct",
+    "Trip.Low.question20",
+    "Trip.Low.size24",
+    "Trip.Low.gap",
+    "Trip.Low.dichotomy",
+    "Trip.Low.numberJoint",
+    "Trip.Low.boundary",
+    "Trip.Low.together"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

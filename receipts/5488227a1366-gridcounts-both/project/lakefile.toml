@@ -1,0 +1,6 @@
+name = "countgrids"
+defaultTargets = ["GridProof"]
+
+[[lean_lib]]
+name = "GridProof"
+roots = ["Geometry", "Square", "Strip", "Count", "Axis", "Optimal", "Dilation", "Schroeder", "Card", "Routes", "StripCard", "Blocks", "UniqueCut", "SqCard", "Play", "EndToEnd", "GridProof"]

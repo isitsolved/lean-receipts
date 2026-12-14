@@ -1,0 +1,97 @@
+{
+  "id": "6cafea29f393",
+  "repo": "zip:SquareSpeed.zip",
+  "commit_sha": "2947566c17f3ffdae3e377fa8d02552d576ea40ea7596f0e9104ec1ffc5ef2f8",
+  "subdir": ".",
+  "modules": [
+    "Counts",
+    "Join",
+    "Kernel",
+    "Spectrum",
+    "Times",
+    "Wave"
+  ],
+  "theorems": [
+    "Wave.isolated",
+    "Wave.barrier",
+    "Wave.Shape.parallel",
+    "Wave.Shape.extremes",
+    "Wave.Shape.fast_count",
+    "Wave.Shape.slow_count",
+    "Wave.spectrum",
+    "Wave.eightHoles",
+    "Wave.run",
+    "Wave.bounded",
+    "Wave.clock"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "Counts.lean",
+        "Join.lean",
+        "Kernel.lean",
+        "Spectrum.lean",
+        "Times.lean",
+        "Wave.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Wave.isolated": "∀ {P Q : Wave.Cells} {a b : Int} {t : Nat},\n  Wave.Ready a b Q t →\n    Wave.Sub P (Wave.Cap a b Q) → ∀ (s : Nat), s ≤ t → Wave.Sub (Wave.run P s) (Wave.Cap a b (Wave.run Q s))",
+      "Wave.barrier": "∀ {P : Wave.Cells} {t : Nat} {m : Int},\n  Wave.Sub (Wave.run P t) (Wave.Front m 0) → ∀ (u : Nat), Wave.Sub (Wave.run P (t + u)) (Wave.Front m u)",
+      "Wave.Shape.parallel": "∀ (direct : Bool) (a b : Wave.Shape) (l : Int),\n  Wave.Exact l ((a.node b).hi l) (Wave.Shape.board direct a b l) (a.node b).wait",
+      "Wave.Shape.extremes": "∀ (direct : Bool) (a b : Wave.Shape) (l : Int) (k t : Nat),\n  (a.node b).size = k + 1 →\n    Wave.Exact l ((a.node b).hi l) (Wave.Shape.board direct a b l) t →\n      2 * k + 1 ≤ t ∧ t ≤ k * (k + 2) ∧ (t = 2 * k + 1 ↔ a.flat ∧ b.flat) ∧ (t = k * (k + 2) ↔ (a.node b).spine)",
+      "Wave.Shape.fast_count": "∀ (m : Nat),\n  (Wave.Shape.fastList m).Nodup ∧\n    (Wave.Shape.fastList m).length = 2 ∧\n      ∀ (P : Wave.Cells), P ∈ Wave.Shape.fastList m ↔ Wave.Shape.Matches m (2 * (m + 1) + 1) P",
+      "Wave.Shape.slow_count": "∀ (m : Nat),\n  (Wave.Shape.slowList m).Nodup ∧\n    (Wave.Shape.slowList m).length = 2 ^ (m + 1) ∧\n      ∀ (P : Wave.Cells), P ∈ Wave.Shape.slowList m ↔ Wave.Shape.Matches m ((m + 1) * (m + 1 + 2)) P",
+      "Wave.spectrum": "∀ (m t : Nat), Wave.Attain (m + 2) t ↔ 2 * m + 3 ≤ t ∧ Wave.sums m (t - (2 * m + 3))",
+      "Wave.eightHoles": "∀ (m t : Nat),\n  6 ≤ m →\n    (Wave.Attain (m + 2) t ↔\n      2 * m + 3 ≤ t ∧ t ≤ Wave.total (m + 1) ∧ ¬Wave.gap (t - (2 * m + 3)) ∧ ¬Wave.gap (Wave.total (m + 1) - t))",
+      "Wave.run": "Wave.Cells → Nat → Wave.Cells",
+      "Wave.bounded": "∀ {P : Wave.Cells} {a b : Int},\n  Wave.Sub P (Wave.Box a b) → ∀ (t : Nat), Wave.Sub (Wave.run P t) (Wave.Box a b)",
+      "Wave.clock": "∀ {P Q : Wave.Cells} {l r a b : Int} {t u : Nat},\n  Wave.Row l a P t →\n    Wave.Row b r Q u →\n      b = a + 2 →\n        ∀ (n : Nat),\n          r - l + 1 = ↑n →\n            Wave.Ready l r (Wave.flipY (l + r) (Wave.union P Q)) (max t u + n) ∧\n              Wave.Exact l r (Wave.union P Q) (max t u + n)"
+    },
+    "map_sha256": "7c14d2b12cca3a806f1877af4218ea587f737161d2255f9c86f6a54c079757a9",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 94,
+      "edges": 473,
+      "external_refs": 315,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 19
+    },
+    "external": {
+      "Init.Prelude": 111,
+      "Init.Data": 98,
+      "Init.Omega": 50,
+      "Init.SimpLemmas": 29,
+      "Init.Core": 20,
+      "Init.PropLemmas": 4,
+      "Init.Classical": 2,
+      "Init.GrindInstances": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797167238718,
+  "done_at": 1797167403890,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

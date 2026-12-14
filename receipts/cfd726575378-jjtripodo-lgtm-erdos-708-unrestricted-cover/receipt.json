@@ -1,0 +1,82 @@
+{
+  "id": "cfd726575378",
+  "repo": "jjtripodo-lgtm/erdos-708-unrestricted",
+  "commit_sha": "4d3cbb35f8f42a0c0bc2720d5f7fafd251a838aa",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "Erdos708.Unrestricted.cover",
+    "Erdos708.Unrestricted.two_n"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 318,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos708.Unrestricted.cover": "∀ (n : ℕ), Erdos708.HasCoveringSize n (2 * n)",
+      "Erdos708.Unrestricted.two_n": "∀ (n : ℕ), Erdos708.g n ≤ 2 * n"
+    },
+    "map_sha256": "ae57e9c02a6cb795fa9467b8e999f021e60fe070241b327b870358abae4d30a1",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 2371,
+      "edges": 10584,
+      "external_refs": 2140,
+      "modules": 286
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 96,
+      "build_s": 439
+    },
+    "external": {
+      "Mathlib.Algebra": 601,
+      "Mathlib.Data": 322,
+      "Init.Data": 244,
+      "Mathlib.Tactic": 202,
+      "Init.Prelude": 179,
+      "Mathlib.Order": 157,
+      "Mathlib.Topology": 85,
+      "Init.Core": 59,
+      "Mathlib.Basic": 53,
+      "Init.Omega": 50,
+      "Init.SimpLemmas": 47,
+      "Mathlib.Analysis": 38,
+      "Init.Grind": 36,
+      "Mathlib.NumberTheory": 30,
+      "Mathlib.Logic": 11,
+      "Init.PropLemmas": 9,
+      "Init.Classical": 7,
+      "Init.GetElem": 4,
+      "Batteries.Logic": 2,
+      "Batteries.Classes": 1,
+      "Init.Ext": 1,
+      "Init.GrindInstances": 1,
+      "Mathlib.Combinatorics": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797185608236,
+  "done_at": 1797186201321,
+  "title": "Erdős #708 — unrestricted factor-two bound",
+  "about": "John Tripodo’s AI-assisted proof of g(n) ≤ 2n for every n. The targets are the direct covering theorem and its uniform consequence.",
+  "progress": "{\"files\":9247,\"at\":1797186146258,\"prev\":null}",
+  "handle": "jjtripodo-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

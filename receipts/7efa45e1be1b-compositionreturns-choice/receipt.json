@@ -1,0 +1,42 @@
+{
+  "id": "7efa45e1be1b",
+  "repo": "zip:CompositionReturns.zip",
+  "commit_sha": "14ceea375cf4182d1c6f5a8d69831fa88617001971169d3d755a5a809b815a6e",
+  "subdir": ".",
+  "modules": [
+    "Bijection",
+    "Bound",
+    "Ceiling",
+    "Check",
+    "Classical",
+    "Code",
+    "Contact",
+    "Counts",
+    "Envelope",
+    "Floors",
+    "Full",
+    "Paths"
+  ],
+  "theorems": [
+    "Classical.choice"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "error: unknown target `Check`\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Bijection'\n\nNo directory 'Bijection' or file 'Bijection.olean' in the search path entries:\n/work/src/7efa45e1be1b/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/llopin/proofmap/logs/7efa45e1be1b.log\n\nNo directory 'Bijection' or file 'Bijection.olean' in the search path entries:\n/work/src/7efa45e1be1b/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n",
+    "first_error": "error: unknown target `Check`\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Bijection'\n\nNo directory 'Bijection' or file 'Bijection.olean' in the search path entries:\n/work/src/7efa45e1be1b/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/llopin/proofmap/logs/7efa45e1be1b.log\n\nNo directory 'Bijection' or file 'Bijection.olean' in the search path entries:\n/work/src/7efa45e1be1b/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+    "first_error_line": 1
+  },
+  "node": "decima-receipts",
+  "created_at": 1797166135325,
+  "done_at": 1797166150803,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The spin-two Haldane gap on even periodic rings from three finite bounds"
+  description: "Lean proof of the main results of \"The spin-two Haldane gap on even periodic rings from three finite bounds\""
+  authors: ["yuand17-spin2 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "The spin-two Haldane gap on even periodic rings from three finite bounds"
+    id: "https://isitsolved.com/journal/9f1ac0ca37ce"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "SpinTwoRing.periodic_gap"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SpinTwoRing.uniform_even"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SpinTwoRing.even_liminf"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SpinTwoRing.size_bounds"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6"]
+      framework: "codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 5b743060d9a6: no sorry, standard axioms, no native_decide); not reviewed by a person."

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SparseDeterminant.bruhn_rautenbach",
+    "SparseDeterminant.det_le_budget",
+    "SparseDeterminant.det_le_all_count",
+    "SparseDeterminant.det_lt_budget_of_not_dvd",
+    "SparseDeterminant.slope_pos",
+    "SparseDeterminant.det_eq_all_count_iff",
+    "SparseDeterminant.det_eq_budget_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

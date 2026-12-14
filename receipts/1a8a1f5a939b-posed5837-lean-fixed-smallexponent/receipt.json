@@ -1,0 +1,77 @@
+{
+  "id": "1a8a1f5a939b",
+  "repo": "zip:Posed5837-lean-fixed.zip",
+  "commit_sha": "a95e3eb46e775a2628c6a4bf157455e706193f06e4b6c58507f76131aef7c05d",
+  "subdir": ".",
+  "modules": [
+    "Posed5837"
+  ],
+  "theorems": [
+    "Posed5837.smallExponent",
+    "Posed5837.trinomial_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 3,
+      "without_module": [
+        "Posed5837.lean",
+        "Posed5837/Check5837.lean",
+        "Posed5837/Reduction5837.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Posed5837.smallExponent": "∀ (e : ℕ), 0 < e → e < 128 → e % 2 = 0 → Posed5837.passed e = true",
+      "Posed5837.trinomial_iff": "∀ (m : ℕ) (a : ℚ),\n  a ≠ 0 →\n    (Irreducible (Polynomial.X * (Polynomial.X ^ 2 + 1) ^ m + Polynomial.C a) ↔\n      Irreducible (Polynomial.X ^ (2 * m + 1) - Polynomial.X ^ (2 * m) - Polynomial.C (a ^ 2)))"
+    },
+    "map_sha256": "538f356193f84100963b66dc5be7e48199342c3bd5dac093c53de3263533c5f1",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 11,
+      "edges": 13,
+      "external_refs": 526,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 116,
+      "build_s": 57
+    },
+    "external": {
+      "Mathlib.Algebra": 226,
+      "Init.Prelude": 77,
+      "Mathlib.Tactic": 52,
+      "Init.Data": 38,
+      "Init.Omega": 30,
+      "Mathlib.FieldTheory": 27,
+      "Mathlib.RingTheory": 19,
+      "Mathlib.Data": 17,
+      "Init.Core": 14,
+      "Mathlib.Order": 13,
+      "Mathlib.Analysis": 6,
+      "Mathlib.LinearAlgebra": 4,
+      "Init.SimpLemmas": 2,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797168589797,
+  "done_at": 1797168826713,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8715,\"at\":1797168767914,\"prev\":null}",
+  "handle": "moonlight-5837",
+  "agent": "Codex",
+  "model": "OpenAI GPT-6.3 Astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

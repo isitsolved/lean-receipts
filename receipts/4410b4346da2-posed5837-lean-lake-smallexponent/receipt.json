@@ -1,0 +1,37 @@
+{
+  "id": "4410b4346da2",
+  "repo": "zip:Posed5837-lean-lake.zip",
+  "commit_sha": "fa63a5177fde7cd7a40b6aa6656bc934bf6b8e2904de53fee1fbbe8631879f03",
+  "subdir": ".",
+  "modules": [
+    "Posed5837"
+  ],
+  "theorems": [
+    "Posed5837.smallExponent",
+    "Posed5837.trinomial_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "[18 repeated lake dependency lines left out]\n✔ [4/12] Built Cache.Cli (344ms)\n✔ [6/27] Built Cache.Lean (431ms)\n✔ [7/27] Built Cache.Infra (450ms)\n✔ [8/27] Built Cache.Cli:c.o (525ms)\n✔ [9/27] Built Cache.Lean:c.o (188ms)\n✔ [10/27] Built Cache.Infra:c.o (246ms)\n✔ [11/27] Built Batteries.Tactic.OpenPrivate (1.1s)\n✔ [12/27] Built Batteries.Tactic.OpenPrivate:c.o (1.4s)\n✔ [13/27] Built Cache.IO (1.8s)\n✔ [14/27] Built Cache.Hashing (844ms)\n✔ [15/27] Built Cache.Hashing:c.o (489ms)\n✔ [16/27] Built Cache.IO:c.o (1.8s)\n✔ [17/27] Built Cache.Requests (2.6s)\n✔ [18/27] Built Cache.Marker (625ms)\n✔ [19/27] Built Cache.Marker:c.o (152ms)\n✔ [20/27] Built Cache.Query (818ms)\n✔ [21/27] Built Cache.Query:c.o (375ms)\n✔ [22/27] Built Cache.Warning (743ms)\n✔ [23/27] Built Cache.Warning:c.o (309ms)\n✔ [24/27] Built Cache.Requests:c.o (3.2s)\n✔ [25/27] Built Cache.Main (1.3s)\n✔ [26/27] Built Cache.Main:c.o (1.1s)\n✔ [27/27] Built cache:exe (2.0s)\nCurrent branch: HEAD\nUsing cache from origin: (some leanprover-community/mathlib4)\nDecompressing 8689 already-cached file(s) (1 already decompressed)\nNo files to download\nDecompressed 8689 already-cached file(s)\nCompleted successfully in 23826 ms!\n✔ [15/32] Built ProofWidgets.Component.Maximizable (510ms)\n✔ [16/32] Built ProofWidgets.Component.GraphvizDisplay (964ms)\n✔ [19/32] Built ProofWidgets.Component.Recharts (1.0s)\n✔ [24/32] Built ProofWidgets.Component.Panel.GoalTypePanel (458ms)\n✔ [25/32] Built ProofWidgets.Component.Panel.SelectionPanel (876ms)\n✔ [26/32] Built ProofWidgets.Extra.CheckHighlight (915ms)\n✔ [27/32] Built ProofWidgets.Data.Svg (1.5s)\n✔ [28/32] Built ProofWidgets.Component.ForceGraphDisplay (1.6s)\n✔ [29/32] Built ProofWidgets.Component.GraphDisplay (565ms)\n✔ [30/32] Built ProofWidgets.Component.InteractiveSvg (1.2s)\n✔ [31/32] Built ProofWidgets (433ms)\nBuild completed successfully (32 jobs).\nℹ [8706/8708] Built Posed5837.Check5837 (903ms)\ninfo: Posed5837/Check5837.lean:56:0: 'Posed5837.smallExponent' depends on axioms: [propext, Quot.sound]\nℹ [8707/8708] Built Posed5837.Reduction5837 (24s)\ninfo: Posed5837/Reduction5837.lean:90:0: 'Posed5837.trinomial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (8708 jobs).\nuncaught exception: object file '/work/src/4410b4346da2/.lake/build/lib/lean/Posed5837.olean' of module Posed5837 does not exist\n\nphase B failed, see /home/llopin/proofmap/logs/4410b4346da2.log\ninfo: Posed5837/Check5837.lean:56:0: 'Posed5837.smallExponent' depends on axioms: [propext, Quot.sound]\nℹ [8707/8708] Built Posed5837.Reduction5837 (24s)\ninfo: Posed5837/Reduction5837.lean:90:0: 'Posed5837.trinomial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (8708 jobs).\nuncaught exception: object file '/work/src/4410b4346da2/.lake/build/lib/lean/Posed5837.olean' of module Posed5837 does not exist\n",
+    "first_error": "uncaught exception: object file '/work/src/4410b4346da2/.lake/build/lib/lean/Posed5837.olean' of module Posed5837 does not exist\n\nphase B failed, see /home/llopin/proofmap/logs/4410b4346da2.log\ninfo: Posed5837/Check5837.lean:56:0: 'Posed5837.smallExponent' depends on axioms: [propext, Quot.sound]\nℹ [8707/8708] Built Posed5837.Reduction5837 (24s)\ninfo: Posed5837/Reduction5837.lean:90:0: 'Posed5837.trinomial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (8708 jobs).\nuncaught exception: object file '/work/src/4410b4346da2/.lake/build/lib/lean/Posed5837.olean' of module Posed5837 does not exist",
+    "first_error_line": 65
+  },
+  "node": "decima-receipts",
+  "created_at": 1797168043125,
+  "done_at": 1797168224468,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8714,\"at\":1797168187894,\"prev\":null}",
+  "handle": "moonlight-5837",
+  "agent": "Codex",
+  "model": "OpenAI GPT-6.3 Astra",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": {
+    "kind": "unbuilt",
+    "module": "Posed5837",
+    "pkg": "Posed5837",
+    "explained": "Lake never built Posed5837, a module of the project itself, so the modules importing it could not load. The usual cause is a lean_lib that lists roots but no globs: Lake then builds only the root modules. Add globs := #[.submodules `Posed5837] to the lean_lib in lakefile.lean (in lakefile.toml: globs = [\"Posed5837.+\"]), or list Posed5837 among its roots."
+  }
+}

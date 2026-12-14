@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RestrictedTail",
+  "theorem_names": [
+    "half_interval",
+    "IntervalSums.finite_reduction",
+    "TargetSums.exact47",
+    "Boundary47.combine"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "c6aa2a61e93f",
+  "repo": "jjtripodo-lgtm/symconf93-lean",
+  "commit_sha": "ccd7a0822a8d55e7f27dc9b48f0343e982cd03ff",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "PalomarSymconf.no_configuration_93_10"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 251,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "PalomarSymconf.no_configuration_93_10": "¬∃ A,\n    (∀ (i j : Fin 93), A i j = 0 ∨ A i j = 1) ∧\n      (∀ (i : Fin 93), ∑ j, A i j = 10) ∧\n        (∀ (j : Fin 93), ∑ i, A i j = 10) ∧ ∀ (i i' : Fin 93), i ≠ i' → ∑ j, A i j * A i' j ≤ 1"
+    },
+    "map_sha256": "9f75eb7a07b737fe30fe765744f625454437846f40e33ec23f59165ff30f867c",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 6129,
+      "edges": 31579,
+      "external_refs": 1652,
+      "modules": 242
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 90,
+      "build_s": 497
+    },
+    "external": {
+      "Mathlib.Algebra": 468,
+      "Init.Data": 264,
+      "Mathlib.Data": 245,
+      "Init.Prelude": 192,
+      "Mathlib.Tactic": 113,
+      "Init.Core": 62,
+      "Init.Omega": 55,
+      "Init.SimpLemmas": 52,
+      "Mathlib.LinearAlgebra": 48,
+      "Mathlib.Order": 34,
+      "Mathlib.Combinatorics": 33,
+      "Mathlib.Basic": 20,
+      "Mathlib.Logic": 18,
+      "Mathlib.SetTheory": 8,
+      "Batteries.Data": 7,
+      "Init.GetElem": 7,
+      "Init.Classical": 6,
+      "Init.PropLemmas": 4,
+      "Mathlib.Analysis": 4,
+      "Init.ByCases": 3,
+      "Init.Ext": 3,
+      "Init.SizeOf": 2,
+      "Mathlib.GroupTheory": 2,
+      "Init.BinderNameHint": 1,
+      "Init.GrindInstances": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797188056037,
+  "done_at": 1797189359783,
+  "title": "Nonexistence of a symmetric 93₁₀ configuration",
+  "about": "John Tripodo’s AI-assisted Lean development. No binary 93 by 93 incidence matrix has ten ones per row and column with distinct rows overlapping in at most one position.",
+  "progress": "{\"files\":9177,\"at\":1797189250136,\"prev\":null}",
+  "handle": "jjtripodo-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

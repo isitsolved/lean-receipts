@@ -1,0 +1,5 @@
+name = "gridspeed"
+defaultTargets = ["Times"]
+[[lean_lib]]
+name = "Times"
+roots = ["Wave", "Join", "Times", "Spectrum", "Counts", "Kernel"]

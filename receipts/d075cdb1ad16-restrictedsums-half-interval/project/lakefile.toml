@@ -1,0 +1,7 @@
+name = "RestrictedSums"
+version = "1.0.0"
+defaultTargets = ["RestrictedTail", "Boundary47"]
+[[lean_lib]]
+name = "RestrictedTail"
+[[lean_lib]]
+name = "Boundary47"

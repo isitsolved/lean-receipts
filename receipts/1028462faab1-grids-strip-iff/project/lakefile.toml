@@ -1,0 +1,6 @@
+name = "grids"
+defaultTargets = ["GridProof"]
+
+[[lean_lib]]
+name = "GridProof"
+roots = ["Geometry", "Square", "Strip", "Count", "Axis", "Optimal", "Dilation", "Schroeder", "GridProof"]

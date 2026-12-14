@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Spectrum",
+  "theorem_names": [
+    "Trip.Result.classification",
+    "Trip.count216",
+    "Trip.every",
+    "Trip.sizes",
+    "Trip.all216",
+    "GF.minimal",
+    "GF.packedBez",
+    "Trip.Result.rational",
+    "Trip.Result.minimal",
+    "Trip.Result.sharp",
+    "Trip.Result.A486.least",
+    "Trip.Result.A486.phaseMinimal",
+    "Trip.Result.A486.factors",
+    "Trip.Result.A488.least",
+    "Trip.Result.spectralCertificates",
+    "Trip.Result.A486.spectralData"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

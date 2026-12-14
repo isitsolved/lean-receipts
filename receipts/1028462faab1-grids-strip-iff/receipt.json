@@ -1,0 +1,106 @@
+{
+  "id": "1028462faab1",
+  "repo": "zip:Grids.zip",
+  "commit_sha": "1b9b77e169f883356a7f1a3c92195263661161dcbd0291b45c60ae11559dcd3b",
+  "subdir": ".",
+  "modules": [
+    "GridProof"
+  ],
+  "theorems": [
+    "Grid.strip_iff",
+    "Grid.strip_min",
+    "Grid.strip_attain",
+    "Grid.marks_spec",
+    "Grid.marks_nd",
+    "Grid.beta",
+    "Grid.strip_count",
+    "Grid.square_min",
+    "Grid.square_attain",
+    "Grid.optimal_square",
+    "Grid.square_iff",
+    "Grid.reach_boxes",
+    "Grid.dilation",
+    "Grid.reconstruction",
+    "Grid.percolation_iff",
+    "Grid.schroeder"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 9,
+      "n_without_module": 9,
+      "without_module": [
+        "Axis.lean",
+        "Count.lean",
+        "Dilation.lean",
+        "Geometry.lean",
+        "GridProof.lean",
+        "Optimal.lean",
+        "Schroeder.lean",
+        "Square.lean",
+        "Strip.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Grid.strip_iff": "∀ {m : Nat} {S : Grid.Cells},\n  Grid.Sub S (Grid.Strip m) → (Grid.Spans S (Grid.Strip m) ↔ Grid.Support m S ∧ Grid.Spark S)",
+      "Grid.strip_min": "∀ {k : Nat} {L : Grid.Points},\n  Grid.Sub (Grid.cells L) (Grid.Strip (2 * k)) → Grid.Spans (Grid.cells L) (Grid.Strip (2 * k)) → k + 2 ≤ List.length L",
+      "Grid.strip_attain": "∀ (k : Nat),\n  ∃ L,\n    List.length L = k + 2 ∧\n      Grid.Sub (Grid.cells L) (Grid.Strip (2 * k)) ∧ Grid.Spans (Grid.cells L) (Grid.Strip (2 * k))",
+      "Grid.marks_spec": "∀ (n r : Nat) (w : List Bool), w ∈ Grid.marks n r ↔ w.length = n ∧ List.count true w = r",
+      "Grid.marks_nd": "∀ (n r : Nat), (Grid.marks n r).Nodup",
+      "Grid.beta": "∀ (k : Nat), k ≥ 1 → Grid.singleCount k = 3 * k * (k + 1) * 2 ^ (k - 1)",
+      "Grid.strip_count": "∀ (k : Nat), k ≥ 1 → Grid.doubleCount k + Grid.singleCount k = (k + 1) * (3 * k + 2) * 2 ^ (k - 1)",
+      "Grid.square_min": "∀ {k : Nat} {L : Grid.Points},\n  Grid.Sub (Grid.cells L) (Grid.frame k).mem → Grid.Spans (Grid.cells L) (Grid.frame k).mem → k + 1 ≤ List.length L",
+      "Grid.square_attain": "∀ (k : Nat),\n  ∃ L, List.length L = k + 1 ∧ Grid.Sub (Grid.cells L) (Grid.frame k).mem ∧ Grid.Spans (Grid.cells L) (Grid.frame k).mem",
+      "Grid.optimal_square": "∀ {k : Nat} {L : Grid.Points},\n  Grid.Sub (Grid.cells L) (Grid.frame k).mem →\n    List.length L ≤ k + 1 →\n      (Grid.Spans (Grid.cells L) (Grid.frame k).mem ↔\n        ∃ π, Grid.Plot k π ∧ Grid.cells L = Grid.Dots k π ∧ Grid.Tree (Grid.Dots k π) (Grid.frame k))",
+      "Grid.square_iff": "∀ (k : Nat) (π : Nat → Nat),\n  Grid.Plot k π → (Grid.Spans (Grid.Dots k π) (Grid.frame k).mem ↔ Grid.Tree (Grid.Dots k π) (Grid.frame k))",
+      "Grid.reach_boxes": "∀ {S : Grid.Cells} {m : Nat} {T : List Grid.Box}, Grid.Terminal S m T → Grid.Reach S = Grid.Cover T",
+      "Grid.dilation": "∀ (k : Nat) (π : Nat → Nat),\n  Grid.Plot k π → ∀ (i j : Nat), Grid.Reach (Grid.Dots k π) (2 * i) (2 * j) ↔ Grid.Boot (Grid.Small k π) i j",
+      "Grid.reconstruction": "∀ (k : Nat) (π : Nat → Nat),\n  Grid.Plot k π →\n    ∀ (x y : Nat),\n      Grid.Reach (Grid.Dots k π) x y ↔\n        ∀ (i j : Nat), Grid.Near x (2 * i) → Grid.Near y (2 * j) → Grid.Boot (Grid.Small k π) i j",
+      "Grid.percolation_iff": "∀ (k : Nat) (π : Nat → Nat),\n  Grid.Plot k π →\n    (Grid.Spans (Grid.Dots k π) (Grid.frame k).mem ↔ ∀ (i j : Nat), i ≤ k → j ≤ k → Grid.Boot (Grid.Small k π) i j)",
+      "Grid.schroeder": "∀ {a d : Nat → Nat}, Grid.Canonical a d → Grid.Large a"
+    },
+    "map_sha256": "2b68a86e045eefbb568ff3e6d9fbb4ffb46127562d59094cc154812bd62bdb63",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 120,
+      "edges": 542,
+      "external_refs": 376,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 10
+    },
+    "external": {
+      "Init.Data": 143,
+      "Init.Prelude": 120,
+      "Init.Omega": 48,
+      "Init.Core": 34,
+      "Init.SimpLemmas": 22,
+      "Init.Classical": 4,
+      "Init.PropLemmas": 3,
+      "Init.GrindInstances": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797158277974,
+  "done_at": 1797158297214,
+  "title": "Optimal power contamination sets on odd two-row strips and odd squares",
+  "about": "Sharp grid minima, strip criterion and code counts, recursive separability of optimal square plots and exact reconstruction from ordinary bootstrap percolation.",
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

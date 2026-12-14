@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GridProof",
+  "theorem_names": [
+    "Grid.both",
+    "Grid.conjecture2",
+    "Grid.conjecture3_eq",
+    "Grid.conjecture3",
+    "Grid.schroeder_spec",
+    "Grid.enumerates",
+    "Grid.plays_iff",
+    "Grid.wins_iff",
+    "Grid.strip_exact",
+    "Grid.run_optimal",
+    "Grid.five",
+    "Grid.optimal_iff_gen",
+    "Grid.first_cut",
+    "Grid.unique_cut",
+    "Grid.square_exact",
+    "Grid.reconstruction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

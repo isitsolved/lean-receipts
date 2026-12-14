@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SpinTwoRing",
+  "theorem_names": [
+    "SpinTwoRing.periodic_gap",
+    "SpinTwoRing.uniform_even",
+    "SpinTwoRing.even_liminf",
+    "SpinTwoRing.size_bounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

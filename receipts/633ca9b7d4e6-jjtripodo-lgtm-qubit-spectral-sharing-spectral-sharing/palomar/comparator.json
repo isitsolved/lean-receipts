@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "QFive.spectral_sharing_finite",
+    "QFive.quantum_five_exact",
+    "QFive.erasure_operator_norm_bounds",
+    "QFive.weighted_erasure",
+    "QFive.biased_spectral_sharing",
+    "QFive.negativity_exact"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

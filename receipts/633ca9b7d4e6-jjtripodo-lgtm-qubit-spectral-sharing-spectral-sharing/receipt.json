@@ -1,0 +1,86 @@
+{
+  "id": "633ca9b7d4e6",
+  "repo": "jjtripodo-lgtm/qubit-spectral-sharing",
+  "commit_sha": "654943dfde30af481d5412fc6c3f017002233729",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "QFive.spectral_sharing_finite",
+    "QFive.quantum_five_exact",
+    "QFive.erasure_operator_norm_bounds",
+    "QFive.weighted_erasure",
+    "QFive.biased_spectral_sharing",
+    "QFive.negativity_exact"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 29,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "QFive.spectral_sharing_finite": "∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (D : I → Type)\n  [inst_2 : (i : I) → Fintype (D i)] [inst_3 : (i : I) → DecidableEq (D i)] [∀ (i : I), Nonempty (D i)]\n  (ρ : QFive.Op (QFive.Bit × QFive.Outs D)),\n  Matrix.PosSemidef ρ →\n    QFive.factorMarginal (Equiv.refl (QFive.Bit × QFive.Outs D)) ρ = 2⁻¹ • 1 →\n      ∀ (q : I → ℝ),\n        (∀ (i : I), IsGreatest (spectrum ℝ (QFive.factorMarginal (QFive.dSplit D i) ρ)) (q i)) →\n          ∑ i, max (2 * q i - 1) 0 ≤ 1 ∧ 2 * ∑ i, q i ≤ ↑(Fintype.card I) + 1",
+      "QFive.quantum_five_exact": "IsGreatest\n  {x |\n    ∃ ρ q,\n      Matrix.PosSemidef ρ ∧\n        Matrix.trace ρ = 1 ∧\n          QFive.wordReference ρ = 2⁻¹ • 1 ∧\n            (∀ (i : Fin 4), IsGreatest (spectrum ℝ (QFive.wordReduced i ρ)) (q i)) ∧ ∑ i, q i = x}\n  (5 / 2)",
+      "QFive.erasure_operator_norm_bounds": "∀ {I E : Type} [inst : DecidableEq I] [inst_1 : Fintype I] [inst_2 : Fintype E]\n  [inst_3 : DecidableEq E] (P : QFive.Op ((I → QFive.Bit) × E)),\n  Matrix.IsHermitian P →\n    P * P = P →\n      Matrix.rank P = 2 →\n        ∑ i, max (‖Matrix.toEuclideanCLM (QFive.eraseSite i P)‖ - 1) 0 ≤ 1 ∧\n          ∑ i, ‖Matrix.toEuclideanCLM (QFive.eraseSite i P)‖ ≤ ↑(Fintype.card I) + 1",
+      "QFive.weighted_erasure": "∀ {I E : Type} [inst : DecidableEq I] [inst_1 : Fintype I] [inst_2 : Fintype E]\n  [inst_3 : DecidableEq E] (P : QFive.Op ((I → QFive.Bit) × E)),\n  Matrix.IsHermitian P →\n    P * P = P →\n      Matrix.rank P = 2 →\n        ∀ (a : I → ℝ) (A : ℝ),\n          (∀ (i : I), 0 ≤ a i) → (∀ (i : I), a i ≤ A) → 0 ≤ A → ∑ i, a i * ‖QFive.eraseSite i P‖ ≤ ∑ i, a i + A",
+      "QFive.biased_spectral_sharing": "∀ {I E : Type} [inst : Fintype I] [inst_1 : DecidableEq I] [inst_2 : Fintype E]\n  [DecidableEq E] (ρ : QFive.Op (QFive.Words I E)),\n  Matrix.PosSemidef ρ →\n    Matrix.trace ρ = 1 →\n      ∀ (p : ℝ),\n        IsGreatest (spectrum ℝ (QFive.wordReference ρ)) p →\n          ∀ (ℓ : I → ℝ),\n            (∀ (i : I), IsGreatest (spectrum ℝ (QFive.wordReduced i ρ)) (ℓ i)) →\n              ∑ i, max (ℓ i - p) 0 ≤ 1 - p ∧ ∑ i, ℓ i ≤ ↑(Fintype.card I) * p + (1 - p)",
+      "QFive.negativity_exact": "∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (j : I),\n  IsGreatest\n    {x |\n      ∃ ρ,\n        ∃ (hp : Matrix.PosSemidef ρ),\n          Matrix.trace ρ = 1 ∧ QFive.wordReference ρ = 2⁻¹ • 1 ∧ ∑ i, QFive.wordNegativity hp i = x}\n    (1 / 2)"
+    },
+    "map_sha256": "850ea6230c98c5f6b4332541dbf0c60969146c8a4f15862816184ff3303a5ae6",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 235,
+      "edges": 1541,
+      "external_refs": 1425,
+      "modules": 28
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 85,
+      "build_s": 53
+    },
+    "external": {
+      "Mathlib.Algebra": 444,
+      "Mathlib.Analysis": 181,
+      "Mathlib.Data": 141,
+      "Mathlib.Tactic": 118,
+      "Mathlib.Basic": 113,
+      "Mathlib.LinearAlgebra": 109,
+      "Init.Prelude": 97,
+      "Mathlib.Topology": 65,
+      "Mathlib.Order": 45,
+      "Init.Core": 29,
+      "Init.Data": 27,
+      "Init.SimpLemmas": 20,
+      "Mathlib.Logic": 20,
+      "Init.Classical": 4,
+      "Batteries.Logic": 3,
+      "Init.PropLemmas": 3,
+      "Mathlib.GroupTheory": 3,
+      "Init.Ext": 2,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797187673403,
+  "done_at": 1797187823332,
+  "title": "A sharp spectral sharing law for a qubit reference",
+  "about": "John Tripodo’s AI-assisted Lean development. Six targets cover finite spectral sharing, the sharp four-qubit receiver sum of 5/2, erasure operator bounds, weighted erasure, biased spectral sharing and exact total pair negativity.",
+  "progress": "{\"files\":9088,\"at\":1797187800489,\"prev\":null}",
+  "handle": "jjtripodo-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

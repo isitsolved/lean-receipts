@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "R5PublicStatement",
+  "theorem_names": [
+    "Erdos670.R5Clipped.r5_public_grid_million",
+    "Erdos670.R5Clipped.r5_public_grid_27"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

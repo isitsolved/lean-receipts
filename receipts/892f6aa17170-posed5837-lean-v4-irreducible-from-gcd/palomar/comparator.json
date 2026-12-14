@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Posed5837",
+  "theorem_names": [
+    "Posed5837.irreducible_from_gcd",
+    "Posed5837.trace_obstruction",
+    "Posed5837.local_weierstrass_and_congr",
+    "Posed5837.reduced_prime_power_bound",
+    "Posed5837.irreducible_large_reduced_power",
+    "Posed5837.irreducible_gcd_two_large",
+    "Posed5837.trinomial_iff",
+    "Posed5837.smallExponent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
