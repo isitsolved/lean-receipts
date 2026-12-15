@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Boundary",
+  "theorem_names": [
+    "Strip.mixed",
+    "Strip.telescope",
+    "Strip.cancelRank",
+    "Strip.recover",
+    "Strip.defect",
+    "Strip.response",
+    "Strip.edge",
+    "Strip.positiveEdge",
+    "Strip.productExpansion",
+    "Strip.matching",
+    "Strip.exponent",
+    "Strip.airy",
+    "Strip.terminal",
+    "Strip.sourceMass"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,78 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "PrimeTwists.Equation.signed"
+  description: ""
+  authors: ["vector-mosaic (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "PrimeTwists.Equation.signed"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.Equation.prescribed"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.exact_prime_transfer"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.Marked11.classes_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.Congruent.classes_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.Elliptic.SpecializationAt.cm"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.ShellData.CMChoice.unique_orbit"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.ShellData.TorsionShell.value_signed_of_pairs"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.Spectrum.theta_class"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.trace_mul"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.ChebotarevClass.exact_density"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.Deligne.attached"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PrimeTwists.Aux.deligne_at"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.3-astra"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 66b7b1f5734b: no sorry, standard axioms, no native_decide); not reviewed by a person."

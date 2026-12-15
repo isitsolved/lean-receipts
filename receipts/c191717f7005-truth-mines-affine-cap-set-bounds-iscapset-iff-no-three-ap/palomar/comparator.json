@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AffineCapSetBounds.isCapSet_iff_no_three_ap",
+    "AffineCapSetBounds.cap7",
+    "AffineCapSetBounds.cap8",
+    "AffineCapSetBounds.cap13",
+    "AffineCapSetBounds.cap15",
+    "AffineCapSetBounds.cap16_symmetric",
+    "AffineCapSetBounds.cap21",
+    "AffineCapSetBounds.cap22_symmetric",
+    "AffineCapSetBounds.projective21",
+    "AffineCapSetBounds.hasCap_simultaneousBound",
+    "AffineCapSetBounds.cap32_and_cap37",
+    "AffineCapSetBounds.simultaneousBound_growth",
+    "AffineCapSetBounds.beats_secant_products",
+    "AffineCapSetBounds.last_secant_product_exception",
+    "AffineCapSetBounds.hillCap_isCapSet_and_card",
+    "AffineCapSetBounds.hillCap_affine_reflectionLift_le_512"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

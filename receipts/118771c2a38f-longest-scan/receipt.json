@@ -1,0 +1,42 @@
+{
+  "id": "118771c2a38f",
+  "repo": "zip:Longest.zip",
+  "commit_sha": "b1da6cf6553d8116d62b5c5f065924b1dd9747c25134258bac577383962c0d0d",
+  "subdir": ".",
+  "modules": [
+    "Longest"
+  ],
+  "theorems": [
+    "Longest.scan",
+    "Longest.sub",
+    "Longest.atLeft",
+    "Longest.zip",
+    "Longest.twoHits",
+    "Longest.commonLetter",
+    "Longest.blockRounding",
+    "Longest.splitUpper",
+    "Longest.splitLower",
+    "Longest.decrement",
+    "Longest.nearPair",
+    "Longest.farPair",
+    "Longest.oneStep",
+    "Longest.iterate"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "ℹ [2/3] Built Longest (1.1s)\ninfo: Longest.lean:161:0: 'Longest.sub' depends on axioms: [propext, Quot.sound]\ninfo: Longest.lean:162:0: 'Longest.atLeft' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:163:0: 'Longest.scan' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:164:0: 'Longest.splitUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:165:0: 'Longest.splitLower' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:166:0: 'Longest.nearPair' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:167:0: 'Longest.farPair' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:168:0: 'Longest.twoHits' depends on axioms: [propext, Quot.sound]\ninfo: Longest.lean:169:0: 'Longest.commonLetter' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:170:0: 'Longest.blockRounding' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:171:0: 'Longest.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:172:0: 'Longest.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:173:0: 'Longest.decrement' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3 jobs).\nroot declaration Longest.zip not found\n\nphase B failed, see /home/llopin/proofmap/logs/118771c2a38f.log\ninfo: Longest.lean:171:0: 'Longest.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:172:0: 'Longest.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Longest.lean:173:0: 'Longest.decrement' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (3 jobs).\nroot declaration Longest.zip not found\n"
+  },
+  "node": "decima-receipts",
+  "created_at": 1797326838001,
+  "done_at": 1797326871107,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

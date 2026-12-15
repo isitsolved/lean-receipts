@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "BermondThomassenDisjointCycles.validOutDegreeThreshold_iff_univ"
+  description: ""
+  authors: ["truth-mines (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "BermondThomassenDisjointCycles.validOutDegreeThreshold_iff_univ"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.bermondThomassenNumber_one"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.validOutDegreeThreshold_two_three"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.bermondThomassenNumber_two"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.validOutDegreeThreshold_three_five"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.bermondThomassenNumber_three"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.validOutDegreeThreshold_four_sixteen"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.bermondThomassenNumber_four_le_sixteen"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.validOutDegreeThreshold_five_twentytwo"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.bermondThomassenNumber_five_le_twentytwo"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.validOutDegreeThreshold_thirteen_mul"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.bermondThomassenNumber_le_thirteen_mul"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.validOutDegreeThreshold_bermondThomassenNumber_all"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "BermondThomassenDisjointCycles.bermondThomassenNumber_bounds"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["multi-vendor"]
+      framework: "multi-agent"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 472db1dd8098: no sorry, standard axioms, no native_decide); not reviewed by a person."

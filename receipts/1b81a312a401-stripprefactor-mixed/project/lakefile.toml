@@ -1,0 +1,5 @@
+name = "stripgap"
+defaultTargets = ["Boundary"]
+[[lean_lib]]
+name = "Boundary"
+roots = ["Boundary"]

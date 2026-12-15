@@ -1,0 +1,23 @@
+{
+  "modules": [
+    "Boundary"
+  ],
+  "theorems": [
+    "Strip.mixed",
+    "Strip.telescope",
+    "Strip.cancelRank",
+    "Strip.recover",
+    "Strip.defect",
+    "Strip.response",
+    "Strip.edge",
+    "Strip.positiveEdge",
+    "Strip.productExpansion",
+    "Strip.matching",
+    "Strip.exponent",
+    "Strip.airy",
+    "Strip.terminal",
+    "Strip.sourceMass"
+  ],
+  "title": "The power prefactor in the spectral gap for power contamination on tall strips",
+  "about": "Mixed differences, abstract response algebra and residual bound, moment normalization, jet product and boundary matching identities. The analytic passage to the limit is in the paper."
+}

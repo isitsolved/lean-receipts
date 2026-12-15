@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Conjectures.BevanTwoCoin",
+  "theorem_names": [
+    "BevanTwoCoin.bevan_two_coin_asymptotic",
+    "BevanTwoCoin.lower_grid",
+    "BevanTwoCoin.upper_grid",
+    "BevanTwoCoin.cost_mono"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

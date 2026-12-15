@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OnEquation",
+  "theorem_names": [
+    "PrimeTwists.Equation.signed",
+    "PrimeTwists.Equation.prescribed",
+    "PrimeTwists.exact_prime_transfer",
+    "PrimeTwists.Marked11.classes_finite",
+    "PrimeTwists.Congruent.classes_finite",
+    "PrimeTwists.Elliptic.SpecializationAt.cm",
+    "PrimeTwists.ShellData.CMChoice.unique_orbit",
+    "PrimeTwists.ShellData.TorsionShell.value_signed_of_pairs",
+    "PrimeTwists.Spectrum.theta_class",
+    "PrimeTwists.trace_mul",
+    "PrimeTwists.ChebotarevClass.exact_density",
+    "PrimeTwists.Deligne.attached",
+    "PrimeTwists.Aux.deligne_at"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

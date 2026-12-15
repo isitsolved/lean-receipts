@@ -1,0 +1,103 @@
+{
+  "id": "d5a580a98069",
+  "repo": "jjtripodo-lgtm/double-hall-optimal-degree",
+  "commit_sha": "db68c6d08b89e658b149b9e1e3ed5dd6a5cba2ff",
+  "subdir": "companion",
+  "modules": [
+    "DoubleHall"
+  ],
+  "theorems": [
+    "DoubleHall.transfer_theorem",
+    "DoubleHall.pair_count_lower_bound",
+    "DoubleHall.semibiplane_order_theorem",
+    "DoubleHall.hasRegularBoth_lower"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 18,
+      "n_without_module": 18,
+      "without_module": [
+        "AxiomAudit.lean",
+        "DoubleHall.lean",
+        "DoubleHall/Asymptotic.lean",
+        "DoubleHall/Basic.lean",
+        "DoubleHall/Completion.lean",
+        "DoubleHall/Duplicate.lean",
+        "DoubleHall/Main.lean",
+        "DoubleHall/Orthogonal.lean",
+        "DoubleHall/Padding.lean",
+        "DoubleHall/Repair.lean",
+        "DoubleHall/Rook.lean",
+        "DoubleHall/RookInterp.lean",
+        "DoubleHall/Semibiplane.lean",
+        "DoubleHall/SemibiplaneCount.lean",
+        "DoubleHall/SemibiplaneFibers.lean",
+        "DoubleHall/SemibiplaneHall.lean",
+        "DoubleHall/SemibiplaneOrder.lean",
+        "DoubleHall/Transport.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "DoubleHall.transfer_theorem": "∀ {θ : ℝ},\n  1 / 2 ≤ θ →\n    θ < 1 →\n      DoubleHall.PrimeIntervalHyp θ →\n        ∃ n₀, ∀ (n : ℕ), n₀ ≤ n → ∃ D, DoubleHall.HasRegularBoth n D ∧ ↑D ≤ √(2 * ↑n) + 33 * ↑n ^ (θ / 2)",
+      "DoubleHall.pair_count_lower_bound": "∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y]\n  [DecidableEq X] [DecidableEq Y] {R : X → Y → Prop} [inst_4 : (x : X) → (y : Y) → Decidable (R x y)],\n  DoubleHall.DoubleHallLeft R →\n    ∀ (Δ : ℕ),\n      (∀ (x : X), DoubleHall.degL R x ≤ Δ) →\n        (∀ (y : Y), DoubleHall.degR R y ≤ Δ) → ∀ (x₀ : X), 2 * (Fintype.card X - 1) ≤ Δ * (Δ - 1)",
+      "DoubleHall.semibiplane_order_theorem": "∀ (F : Type u_1) [inst : Field F] [inst_1 : Fintype F] [DecidableEq F],\n  2 ≠ 0 →\n    1153 ≤ Fintype.card F →\n      DoubleHall.HasRegularBoth ((Fintype.card F ^ 2 - 1) / 2)\n        (Fintype.card F + (2 * ((Fintype.card F - 1) / 2).sqrt + 4))",
+      "DoubleHall.hasRegularBoth_lower": "∀ {n D : ℕ}, 1 ≤ n → DoubleHall.HasRegularBoth n D → 2 * (n - 1) ≤ D * (D - 1)"
+    },
+    "map_sha256": "b860ec0e111a7e757b2325877800f0e7c3dd0f1a69eae4da9e1f438e99f7f2eb",
+    "toolchain": "leanprover/lean4:v4.31.0-rc1",
+    "mathlib": "0ed37c9258f123a2c76a2175596f75c2bd50f941",
+    "counts": {
+      "project_decls": 178,
+      "edges": 782,
+      "external_refs": 1052,
+      "modules": 17
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 125,
+      "build_s": 58
+    },
+    "external": {
+      "Mathlib.Algebra": 286,
+      "Mathlib.Data": 215,
+      "Mathlib.Tactic": 138,
+      "Init.Prelude": 122,
+      "Init.Core": 63,
+      "Init.Data": 59,
+      "Init.Omega": 42,
+      "Mathlib.Order": 29,
+      "Init.SimpLemmas": 26,
+      "Mathlib.Logic": 23,
+      "Mathlib.Analysis": 17,
+      "Mathlib.LinearAlgebra": 9,
+      "Init.PropLemmas": 7,
+      "Init.Classical": 4,
+      "Mathlib.RingTheory": 4,
+      "Mathlib.Lean": 3,
+      "Batteries.Data": 1,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Mathlib.Combinatorics": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797276164145,
+  "done_at": 1797278048496,
+  "title": "Double Hall degree bounds and semibiplane transfer",
+  "about": "John Tripodo’s AI-assisted Lean development. Formal companion covering pair counting, semibiplane orders, transfer and the regular lower bound.",
+  "progress": "{\"files\":7379,\"at\":1797277981654,\"prev\":null}",
+  "handle": "jjtripodo-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

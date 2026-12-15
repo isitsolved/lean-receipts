@@ -1,0 +1,22 @@
+{
+  "modules": [
+    "Longest"
+  ],
+  "theorems": [
+    "Longest.sub",
+    "Longest.atLeft",
+    "Longest.scan",
+    "Longest.splitUpper",
+    "Longest.splitLower",
+    "Longest.nearPair",
+    "Longest.farPair",
+    "Longest.twoHits",
+    "Longest.commonLetter",
+    "Longest.blockRounding",
+    "Longest.oneStep",
+    "Longest.iterate",
+    "Longest.decrement"
+  ],
+  "title": "Poisson clusters and the longest nonspanning window in power contamination on tall strips",
+  "about": "Deterministic interval scan, cut and overlap bounds, block spacing geometry, and rational error propagation for rare-event avoidance. The grid-specific and asymptotic probability arguments are in the paper."
+}

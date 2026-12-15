@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ErdosMatchingNearPerfect.exists_extremal_hypergraph",
+    "ErdosMatchingNearPerfect.card_le_erdosMatchingNum",
+    "ErdosMatchingNearPerfect.erdosMatchingNum_one",
+    "ErdosMatchingNearPerfect.erdosMatchingNum_subcritical",
+    "ErdosMatchingNearPerfect.erdos_matching_clique_attained",
+    "ErdosMatchingNearPerfect.erdos_matching_star_attained",
+    "ErdosMatchingNearPerfect.erdos_matching_near_perfect",
+    "ErdosMatchingNearPerfect.erdos_matching_near_perfect_upper_bound",
+    "ErdosMatchingNearPerfect.erdos_matching_quadratic_window",
+    "ErdosMatchingNearPerfect.erdos_matching_five_uniform",
+    "ErdosMatchingNearPerfect.erdos_matching_five_uniform_upper_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

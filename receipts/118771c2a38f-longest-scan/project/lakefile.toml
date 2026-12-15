@@ -1,0 +1,5 @@
+name = "longest"
+defaultTargets = ["Longest"]
+[[lean_lib]]
+name = "Longest"
+roots = ["Longest"]

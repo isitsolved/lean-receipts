@@ -1,0 +1,95 @@
+{
+  "id": "0ebf89fcb172",
+  "repo": "truth-mines/erdos-matching-near-perfect",
+  "commit_sha": "26948acd08eea8c25a06010362c70c2faa4b2a6c",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "ErdosMatchingNearPerfect.exists_extremal_hypergraph",
+    "ErdosMatchingNearPerfect.card_le_erdosMatchingNum",
+    "ErdosMatchingNearPerfect.erdosMatchingNum_one",
+    "ErdosMatchingNearPerfect.erdosMatchingNum_subcritical",
+    "ErdosMatchingNearPerfect.erdos_matching_clique_attained",
+    "ErdosMatchingNearPerfect.erdos_matching_star_attained",
+    "ErdosMatchingNearPerfect.erdos_matching_near_perfect",
+    "ErdosMatchingNearPerfect.erdos_matching_near_perfect_upper_bound",
+    "ErdosMatchingNearPerfect.erdos_matching_quadratic_window",
+    "ErdosMatchingNearPerfect.erdos_matching_five_uniform",
+    "ErdosMatchingNearPerfect.erdos_matching_five_uniform_upper_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ErdosMatchingNearPerfect.exists_extremal_hypergraph": "∀ (k n s : ℕ),\n  ∃ F,\n    ErdosMatchingNearPerfect.IsUniform k F ∧\n      ErdosMatchingNearPerfect.IsMatchingFree (s + 1) F ∧ F.card = ErdosMatchingNearPerfect.erdosMatchingNum k n s",
+      "ErdosMatchingNearPerfect.card_le_erdosMatchingNum": "∀ {k n s : ℕ} {F : Finset (Finset (Fin n))},\n  ErdosMatchingNearPerfect.IsUniform k F →\n    ErdosMatchingNearPerfect.IsMatchingFree (s + 1) F → F.card ≤ ErdosMatchingNearPerfect.erdosMatchingNum k n s",
+      "ErdosMatchingNearPerfect.erdosMatchingNum_one": "∀ (n s : ℕ), ErdosMatchingNearPerfect.erdosMatchingNum 1 n s = min n s",
+      "ErdosMatchingNearPerfect.erdosMatchingNum_subcritical": "∀ (k s n : ℕ),\n  n < k * (s + 1) → ErdosMatchingNearPerfect.erdosMatchingNum k n s = n.choose k",
+      "ErdosMatchingNearPerfect.erdos_matching_clique_attained": "∀ (k s n : ℕ),\n  1 ≤ k →\n    k * (s + 1) ≤ n →\n      ∃ F,\n        ErdosMatchingNearPerfect.IsUniform k F ∧\n          ErdosMatchingNearPerfect.IsMatchingFree (s + 1) F ∧ F.card = (k * (s + 1) - 1).choose k",
+      "ErdosMatchingNearPerfect.erdos_matching_star_attained": "∀ (k s n : ℕ),\n  s ≤ n →\n    ∃ F,\n      ErdosMatchingNearPerfect.IsUniform k F ∧\n        ErdosMatchingNearPerfect.IsMatchingFree (s + 1) F ∧ F.card = n.choose k - (n - s).choose k",
+      "ErdosMatchingNearPerfect.erdos_matching_near_perfect": "∀ (k s n : ℕ),\n  5 ≤ k →\n    k ≤ s →\n      k * (s + 1) ≤ n →\n        ↑k * (Real.exp (↑(n - (k * (s + 1) - 1)) / ↑(s - k + 1)) - 1) * Real.exp (↑(k ^ 2) / ↑(s - k + 1)) ≤ 1 →\n          ErdosMatchingNearPerfect.erdosMatchingNum k n s = (k * (s + 1) - 1).choose k",
+      "ErdosMatchingNearPerfect.erdos_matching_near_perfect_upper_bound": "∀ (k s n : ℕ),\n  5 ≤ k →\n    k ≤ s →\n      k * (s + 1) ≤ n →\n        ↑k * (Real.exp (↑(n - (k * (s + 1) - 1)) / ↑(s - k + 1)) - 1) * Real.exp (↑(k ^ 2) / ↑(s - k + 1)) ≤ 1 →\n          ∀ (F : Finset (Finset (Fin n))),\n            ErdosMatchingNearPerfect.IsUniform k F →\n              ErdosMatchingNearPerfect.IsMatchingFree (s + 1) F → F.card ≤ (k * (s + 1) - 1).choose k",
+      "ErdosMatchingNearPerfect.erdos_matching_quadratic_window": "∀ (k s n : ℕ),\n  5 ≤ k →\n    2 * k ^ 2 + k - 1 ≤ s →\n      k * (s + 1) ≤ n →\n        n - (k * (s + 1) - 1) ≤ (s - k + 1) / (2 * k) →\n          ErdosMatchingNearPerfect.erdosMatchingNum k n s = (k * (s + 1) - 1).choose k",
+      "ErdosMatchingNearPerfect.erdos_matching_five_uniform": "∀ (s n : ℕ),\n  138 ≤ s →\n    5 * (s + 1) ≤ n →\n      n ≤ 5 * (s + 1) + (s + 1) / 6 → ErdosMatchingNearPerfect.erdosMatchingNum 5 n s = (5 * s + 4).choose 5",
+      "ErdosMatchingNearPerfect.erdos_matching_five_uniform_upper_bound": "∀ (s n : ℕ),\n  138 ≤ s →\n    5 * (s + 1) ≤ n →\n      n ≤ 5 * (s + 1) + (s + 1) / 6 →\n        ∀ (F : Finset (Finset (Fin n))),\n          ErdosMatchingNearPerfect.IsUniform 5 F →\n            ErdosMatchingNearPerfect.IsMatchingFree (s + 1) F → F.card ≤ (5 * s + 4).choose 5"
+    },
+    "map_sha256": "b6c2308bc96e46656140695882f961836d6414ce6283227f2135289f7a8a8669",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 144,
+      "edges": 599,
+      "external_refs": 1161,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 68,
+      "build_s": 64
+    },
+    "external": {
+      "Mathlib.Algebra": 269,
+      "Mathlib.Data": 235,
+      "Mathlib.Tactic": 165,
+      "Init.Prelude": 139,
+      "Init.Data": 75,
+      "Mathlib.Order": 63,
+      "Init.Core": 51,
+      "Init.Omega": 48,
+      "Mathlib.Basic": 47,
+      "Mathlib.Logic": 30,
+      "Init.SimpLemmas": 19,
+      "Mathlib.Analysis": 8,
+      "Init.PropLemmas": 4,
+      "Init.Classical": 3,
+      "Batteries.Logic": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797305276028,
+  "done_at": 1797314517020,
+  "title": "Erdos matching conjecture in the near-perfect clique-extremal regime",
+  "about": "Proves exact clique-extremal values of the Erdos matching number for k >= 5, s >= k in the near-perfect regime, including a quadratic window and an explicit 5-uniform threshold.",
+  "progress": "{\"files\":9071,\"at\":1797314500361,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

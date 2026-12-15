@@ -1,0 +1,6 @@
+name = "lin_fu"
+defaultTargets = ["Callan"]
+
+[[lean_lib]]
+name = "Callan"
+roots = ["Parts", "Ops", "Prod", "Deriv", "Local", "Comm", "Tail", "Front", "Growth", "Finite", "Pool", "Pattern", "Weights", "Real", "Perm", "Fork", "InvPool", "Branch", "Marks", "Joint", "Extract", "Stats", "Counts", "Decode", "LinFu", "History", "Move", "Callan"]

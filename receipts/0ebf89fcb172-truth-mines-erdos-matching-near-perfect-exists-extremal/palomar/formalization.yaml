@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "ErdosMatchingNearPerfect.exists_extremal_hypergraph"
+  description: ""
+  authors: ["truth-mines (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "ErdosMatchingNearPerfect.exists_extremal_hypergraph"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.card_le_erdosMatchingNum"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdosMatchingNum_one"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdosMatchingNum_subcritical"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdos_matching_clique_attained"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdos_matching_star_attained"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdos_matching_near_perfect"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdos_matching_near_perfect_upper_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdos_matching_quadratic_window"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdos_matching_five_uniform"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ErdosMatchingNearPerfect.erdos_matching_five_uniform_upper_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["multi-vendor"]
+      framework: "multi-agent"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 0ebf89fcb172: no sorry, standard axioms, no native_decide); not reviewed by a person."

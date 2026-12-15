@@ -1,0 +1,94 @@
+{
+  "id": "c696b7fe686c",
+  "repo": "truth-mines/diagonal-ramsey-bound",
+  "commit_sha": "d4c86f1d9d70b650e6f0175f1dd542f06734247d",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "DiagonalRamsey.forcesMono_iff_simpleGraph",
+    "DiagonalRamsey.diagonalRamseyNumber_isLeast",
+    "DiagonalRamsey.diagonalRamseyNumber_one",
+    "DiagonalRamsey.diagonalRamseyNumber_two",
+    "DiagonalRamsey.diagonalRamseyNumber_three",
+    "DiagonalRamsey.diagonal_ramsey",
+    "DiagonalRamsey.ramsey_two_edge_colours",
+    "DiagonalRamsey.diagonalRamseyNumber_le_floor",
+    "DiagonalRamsey.diagonalRamseyNumber_growth_rate"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 41,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "DiagonalRamsey.forcesMono_iff_simpleGraph": "∀ (k n : ℕ),\n  DiagonalRamsey.ForcesMono k n ↔ ∀ (G : SimpleGraph (Fin n)), ∃ S, G.IsNClique k S ∨ Gᶜ.IsNClique k S",
+      "DiagonalRamsey.diagonalRamseyNumber_isLeast": "∀ (k : ℕ),\n  IsLeast {n | DiagonalRamsey.ForcesMono k n} (DiagonalRamsey.diagonalRamseyNumber k)",
+      "DiagonalRamsey.diagonalRamseyNumber_one": "DiagonalRamsey.diagonalRamseyNumber 1 = 1",
+      "DiagonalRamsey.diagonalRamseyNumber_two": "DiagonalRamsey.diagonalRamseyNumber 2 = 2",
+      "DiagonalRamsey.diagonalRamseyNumber_three": "DiagonalRamsey.diagonalRamseyNumber 3 = 6",
+      "DiagonalRamsey.diagonal_ramsey": "DiagonalRamsey.EventualUpper (623 / 200)",
+      "DiagonalRamsey.ramsey_two_edge_colours": "∃ K, ∀ (k : ℕ), K ≤ k → DiagonalRamsey.ForcesMono k ⌊(623 / 200) ^ k⌋₊",
+      "DiagonalRamsey.diagonalRamseyNumber_le_floor": "∃ K,\n  ∀ (k : ℕ), K ≤ k → DiagonalRamsey.diagonalRamseyNumber k ≤ ⌊(623 / 200) ^ k⌋₊",
+      "DiagonalRamsey.diagonalRamseyNumber_growth_rate": "Filter.limsup\n    (fun k => ↑(DiagonalRamsey.diagonalRamseyNumber k) ^ (↑k)⁻¹) Filter.atTop ≤\n  623 / 200"
+    },
+    "map_sha256": "e4cb61a157d76f0acd0ce048dc1a520895148a73a8ace0b5214a05b9c09f6f12",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 537,
+      "edges": 2537,
+      "external_refs": 1493,
+      "modules": 39
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 58,
+      "build_s": 86
+    },
+    "external": {
+      "Mathlib.Algebra": 419,
+      "Mathlib.Tactic": 186,
+      "Init.Prelude": 153,
+      "Mathlib.Data": 150,
+      "Mathlib.Order": 120,
+      "Mathlib.Analysis": 119,
+      "Init.Data": 83,
+      "Mathlib.Topology": 76,
+      "Mathlib.Basic": 61,
+      "Init.Core": 34,
+      "Init.Omega": 29,
+      "Init.SimpLemmas": 28,
+      "Mathlib.Combinatorics": 16,
+      "Init.GetElem": 6,
+      "Mathlib.Logic": 4,
+      "Batteries.Logic": 2,
+      "Init.Classical": 2,
+      "Init.PropLemmas": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797305268882,
+  "done_at": 1797305455378,
+  "title": "Diagonal Ramsey upper bound R(k, k) <= 3.115^k for large k",
+  "about": "Proves R(k, k) <= floor((623/200)^k) = floor(3.115^k) eventually for two-colour diagonal Ramsey numbers via simultaneous common neighbourhoods, sharpening the asymptotic exponential upper base below 3.115.",
+  "progress": "{\"files\":9098,\"at\":1797305427176,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

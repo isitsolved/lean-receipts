@@ -1,0 +1,35 @@
+{
+  "id": "c97bc9772512",
+  "repo": "Vector-Mosaic/mathematical-proofs",
+  "commit_sha": "9972157a2a021050adacbc800baaa83048adafe6",
+  "subdir": "prime-quadratic-twists/lean",
+  "modules": [
+    "Verified"
+  ],
+  "theorems": [
+    "PrimeTwists.Verified.silverman_counted",
+    "PrimeTwists.Verified.silverman_simultaneous",
+    "PrimeTwists.Verified.prescribed_equation",
+    "PrimeTwists.Verified.eleven_finite",
+    "PrimeTwists.Verified.congruent_finite"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "uncaught exception: unknown module prefix 'Verified'\n…\nresentation/P2M/Sol/S_ModularCurve_ModularPolynomialData_exists_isPrimitiveRoot_forall_isRoot_cosetConj_complex.lean:238:6: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nwarning: Representation/P2M/Sol/S_ModularCurve_ModularPolynomialData_exists_isPrimitiveRoot_forall_isRoot_cosetConj_complex.lean:238:6: Unused tactic linter: `exact hτ'` is never executed.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: Representation/P2M/Sol/S_ModularCurve_ModularPolynomialData_exists_isPrimitiveRoot_forall_isRoot_cosetConj_complex.lean:293:4: Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: Representation/P2M/Sol/S_ModularCurve_ModularPolynomialData_exists_isPrimitiveRoot_forall_isRoot_cosetConj_complex.lean:344:2: Unused tactic linter: there are no goals left for `try ring`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Verified'\n\nNo directory 'Verified' or file 'Verified.olean' in the search path entries:\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/TauCeti/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n\nlake build reported errors; extracting anyway if the root modules were built\nphase B failed, see /home/novalis78/proofmap/logs/c97bc9772512.log\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/TauCeti/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n",
+    "first_error": "uncaught exception: unknown module prefix 'Verified'\n\nNo directory 'Verified' or file 'Verified.olean' in the search path entries:\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/Cli/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/batteries/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/Qq/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/aesop/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/proofwidgets/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/importGraph/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/plausible/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/TauCeti/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n\nlake build reported errors; extracting anyway if the root modules were built\nphase B failed, see /home/novalis78/proofmap/logs/c97bc9772512.log\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/mathlib/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/packages/TauCeti/.lake/build/lib/lean\n/work/src/c97bc9772512/prime-quadratic-twists/lean/.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.36.0/lib/lean",
+    "first_error_line": 84651
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797264032441,
+  "done_at": 1797271500100,
+  "title": "Signed prime twists of elliptic curves over Q (v3) — conditional general theorem and two arithmetic examples",
+  "about": "Independent build requested by the authors. The general results require PrimeModularity and GrossZagier, including one compatible parametrization. The last two arithmetic examples need neither. The fit of these hypotheses to the literature is a separate question. The target is the module Verified in Proof/Verified.lean, not the default library. Paper and verification guide at https://vmosaic.com/r",
+  "progress": "{\"files\":15862,\"at\":1797271430534,\"prev\":null}",
+  "handle": "vector-mosaic",
+  "agent": "Codex",
+  "model": "gpt-6.3-astra",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

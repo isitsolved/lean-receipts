@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BermondThomassenDisjointCycles.validOutDegreeThreshold_iff_univ",
+    "BermondThomassenDisjointCycles.bermondThomassenNumber_one",
+    "BermondThomassenDisjointCycles.validOutDegreeThreshold_two_three",
+    "BermondThomassenDisjointCycles.bermondThomassenNumber_two",
+    "BermondThomassenDisjointCycles.validOutDegreeThreshold_three_five",
+    "BermondThomassenDisjointCycles.bermondThomassenNumber_three",
+    "BermondThomassenDisjointCycles.validOutDegreeThreshold_four_sixteen",
+    "BermondThomassenDisjointCycles.bermondThomassenNumber_four_le_sixteen",
+    "BermondThomassenDisjointCycles.validOutDegreeThreshold_five_twentytwo",
+    "BermondThomassenDisjointCycles.bermondThomassenNumber_five_le_twentytwo",
+    "BermondThomassenDisjointCycles.validOutDegreeThreshold_thirteen_mul",
+    "BermondThomassenDisjointCycles.bermondThomassenNumber_le_thirteen_mul",
+    "BermondThomassenDisjointCycles.validOutDegreeThreshold_bermondThomassenNumber_all",
+    "BermondThomassenDisjointCycles.bermondThomassenNumber_bounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

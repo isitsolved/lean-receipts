@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Callan",
+  "theorem_names": [
+    "LF.comm",
+    "LF.identities",
+    "LF.pt_step",
+    "LF.it_step",
+    "LF.joint",
+    "LF.perms_ok",
+    "LF.inv_ok",
+    "LF.mex_spec",
+    "LF.distribution",
+    "LF.conjecture42",
+    "LF.six_statistics",
+    "LF.forward_inverse",
+    "LF.backward_inverse",
+    "LF.history_ok",
+    "LF.ht_step",
+    "LF.callan_histories"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

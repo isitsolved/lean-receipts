@@ -1,0 +1,83 @@
+{
+  "id": "f9fe646f3064",
+  "repo": "truth-mines/common-two-queue",
+  "commit_sha": "e46e3efc6a638816f86436931ac4fc3b23443c47",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "CommonTwoQueue.ram_hardware_read_write",
+    "CommonTwoQueue.ram_hardware_test_and_set",
+    "CommonTwoQueue.fifo_sequential_example",
+    "CommonTwoQueue.waitFreeExactFIFO"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 104,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "CommonTwoQueue.ram_hardware_read_write": "∀ {L K V : Type} [inst : DecidableEq L] [inst_1 : DecidableEq K]\n  [inst_2 : Inhabited V] (m : CommonTwoQueue.RAM.Memory L K V) (r r' : L) (k : K) (v : V),\n  r' ≠ r →\n    have m₁ := (CommonTwoQueue.RAM.hardware.action m (CommonTwoQueue.RAM.Op.write r v)).1;\n    have res := CommonTwoQueue.RAM.hardware.action m₁ (CommonTwoQueue.RAM.Op.read r);\n    res.1 = m₁ ∧ res.2.1 = v ∧ m₁.reg r' = m.reg r' ∧ m₁.bit k = m.bit k",
+      "CommonTwoQueue.ram_hardware_test_and_set": "∀ {L K V : Type} [inst : DecidableEq L] [inst_1 : DecidableEq K]\n  [inst_2 : Inhabited V] (k k' : K) (r : L),\n  k' ≠ k →\n    have init := CommonTwoQueue.RAM.hardware.init;\n    have step₁ := CommonTwoQueue.RAM.hardware.action init (CommonTwoQueue.RAM.Op.test k);\n    have step₂ := CommonTwoQueue.RAM.hardware.action step₁.1 (CommonTwoQueue.RAM.Op.test k);\n    step₁.2.2 = false ∧\n      step₁.1.bit k = true ∧ step₂.2.2 = true ∧ step₂.1.bit k = true ∧ step₁.1.bit k' = false ∧ step₁.1.reg r = default",
+      "CommonTwoQueue.fifo_sequential_example": "∀ (x y : CommonTwoQueue.Bits),\n  CommonTwoQueue.FIFO [] (CommonTwoQueue.Request.enqueue x) CommonTwoQueue.Answer.ack [x] ∧\n    CommonTwoQueue.FIFO [x] (CommonTwoQueue.Request.enqueue y) CommonTwoQueue.Answer.ack [x, y] ∧\n      CommonTwoQueue.FIFO [x, y] CommonTwoQueue.Request.dequeue (CommonTwoQueue.Answer.item x) [y] ∧\n        CommonTwoQueue.FIFO [y] CommonTwoQueue.Request.dequeue (CommonTwoQueue.Answer.item y) [] ∧\n          CommonTwoQueue.FIFO [] CommonTwoQueue.Request.dequeue CommonTwoQueue.Answer.empty [] ∧\n            (∀ (a : CommonTwoQueue.Answer) (q : List CommonTwoQueue.Bits),\n                CommonTwoQueue.FIFO [x, y] CommonTwoQueue.Request.dequeue a q →\n                  a = CommonTwoQueue.Answer.item x ∧ q = [y]) ∧\n              ∀ (a : CommonTwoQueue.Answer) (q : List CommonTwoQueue.Bits),\n                CommonTwoQueue.FIFO [] CommonTwoQueue.Request.dequeue a q → a = CommonTwoQueue.Answer.empty ∧ q = []",
+      "CommonTwoQueue.waitFreeExactFIFO": "∀ (n : ℕ),\n  2 ≤ n → ∃ d, CommonTwoQueue.Effective.ActionRule d ∧ CommonTwoQueue.Correct CommonTwoQueue.RAM.hardware d"
+    },
+    "map_sha256": "ae09a74b65c81a688b963302b3e6fa8debf6df8dc1752a5cbbf75bc68b844da0",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 1298,
+      "edges": 12397,
+      "external_refs": 1099,
+      "modules": 102
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 52,
+      "build_s": 68
+    },
+    "external": {
+      "Mathlib.Data": 230,
+      "Init.Data": 196,
+      "Init.Prelude": 183,
+      "Mathlib.Computability": 116,
+      "Mathlib.Order": 90,
+      "Init.Core": 68,
+      "Init.SimpLemmas": 46,
+      "Init.Omega": 45,
+      "Mathlib.Algebra": 43,
+      "Mathlib.Logic": 33,
+      "Init.PropLemmas": 17,
+      "Mathlib.Basic": 11,
+      "Init.Classical": 6,
+      "Init.GetElem": 5,
+      "Init.WF": 5,
+      "Batteries.Logic": 1,
+      "Init.ByCases": 1,
+      "Init.Control": 1,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797305270602,
+  "done_at": 1797305579623,
+  "title": "Wait-free linearizable exact FIFO queues in Common2 (TCS-3416)",
+  "about": "Constructs a deterministic wait-free ordinarily-linearizable unbounded exact FIFO queue for any n >= 2 processes with unrestricted enqueue/dequeue roles from atomic read/write registers and test-and-set bits, with a primitive recursive next-action rule.",
+  "progress": "{\"files\":9164,\"at\":1797305577030,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

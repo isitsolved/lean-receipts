@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PHP",
+  "theorem_names": [
+    "PHP.algebraic_diagonal_separation",
+    "PHP.plain_subexponential_iff",
+    "PHP.functional_polynomial_threshold",
+    "PHP.plain_sharpened_rate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

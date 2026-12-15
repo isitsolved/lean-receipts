@@ -1,0 +1,82 @@
+{
+  "id": "a187cffa7c2c",
+  "repo": "jjtripodo-lgtm/erdos-708-sharp-blocks",
+  "commit_sha": "9bd6d42bc80577ccd3edebdc87960b2f7c2cfb58",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "SharpIntervalProduct.signed_upper",
+    "SharpIntervalProduct.exact_scalable",
+    "SharpIntervalProduct.closed_form"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 39,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SharpIntervalProduct.signed_upper": "∀ {V : Type u_1} [Fintype V] [DecidableEq V] (A : Finset ℕ) (core tail : ↥A → ℕ)\n  (Q : V → ℕ) (b : ℤ) (M : ℕ),\n  A.Nonempty →\n    (∀ a ∈ A, 0 < a ∧ a ≤ M) →\n      (∀ (i : V), 2 ≤ Q i) →\n        (∀ (i j : V), i ≠ j → (Q i).Coprime (Q j)) →\n          (∀ (i j : ↥A), i ≠ j → (tail i).Coprime (tail j)) →\n            (∀ (i : V) (j : ↥A), (Q i).Coprime (tail j)) →\n              (∀ (i : ↥A), ↑i = core i * tail i) →\n                (∀ (i : ↥A), core i = 1 ∨ (∃ j p, 0 < p ∧ core i = Q j ^ p) ∨ ∃ j k, j ≠ k ∧ core i = Q j * Q k) →\n                  ∃ S, SharpIntervalProduct.Covers A b M S ∧ S.card ≤ SharpIntervalProduct.bound A.card",
+      "SharpIntervalProduct.exact_scalable": "∀ (n : ℕ),\n  2 ≤ n →\n    ∀ (N : ℕ),\n      ∃ A M,\n        N < M ∧\n          A.card = n ∧\n            M ∈ A ∧\n              (∀ a ∈ A,\n                  2 ≤ a ∧\n                    a ≤ M ∧\n                      (Nat.Prime a ∨\n                        (∃ p, Nat.Prime p ∧ a = p ^ 2) ∨ ∃ p q, Nat.Prime p ∧ Nat.Prime q ∧ p ≠ q ∧ a = p * q)) ∧\n                {b | 0 < b ∧ SharpIntervalProduct.ExactMinimum A b M (SharpIntervalProduct.bound n)}.Infinite",
+      "SharpIntervalProduct.closed_form": "∀ {n : ℕ},\n  11 ≤ n → SharpIntervalProduct.bound n = 2 * n + 1 - ⌈(√(24 * ↑n + 1) - 1) / 2⌉₊"
+    },
+    "map_sha256": "327003b482c9b46a228ecfbf91206a7958f5e429fe3e52eb361e5a100e217ddf",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 264,
+      "edges": 803,
+      "external_refs": 1370,
+      "modules": 36
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 63,
+      "build_s": 41
+    },
+    "external": {
+      "Mathlib.Algebra": 314,
+      "Mathlib.Data": 308,
+      "Init.Prelude": 146,
+      "Init.Data": 139,
+      "Mathlib.Tactic": 106,
+      "Mathlib.Order": 83,
+      "Init.Core": 54,
+      "Init.Omega": 52,
+      "Mathlib.Basic": 35,
+      "Init.SimpLemmas": 32,
+      "Mathlib.Analysis": 23,
+      "Mathlib.Topology": 19,
+      "Mathlib.Logic": 17,
+      "Init.Grind": 15,
+      "Init.PropLemmas": 9,
+      "Init.Classical": 8,
+      "Mathlib.NumberTheory": 5,
+      "Mathlib.Combinatorics": 2,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797276141840,
+  "done_at": 1797277717253,
+  "title": "Sharp interval product bounds for Erdős 708",
+  "about": "John Tripodo’s AI-assisted Lean development. Signed upper bound, scalable attainment and the closed form for eleven or more inputs.",
+  "progress": null,
+  "handle": "jjtripodo-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

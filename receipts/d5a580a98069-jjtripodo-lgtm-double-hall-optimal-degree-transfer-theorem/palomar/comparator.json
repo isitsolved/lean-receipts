@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "DoubleHall",
+  "theorem_names": [
+    "DoubleHall.transfer_theorem",
+    "DoubleHall.pair_count_lower_bound",
+    "DoubleHall.semibiplane_order_theorem",
+    "DoubleHall.hasRegularBoth_lower"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CausalHellyDeSitter",
+  "theorem_names": [
+    "CausalHellyDeSitter.DeSitterPhases.dSHelly_eq_five",
+    "CausalHellyDeSitter.DeSitterPhases.dSHelly_eq_four",
+    "CausalHellyDeSitter.InfinitePhases.dSHelly_eq_top",
+    "CausalHellyDeSitter.Kasner.kasner_switching",
+    "CausalHellyDeSitter.Kasner.kasner_ae_eventually_four_curves_time"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

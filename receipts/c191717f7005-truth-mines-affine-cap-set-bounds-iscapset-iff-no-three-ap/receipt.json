@@ -1,0 +1,102 @@
+{
+  "id": "c191717f7005",
+  "repo": "truth-mines/affine-cap-set-bounds",
+  "commit_sha": "a56e09e2fda1f7790a91655cb57f6a1c600955db",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "AffineCapSetBounds.isCapSet_iff_no_three_ap",
+    "AffineCapSetBounds.cap7",
+    "AffineCapSetBounds.cap8",
+    "AffineCapSetBounds.cap13",
+    "AffineCapSetBounds.cap15",
+    "AffineCapSetBounds.cap16_symmetric",
+    "AffineCapSetBounds.cap21",
+    "AffineCapSetBounds.cap22_symmetric",
+    "AffineCapSetBounds.projective21",
+    "AffineCapSetBounds.hasCap_simultaneousBound",
+    "AffineCapSetBounds.cap32_and_cap37",
+    "AffineCapSetBounds.simultaneousBound_growth",
+    "AffineCapSetBounds.beats_secant_products",
+    "AffineCapSetBounds.last_secant_product_exception",
+    "AffineCapSetBounds.hillCap_isCapSet_and_card",
+    "AffineCapSetBounds.hillCap_affine_reflectionLift_le_512"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 19,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "AffineCapSetBounds.isCapSet_iff_no_three_ap": "∀ {d : ℕ} (S : Finset (AffineCapSetBounds.TernarySpace d)),\n  AffineCapSetBounds.IsCapSet S ↔ ∀ x ∈ S, ∀ (v : AffineCapSetBounds.TernarySpace d), v ≠ 0 → x + v ∈ S → x + 2 • v ∉ S",
+      "AffineCapSetBounds.cap7": "AffineCapSetBounds.HasCap 7 236",
+      "AffineCapSetBounds.cap8": "AffineCapSetBounds.HasCap 8 512",
+      "AffineCapSetBounds.cap13": "AffineCapSetBounds.HasCap 13 27776",
+      "AffineCapSetBounds.cap15": "AffineCapSetBounds.HasCap 15 129792",
+      "AffineCapSetBounds.cap16_symmetric": "∃ S, AffineCapSetBounds.IsCapSet S ∧ S.card = 296192 ∧ 0 ∉ S ∧ ∀ x ∈ S, -x ∈ S",
+      "AffineCapSetBounds.cap21": "AffineCapSetBounds.HasCap 21 15698944",
+      "AffineCapSetBounds.cap22_symmetric": "∃ S, AffineCapSetBounds.IsCapSet S ∧ S.card = 35840000 ∧ 0 ∉ S ∧ ∀ x ∈ S, -x ∈ S",
+      "AffineCapSetBounds.projective21": "∃ R, AffineCapSetBounds.IsProjectiveCap R ∧ R.card = 17920000",
+      "AffineCapSetBounds.hasCap_simultaneousBound": "∀ {n : ℕ},\n  21 ≤ n → AffineCapSetBounds.HasCap n (AffineCapSetBounds.simultaneousBound n)",
+      "AffineCapSetBounds.cap32_and_cap37": "AffineCapSetBounds.HasCap 32 91884617728 ∧\n  AffineCapSetBounds.simultaneousBound 32 < 91884617728 ∧\n    AffineCapSetBounds.HasCap 37 4813098057728 ∧ AffineCapSetBounds.simultaneousBound 37 < 4813098057728",
+      "AffineCapSetBounds.simultaneousBound_growth": "(∀ {n : ℕ},\n    159 ≤ n → 5513 ^ n < 2500 ^ n * AffineCapSetBounds.simultaneousBound n) ∧\n  2500 ^ 158 * AffineCapSetBounds.simultaneousBound 158 < 5513 ^ 158",
+      "AffineCapSetBounds.beats_secant_products": "∀ {n : ℕ},\n  n ∈ AffineCapSetBounds.earlyGains ∨ 135 ≤ n →\n    ∃ S,\n      AffineCapSetBounds.IsCapSet S ∧\n        S.card = AffineCapSetBounds.simultaneousBound n ∧\n          ∀ (dims : List (Fin 22)),\n            AffineCapSetBounds.productDim dims = n →\n              AffineCapSetBounds.tableProduct AffineCapSetBounds.secantTable dims < S.card",
+      "AffineCapSetBounds.last_secant_product_exception": "∃ dims,\n  AffineCapSetBounds.productDim dims = 134 ∧\n    AffineCapSetBounds.simultaneousBound 134 < AffineCapSetBounds.tableProduct AffineCapSetBounds.secantTable dims",
+      "AffineCapSetBounds.hillCap_isCapSet_and_card": "AffineCapSetBounds.IsCapSet AffineCapSetBounds.hillCap ∧\n  AffineCapSetBounds.hillCap.card = 112",
+      "AffineCapSetBounds.hillCap_affine_reflectionLift_le_512": "∀\n  {L : AffineCapSetBounds.TernarySpace 6 → AffineCapSetBounds.TernarySpace 6},\n  L 0 = 0 →\n    (∀ (x y : AffineCapSetBounds.TernarySpace 6), L (x + y) = L x + L y) →\n      ∀ {b u v : AffineCapSetBounds.TernarySpace 6} {d₁ d₂ : ZMod 3},\n        Set.InjOn (fun x => L x + b) ↑AffineCapSetBounds.hillCap →\n          Finset.image (fun x => L x + b) AffineCapSetBounds.hillCap = AffineCapSetBounds.hillCap →\n            u ≠ 0 →\n              (∀ (c : ZMod 3), v ≠ fun i => c * u i) →\n                (∀ (x : AffineCapSetBounds.TernarySpace 6),\n                    L x + b = x → AffineCapSetBounds.dot6 u x = d₁ ∧ AffineCapSetBounds.dot6 v x = d₂) →\n                  b = 0 ∧\n                    4 * (AffineCapSetBounds.hillCap.card + {x ∈ AffineCapSetBounds.hillCap | L x + b = x}.card) ≤ 512"
+    },
+    "map_sha256": "06fd0250f128c15c4c1687b3570788d98854409113b1970127f88a0a09e66407",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 418,
+      "edges": 2295,
+      "external_refs": 747,
+      "modules": 16
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 60,
+      "build_s": 136
+    },
+    "external": {
+      "Init.Prelude": 148,
+      "Mathlib.Algebra": 145,
+      "Init.Data": 144,
+      "Mathlib.Data": 111,
+      "Mathlib.Tactic": 48,
+      "Init.Omega": 45,
+      "Init.Core": 32,
+      "Init.SimpLemmas": 30,
+      "Mathlib.Order": 21,
+      "Mathlib.Basic": 8,
+      "Mathlib.Logic": 7,
+      "Init.PropLemmas": 4,
+      "Init.Classical": 2,
+      "Batteries.Data": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797305277580,
+  "done_at": 1797314718507,
+  "title": "Explicit lower bounds for affine and projective ternary cap sets",
+  "about": "Constructs explicit affine cap sets in AG(d, 3) and projective caps in PG(d-1, 3), proves a simultaneous-substitution lower-bound family beating secant products, and proves a reflection-lift obstruction for Hill's 112-cap.",
+  "progress": "{\"files\":9067,\"at\":1797314637542,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DiagonalRamsey.forcesMono_iff_simpleGraph",
+    "DiagonalRamsey.diagonalRamseyNumber_isLeast",
+    "DiagonalRamsey.diagonalRamseyNumber_one",
+    "DiagonalRamsey.diagonalRamseyNumber_two",
+    "DiagonalRamsey.diagonalRamseyNumber_three",
+    "DiagonalRamsey.diagonal_ramsey",
+    "DiagonalRamsey.ramsey_two_edge_colours",
+    "DiagonalRamsey.diagonalRamseyNumber_le_floor",
+    "DiagonalRamsey.diagonalRamseyNumber_growth_rate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
