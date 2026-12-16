@@ -1,0 +1,6 @@
+name = "stembridge_codes"
+defaultTargets = ["Stembridge"]
+
+[[lean_lib]]
+name = "Stembridge"
+roots = ["Build", "Bundle", "Cancel", "Circle", "Circuit", "Consequences", "Decor", "Distribution", "Finite", "Gaps", "Liao", "Major", "Marks", "Masks", "Mirror", "Natural", "Padding", "Paint", "Reroot", "Roll", "Shift", "Stembridge", "Swap", "Switch", "Tick", "Trail", "Wire"]

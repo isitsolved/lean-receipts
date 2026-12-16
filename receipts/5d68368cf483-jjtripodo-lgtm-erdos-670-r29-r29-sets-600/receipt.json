@@ -1,0 +1,76 @@
+{
+  "id": "5d68368cf483",
+  "repo": "jjtripodo-lgtm/erdos-670-r29",
+  "commit_sha": "eeed1e5066a1828904806303b4a54a7583e19cc3",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "Erdos670.r29_sets_600"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 61,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Erdos670.r29_sets_600": "∀ (N : ℕ),\n  ∃ n, N ≤ n ∧ 600 ≤ n ∧ ∃ A, A.card = n ∧ Erdos670.HasSeparatedDistances A ∧ Metric.diam ↑A < 499 / 500 * ↑n ^ 2"
+    },
+    "map_sha256": "574253b901e068f3cd3fe189a1f770f6b56b299c32355f03c2728452d6c50eb5",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+    "counts": {
+      "project_decls": 184,
+      "edges": 546,
+      "external_refs": 1225,
+      "modules": 39
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 89,
+      "build_s": 102
+    },
+    "external": {
+      "Mathlib.Algebra": 341,
+      "Mathlib.Tactic": 183,
+      "Mathlib.Data": 135,
+      "Init.Prelude": 127,
+      "Mathlib.Analysis": 100,
+      "Init.Data": 76,
+      "Mathlib.Basic": 48,
+      "Init.Omega": 45,
+      "Mathlib.LinearAlgebra": 41,
+      "Mathlib.Order": 41,
+      "Mathlib.Topology": 31,
+      "Init.Core": 24,
+      "Init.SimpLemmas": 18,
+      "Mathlib.Logic": 6,
+      "Batteries.Logic": 2,
+      "Init.ByCases": 2,
+      "Init.Classical": 2,
+      "Init.SizeOf": 2,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797360058657,
+  "done_at": 1797360262964,
+  "title": "Separated distances in dimension 29 for Erdős 670",
+  "about": "John Tripodo’s AI-assisted Lean development. Arbitrarily large sets with separated distances in dimension 29 and diameter below 499/500 times the square of the cardinality.",
+  "progress": "{\"files\":8963,\"at\":1797360189187,\"prev\":null}",
+  "handle": "jjtripodo-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

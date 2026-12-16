@@ -1,0 +1,24 @@
+{
+  "modules": [
+    "Marks"
+  ],
+  "theorems": [
+    "Marks.sharp",
+    "Marks.distinct",
+    "Marks.levels",
+    "Marks.noFour",
+    "Marks.atEnd",
+    "Marks.earliest",
+    "Marks.second",
+    "Marks.thirdIff",
+    "Marks.maximal",
+    "Marks.hull",
+    "Marks.balance",
+    "Marks.boundary",
+    "Marks.conserve",
+    "Marks.forward",
+    "Marks.rayBound"
+  ],
+  "title": "Two or three minimal spanning intervals per Poisson cluster in power contamination on tall strips",
+  "about": "The deterministic two-or-three frontier theorem under explicit finite table hypotheses, interval hull inequalities, Boolean inclusion-exclusion, rational boundary cancellation, telescoping and addition of lower bounds. The grid reduction and asymptotic probability analysis are in the paper."
+}

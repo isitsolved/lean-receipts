@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Stembridge",
+  "theorem_names": [
+    "Orbit.question1",
+    "Orbit.recover",
+    "Orbit.onto",
+    "Orbit.statistics",
+    "Orbit.major",
+    "Orbit.equivariant",
+    "Orbit.leftConvention",
+    "Orbit.obstruction",
+    "Orbit.smallSize",
+    "Orbit.question2",
+    "Orbit.extended_inverse",
+    "Orbit.decorated_profile",
+    "Orbit.q_eulerian",
+    "Orbit.q_binomial",
+    "Orbit.qsym",
+    "Orbit.extended_qsym"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

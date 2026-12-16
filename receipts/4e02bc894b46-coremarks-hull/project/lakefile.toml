@@ -1,0 +1,5 @@
+name = "coremarks"
+defaultTargets = ["Marks"]
+[[lean_lib]]
+name = "Marks"
+roots = ["Marks"]

@@ -1,0 +1,97 @@
+{
+  "id": "4e02bc894b46",
+  "repo": "zip:coremarks.zip",
+  "commit_sha": "832cc29120dc2f329db814613bfd6e50923425fc867d3620fcf8d6e17dbb592f",
+  "subdir": ".",
+  "modules": [
+    "Marks"
+  ],
+  "theorems": [
+    "Marks.hull",
+    "Marks.sharp",
+    "Marks.distinct",
+    "Marks.levels",
+    "Marks.noFour",
+    "Marks.atEnd",
+    "Marks.earliest",
+    "Marks.second",
+    "Marks.thirdIff",
+    "Marks.maximal",
+    "Marks.forward",
+    "Marks.balance",
+    "Marks.boundary",
+    "Marks.conserve",
+    "Marks.rayBound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Marks.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Marks.hull": "∀ {a b i j k l : Nat}, a < i → j < b → a < k → l < b → a < min i k ∧ max j l < b",
+      "Marks.sharp": "∀ {P : Marks.Test} {s t c d : Nat},\n  Marks.Table P s t c d → ∀ {i j : Nat}, Marks.MinPair P i j → i = Marks.demand s t c d j",
+      "Marks.distinct": "∀ (P : Marks.Test) {x y i j : Nat}, Marks.MinPair P x i → Marks.MinPair P y j → i < j → y < x",
+      "Marks.levels": "∀ {P : Marks.Test} {s t c d : Nat},\n  Marks.Table P s t c d → ∀ {i j : Nat}, Marks.MinPair P i j → i = 1 ∨ i = c ∨ i = d",
+      "Marks.noFour": "∀ {P : Marks.Test} {s t c d : Nat},\n  Marks.Table P s t c d →\n    ∀ {w x y z i j k l : Nat},\n      Marks.MinPair P w i →\n        Marks.MinPair P x j → Marks.MinPair P y k → Marks.MinPair P z l → i < j → j < k → k < l → False",
+      "Marks.atEnd": "∀ {P : Marks.Test} {s t c d : Nat}, Marks.Table P s t c d → Marks.MinPair P 1 t",
+      "Marks.earliest": "∀ (P : Marks.Test) {x j : Nat}, P x j → ∃ k, k ≤ j ∧ P x k ∧ ∀ (l : Nat), l < k → ¬P x l",
+      "Marks.second": "∀ {P : Marks.Test} {s t c d : Nat}, Marks.Table P s t c d → ∃ j, j < t ∧ Marks.MinPair P c j",
+      "Marks.thirdIff": "∀ {P : Marks.Test} {s t c d : Nat},\n  Marks.Table P s t c d → (Marks.Three P ↔ c < d ∧ 0 < s ∧ P d (s - 1))",
+      "Marks.maximal": "∀ (l r a b : Prop) [inst : Decidable l] [inst_1 : Decidable r] [inst_2 : Decidable a]\n  [inst_3 : Decidable b],\n  1 - Marks.bit (l ∧ ¬a) - Marks.bit (r ∧ ¬b) + Marks.bit (l ∧ r ∧ ¬a ∧ ¬b) = Marks.bit ((l → a) ∧ (r → b))",
+      "Marks.forward": "∀ (r x y z w : Rat),\n  4 * r * (x + y) - (2 * x + 2 * y + 4 * y + 2 * y + 4 * z + 2 * w) = (4 * r - 2) * x + (4 * r - 8) * y - 4 * z - 2 * w",
+      "Marks.balance": "∀ (r x y z w v p A B C D : Rat),\n  r * r * p = (4 * r + 2) * A + 4 * r * B - 4 * C - 2 * D →\n    Marks.flux (r - 1) y z w v p A B C - Marks.flux r x y z w A B C D =\n      p * ((4 * r - 2) * y + (4 * r - 8) * z - 4 * w - 2 * v - r * r * x)",
+      "Marks.boundary": "∀ (A B C D : Rat), Marks.flux 0 1 0 0 0 A B C D = 2 * (A - 2 * C - D)",
+      "Marks.conserve": "∀ (F p : Nat → Rat),\n  (∀ (i : Nat), F i - F (i + 1) = p (i + 1)) →\n    ∀ (n : Nat), (List.map (fun i => p (i + 1)) (List.range n)).sum = F 0 - F n",
+      "Marks.rayBound": "∀ (v : List (Rat × Rat)) (lo : Rat),\n  (∀ (x : Rat × Rat), x ∈ v → lo * x.snd ≤ x.fst) → lo * (List.map Prod.snd v).sum ≤ (List.map Prod.fst v).sum"
+    },
+    "map_sha256": "4838f0e3735204b08694698c56e8213b584a80bdd2d900021525a433d281f858",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 23,
+      "edges": 60,
+      "external_refs": 257,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 4
+    },
+    "external": {
+      "Init.Prelude": 73,
+      "Init.Data": 58,
+      "Init.Grind": 51,
+      "Init.Omega": 38,
+      "Init.SimpLemmas": 16,
+      "Init.Core": 15,
+      "Init.Classical": 2,
+      "Init.GrindInstances": 2,
+      "Init.PropLemmas": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797340911155,
+  "done_at": 1797340953884,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

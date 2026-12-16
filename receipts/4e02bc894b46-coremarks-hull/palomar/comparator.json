@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Marks",
+  "theorem_names": [
+    "Marks.hull",
+    "Marks.sharp",
+    "Marks.distinct",
+    "Marks.levels",
+    "Marks.noFour",
+    "Marks.atEnd",
+    "Marks.earliest",
+    "Marks.second",
+    "Marks.thirdIff",
+    "Marks.maximal",
+    "Marks.forward",
+    "Marks.balance",
+    "Marks.boundary",
+    "Marks.conserve",
+    "Marks.rayBound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
