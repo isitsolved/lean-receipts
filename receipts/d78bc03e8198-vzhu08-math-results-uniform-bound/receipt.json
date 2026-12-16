@@ -1,0 +1,76 @@
+{
+  "id": "d78bc03e8198",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5d8dbdf17d49d71e7a2cd5e1e4fdfb9db8d824d2",
+  "subdir": "results/eulerian-orientations",
+  "modules": [
+    "CircuitDescent",
+    "CircuitChecks"
+  ],
+  "theorems": [
+    "CircuitDescent.uniform_bound",
+    "CircuitBessel.ratio_antitone",
+    "CircuitDisk.contract"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "CircuitChecks.lean",
+        "CircuitDescent.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "CircuitDescent.uniform_bound": "∀ (F : ℕ → ℝ),\n  (∀ (n : ℕ), 0 < F n) →\n    ∀ (N : ℕ) (C : ℝ),\n      0 ≤ C →\n        (∀ n > N, ∃ t < n, 1 < t ∧ t ^ 5 ≤ n ^ 4 ∧ F t * Real.exp (-(C / Real.log ↑n)) ≤ F n) →\n          ∃ c > 0, ∀ (n : ℕ), c ≤ F n",
+      "CircuitBessel.ratio_antitone": "∀ (f f₁ f₂ g g₁ g₂ : ℝ → ℝ),\n  (∀ (x : ℝ), HasDerivAt f (f₁ x) x) →\n    (∀ (x : ℝ), HasDerivAt f₁ (f₂ x) x) →\n      (∀ (x : ℝ), HasDerivAt g (g₁ x) x) →\n        (∀ (x : ℝ), HasDerivAt g₁ (g₂ x) x) →\n          (∀ x ≥ 0, 0 < g x) →\n            (∀ x > 0, f₁ x + x * f₂ x ≤ x * f x) →\n              (∀ x > 0, g₁ x + x * g₂ x = x * g x) → AntitoneOn (fun x => f x / g x) (Set.Ici 0)",
+      "CircuitDisk.contract": "∀ (a b c d : ℂ),\n  (∀ (u v : ℂ), ‖u‖ < 1 → ‖v‖ < 1 → a + b * u + c * v + d * u * v ≠ 0) → ∀ (z : ℂ), ‖z‖ < 1 → a + d * z ≠ 0"
+    },
+    "map_sha256": "05646390b1d2268a33071dfe8132c33f16cd5deaa9510dc94fe431186603c81f",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 4,
+      "edges": 3,
+      "external_refs": 478,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 46,
+      "build_s": 8
+    },
+    "external": {
+      "Mathlib.Algebra": 138,
+      "Mathlib.Analysis": 73,
+      "Mathlib.Tactic": 72,
+      "Init.Prelude": 56,
+      "Mathlib.Basic": 53,
+      "Mathlib.Order": 32,
+      "Mathlib.Data": 27,
+      "Init.Core": 10,
+      "Init.Data": 8,
+      "Mathlib.Topology": 8,
+      "Init.SimpLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797421443522,
+  "done_at": 1797422251043,
+  "title": "Auxiliary descent and analytic lemmas for Eulerian orientations",
+  "about": "Only the descent, ratio and disk estimates are submitted here. The orientation bound is a separate written argument. Research directed by Vincent Zhu with OpenAI Codex.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,109 @@
+{
+  "id": "6d38490eed68",
+  "repo": "zip:NecklaceProof.zip",
+  "commit_sha": "028837037ef0b701f1fc82fa3d35b4ae353db96c6abc49e5bf851a24189b6b2c",
+  "subdir": ".",
+  "modules": [
+    "NecklaceProof"
+  ],
+  "theorems": [
+    "Circular.spectrum",
+    "Circular.burnside",
+    "Circular.cycle_count",
+    "Circular.block_coeff",
+    "Circular.formula",
+    "Circular.short_case",
+    "Circular.coprime_case",
+    "Circular.at_boundary",
+    "Circular.decision",
+    "Circular.exact_listing",
+    "Circular.finite_table",
+    "Circular.all_residues",
+    "Circular.at6",
+    "Circular.at666",
+    "Circular.at5061",
+    "Circular.counterexample"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "NecklaceProof.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Circular.spectrum": "∀ {n : ℕ} [inst : NeZero n] (q : ℕ) (x : ZMod n),\n  Circular.spectral q x * Circular.lin x Polynomial.X = Circular.lin (x * ↑q) (Polynomial.X ^ q)",
+      "Circular.burnside": "∀ {n : ℕ} [inst : NeZero n] (q k : ℕ) (r : ZMod n),\n  ↑n * ↑(Circular.necklaces q k r) = ∑ t, Circular.chi (t * -r) * ↑(Circular.fixed q k t)",
+      "Circular.cycle_count": "∀ {n : ℕ} [inst : NeZero n] (q k : ℕ) (x : ZMod n),\n  ↑(Circular.fixed q k x) = (Circular.cycles q x).coeff k",
+      "Circular.block_coeff": "∀ {n : ℕ} [inst : NeZero n] {q k : ℕ},\n  0 < q →\n    ∀ (x : ZMod n),\n      (Circular.cycles q x - Circular.spectral q x).coeff k =\n        if addOrderOf x ∣ k then ↑(Circular.block n k q (addOrderOf x)) else 0",
+      "Circular.formula": "∀ {n : ℕ} [inst : NeZero n] {q : ℕ} (k : ℕ),\n  0 < q → ∀ (r : ZMod n), ↑n * (↑(Circular.necklaces q k r) - ↑(Circular.restricted q k r)) = Circular.arith n k q r.val",
+      "Circular.short_case": "∀ {n : ℕ} [inst : NeZero n] {q k : ℕ},\n  k < q → ∀ (r : ZMod n), Circular.necklaces q k r = Circular.restricted q k r",
+      "Circular.coprime_case": "∀ {n : ℕ} [inst : NeZero n] {q k : ℕ},\n  0 < q → ∀ (r : ZMod n), (n.gcd k).gcd q = 1 → Circular.necklaces q k r = Circular.restricted q k r",
+      "Circular.at_boundary": "∀ {n : ℕ} [inst : NeZero n] {q : ℕ},\n  0 < q → ∀ (r : ZMod n), Circular.necklaces q q r = Circular.restricted q q r ↔ n.gcd q = 1",
+      "Circular.decision": "∀ {n : ℕ} [inst : NeZero n] {q k : ℕ},\n  2 < q →\n    ∀ (r : ZMod n),\n      Circular.necklaces q k r = Circular.restricted q k r ↔\n        Polynomial.eval (↑(n / n.gcd k)) (Qary.poly (n.gcd k) k q (Circular.ram ((n.gcd k).gcd r.val))) = 0",
+      "Circular.exact_listing": "∀ {q k g e : ℕ},\n  0 < g →\n    g ∣ k →\n      2 < q →\n        q < k →\n          1 < g.gcd q →\n            ∃ a,\n              1 ≤ a ∧\n                a ≤ Qary.order g k q + 1 ∧\n                  0 < (Polynomial.eval (-↑a) (Qary.poly g k q (Circular.ram e))).natAbs ∧\n                    ∀ (n : ℕ) [inst : NeZero n] (r : ZMod n),\n                      n.gcd k = g →\n                        g.gcd r.val = e →\n                          (Circular.necklaces q k r = Circular.restricted q k r ↔\n                            n / g + a ∣ (Polynomial.eval (-↑a) (Qary.poly g k q (Circular.ram e))).natAbs ∧\n                              Polynomial.eval (↑(n / g)) (Qary.poly g k q (Circular.ram e)) = 0)",
+      "Circular.finite_table": "∀ {q k g e : ℕ},\n  0 < g →\n    g ∣ k →\n      2 < q →\n        q < k →\n          1 < g.gcd q →\n            ∃ T,\n              T.card ≤ (k - q) / (g.gcd q).minFac ∧\n                ∀ (n : ℕ) [inst : NeZero n] (r : ZMod n),\n                  n.gcd k = g → g.gcd r.val = e → (Circular.necklaces q k r = Circular.restricted q k r ↔ n ∈ T)",
+      "Circular.all_residues": "∀ {n : ℕ} [inst : NeZero n] {q k : ℕ},\n  0 < q →\n    ((∀ (r : ZMod n), Circular.necklaces q k r = Circular.restricted q k r) ↔\n      ∀ (d : ℕ), d ∣ n.gcd k → Circular.block n k q d = 0)",
+      "Circular.at6": "∀ (r : ZMod 6), Circular.necklaces 3 6 r = Circular.restricted 3 6 r ↔ 2 ∣ r.val",
+      "Circular.at666": "∀ (r : ZMod 666), Circular.necklaces 111 259 r = Circular.restricted 111 259 r",
+      "Circular.at5061": "∀ (r : ZMod 5061), Circular.necklaces 964 2169 r = Circular.restricted 964 2169 r",
+      "Circular.counterexample": "∃ n k q,\n  ∃ (x : NeZero n),\n    100 < k ∧\n      q < k ∧ 3 ≤ q ∧ k < n ∧ 1 < (n.gcd k).gcd q ∧ ∀ (r : ZMod n), Circular.necklaces q k r = Circular.restricted q k r"
+    },
+    "map_sha256": "beb516a5bfbe1726fd7a84c7a7e5fcfc6564810dcf6be4602adfe85344027590",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 163,
+      "edges": 649,
+      "external_refs": 1038,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 166,
+      "build_s": 34
+    },
+    "external": {
+      "Mathlib.Algebra": 381,
+      "Mathlib.Data": 177,
+      "Init.Data": 124,
+      "Init.Prelude": 124,
+      "Mathlib.Tactic": 55,
+      "Init.Omega": 45,
+      "Init.Core": 30,
+      "Mathlib.Order": 28,
+      "Init.SimpLemmas": 19,
+      "Mathlib.Analysis": 13,
+      "Mathlib.GroupTheory": 9,
+      "Mathlib.NumberTheory": 8,
+      "Mathlib.RingTheory": 7,
+      "Mathlib.Logic": 5,
+      "Init.Classical": 3,
+      "Init.PropLemmas": 3,
+      "Mathlib.Dynamics": 3,
+      "Init.ByCases": 2,
+      "Init.BinderNameHint": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797414058221,
+  "done_at": 1797414289463,
+  "title": "A finite arithmetic classification of equal counts for restricted multisets and q-ary necklaces",
+  "about": "From digit vectors and rotation orbits to a finite test for individual residues, with two all-residue counterexamples.",
+  "progress": "{\"files\":2,\"at\":1797414204820,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

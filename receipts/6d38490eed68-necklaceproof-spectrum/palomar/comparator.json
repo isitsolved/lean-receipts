@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "NecklaceProof",
+  "theorem_names": [
+    "Circular.spectrum",
+    "Circular.burnside",
+    "Circular.cycle_count",
+    "Circular.block_coeff",
+    "Circular.formula",
+    "Circular.short_case",
+    "Circular.coprime_case",
+    "Circular.at_boundary",
+    "Circular.decision",
+    "Circular.exact_listing",
+    "Circular.finite_table",
+    "Circular.all_residues",
+    "Circular.at6",
+    "Circular.at666",
+    "Circular.at5061",
+    "Circular.counterexample"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "5ab825a904c0",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5d8dbdf17d49d71e7a2cd5e1e4fdfb9db8d824d2",
+  "subdir": "results/transducer-atoms/proof",
+  "modules": [
+    "Atoms"
+  ],
+  "theorems": [
+    "Atoms.continuum_noncomputable_atoms"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 1,
+      "without_module": [
+        "Atoms.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Atoms.continuum_noncomputable_atoms": "∃ R,\n  Cardinal.mk ↑R = Cardinal.continuum ∧\n    (∀ x ∈ R, Atoms.Atom x ∧ ¬Computable x) ∧ ∀ x ∈ R, ∀ y ∈ R, x ≠ y → ¬Atoms.Maps x y"
+    },
+    "map_sha256": "599ce8e80771e84482abda7d5a74237c2ace0335dc27db79587550620c999ad3",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 78,
+      "edges": 418,
+      "external_refs": 393,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 55,
+      "build_s": 16
+    },
+    "external": {
+      "Init.Prelude": 110,
+      "Init.Data": 59,
+      "Mathlib.Order": 34,
+      "Init.Core": 29,
+      "Init.Omega": 29,
+      "Mathlib.Data": 28,
+      "Mathlib.Algebra": 26,
+      "Mathlib.SetTheory": 26,
+      "Mathlib.Basic": 16,
+      "Init.SimpLemmas": 11,
+      "Mathlib.Logic": 8,
+      "Init.Classical": 6,
+      "Mathlib.Computability": 6,
+      "Init.GetElem": 3,
+      "Batteries.Tactic": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797421365934,
+  "done_at": 1797421469904,
+  "title": "Continuum many noncomputable atoms in the transducer degrees",
+  "about": "A continuum of pairwise incomparable noncomputable atoms for finite-state transduction. Research directed by Vincent Zhu with OpenAI Codex.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CircuitDescent",
+  "theorem_names": [
+    "CircuitDescent.uniform_bound",
+    "CircuitBessel.ratio_antitone",
+    "CircuitDisk.contract"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

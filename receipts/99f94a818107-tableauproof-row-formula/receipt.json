@@ -1,0 +1,110 @@
+{
+  "id": "99f94a818107",
+  "repo": "zip:TableauProof.zip",
+  "commit_sha": "209d972295460d0602ed61510e1ac1560b2e26288d572b27377810cb8d8c847a",
+  "subdir": ".",
+  "modules": [
+    "TableauProof"
+  ],
+  "theorems": [
+    "Young.row_formula",
+    "Young.compare_row",
+    "Super.affine",
+    "Super.transfer",
+    "Foata.transports",
+    "Foata.encode",
+    "Foata.bag_equal",
+    "Walks.reflection",
+    "Walks.sufficient",
+    "Two.line_formula",
+    "Two.line_iff",
+    "Two.diff",
+    "Two.necessary",
+    "Two.classification",
+    "Two.match_iff",
+    "Two.affine_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "TableauProof.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Young.row_formula": "∀ {n : ℕ} [inst : NeZero n] (m : ℕ) (u : ZMod n),\n  ↑n * ↑(Young.row m u) = ∑ d ∈ (n.gcd m).divisors, Circular.ram u.val d * ↑((n / d).choose (m / d))",
+      "Young.compare_row": "∀ {n : ℕ} [inst : NeZero n] {m h : ℕ},\n  0 < m →\n    m < n →\n      ∀ (r s : ZMod n),\n        h ∣ n.gcd m →\n          ¬h ∣ r.val →\n            h ∣ s.val → (∀ (i : ℕ), i ∣ n.gcd m → i < h → (i ∣ r.val ↔ i ∣ s.val)) → Young.row m r < Young.row m s",
+      "Super.affine": "∀ (l : List ℕ) (u w : ℤ),\n  u - 1 = 2 * w →\n    (∀ a ∈ l, 0 < a) →\n      Super.Good u l.sum →\n        ∀ (v : ℤ),\n          ↑(Super.common l) ∣ v → ∃ f, ∀ (x : Super.Code l), ↑l.sum ∣ Super.inv l (f x) - (u * Super.inv l x + v)",
+      "Super.transfer": "∀ (l b b' : List ℕ) (r s : ℤ) (d : ℕ),\n  0 < l.sum →\n    (∀ a ∈ l, 0 < a) →\n      0 < d →\n        d ∣ l.sum →\n          Super.common l ∣ d →\n            (∀ a ∈ b, a ∈ l) →\n              (∀ a ∈ b', a ∈ l) →\n                Super.key d b.sum r = Super.key d b'.sum s →\n                  Nonempty (Super.fibre l (Super.off b) r ≃ Super.fibre l (Super.off b') s)",
+      "Foata.transports": "∀ (s : List Foata.Letter), Foata.inv (Foata.foata s) = Foata.maj s",
+      "Foata.encode": "∀ (w : List Foata.Letter),\n  ∃ l b,\n    l.sum = w.length ∧\n      b.sum = Foata.neg w ∧\n        (∀ a ∈ l, 0 < a) ∧\n          (∀ a ∈ b, a ∈ l) ∧ ∃ e, ∀ (v : Foata.Bag w), ↑(Foata.inv ↑v) = Super.inv l (e v) + Super.off b",
+      "Foata.bag_equal": "∀ (w : List Foata.Letter) (n : ℕ),\n  w.length = n →\n    0 < n →\n      ∀ (r s : ℤ),\n        Super.key (n.gcd (Foata.neg w)) (Foata.neg w) r = Super.key (n.gcd (Foata.neg w)) (Foata.neg w) s →\n          ∑ v ∈ Foata.words w, Foata.hit n r (Foata.maj v) = ∑ v ∈ Foata.words w, Foata.hit n s (Foata.maj v)",
+      "Walks.reflection": "∀ (h : ℕ) (W : Walks.Level → Walks.Data → ℤ),\n  (∀ (i : ℕ), i + 1 < h → Walks.Anti W i) →\n    ∀ (n : ℕ),\n      (∑ w ∈ Walks.pool h n, if Walks.ballot h w then W (Walks.lev w) (Walks.info w) else 0) =\n        ∑ w ∈ Walks.pool h n, W (Walks.lev w) (Walks.info w)",
+      "Walks.sufficient": "∀ (h : ℕ) {n m j : ℕ} [NeZero n],\n  m ≤ n →\n    j = m ∨ j = n - m →\n      ∀ (r s : ℤ),\n        Super.key (n.gcd m) m r = Super.key (n.gcd m) j s →\n          ∀ (t : Fin h → ℤ), StrictAnti t → Walks.count h n t m r = Walks.count h n t j s",
+      "Two.line_formula": "∀ {n : ℕ} [inst : NeZero n] {m : ℕ},\n  m ≤ n → ∀ (r : ℤ), Walks.count 1 n (fun x => ↑n) m r = ↑(Young.row m ↑(r - Super.tri m))",
+      "Two.line_iff": "∀ {n : ℕ} [NeZero n] {m j : ℕ},\n  0 < m →\n    m < n →\n      j = m ∨ j = n - m →\n        ∀ (r s : ℤ),\n          Walks.count 1 n (fun x => ↑n) m r = Walks.count 1 n (fun x => ↑n) j s ↔\n            Super.key (n.gcd m) m r = Super.key (n.gcd m) j s",
+      "Two.diff": "∀ {n : ℕ} [inst : NeZero n],\n  ∀ a < n,\n    ∀ (r : ℤ),\n      (∑ w ∈ Walks.pool 2 n,\n          if Walks.ballot 2 w then\n            (if Walks.lev w 1 = ↑a then Walks.weight n 0 r (Walks.info w) else 0) -\n              if Walks.lev w 0 = ↑a then Walks.weight n 0 r (Walks.info w) else 0\n          else 0) =\n        ↑(Young.row (a + 1) ↑r) - ↑(Young.row a ↑r)",
+      "Two.necessary": "∀ {n : ℕ} [NeZero n] {m j : ℕ},\n  m ≤ n →\n    j = m ∨ j = n - m →\n      ∀ (r s : ℤ), Two.profile 1 n m r j s → Two.profile 2 n m r j s → Super.key (n.gcd m) m r = Super.key (n.gcd m) j s",
+      "Two.classification": "∀ {n : ℕ} [NeZero n] {m j : ℕ},\n  m ≤ n →\n    j = m ∨ j = n - m →\n      ∀ (r s : ℤ),\n        (Super.key (n.gcd m) m r = Super.key (n.gcd m) j s ↔ ∀ (h : ℕ), Two.profile h n m r j s) ∧\n          ((∀ (h : ℕ), Two.profile h n m r j s) ↔ Two.profile 1 n m r j s ∧ Two.profile 2 n m r j s)",
+      "Two.match_iff": "∀ {n : ℕ} [NeZero n] {m j : ℕ},\n  m ≤ n →\n    j = m ∨ j = n - m →\n      ∀ (r s : ℤ),\n        Super.key (n.gcd m) m r = Super.key (n.gcd m) j s ↔\n          ∀ (h : ℕ) (t : Fin h → ℤ), StrictAnti t → Nonempty (Two.Tableaux h n t m ↑r ≃ Two.Tableaux h n t j ↑s)",
+      "Two.affine_iff": "∀ {n : ℕ} [NeZero n] {m j : ℕ},\n  m ≤ n →\n    j = m ∨ j = n - m → ∀ (u B : ℤ), IsUnit ↑u → (Two.moves n m j u B ↔ ↑(n.gcd m) ∣ u * Super.tri m + B - Super.tri j)"
+    },
+    "map_sha256": "8fe74e3163c65a130b5332cfc3b0eb6a12840dcc6820527565a8d99fdffcf197",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 232,
+      "edges": 1002,
+      "external_refs": 1382,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 115,
+      "build_s": 32
+    },
+    "external": {
+      "Mathlib.Algebra": 409,
+      "Mathlib.Data": 235,
+      "Init.Data": 223,
+      "Init.Prelude": 157,
+      "Mathlib.Tactic": 68,
+      "Init.Core": 58,
+      "Init.Omega": 48,
+      "Init.SimpLemmas": 46,
+      "Mathlib.Order": 40,
+      "Mathlib.Logic": 31,
+      "Init.PropLemmas": 14,
+      "Mathlib.Analysis": 14,
+      "Mathlib.GroupTheory": 11,
+      "Mathlib.RingTheory": 8,
+      "Mathlib.NumberTheory": 7,
+      "Init.Classical": 6,
+      "Init.ByCases": 3,
+      "Batteries.Logic": 1,
+      "Batteries.Tactic": 1,
+      "Init.Ext": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797414406144,
+  "done_at": 1797414563509,
+  "title": "Reversible residue maps for the major index of ordinary and signed standard tableaux",
+  "about": "From signed tableaux in ballot-word form to the affine criterion, the complete gcd classification and tests using at most two rows.",
+  "progress": "{\"files\":8713,\"at\":1797414532023,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.YoungRuns1a.Proofs",
+  "theorem_names": [
+    "YoungRuns1a.kauers_zeilberger_conjecture_1a"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

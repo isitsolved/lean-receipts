@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "TableauProof",
+  "theorem_names": [
+    "Young.row_formula",
+    "Young.compare_row",
+    "Super.affine",
+    "Super.transfer",
+    "Foata.transports",
+    "Foata.encode",
+    "Foata.bag_equal",
+    "Walks.reflection",
+    "Walks.sufficient",
+    "Two.line_formula",
+    "Two.line_iff",
+    "Two.diff",
+    "Two.necessary",
+    "Two.classification",
+    "Two.match_iff",
+    "Two.affine_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

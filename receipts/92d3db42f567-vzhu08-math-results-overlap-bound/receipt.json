@@ -1,0 +1,78 @@
+{
+  "id": "92d3db42f567",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5d8dbdf17d49d71e7a2cd5e1e4fdfb9db8d824d2",
+  "subdir": "results/graph-alignment",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "AnchorTree.overlap_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Gap.lean",
+        "AstraLive/GapModel.lean",
+        "AstraLive/Label.lean",
+        "AstraLive/LabelModel.lean",
+        "AstraLive/Merge.lean",
+        "AstraLive/MergeModel.lean",
+        "AstraLive/Model.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Trim.lean",
+        "AstraLive/TrimModel.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "AnchorTree.overlap_bound": "∀ {I : Type u_1} [inst : Fintype I] (x α β δ η : ℝ) (w : I → I → ℝ) (b : I → ℝ)\n  (S T : Finset I) (a e₁ e₂ : ℝ),\n  0 ≤ x →\n    1 / 2 < α →\n      α < 1 →\n        β = 2 * α - 1 →\n          β * (1 + x) ≤ 1 - δ →\n            0 ≤ δ →\n              0 < η →\n                η ≤ 1 →\n                  (∀ (i j : I), 0 ≤ w i j) →\n                    (∀ (i : I), ∑ j, w i j ≤ 1) →\n                      (∀ (U : Finset I), U.Nonempty → AnchorTree.h w U ≤ AnchorTree.v U - 1) →\n                        (∀ (i : I), 0 ≤ b i) →\n                          (∀ (i : I), b i ≤ 1 - η) →\n                            0 ≤ a →\n                              0 ≤ e₁ →\n                                0 ≤ e₂ →\n                                  1 ≤ e₁ + e₂ →\n                                    e₁ ≤ AnchorTree.h w S + a →\n                                      e₁ ≤ AnchorTree.h w S + ∑ i ∈ S, AnchorTree.r x w b i →\n                                        e₂ ≤ AnchorTree.h w T + a →\n                                          e₂ ≤ AnchorTree.h w T + ∑ i ∈ T, AnchorTree.r x w b i →\n                                            AnchorTree.v S + AnchorTree.v T + a - α * (e₁ + e₂) ≥\n                                              1 + min (1 - α) (δ + β * η)"
+    },
+    "map_sha256": "bb7bfaf54c9da1ca9d6ccf8ff4497d08144cdd24930bfa1bb57e0720df31c16e",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 5,
+      "edges": 7,
+      "external_refs": 287,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 47,
+      "build_s": 7
+    },
+    "external": {
+      "Mathlib.Algebra": 92,
+      "Mathlib.Tactic": 63,
+      "Init.Prelude": 52,
+      "Mathlib.Basic": 28,
+      "Mathlib.Data": 23,
+      "Mathlib.Order": 15,
+      "Init.Data": 8,
+      "Init.Core": 4,
+      "Init.SimpLemmas": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797421438753,
+  "done_at": 1797422193159,
+  "title": "A finite overlap bound used in random graph alignment",
+  "about": "This checks a deterministic weighted forest lemma only. The probabilistic algorithm guarantee is a separate written argument by the project directed by Vincent Zhu with OpenAI Codex.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
