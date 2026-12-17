@@ -1,0 +1,77 @@
+{
+  "id": "8cb5c5e1c523",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "d530c2cce84dd47df34b4c71b99da02811826136",
+  "subdir": "results/subdiagonal-radius",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Subdiag.chain_shift",
+    "Subdiag.power_vanishes"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "AstraLive/Defs.lean",
+        "AstraLive/Shift.lean",
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Subdiag.chain_shift": "∀ {R : Type u_1} [inst : Ring R] [inst_1 : StarRing R] (n : ℕ) (p : R) (v : ℕ → R),\n  (∀ i ≤ n, v i * p = v i) →\n    (∀ i ≤ n, ∀ j ≤ n, star (v i) * v j = if i = j then p else 0) →\n      v n ≠ 0 →\n        have S := ∑ i ∈ Finset.range n, v (i + 1) * star (v i);\n        S * star S * S = S ∧ (∀ i ≤ n, S ^ i * v 0 = v i) ∧ S ^ n ≠ 0 ∧ S ^ (n + 1) = 0",
+      "Subdiag.power_vanishes": "∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : NormedSpace ℝ H] (X : H → H) (m : ℕ),\n  ∀ c < 1,\n    (∀ (r : ℝ),\n        1 ≤ r →\n          ∃ B Y,\n            (∀ (x : H), Y (B x) = r • B (X x)) ∧\n              (∀ (x : H), ‖B x‖ ^ 2 = ‖x‖ ^ 2 + ‖Y (B x)‖ ^ 2) ∧ ∀ (z : H), ‖(⇑Y)^[m] z‖ ^ 2 ≤ c * ‖z‖ ^ 2) →\n      ∀ (x : H), X^[m] x = 0"
+    },
+    "map_sha256": "fa9f6c206570a49f7fe32ef7f8270f3d1806a82cf3a788ec45bcb0cf33b717cf",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 326,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 84,
+      "build_s": 15
+    },
+    "external": {
+      "Mathlib.Algebra": 144,
+      "Init.Prelude": 42,
+      "Mathlib.Tactic": 42,
+      "Mathlib.Basic": 32,
+      "Mathlib.Analysis": 16,
+      "Mathlib.Order": 16,
+      "Init.Core": 11,
+      "Mathlib.Data": 9,
+      "Init.Data": 8,
+      "Init.SimpLemmas": 2,
+      "Mathlib.Logic": 2,
+      "Init.Classical": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797536458815,
+  "done_at": 1797536601720,
+  "title": "Pokhriyal Question 6.6 — Lean verification",
+  "about": "Exact numerical radius for every semifinite subdiagonal algebra with trace-preserving expectation, including type II. Lean checks the partial isometry and orbit calculation and the uniform scaling obstruction. The corner, tracial, spectral and numerical-radius arguments are written. Vincent Zhu directed the research. OpenAI Codex developed the argument and Lean formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
