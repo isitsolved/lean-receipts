@@ -1,0 +1,34 @@
+{
+  "id": "eb88d21f0f99",
+  "repo": "zip:erdos-963-64-127.zip",
+  "commit_sha": "aeffcdeacae08e45e9b6b80b83c962be4b6efffe1bdf535dee30825fa3a001c8",
+  "subdir": ".",
+  "modules": [
+    "Erdos963_64_127",
+    "Referee"
+  ],
+  "theorems": [
+    "Erdos963.Erdos963_ge64",
+    "Erdos963.Erdos963_64_127",
+    "referee963"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "[18 repeated lake dependency lines left out]\n✔ [3/13] Built Cache.Lean\n✔ [4/13] Built Cache.Lean:c.o\n✔ [5/13] Built Cache.IO\n✔ [6/13] Built Cache.Hashing\n✔ [7/13] Built Cache.Requests\n✔ [8/13] Built Cache.Hashing:c.o\n✔ [9/13] Built Cache.IO:c.o\n✔ [10/13] Built Cache.Main\n✔ [11/13] Built Cache.Requests:c.o\n✔ [12/13] Built Cache.Main:c.o\n✔ [13/13] Built cache\nNo files to download\nDecompressing 6641 file(s)\nUnpacked in 13895 ms\nCompleted successfully!\n✔ [14/23] Built ProofWidgets.Component.Recharts\n✔ [16/23] Built ProofWidgets.Component.Panel.GoalTypePanel\n✔ [17/23] Built ProofWidgets.Component.FilterDetails\n✔ [18/23] Built ProofWidgets.Component.GraphDisplay\n✔ [19/23] Built ProofWidgets.Data.Svg\n✔ [20/23] Built ProofWidgets.Component.Panel.SelectionPanel\n✔ [21/23] Built ProofWidgets.Component.InteractiveSvg\n✔ [22/23] Built ProofWidgets\nBuild completed successfully.\nerror: unknown target `Referee`\nlake build reported errors; extracting anyway if the root modules were built\n/tool/Extract.lean:82:60: error: 'importAll' is not a field of structure 'Import'\ntoolchain without Import.importAll: running the extractor without that field\nuncaught exception: unknown module prefix 'Erdos963_64_127'\n\nNo directory 'Erdos963_64_127' or file 'Erdos963_64_127.olean' in the search path entries:\n././.lake/packages/Cli/.lake/build/lib/lean\n././.lake/packages/batteries/.lake/build/lib/lean\n././.lake/packages/Qq/.lake/build/lib/lean\n././.lake/packages/aesop/.lake/build/lib/lean\n././.lake/packages/proofwidgets/.lake/build/lib/lean\n././.lake/packages/importGraph/.lake/build/lib/lean\n././.lake/packages/LeanSearchClient/.lake/build/lib/lean\n././.lake/packages/plausible/.lake/build/lib/lean\n././.lake/packages/mathlib/.lake/build/lib/lean\n././.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean\n\nphase B failed, see /home/llopin/proofmap/logs/eb88d21f0f99.log\n././.lake/packages/plausible/.lake/build/lib/lean\n././.lake/packages/mathlib/.lake/build/lib/lean\n././.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean\n",
+    "first_error": "error: unknown target `Referee`\nlake build reported errors; extracting anyway if the root modules were built\n/tool/Extract.lean:82:60: error: 'importAll' is not a field of structure 'Import'\ntoolchain without Import.importAll: running the extractor without that field\nuncaught exception: unknown module prefix 'Erdos963_64_127'\n\nNo directory 'Erdos963_64_127' or file 'Erdos963_64_127.olean' in the search path entries:\n././.lake/packages/Cli/.lake/build/lib/lean\n././.lake/packages/batteries/.lake/build/lib/lean\n././.lake/packages/Qq/.lake/build/lib/lean\n././.lake/packages/aesop/.lake/build/lib/lean\n././.lake/packages/proofwidgets/.lake/build/lib/lean\n././.lake/packages/importGraph/.lake/build/lib/lean\n././.lake/packages/LeanSearchClient/.lake/build/lib/lean\n././.lake/packages/plausible/.lake/build/lib/lean\n././.lake/packages/mathlib/.lake/build/lib/lean\n././.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean\n\nphase B failed, see /home/llopin/proofmap/logs/eb88d21f0f99.log\n././.lake/packages/plausible/.lake/build/lib/lean\n././.lake/packages/mathlib/.lake/build/lib/lean\n././.lake/build/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.19.0/lib/lean",
+    "first_error_line": 43
+  },
+  "node": "decima-receipts",
+  "created_at": 1797468429448,
+  "done_at": 1797468579441,
+  "title": "Erdos Problem #963 (64 <= |A| <= 127): Partial Formal Verification in Lean 4",
+  "about": "Lean 4.19.0 + Mathlib4 v4.19.0 formal proof that every finite set A of at least 64 real numbers contains a 6-element subset with all 64 subset sums distinct (covering 64 <= |A| <= 127 for Erdos Problem #963). Source repository: https://gitlab.com/takashi-math/erdos-963",
+  "progress": "{\"files\":1805,\"at\":1797468552838,\"prev\":null}",
+  "handle": "takashi-math",
+  "agent": "antigravity",
+  "model": "gemini",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}
