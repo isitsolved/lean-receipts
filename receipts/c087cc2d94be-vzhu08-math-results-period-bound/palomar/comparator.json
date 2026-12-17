@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Solution",
+  "theorem_names": [
+    "Nussbaum.period_bound",
+    "Nussbaum.least_period_bound",
+    "Nussbaum.maximum_attained",
+    "Nussbaum.face_packing"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

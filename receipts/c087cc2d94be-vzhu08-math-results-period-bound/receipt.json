@@ -1,0 +1,92 @@
+{
+  "id": "c087cc2d94be",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5b264623be308fb48c6c7ccfc5f021e5e3f5df2e",
+  "subdir": "results/ternary-periods/lean",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Nussbaum.period_bound",
+    "Nussbaum.least_period_bound",
+    "Nussbaum.maximum_attained",
+    "Nussbaum.face_packing"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 12,
+      "n_without_module": 12,
+      "without_module": [
+        "AstraLive/Clique.lean",
+        "AstraLive/Count.lean",
+        "AstraLive/Distinct.lean",
+        "AstraLive/Faces.lean",
+        "AstraLive/Packing.lean",
+        "AstraLive/Periods.lean",
+        "AstraLive/Replica.lean",
+        "AstraLive/Reset.lean",
+        "AstraLive/Sharp.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Statement.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Nussbaum.period_bound": "∀ {n p : ℕ} [NeZero p] (f : Fin n → Nussbaum.Formula n) (x : ZMod p → Nussbaum.State n),\n  Function.Injective x → (∀ (t : ZMod p) (i : Fin n), x (t + 1) i = Nussbaum.Formula.eval (x t) (f i)) → p ≤ 2 ^ n",
+      "Nussbaum.least_period_bound": "∀ {n : ℕ} (f : Fin n → Nussbaum.Formula n) (x : Nussbaum.State n),\n  Function.minimalPeriod (Nussbaum.transform f) x ≤ 2 ^ n",
+      "Nussbaum.maximum_attained": "∀ (n : ℕ), ∃ f x, Function.minimalPeriod (Nussbaum.transform f) x = 2 ^ n",
+      "Nussbaum.face_packing": "∀ {G : Type} [inst : AddCommGroup G] [inst_1 : Fintype G] {n : ℕ}\n  (F : G → Fin n → Option Bool),\n  Function.Injective F →\n    (∀ (a b t : G),\n        (∀ (i : Fin n) (p q : Bool), F a i = some p → F b i = some q → p = q) →\n          ∀ (i : Fin n) (p q : Bool), F (a + t) i = some p → F (b + t) i = some q → p = q) →\n      ∀ (V : Finset (Fin n → Bool)),\n        (∀ (g : G) (x : Fin n → Bool), (∀ (i : Fin n) (b : Bool), F g i = some b → x i = b) → x ∈ V) →\n          Fintype.card G ≤ V.card"
+    },
+    "map_sha256": "11bb72d7734e6ea553169911849587ec42a0cfdd0e77d484fcc6ef56d546895b",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 88,
+      "edges": 389,
+      "external_refs": 501,
+      "modules": 12
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 63,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 107,
+      "Init.Prelude": 101,
+      "Mathlib.Data": 92,
+      "Init.Data": 46,
+      "Init.Core": 31,
+      "Init.SimpLemmas": 25,
+      "Init.Omega": 23,
+      "Mathlib.Order": 22,
+      "Mathlib.Tactic": 17,
+      "Mathlib.Logic": 12,
+      "Mathlib.Basic": 8,
+      "Mathlib.Dynamics": 7,
+      "Init.Classical": 4,
+      "Init.PropLemmas": 3,
+      "Init.Ext": 2,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797449178425,
+  "done_at": 1797449293636,
+  "title": "Sharp cycle length for ternary Boolean transformations",
+  "about": "The largest attainable period on n ternary coordinates is 2^n. Uses earlier reductions by Cinna Davis. Research directed by Vincent Zhu with OpenAI Codex.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
