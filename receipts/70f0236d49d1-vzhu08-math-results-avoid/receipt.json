@@ -1,0 +1,84 @@
+{
+  "id": "70f0236d49d1",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "8c45ecc897bbcc8876a930a07eb6787b3fd95049",
+  "subdir": "results/operator-persistence",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Escape.avoid",
+    "Escape.conjugate"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "AstraLive/Avoid.lean",
+        "AstraLive/Compact.lean",
+        "AstraLive/Conjugacy.lean",
+        "AstraLive/Defs.lean",
+        "AstraLive/Ramp.lean",
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Escape.avoid": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] [CompleteSpace E]\n  (T : E ≃L[ℝ] E),\n  Escape.shadowing T →\n    ¬FiniteDimensional ℝ E →\n      ∀ (K : Set E), IsCompact K → ∀ (M r : ℝ), 0 < M → 0 < r → ∃ v, ‖v‖ < r ∧ ∀ k ∈ K, k + v ∉ Escape.slice T M",
+      "Escape.conjugate": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : NormedSpace ℝ E] (T : E ≃L[ℝ] E),\n  Escape.deletable T →\n    ∀ (ε : ℝ), 0 < ε → ∃ g, (∀ (x : E), ‖g x - T x‖ ≤ ε / 2) ∧ ∀ (y : E) (M : ℝ), ∃ j, M < ‖(g ^ j) y‖"
+    },
+    "map_sha256": "395fbf845ecf4cf458cc3da830ca02e0f914f117461336f5a311985405b7716c",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 17,
+      "edges": 24,
+      "external_refs": 512,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 73,
+      "build_s": 18
+    },
+    "external": {
+      "Mathlib.Algebra": 157,
+      "Mathlib.Tactic": 81,
+      "Mathlib.Topology": 59,
+      "Init.Prelude": 55,
+      "Mathlib.Analysis": 46,
+      "Mathlib.Basic": 35,
+      "Mathlib.Data": 24,
+      "Mathlib.Order": 18,
+      "Init.Data": 14,
+      "Init.Core": 11,
+      "Init.SimpLemmas": 5,
+      "Mathlib.GroupTheory": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1,
+      "Mathlib.LinearAlgebra": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797509754342,
+  "done_at": 1797509980500,
+  "title": "Morales and Villavicencio Conjecture 1 — Lean verification",
+  "about": "Lean verifies compact translation off a bounded-orbit slice and perturbation assuming removal by a small homeomorphism. The topology, persistence implications and finite-dimensional direction are written. Vincent Zhu directed the research. OpenAI Codex developed the argument and Lean formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

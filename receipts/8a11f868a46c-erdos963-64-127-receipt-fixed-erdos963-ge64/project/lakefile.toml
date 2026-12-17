@@ -1,0 +1,319 @@
+name = "h17"
+defaultTargets = ["Erdos963_64_127"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "Proof"
+
+[[lean_lib]]
+name = "Polynomial"
+
+[[lean_lib]]
+name = "HighChecks"
+
+[[lean_lib]]
+name = "Certificate"
+
+[[lean_lib]]
+name = "Profile"
+
+[[lean_lib]]
+name = "HighProof"
+
+[[lean_lib]]
+name = "HighProfiles"
+
+[[lean_lib]]
+name = "FastCoeff"
+
+[[lean_lib]]
+name = "NatCheck"
+
+[[lean_lib]]
+name = "LowCoeff"
+
+[[lean_lib]]
+name = "LowRelations"
+
+[[lean_lib]]
+name = "LowProof"
+
+[[lean_lib]]
+name = "LowProfiles"
+
+[[lean_lib]]
+name = "Symmetry"
+
+[[lean_lib]]
+name = "Heavy"
+
+[[lean_lib]]
+name = "HeavyTable"
+
+[[lean_lib]]
+name = "HeavyResult"
+
+[[lean_lib]]
+name = "Buckets"
+
+[[lean_lib]]
+name = "Four"
+
+[[lean_lib]]
+name = "Wide"
+
+[[lean_lib]]
+name = "TripleCheck"
+
+[[lean_lib]]
+name = "ThreeTable"
+
+[[lean_lib]]
+name = "TripleResult"
+
+[[lean_lib]]
+name = "ThreeResult"
+
+[[lean_lib]]
+name = "SmallSupport"
+
+[[lean_lib]]
+name = "Reduction"
+
+[[lean_lib]]
+name = "Verified"
+
+
+[[lean_lib]]
+name = "Distribution"
+
+[[lean_lib]]
+name = "TripleRule"
+
+[[lean_lib]]
+name = "PairRule"
+
+[[lean_lib]]
+name = "AnchorFast"
+
+[[lean_lib]]
+name = "TripleSearch"
+
+[[lean_lib]]
+name = "TripleLift"
+
+
+[[lean_lib]]
+name = "TwoPairRule"
+
+[[lean_lib]]
+name = "TripleCompute"
+
+[[lean_lib]]
+name = "TripleLarge"
+
+
+[[lean_lib]]
+name = "NineSearch"
+
+[[lean_lib]]
+name = "NineLift"
+
+[[lean_lib]]
+name = "NineRows"
+
+[[lean_lib]]
+name = "NineCompute"
+
+[[lean_lib]]
+name = "NineSpecial"
+
+[[lean_lib]]
+name = "NineResult"
+
+[[lean_lib]]
+name = "FourShape"
+
+[[lean_lib]]
+name = "FourRulesCore"
+
+[[lean_lib]]
+name = "FourBlock0"
+
+[[lean_lib]]
+name = "FourBlock10"
+
+[[lean_lib]]
+name = "FourBlock20"
+
+[[lean_lib]]
+name = "FourBlock30"
+
+[[lean_lib]]
+name = "FourBlock40"
+
+[[lean_lib]]
+name = "FourBlock50"
+
+[[lean_lib]]
+name = "FourBlock60"
+
+[[lean_lib]]
+name = "FourBlock70"
+
+[[lean_lib]]
+name = "FourBlock80"
+
+[[lean_lib]]
+name = "FourHardTable"
+
+[[lean_lib]]
+name = "FourResult"
+
+[[lean_lib]]
+name = "MergeNodup"
+
+[[lean_lib]]
+name = "High17Core"
+
+[[lean_lib]]
+name = "High17Block0"
+
+[[lean_lib]]
+name = "High17Block1"
+
+[[lean_lib]]
+name = "High17Block2"
+
+[[lean_lib]]
+name = "High17Block3"
+
+[[lean_lib]]
+name = "High17Block4"
+
+[[lean_lib]]
+name = "High17Block5"
+
+[[lean_lib]]
+name = "High17Block6"
+
+[[lean_lib]]
+name = "High17Block7"
+
+[[lean_lib]]
+name = "High17Result"
+
+[[lean_lib]]
+name = "HighPairCore"
+
+[[lean_lib]]
+name = "HighExcTable"
+
+[[lean_lib]]
+name = "HighPairBlock0"
+
+[[lean_lib]]
+name = "HighPairBlock1"
+
+[[lean_lib]]
+name = "HighPairBlock2"
+
+[[lean_lib]]
+name = "HighPairBlock3"
+
+[[lean_lib]]
+name = "HighPairBlock4"
+
+[[lean_lib]]
+name = "HighPairBlock5"
+
+[[lean_lib]]
+name = "HighPairBlock6"
+
+[[lean_lib]]
+name = "HighPairBlock7"
+
+[[lean_lib]]
+name = "HighPairBlock8"
+
+[[lean_lib]]
+name = "HighPairBlock9"
+
+[[lean_lib]]
+name = "HighPairBlock10"
+
+[[lean_lib]]
+name = "HighPairBlock11"
+
+[[lean_lib]]
+name = "HighPairBlock12"
+
+[[lean_lib]]
+name = "HighPairBlock13"
+
+[[lean_lib]]
+name = "HighPairBlock14"
+
+[[lean_lib]]
+name = "HighPairBlock15"
+
+[[lean_lib]]
+name = "HighPairResult"
+
+[[lean_lib]]
+name = "MidCore"
+
+[[lean_lib]]
+name = "MidExcTable"
+
+[[lean_lib]]
+name = "MidBlock0"
+
+[[lean_lib]]
+name = "MidBlock1"
+
+[[lean_lib]]
+name = "MidBlock2"
+
+[[lean_lib]]
+name = "MidBlock3"
+
+[[lean_lib]]
+name = "MidBlock4"
+
+[[lean_lib]]
+name = "MidBlock5"
+
+[[lean_lib]]
+name = "MidBlock6"
+
+[[lean_lib]]
+name = "MidBlock7"
+
+[[lean_lib]]
+name = "MidResult"
+
+[[lean_lib]]
+name = "H17"
+
+[[lean_lib]]
+name = "RealReduction"
+
+[[lean_lib]]
+name = "H9Core"
+
+[[lean_lib]]
+name = "H9"
+
+[[lean_lib]]
+name = "TwoAdicInduction"
+
+[[lean_lib]]
+name = "Erdos963_64_127"
+
+[[lean_lib]]
+name = "Referee"

@@ -1,0 +1,27 @@
+name = "FiniteSplit"
+version = "0.1.0"
+defaultTargets = ["Split","Flag","Plane"]
+
+[[lean_lib]]
+name = "JointLift"
+
+[[lean_lib]]
+name = "JointCopies"
+
+[[lean_lib]]
+name = "Transfer"
+
+[[lean_lib]]
+name = "Cells"
+
+[[lean_lib]]
+name = "Split"
+
+[[lean_lib]]
+name = "Flag"
+
+[[lean_lib]]
+name = "Field8"
+
+[[lean_lib]]
+name = "Plane"

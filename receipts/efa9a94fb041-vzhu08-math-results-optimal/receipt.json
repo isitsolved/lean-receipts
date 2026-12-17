@@ -1,0 +1,86 @@
+{
+  "id": "efa9a94fb041",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "731ac47be82d73117cae3547ae9b4557e2884d3f",
+  "subdir": "results/triangular-wiener",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Wiener.optimal",
+    "Wiener.recurrence"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "AstraLive/Bound.lean",
+        "AstraLive/Contact.lean",
+        "AstraLive/Defs.lean",
+        "AstraLive/Disk.lean",
+        "AstraLive/Gram.lean",
+        "AstraLive/Path.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Support.lean",
+        "AstraLive/Tail.lean",
+        "AstraLive/Witness.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Wiener.optimal": "∀ (n : ℕ) (A : ℝ),\n  0 ≤ A →\n    A ≤ ↑n + 1 →\n      ∃ t d,\n        Wiener.profile A t d ∧\n          Wiener.sharp n A (Wiener.path d) ∧\n            ∀ (u v : Wiener.Vec n), Wiener.profile A u v → Wiener.path v ≤ Wiener.path d",
+      "Wiener.recurrence": "∀ (n : ℕ),\n  0 < n →\n    ∀ (A : ℝ),\n      0 < A →\n        A < ↑n + 1 →\n          ∃ t d l,\n            Wiener.stationary A t d l ∧\n              Wiener.sharp n A (Wiener.path d) ∧\n                ∀ (u v : Wiener.Vec n) (m : ℝ), Wiener.stationary A u v m → u = t ∧ v = d ∧ m = l"
+    },
+    "map_sha256": "ccf2017df6becc73f95900ac8b7d638a6538951d0ab15d78b31fe80673fec1d2",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 74,
+      "edges": 362,
+      "external_refs": 982,
+      "modules": 11
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 74,
+      "build_s": 28
+    },
+    "external": {
+      "Mathlib.Algebra": 316,
+      "Mathlib.Tactic": 141,
+      "Init.Prelude": 91,
+      "Mathlib.Analysis": 86,
+      "Mathlib.Basic": 78,
+      "Mathlib.Data": 61,
+      "Mathlib.Order": 52,
+      "Mathlib.Topology": 48,
+      "Init.Data": 39,
+      "Init.Core": 28,
+      "Mathlib.LinearAlgebra": 21,
+      "Init.SimpLemmas": 15,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797509670446,
+  "done_at": 1797509785334,
+  "title": "The shift is extremal for the Wiener coefficient",
+  "about": "Pokhriyal Question 7.7 (posed-6374). Checks the sharp normalized trace pairing with attainment by a shift, and the positive recurrence for interior traces in dimension at least two. Vincent Zhu directed the research. OpenAI Codex developed the argument and Lean formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

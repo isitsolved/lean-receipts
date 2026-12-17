@@ -1,0 +1,209 @@
+name = "subset_sums_153"
+version = "0.1.0"
+defaultTargets = ["MainTheorem"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "SubsetSumCore"
+
+[[lean_lib]]
+name = "Harper"
+
+[[lean_lib]]
+name = "CutoffLemma"
+
+[[lean_lib]]
+name = "HarperTables"
+
+[[lean_lib]]
+name = "Pop512SWAR"
+
+[[lean_lib]]
+name = "RootEnumTables"
+
+[[lean_lib]]
+name = "FastTables"
+
+[[lean_lib]]
+name = "FastTablesProof"
+
+[[lean_lib]]
+name = "RootEnum"
+
+[[lean_lib]]
+name = "RootEnumSound"
+
+[[lean_lib]]
+name = "RootStates"
+
+[[lean_lib]]
+name = "RootEnumA0"
+
+[[lean_lib]]
+name = "RootEnumA1"
+
+[[lean_lib]]
+name = "RootEnumC0"
+
+[[lean_lib]]
+name = "RootEnumC1"
+
+[[lean_lib]]
+name = "RootEnumC2"
+
+[[lean_lib]]
+name = "RootEnumC3"
+
+[[lean_lib]]
+name = "RootEnumFinal"
+
+[[lean_lib]]
+name = "RowVerifier"
+
+[[lean_lib]]
+name = "Compat"
+
+[[lean_lib]]
+name = "RootGraphData"
+
+[[lean_lib]]
+name = "RootGraphHelper"
+
+[[lean_lib]]
+name = "RootGraphSymmHelper"
+
+[[lean_lib]]
+name = "RootLPCerts"
+
+[[lean_lib]]
+name = "ProfileData"
+
+[[lean_lib]]
+name = "RootGraph0"
+
+[[lean_lib]]
+name = "RootGraph1"
+
+[[lean_lib]]
+name = "RootGraph2"
+
+[[lean_lib]]
+name = "RootGraph3"
+
+[[lean_lib]]
+name = "RootGraph4"
+
+[[lean_lib]]
+name = "RootGraph5"
+
+[[lean_lib]]
+name = "RootGraph6"
+
+[[lean_lib]]
+name = "RootGraph7"
+
+[[lean_lib]]
+name = "RootGraph8"
+
+[[lean_lib]]
+name = "RootGraph9"
+
+[[lean_lib]]
+name = "RootGraph10"
+
+[[lean_lib]]
+name = "RootGraph11"
+
+[[lean_lib]]
+name = "RootGraphSymm0"
+
+[[lean_lib]]
+name = "RootGraphSymm1"
+
+[[lean_lib]]
+name = "RootGraphSymm2"
+
+[[lean_lib]]
+name = "RootGraphSymm3"
+
+[[lean_lib]]
+name = "RootGraphSymm4"
+
+[[lean_lib]]
+name = "RootGraphSymm5"
+
+[[lean_lib]]
+name = "RootGraphSymm6"
+
+[[lean_lib]]
+name = "RootGraphSymm7"
+
+[[lean_lib]]
+name = "RootGraphFinal"
+
+[[lean_lib]]
+name = "SignBlock0"
+
+[[lean_lib]]
+name = "SignBlock1"
+
+[[lean_lib]]
+name = "SignBlock2"
+
+[[lean_lib]]
+name = "SignBlock3"
+
+[[lean_lib]]
+name = "SignBlock4"
+
+[[lean_lib]]
+name = "SignBlock5"
+
+[[lean_lib]]
+name = "SignBlock6"
+
+[[lean_lib]]
+name = "SignBlock7"
+
+[[lean_lib]]
+name = "RankBlock0a"
+
+[[lean_lib]]
+name = "RankBlock0b"
+
+[[lean_lib]]
+name = "RankBlock0c"
+
+[[lean_lib]]
+name = "RankBlock0d"
+
+[[lean_lib]]
+name = "RankBlock1a"
+
+[[lean_lib]]
+name = "RankBlock1b"
+
+[[lean_lib]]
+name = "RankBlock1c"
+
+[[lean_lib]]
+name = "RankBlock2"
+
+[[lean_lib]]
+name = "RankBlock3"
+
+[[lean_lib]]
+name = "RankBlock4"
+
+[[lean_lib]]
+name = "RankBlock5"
+
+[[lean_lib]]
+name = "RankBlock6"
+
+[[lean_lib]]
+name = "MainTheorem"

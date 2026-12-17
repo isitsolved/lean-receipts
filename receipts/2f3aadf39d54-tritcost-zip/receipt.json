@@ -1,0 +1,34 @@
+{
+  "id": "2f3aadf39d54",
+  "repo": "zip:TritCost.zip",
+  "commit_sha": "61878cddbd0fdd4e7e6a2e78d56bc9ae8c8bc39011954238770a11ee2a866ee0",
+  "subdir": ".",
+  "modules": [
+    "TritCost"
+  ],
+  "theorems": [
+    "TritCost.zip",
+    "TritCost.localTypes",
+    "TritCost.period",
+    "TritCost.overhead",
+    "TritCost.intervals",
+    "TritCost.totals"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "info: TritCost: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\nℹ [2/3] Built TritCost (8.7s)\ninfo: TritCost.lean:192:0: 'TritCost.localTypes' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TritCost.lean:193:0: 'TritCost.period' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: TritCost.lean:194:0: 'TritCost.overhead' does not depend on any axioms\ninfo: TritCost.lean:195:0: 'TritCost.intervals' does not depend on any axioms\ninfo: TritCost.lean:196:0: 'TritCost.totals' does not depend on any axioms\nBuild completed successfully (3 jobs).\nroot declaration TritCost.zip not found\n\nphase B failed, see /home/llopin/proofmap/logs/2f3aadf39d54.log\ninfo: TritCost.lean:194:0: 'TritCost.overhead' does not depend on any axioms\ninfo: TritCost.lean:195:0: 'TritCost.intervals' does not depend on any axioms\ninfo: TritCost.lean:196:0: 'TritCost.totals' does not depend on any axioms\nBuild completed successfully (3 jobs).\nroot declaration TritCost.zip not found\n"
+  },
+  "node": "decima-receipts",
+  "created_at": 1797511627323,
+  "done_at": 1797511651053,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

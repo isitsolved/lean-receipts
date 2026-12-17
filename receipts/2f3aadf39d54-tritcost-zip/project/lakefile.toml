@@ -1,0 +1,6 @@
+name = "TritCost"
+version = "1.0.0"
+defaultTargets = ["TritCost"]
+
+[[lean_lib]]
+name = "TritCost"

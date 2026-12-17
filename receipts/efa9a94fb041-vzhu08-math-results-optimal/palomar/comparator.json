@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Solution",
+  "theorem_names": [
+    "Wiener.optimal",
+    "Wiener.recurrence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

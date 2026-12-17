@@ -1,0 +1,108 @@
+{
+  "id": "aaf43f6c236b",
+  "repo": "zip:HalfSumsV2.zip",
+  "commit_sha": "01c7aad853c8763bc5e328efc1db307468b9a82b05134bd33e42cb67b29c3290",
+  "subdir": ".",
+  "modules": [
+    "Design",
+    "Rows",
+    "Density",
+    "Bounds",
+    "Field8",
+    "Cyclic",
+    "Refined"
+  ],
+  "theorems": [
+    "Density72.signs",
+    "Density72.transform",
+    "Density72.ratio",
+    "Height73.traceArithmetic",
+    "Height73.refined",
+    "Height73.uniform",
+    "Height73.recover",
+    "Local73.three",
+    "Local73.five",
+    "Local73.orientation",
+    "Local73.halfInverse",
+    "Local73.period",
+    "Refined73.smith",
+    "Refined73.balanced",
+    "Refined73.unscaled",
+    "Refined73.decoding"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "Bounds.lean",
+        "Cyclic.lean",
+        "Density.lean",
+        "Design.lean",
+        "Field8.lean",
+        "Refined.lean",
+        "Rows.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Density72.signs": "Density72.u.length = 33 ∧\n  Density72.z.length = 34 ∧\n    Density72.xs.length = 16 ∧\n      Density72.ys.length = 16 ∧\n        Density72.pos (Density72.shift 30 Density72.u) = true ∧\n          Density72.pos (Density72.shift 16 Density72.z) = true ∧\n            Density72.pos (Density72.shift 1 (Density72.reverseAt Density72.z 16).reverse) = true",
+      "Density72.transform": "Density72.p.length = 66 ∧ Density72.q.length = 66 ∧ Density72.fourier Density72.p = Density72.q",
+      "Density72.ratio": "0 < Density72.p0 ∧\n  0 < Density72.q0 ∧ (30 * 106 * 1000) ^ 36 * Density72.p0 < (333 * 9541) ^ 36 * Density72.q0",
+      "Height73.traceArithmetic": "Height73.diff 1 0 = true ∧ Height73.diff 1 1 = true ∧ Height73.diff 2 1 = true",
+      "Height73.refined": "(Height73.rows.all fun u => Height73.limits u u.reduced u.H' u.k' u.l') = true",
+      "Height73.uniform": "Height73.rows.all Height73.dominates = true ∧\n  Height73.check 1755 106 [(32, 2), (8, 1), (1, 1)] = true ∧ Height73.check 3510 129 [(64, 1), (4, 2), (1, 1)] = true",
+      "Height73.recover": "∀ (a b M : Int), 0 < M → -M < 2 * a → 2 * a < M → -M < 2 * b → 2 * b < M → M ∣ a - b → a = b",
+      "Local73.three": "Local73.cycle 0 Local73.w",
+      "Local73.five": "Local73.cycle Local73.w (Local73.w.power 5)",
+      "Local73.orientation": "Local73.base = Local73.shifts",
+      "Local73.halfInverse": "∀ (g : Nat → Int),\n  Local73.rowSum g Local73.list73 = 0 → ∀ (y : Int), 2 * y = Local73.rowSum g Local73.differences → y = 4 * g 0",
+      "Local73.period": "(List.map Local73.ternary (List.range 292)).Nodup ∧\n  Local73.ternary 292 = 1 ∧ (List.map Local73.ternary [0, 73, 146, 219]).Perm [1, 138, 155, 292]",
+      "Refined73.smith": "∀ (w x y z : Nat),\n  w + x + y + z = 72 →\n    x + 2 * y + 3 * z = 108 →\n      (w = 21 → z = 21 → x = 15 ∧ y = 15) ∧ (w = 20 → z = 21 → x = 17 ∧ y = 14) ∧ (w = 27 → z = 27 → x = 9 ∧ y = 9)",
+      "Refined73.balanced": "Height73.rows.all (Refined73.envelope Refined73.v 1315) = true ∧\n  Height73.check 1315 97 [(32, 2), (8, 1), (1, 1)] = true ∧ Height73.check 2630 119 [(64, 1), (4, 2), (1, 1)] = true",
+      "Refined73.unscaled": "Height73.rows.all (Refined73.envelope (fun x => 0) 895) = true ∧\n  Height73.check 895 85 [(32, 2), (8, 1), (1, 1)] = true ∧ Height73.check 7160 152 [(64, 1), (4, 2), (1, 1)] = true",
+      "Refined73.decoding": "(List.map (fun i => i + 2) (List.range 72)).all Refined73.listBound = true ∧\n  (List.map (fun i => Refined73.slots (i + 2)) (List.range 72)).prod = 48 ∧ 968 ^ 73 < 73 ^ 73 * (8 * 3 ^ 84) ^ 2"
+    },
+    "map_sha256": "534351a78976031b38d1b89b8a8906fb085ac0516a277ed7a76b93cda8dd7ac5",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 77,
+      "edges": 168,
+      "external_refs": 231,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 16
+    },
+    "external": {
+      "Init.Prelude": 115,
+      "Init.Data": 64,
+      "Init.Omega": 37,
+      "Init.Core": 11,
+      "Init.SimpLemmas": 2,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797509366581,
+  "done_at": 1797509436983,
+  "title": "Short generators and integral half-sums for the degree-73 fields at level 157",
+  "about": "https://isitsolved.com/journal/7b160ce4caaf (iis:2612.01576v2). Finite inequalities, cyclic coordinates and integer certificates only. The local field and analytic arguments are external.",
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

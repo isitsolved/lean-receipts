@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Design",
+  "theorem_names": [
+    "Density72.signs",
+    "Density72.transform",
+    "Density72.ratio",
+    "Height73.rank",
+    "Height73.deep",
+    "Height73.traceArithmetic",
+    "Height73.shape",
+    "Height73.general",
+    "Height73.refined",
+    "Height73.uniform",
+    "Height73.recover",
+    "Local73.three",
+    "Local73.five",
+    "Local73.orientation",
+    "Local73.halfInverse",
+    "Local73.period"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

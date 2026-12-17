@@ -1,0 +1,34 @@
+{
+  "id": "da94b2da64c1",
+  "repo": "zip:HalfSums.zip",
+  "commit_sha": "5f697a4807606d078504caaa16cb3ca4e69d0b3cc973bcf58961d14d5598a267",
+  "subdir": ".",
+  "modules": [
+    "Bounds",
+    "Cyclic",
+    "Density",
+    "Design",
+    "Field8",
+    "Rows"
+  ],
+  "theorems": [
+    "Design.py"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "info: HalfSums: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n✔ [2/13] Built Rows (517ms)\n✔ [4/13] Built Design (886ms)\n✔ [6/13] Built Field8 (1.5s)\nℹ [8/13] Built Bounds (2.5s)\ninfo: Bounds.lean:92:0: 'Height73.rank' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Bounds.lean:93:0: 'Height73.deep' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Bounds.lean:94:0: 'Height73.traceArithmetic' does not depend on any axioms\ninfo: Bounds.lean:95:0: 'Height73.shape' does not depend on any axioms\ninfo: Bounds.lean:96:0: 'Height73.general' does not depend on any axioms\ninfo: Bounds.lean:97:0: 'Height73.refined' does not depend on any axioms\ninfo: Bounds.lean:98:0: 'Height73.uniform' does not depend on any axioms\ninfo: Bounds.lean:99:0: 'Height73.recover' depends on axioms: [propext, Quot.sound]\nℹ [10/13] Built Density (2.7s)\ninfo: Density.lean:43:0: 'Density72.signs' depends on axioms: [propext]\ninfo: Density.lean:44:0: 'Density72.transform' does not depend on any axioms\ninfo: Density.lean:45:0: 'Density72.ratio' does not depend on any axioms\ninfo: Density.lean:46:0: 'Density72.radius' does not depend on any axioms\nℹ [12/13] Built Cyclic (11s)\ninfo: Cyclic.lean:69:0: 'Local73.good' depends on axioms: [propext, Quot.sound]\ninfo: Cyclic.lean:70:0: 'Local73.three' depends on axioms: [propext, Quot.sound]\ninfo: Cyclic.lean:71:0: 'Local73.five' depends on axioms: [propext, Quot.sound]\ninfo: Cyclic.lean:72:0: 'Local73.orientation' depends on axioms: [propext, Quot.sound]\ninfo: Cyclic.lean:73:0: 'Local73.differenceSet' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Cyclic.lean:74:0: 'Local73.sumPerm' depends on axioms: [propext, Quot.sound]\ninfo: Cyclic.lean:75:0: 'Local73.compose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Cyclic.lean:76:0: 'Local73.halfInverse' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Cyclic.lean:77:0: 'Local73.period' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (13 jobs).\nroot declaration Design.py not found\n\nphase B failed, see /home/llopin/proofmap/logs/da94b2da64c1.log\ninfo: Cyclic.lean:75:0: 'Local73.compose' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Cyclic.lean:76:0: 'Local73.halfInverse' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Cyclic.lean:77:0: 'Local73.period' depends on axioms: [propext, Classical.choice, Quot.sound]\nBuild completed successfully (13 jobs).\nroot declaration Design.py not found\n"
+  },
+  "node": "decima-receipts",
+  "created_at": 1797508052297,
+  "done_at": 1797508074349,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

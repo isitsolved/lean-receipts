@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Solution",
+  "theorem_names": [
+    "Spine.sparsity",
+    "Spine.density_zero",
+    "Spine.restricted_abundance",
+    "Spine.abundance",
+    "Spine.tree_abundance",
+    "Spine.tree_exponent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

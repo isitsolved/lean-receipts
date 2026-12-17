@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos963_64_127",
+  "theorem_names": [
+    "Erdos963.Erdos963_ge64",
+    "Erdos963.Erdos963_64_127",
+    "referee963"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

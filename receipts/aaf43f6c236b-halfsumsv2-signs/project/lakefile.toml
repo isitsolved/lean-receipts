@@ -1,0 +1,24 @@
+name = "HalfSums"
+version = "0.1.0"
+defaultTargets = ["Density","Refined","Cyclic"]
+
+[[lean_lib]]
+name = "Design"
+
+[[lean_lib]]
+name = "Rows"
+
+[[lean_lib]]
+name = "Density"
+
+[[lean_lib]]
+name = "Bounds"
+
+[[lean_lib]]
+name = "Field8"
+
+[[lean_lib]]
+name = "Cyclic"
+
+[[lean_lib]]
+name = "Refined"

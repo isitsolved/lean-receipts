@@ -1,0 +1,108 @@
+{
+  "id": "36c678a0fdd6",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5b264623be308fb48c6c7ccfc5f021e5e3f5df2e",
+  "subdir": "results/independent-set-counts",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Spine.sparsity",
+    "Spine.density_zero",
+    "Spine.restricted_abundance",
+    "Spine.abundance",
+    "Spine.tree_abundance",
+    "Spine.tree_exponent"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 21,
+      "n_without_module": 21,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Balance.lean",
+        "AstraLive/Blocks.lean",
+        "AstraLive/Bound.lean",
+        "AstraLive/Cone.lean",
+        "AstraLive/Counts.lean",
+        "AstraLive/Envelope.lean",
+        "AstraLive/Frontier.lean",
+        "AstraLive/Growth.lean",
+        "AstraLive/Logarithm.lean",
+        "AstraLive/Lower.lean",
+        "AstraLive/Model.lean",
+        "AstraLive/Reach.lean",
+        "AstraLive/Restricted.lean",
+        "AstraLive/Series.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Terminals.lean",
+        "AstraLive/Transfer.lean",
+        "AstraLive/TreeModel.lean",
+        "AstraLive/Trees.lean",
+        "AstraLive/Weight.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Spine.sparsity": "∀ (k N : ℕ), 2 ^ (19001 * k) ≤ N → 2 ^ k * (Spine.values N).card ≤ 4002 * N",
+      "Spine.density_zero": "Filter.Tendsto (fun N => ↑(Spine.values N).card / ↑N) Filter.atTop (nhds 0)",
+      "Spine.restricted_abundance": "∀ (N : ℕ), 129 ≤ N → N ^ 13 ≤ 129 ^ 13 * (Spine.restricted N).card ^ 20",
+      "Spine.abundance": "∀ (N : ℕ), N ^ 13 ≤ 129 ^ 13 * (Spine.values N).card ^ 20",
+      "Spine.tree_abundance": "∀ (N : ℕ), 129 ≤ N → N ^ 13 ≤ 129 ^ 13 * (Spine.treeValues N).card ^ 20",
+      "Spine.tree_exponent": "13 / 20 ≤ Filter.liminf (fun N => Real.log ↑(Spine.treeValues N).card / Real.log ↑N) Filter.atTop"
+    },
+    "map_sha256": "d8da77b40be23db06fc528316623eb5151ba7255cb3b4eaa12a57137509d6a8d",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 170,
+      "edges": 702,
+      "external_refs": 1053,
+      "modules": 21
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 85,
+      "build_s": 29
+    },
+    "external": {
+      "Mathlib.Algebra": 277,
+      "Mathlib.Tactic": 154,
+      "Init.Prelude": 139,
+      "Mathlib.Data": 121,
+      "Init.Data": 85,
+      "Mathlib.Order": 70,
+      "Mathlib.Basic": 42,
+      "Init.Omega": 40,
+      "Init.Core": 39,
+      "Mathlib.Analysis": 24,
+      "Mathlib.Combinatorics": 22,
+      "Init.SimpLemmas": 14,
+      "Mathlib.Topology": 8,
+      "Mathlib.SetTheory": 6,
+      "Mathlib.Logic": 5,
+      "Batteries.Logic": 3,
+      "Init.Classical": 2,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797508858422,
+  "done_at": 1797508996313,
+  "title": "Density zero for caterpillar independent-set counts and a lower bound for trees",
+  "about": "Caterpillar counts have density zero. The lower growth exponent for distinct tree counts is at least 13/20. Research directed by Vincent Zhu with OpenAI Codex.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

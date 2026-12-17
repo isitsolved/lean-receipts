@@ -1,0 +1,42 @@
+{
+  "id": "781d257a9d43",
+  "repo": "zip:GaussianAttachmentV2.zip",
+  "commit_sha": "1ac13e4f822855a6f64493b65b183dee46f84476d184fe1dc81da770ce878ab3",
+  "subdir": ".",
+  "modules": [
+    "EigenSystem",
+    "JointCopies",
+    "JointLift",
+    "Quadratic",
+    "Transfer"
+  ],
+  "theorems": [
+    "JointLift.joint",
+    "JointLift.descend_copies",
+    "JointLift.isolated_lift",
+    "JointLift.simultaneous",
+    "Quadratic.fixed_extension",
+    "Quadratic.pair_mul",
+    "Quadratic.split",
+    "Quadratic.inert"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "error: [root]: no configuration file with a supported extension:\n/work/src/781d257a9d43/lakefile.lean\n/work/src/781d257a9d43/lakefile.toml\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'EigenSystem'\n\nNo directory 'EigenSystem' or file 'EigenSystem.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/llopin/proofmap/logs/781d257a9d43.log\nuncaught exception: unknown module prefix 'EigenSystem'\n\nNo directory 'EigenSystem' or file 'EigenSystem.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n",
+    "first_error": "error: [root]: no configuration file with a supported extension:\n/work/src/781d257a9d43/lakefile.lean\n/work/src/781d257a9d43/lakefile.toml\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'EigenSystem'\n\nNo directory 'EigenSystem' or file 'EigenSystem.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/llopin/proofmap/logs/781d257a9d43.log\nuncaught exception: unknown module prefix 'EigenSystem'\n\nNo directory 'EigenSystem' or file 'EigenSystem.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+    "first_error_line": 1
+  },
+  "node": "decima-receipts",
+  "created_at": 1797499213814,
+  "done_at": 1797499234187,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

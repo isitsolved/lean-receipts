@@ -1,0 +1,78 @@
+{
+  "id": "1facef871749",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "d2520fb417fda27b0046902f8e5c42765e95643c",
+  "subdir": "results/prescribed-factor",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Prescribed.complete_iff",
+    "Prescribed.factor_iff",
+    "Prescribed.principal"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 8,
+      "without_module": [
+        "AstraLive/Complete.lean",
+        "AstraLive/Construct.lean",
+        "AstraLive/Defs.lean",
+        "AstraLive/Extract.lean",
+        "AstraLive/OneHot.lean",
+        "AstraLive/Principal.lean",
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Prescribed.complete_iff": "∀ {V D : Type} [inst : Fintype V] [inst_1 : Fintype D] [inst_2 : DecidableEq D] [Nonempty D]\n  (R : V → V → ℕ),\n  (∃ C, Prescribed.Simple C ∧ Prescribed.Product (Prescribed.coupled R) C Prescribed.complete) ↔ Prescribed.Rainbow D R",
+      "Prescribed.factor_iff": "∀ {X Y D : Type} [inst : Fintype X] [inst_1 : Fintype Y] [inst_2 : Fintype D]\n  [inst_3 : DecidableEq D] [Nonempty D] (I : X → Y → ℕ), Prescribed.Solvable D I ↔ Prescribed.Cover D I",
+      "Prescribed.principal": "∀ {V : Type} [inst : Fintype V] {B C E A : V → V → ℕ} {S : Set V},\n  Prescribed.Determines B S →\n    Prescribed.Simple C →\n      Prescribed.Simple E →\n        Prescribed.Product B C A → Prescribed.Product B E A → (∀ i ∈ S, ∀ j ∈ S, C i j = E i j) → C = E"
+    },
+    "map_sha256": "55b3af9e69e0f444a043e6aeea44eb448332e4ec103bd052a330106e1d14a17b",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 23,
+      "edges": 56,
+      "external_refs": 128,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 72,
+      "build_s": 14
+    },
+    "external": {
+      "Init.Prelude": 52,
+      "Init.Core": 23,
+      "Mathlib.Algebra": 16,
+      "Init.Data": 12,
+      "Mathlib.Data": 12,
+      "Init.SimpLemmas": 8,
+      "Init.Classical": 3,
+      "Mathlib.Basic": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797509755100,
+  "done_at": 1797510070953,
+  "title": "Bose et al. Open Problem 8 — Lean verification",
+  "about": "A prescribed singular graph factor gives NP-completeness even for rank-two targets and cubic bipartite factors. Lean verifies both matrix equivalences and the principal entry uniqueness implication. The complexity, rank and partition arguments are written. Vincent Zhu directed the research. OpenAI Codex developed the argument and Lean formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

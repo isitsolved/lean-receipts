@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EigenSystem",
+  "theorem_names": [
+    "JointLift.joint",
+    "JointLift.descend_copies",
+    "JointLift.isolated_lift",
+    "JointLift.simultaneous",
+    "Quadratic.fixed_extension",
+    "Quadratic.pair_mul",
+    "Quadratic.split",
+    "Quadratic.inert"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

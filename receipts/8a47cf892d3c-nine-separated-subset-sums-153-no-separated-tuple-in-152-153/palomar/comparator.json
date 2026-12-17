@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "MainTheorem",
+  "theorem_names": [
+    "SubsetSums153.no_separated_tuple_in_152_153",
+    "SubsetSums153.f_R9_ge_153"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

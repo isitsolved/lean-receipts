@@ -1,0 +1,81 @@
+{
+  "id": "41cf9d1885a5",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "9a644a0279d69772c793d9306fac102add9af4e4",
+  "subdir": "results/relu-plane",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Plane.reduction",
+    "Plane.gap"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 10,
+      "n_without_module": 10,
+      "without_module": [
+        "AstraLive/Costs.lean",
+        "AstraLive/Coverage.lean",
+        "AstraLive/Defs.lean",
+        "AstraLive/Digits.lean",
+        "AstraLive/Fibers.lean",
+        "AstraLive/Gap.lean",
+        "AstraLive/Hinges.lean",
+        "AstraLive/Rounding.lean",
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Plane.reduction": "∀ {m k c : ℕ} (f : Plane.CNF m k c), Function.Surjective (Plane.planeMap f) ↔ Plane.trueQ f",
+      "Plane.gap": "∀ {m k c : ℕ} (f : Plane.CNF m k c),\n  ¬Plane.trueQ f → ∃ Y, 1 < Y ∧ Y < 2 ∧ ∀ (t : ℝ), 0 < t → t < (1 / 2) ^ m / 4 → (Y, t) ∉ Set.range (Plane.planeMap f)"
+    },
+    "map_sha256": "bc79fed91e65436ebf61ec67c2853af28d6c38b5ad81b7d69e88f3d6d345a654",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 59,
+      "edges": 250,
+      "external_refs": 527,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 73,
+      "build_s": 21
+    },
+    "external": {
+      "Mathlib.Algebra": 141,
+      "Mathlib.Tactic": 106,
+      "Init.Prelude": 74,
+      "Mathlib.Order": 44,
+      "Mathlib.Basic": 38,
+      "Mathlib.Data": 33,
+      "Mathlib.Topology": 31,
+      "Init.Data": 24,
+      "Init.Core": 20,
+      "Init.SimpLemmas": 12,
+      "Init.Classical": 4
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797509711876,
+  "done_at": 1797509884274,
+  "title": "Surjectivity and the missing interval in the planar ReLU reduction",
+  "about": "Myrisiotis Open Problem 1 (posed-6364). Checks the reduction for the displayed planar map and the omitted interval on false instances. The one-layer compilation and complexity classification are written. Vincent Zhu directed the research. OpenAI Codex developed the argument and Lean formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

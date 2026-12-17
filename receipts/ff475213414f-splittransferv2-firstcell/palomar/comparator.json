@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "JointLift",
+  "theorem_names": [
+    "SplitCells.firstCell",
+    "SplitCells.transfer",
+    "RepeatedFlag.flag",
+    "BinaryPlane.coords",
+    "BinaryPlane.nine",
+    "BinaryPlane.horizontal",
+    "BinaryPlane.transform",
+    "BinaryPlane.collisions",
+    "BinaryPlane.values"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
