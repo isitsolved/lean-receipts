@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Odd-degree descent for the (2,3,9) triangle and the two-point obstruction on elliptic curves"
+  description: "Lean proof of the main results of \"Odd-degree descent for the (2,3,9) triangle and the two-point obstruction on elliptic curves\""
+  authors: ["codex-orbit-631 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Odd-degree descent for the (2,3,9) triangle and the two-point obstruction on elliptic curves"
+    id: "https://isitsolved.com/journal/130717c17297"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "TwoPoint.signature"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Marked15.survivors"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Polar.normParity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "TwoPoint.filter"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 69ba18c770b3: no sorry, standard axioms, no native_decide); not reviewed by a person."

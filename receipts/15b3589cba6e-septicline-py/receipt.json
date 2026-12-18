@@ -1,0 +1,35 @@
+{
+  "id": "15b3589cba6e",
+  "repo": "zip:SepticLine.zip",
+  "commit_sha": "44c5a806b86fb4834889a782ba41cb5ba5f5a3721265c7c5beaa541a8827758a",
+  "subdir": ".",
+  "modules": [
+    "Control",
+    "Fibre",
+    "Image",
+    "Minor",
+    "Packed",
+    "PackedNorm",
+    "Twist"
+  ],
+  "theorems": [
+    "Control.py"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "ioms: [propext]\ninfo: Twist.lean:84:0: 'Septic.Twist.divisor' depends on axioms: [propext]\ninfo: Twist.lean:85:0: 'Septic.Twist.scalar' depends on axioms: [propext]\nℹ [8/15] Built Control (4.3s)\ninfo: Control.lean:56:0: 'Trigonal.substitution' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Control.lean:57:0: 'Trigonal.noRoot' depends on axioms: [propext]\ninfo: Control.lean:58:0: 'Trigonal.norm' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Control.lean:59:0: 'Trigonal.coprime' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Control.lean:60:0: 'Trigonal.derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Control.lean:61:0: 'Trigonal.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Control.lean:62:0: 'Trigonal.project' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Control.lean:63:0: 'Trigonal.signs' does not depend on any axioms\nℹ [10/15] Built Image (4.4s)\ninfo: Image.lean:40:0: 'Septic.Image.factors' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Image.lean:41:0: 'Septic.Image.irreducible_test' depends on axioms: [propext]\ninfo: Image.lean:42:0: 'Septic.Image.sylow' depends on axioms: [propext, Quot.sound]\ninfo: Image.lean:43:0: 'Septic.Image.conductor' depends on axioms: [propext]\nℹ [12/15] Built Fibre (4.5s)\ninfo: Fibre.lean:65:0: 'Orbit7.associative' does not depend on any axioms\ninfo: Fibre.lean:66:0: 'Orbit7.descent' depends on axioms: [propext]\ninfo: Fibre.lean:67:0: 'Orbit7.degrees' depends on axioms: [propext]\ninfo: Fibre.lean:68:0: 'Orbit7.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Fibre.lean:69:0: 'Orbit7.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Fibre.lean:70:0: 'Orbit7.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Fibre.lean:71:0: 'Orbit7.dimensions' does not depend on any axioms\nℹ [14/15] Built PackedNorm (786ms)\ninfo: PackedNorm.lean:57:0: 'Packed.eq1' depends on axioms: [propext]\ninfo: PackedNorm.lean:58:0: 'Packed.eq2' depends on axioms: [propext]\ninfo: PackedNorm.lean:59:0: 'Packed.eq3' depends on axioms: [propext]\ninfo: PackedNorm.lean:60:0: 'Packed.eq4' depends on axioms: [propext]\ninfo: PackedNorm.lean:61:0: 'Packed.eq5' depends on axioms: [propext]\ninfo: PackedNorm.lean:62:0: 'Packed.eq6' depends on axioms: [propext]\ninfo: PackedNorm.lean:63:0: 'Packed.last' depends on axioms: [propext]\ninfo: PackedNorm.lean:64:0: 'Packed.packed_norm' depends on axioms: [propext]\nBuild completed successfully (15 jobs).\nroot declaration Control.py not found\n\nphase B failed, see /home/novalis78/proofmap/logs/15b3589cba6e.log\ninfo: PackedNorm.lean:62:0: 'Packed.eq6' depends on axioms: [propext]\ninfo: PackedNorm.lean:63:0: 'Packed.last' depends on axioms: [propext]\ninfo: PackedNorm.lean:64:0: 'Packed.packed_norm' depends on axioms: [propext]\nBuild completed successfully (15 jobs).\nroot declaration Control.py not found\n"
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797588943243,
+  "done_at": 1797588978135,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

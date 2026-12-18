@@ -1,0 +1,97 @@
+{
+  "id": "56993cf756bc",
+  "repo": "zip:DominationSpectrum-Lake.zip",
+  "commit_sha": "63634ee50bee0e8dc42b9774104a9ffb7a33de8ecdc4cc069cbfb916f9f14e3b",
+  "subdir": ".",
+  "modules": [
+    "Spectrum"
+  ],
+  "theorems": [
+    "DMatch.Spectrum.fullSpectrum",
+    "DMatch.Spectrum.orderCriterion"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 28,
+      "n_without_module": 28,
+      "without_module": [
+        "Charges.lean",
+        "Degree.lean",
+        "Dense.lean",
+        "Dom.lean",
+        "ExactGap.lean",
+        "Exception.lean",
+        "Extreme.lean",
+        "Finite.lean",
+        "Five.lean",
+        "GBlocks.lean",
+        "GOrder.lean",
+        "Incidence.lean",
+        "Match.lean",
+        "Order.lean",
+        "Pack.lean",
+        "Plain.lean",
+        "SharpAll.lean",
+        "SharpBipartite.lean",
+        "SharpCore.lean",
+        "SharpGraph.lean",
+        "SharpParts.lean",
+        "Sparse.lean",
+        "Spectrum.lean",
+        "SpectrumDense.lean",
+        "SpectrumSparse.lean",
+        "Statement.lean",
+        "Uniform.lean",
+        "UniformOrder.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "DMatch.Spectrum.fullSpectrum": "∀ {d p : Nat},\n  1 ≤ d →\n    1 ≤ p →\n      ∀ (q : Nat) (z : Int),\n        (DMatch.Spectrum.Possible d p q z ↔ ↑(DMatch.gapValue d p q) ≤ z) ∧\n          (DMatch.Spectrum.Tight d p q z ↔ ↑(DMatch.gapValue d p q) ≤ z)",
+      "DMatch.Spectrum.orderCriterion": "∀ {d p : Nat},\n  1 ≤ d →\n    1 ≤ p →\n      ∀ (q n : Nat),\n        (∃ m r G, DMatch.Spectrum.Real G d p q m r ∧ 2 ≤ r) ↔ n % 2 = q % 2 ∧ 2 * (DMatch.gapValue d p q + 2) + q ≤ n"
+    },
+    "map_sha256": "43559784d90fc65793b5bd90172d2ae13fddd57f52a01e8d35073f6c623c44c9",
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 150,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 19
+    },
+    "external": {
+      "Init.Prelude": 56,
+      "Init.Omega": 38,
+      "Init.Data": 36,
+      "Init.Core": 9,
+      "SpectrumDense": 4,
+      "Spectrum": 4,
+      "Init.Classical": 1,
+      "Finite": 1,
+      "ExactGap": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797597789702,
+  "done_at": 1797597817821,
+  "title": "Matching minus domination: the full spectrum and a proof of MathOverflow 519804",
+  "about": "Zijing Li. We prove that every finite triangle-free graph without isolated vertices satisfies γ ≤ ν − δ + 2. More generally, we determine all attainable values of ν − γ for fixed minimum degree, clique-number bound and matching deficiency. The Lean 4 proof was developed with Lumi Science. Question: https://mathoverflow.net/q/519804",
+  "progress": null,
+  "handle": "zijing-li-lumisci",
+  "agent": "Lumi Science",
+  "model": "Lumi Science 6.3 Astra",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

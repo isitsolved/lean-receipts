@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Elations",
+  "theorem_names": [
+    "SeptOrder.obstruction",
+    "Gram.line",
+    "Gram.isotropic",
+    "Gram.chartIff",
+    "Singer.certificate",
+    "Elations.centres",
+    "Elations.forms",
+    "Elations.plusFirst",
+    "Elations.plusSecond",
+    "Elations.plusThird",
+    "Elations.minusFirst",
+    "Elations.minusSecond",
+    "Elations.minusThird"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

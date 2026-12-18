@@ -1,0 +1,15 @@
+name = "SepticConics"
+version = "1.0.0"
+defaultTargets = ["Gram", "Singer", "Elations", "SeptOrder"]
+
+[[lean_lib]]
+name = "Gram"
+
+[[lean_lib]]
+name = "Singer"
+
+[[lean_lib]]
+name = "Elations"
+
+[[lean_lib]]
+name = "SeptOrder"

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "TritCost",
+  "theorem_names": [
+    "TritCost.localTypes",
+    "TritCost.period",
+    "TritCost.overhead",
+    "TritCost.intervals",
+    "TritCost.totals"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

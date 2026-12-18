@@ -1,0 +1,97 @@
+{
+  "id": "6749040d3958",
+  "repo": "zip:ConicHeight.zip",
+  "commit_sha": "c11f560c24a119e8eaffaed6151f0d7ab92bfabf975dcecdf5f7b9808f9c030c",
+  "subdir": ".",
+  "modules": [
+    "Addition",
+    "Count",
+    "Separation",
+    "Threshold"
+  ],
+  "theorems": [
+    "Addition.sum",
+    "Addition.product",
+    "Addition.diagonalSum",
+    "Addition.diagonalProduct",
+    "Separation.eliminate",
+    "Separation.reduceP",
+    "Separation.translate",
+    "Separation.vanish",
+    "Separation.node",
+    "Threshold.height",
+    "Threshold.pullback",
+    "Threshold.terminal",
+    "Threshold.joint"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "Addition.lean",
+        "Count.lean",
+        "Separation.lean",
+        "Threshold.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Addition.sum": "∀ {K : Type} [inst : Lean.Grind.CommRing K] (A B x y u v : K),\n  u ^ 2 = Addition.F A B x →\n    v ^ 2 = Addition.F A B y → Addition.chord x y (u - v) + Addition.chord x y (u + v) = Addition.S A B x y",
+      "Addition.product": "∀ {K : Type} [inst : Lean.Grind.CommRing K] (A B x y u v : K),\n  u ^ 2 = Addition.F A B x →\n    v ^ 2 = Addition.F A B y →\n      Addition.chord x y (u - v) * Addition.chord x y (u + v) = Addition.den x y * Addition.T A B x y",
+      "Addition.diagonalSum": "∀ {K : Type} [inst : Lean.Grind.CommRing K] (A B x : K),\n  Addition.S A B x x = 4 * Addition.F A B x",
+      "Addition.diagonalProduct": "∀ {K : Type} [inst : Lean.Grind.CommRing K] (A B x : K),\n  Addition.T A B x x = (3 * x ^ 2 + A) ^ 2 - 8 * x * Addition.F A B x",
+      "Separation.eliminate": "∀ {R : Type} [inst : Lean.Grind.CommRing R] (k q w : R),\n  1296 * k ^ 2 * Separation.iv k q w - 324 * (8 * k ^ 2 + 3 * q) ^ 4 =\n    Separation.pv k q w * (36 * k ^ 2 * (6912 * k ^ 2 + 1944 * q) - 2916 * (36 * k * w + 3 * q ^ 2 + 4 * k ^ 2 * q))",
+      "Separation.reduceP": "∀ {R : Type} [inst : Lean.Grind.CommRing R] (k q w : R),\n  3 * Separation.pv k q w = (3 * q + 8 * k ^ 2) * (3 * q - 4 * k ^ 2) + 32 * k ^ 4 - 108 * k * w",
+      "Separation.translate": "∀ {R : Type} [inst : Lean.Grind.CommRing R] (r A B : R),\n  have f := r ^ 3 + A * r + B;\n  Separation.disc (3 * r ^ 2 + A) (r * f) (f ^ 2) = f ^ 2 * (4 * A ^ 3 + 27 * B ^ 2)",
+      "Separation.vanish": "∀ {R : Type} [inst : Lean.Grind.CommRing R] (k a b : R),\n  36 * a = -5 * k ^ 2 → 27 * b = k ^ 3 → 46656 * Separation.disc k a b = 0",
+      "Separation.node": "∀ {R : Type} [inst : Lean.Grind.CommRing R] (r a : R),\n  have k := 3 * r ^ 2 - 3 * a ^ 2;\n  have f := r ^ 3 - 3 * a ^ 2 * r + 2 * a ^ 3;\n  have q := 12 * r * f - k ^ 2;\n  Separation.iv k q (8 * f ^ 2) = 11664 * a ^ 2 * (r - a) ^ 6 * (3 * r + 5 * a) ^ 4",
+      "Threshold.height": "∀ (d : Nat → Int),\n  d 0 = 0 → d 1 = 6 → (∀ (i : Nat), d (i + 2) + d i = 2 * d (i + 1) + 12) → ∀ (n : Nat), d n = 6 * ↑n ^ 2",
+      "Threshold.pullback": "∀ (n d : Int), d = 6 * n ^ 2 → 2 * (30 * d + 24) = 360 * n ^ 2 + 48",
+      "Threshold.terminal": "∀ (i : Fin 54),\n  have e := ↑i;\n  have m := (e + 1) / 2 - 1;\n  1 ≤ e → e * (e - 1) / 2 + 1 ≤ e ^ 2 ∧ 3 * m * (m - 1) + 5 * m ≤ e ^ 2",
+      "Threshold.joint": "∀ (i : Fin 54),\n  have r := ↑i;\n  (1 ≤ r → 53 ^ 2 + 53 * r * (r - 1) ≤ 2809 * r) ∧\n    (1 ≤ r → r ≤ 44 → 44 ^ 2 + 53 * r * (r - 1) ≤ 2323 * r) ∧\n      (1 ≤ r → 3 * r ≤ 53 → 53 ^ 2 + 9 * 17 * r * (r - 1) ≤ 313 * 9 * r)"
+    },
+    "map_sha256": "21ec086399cfd894a39f4ad652571fdfa3fb065981e4593ba61d30016b9300e0",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 22,
+      "edges": 32,
+      "external_refs": 171,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 4
+    },
+    "external": {
+      "Init.Prelude": 54,
+      "Init.Data": 48,
+      "Init.Grind": 35,
+      "Init.Omega": 24,
+      "Init.Core": 5,
+      "Init.SimpLemmas": 3,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797597391282,
+  "done_at": 1797597435992,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

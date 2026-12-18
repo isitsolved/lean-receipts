@@ -1,0 +1,8 @@
+name = "dominationSpectrum"
+version = "1.0.0"
+defaultTargets = ["DominationSpectrum"]
+
+[[lean_lib]]
+name = "DominationSpectrum"
+roots = ["Charges", "Degree", "Dense", "Dom", "ExactGap", "Exception", "Extreme", "Finite", "Five", "GBlocks", "GOrder", "Incidence", "Match", "Order", "Pack", "Plain", "SharpAll", "SharpBipartite", "SharpCore", "SharpGraph", "SharpParts", "Sparse", "Spectrum", "SpectrumDense", "SpectrumSparse", "Statement", "Uniform", "UniformOrder"]
+globs = ["Charges", "Degree", "Dense", "Dom", "ExactGap", "Exception", "Extreme", "Finite", "Five", "GBlocks", "GOrder", "Incidence", "Match", "Order", "Pack", "Plain", "SharpAll", "SharpBipartite", "SharpCore", "SharpGraph", "SharpParts", "Sparse", "Spectrum", "SpectrumDense", "SpectrumSparse", "Statement", "Uniform", "UniformOrder"]

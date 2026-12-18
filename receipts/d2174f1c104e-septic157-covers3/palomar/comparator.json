@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Bridge",
+  "theorem_names": [
+    "Sextic.covers3",
+    "Sextic.covers5",
+    "Sextic.sums3",
+    "Sextic.sums5"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

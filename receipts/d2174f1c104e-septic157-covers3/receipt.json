@@ -1,0 +1,72 @@
+{
+  "id": "d2174f1c104e",
+  "repo": "zip:Septic157.zip",
+  "commit_sha": "4d9b2dec3862d487ba6afa6a0166bc07b295ffee5588ce2dfca220725ddf65e6",
+  "subdir": ".",
+  "modules": [
+    "Bridge",
+    "Match",
+    "Sextic"
+  ],
+  "theorems": [
+    "Sextic.covers3",
+    "Sextic.covers5",
+    "Sextic.sums3",
+    "Sextic.sums5"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "Bridge.lean",
+        "Match.lean",
+        "Sextic.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Sextic.covers3": "Sextic.X3.length = 29 ∧\n  Sextic.X3.all (Sextic.good 3) = true ∧ List.map (Sextic.cross 3) Sextic.X3 = Sextic.C3 ∧ Sextic.C3.Nodup",
+      "Sextic.covers5": "Sextic.X5.length = 129 ∧\n  Sextic.X5.all (Sextic.good 5) = true ∧ List.map (Sextic.cross 5) Sextic.X5 = Sextic.C5 ∧ Sextic.C5.Nodup",
+      "Sextic.sums3": "List.map (Sextic.quartic 3) Sextic.X3 = Sextic.F3",
+      "Sextic.sums5": "List.map (Sextic.quartic 5) Sextic.X5 = Sextic.F5"
+    },
+    "map_sha256": "21e81ef3d373cb27abed01ee86c0674e398b211733e888017fd83f58604dff8f",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 25,
+      "edges": 41,
+      "external_refs": 69,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 62
+    },
+    "external": {
+      "Init.Prelude": 60,
+      "Init.Data": 8,
+      "Init.Core": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797603812118,
+  "done_at": 1797603897046,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

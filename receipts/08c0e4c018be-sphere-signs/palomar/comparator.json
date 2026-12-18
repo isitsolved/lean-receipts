@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Model",
+  "theorem_names": [
+    "Shift.signs",
+    "Shift.divisible",
+    "SphereCount.signature",
+    "Sphere3.obstruction",
+    "Reduction.distribution",
+    "Reduction.squareTests",
+    "Shift.twoCurves"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

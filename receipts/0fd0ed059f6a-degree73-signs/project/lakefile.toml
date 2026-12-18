@@ -1,0 +1,12 @@
+name = "ProjectedSearch"
+version = "1.0.0"
+defaultTargets = ["ProjectedBudget", "Radial99", "Energy"]
+
+[[lean_lib]]
+name = "Energy"
+
+[[lean_lib]]
+name = "ProjectedBudget"
+
+[[lean_lib]]
+name = "Radial99"

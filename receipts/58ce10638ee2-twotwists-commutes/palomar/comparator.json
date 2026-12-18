@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Fourier",
+  "theorem_names": [
+    "Selector.commutes",
+    "Selector.noSquare",
+    "Selector.select"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

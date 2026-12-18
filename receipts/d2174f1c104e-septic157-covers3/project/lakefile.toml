@@ -1,0 +1,12 @@
+name = "Septic157"
+version = "1.0.0"
+defaultTargets = ["Sextic", "Bridge", "Match"]
+
+[[lean_lib]]
+name = "Sextic"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Match"

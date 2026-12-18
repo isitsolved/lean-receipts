@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "JointCopies",
+  "theorem_names": [
+    "Smith.liftNorm",
+    "Smith.product",
+    "Smith.descend",
+    "Smith.detection",
+    "Smith.gaussian",
+    "Smith.packet",
+    "JointLift.joint",
+    "Smith.realize",
+    "Smith.evaluate",
+    "JointLift.simultaneous"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

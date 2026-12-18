@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Coset",
+  "theorem_names": [
+    "OrbitTrace.squareLaw",
+    "OrbitTrace.twelve",
+    "OrbitTrace.centralPair",
+    "RayCheck.orders"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

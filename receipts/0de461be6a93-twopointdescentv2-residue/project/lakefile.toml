@@ -1,0 +1,15 @@
+name = "TwoPointDescentV2"
+version = "1.0.0"
+defaultTargets = ["TwoPoint", "Marked15", "Polar", "Overgroup"]
+
+[[lean_lib]]
+name = "TwoPoint"
+
+[[lean_lib]]
+name = "Marked15"
+
+[[lean_lib]]
+name = "Polar"
+
+[[lean_lib]]
+name = "Overgroup"

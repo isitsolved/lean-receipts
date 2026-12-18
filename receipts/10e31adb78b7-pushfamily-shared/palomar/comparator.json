@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Block",
+  "theorem_names": [
+    "Block.shared",
+    "Block.reject",
+    "Block.isolate",
+    "Push.six",
+    "Push.stabilizerImage"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

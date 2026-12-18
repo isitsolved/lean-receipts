@@ -1,0 +1,76 @@
+{
+  "id": "69ba18c770b3",
+  "repo": "zip:TwoPointDescent.zip",
+  "commit_sha": "491d3782c69ff979e8f64f3005dba62fa3c4f181f5c87ef84ddcb3228c4367b4",
+  "subdir": ".",
+  "modules": [
+    "Marked15",
+    "Polar",
+    "TwoPoint"
+  ],
+  "theorems": [
+    "TwoPoint.signature",
+    "Marked15.survivors",
+    "Polar.normParity",
+    "TwoPoint.filter"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "Marked15.lean",
+        "Polar.lean",
+        "TwoPoint.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "TwoPoint.signature": "∀ (b c e d u v k : Nat),\n  d = 2 * k + 1 →\n    (0 < c → d = 7 * v) →\n      b = 1 ∧ e = 0 ∧ d % 3 ≠ 0 ∨ e = 1 ∧ (d = 9 * u + 3 ∨ d = 9 * u + 6) →\n        189 < 84 * b + 108 * c + 112 * e →\n          d * (84 * b + 108 * c + 112 * e - 189) ≤ 147 →\n            b = 1 ∧ c = 1 ∧ e = 0 ∨ b = 1 ∧ c = 0 ∧ e = 1 ∧ (d = 3 ∨ d = 15 ∨ d = 21)",
+      "Marked15.survivors": "List.filter Marked15.fits Marked15.candidates = [Marked15.h0, Marked15.h1]",
+      "Polar.normParity": "∀ (m d s y b a c e δ : Int),\n  m % 2 = 1 →\n    y = 1 + 252 * (2 * b - 2) + 126 * a + 168 * c + 224 * e →\n      δ % 28 = 0 → δ = 1 + m * m + 28 * m - 7 * d - 8 * s - y → d % 2 = 1",
+      "TwoPoint.filter": "List.filter TwoPoint.eligible TwoPoint.allPairs = [TwoPoint.first, TwoPoint.second]"
+    },
+    "map_sha256": "38c4647ea18d97a4d537a59fa5191bdf0418cc5ca46dbb99d729bd36caee6f5c",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 26,
+      "edges": 42,
+      "external_refs": 193,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 8
+    },
+    "external": {
+      "Init.Prelude": 94,
+      "Init.Omega": 45,
+      "Init.Data": 43,
+      "Init.Core": 7,
+      "Init.GetElem": 2,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797593676974,
+  "done_at": 1797593694562,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

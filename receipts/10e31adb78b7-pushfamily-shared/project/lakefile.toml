@@ -1,0 +1,18 @@
+name = "PushFamily"
+version = "1.0.0"
+defaultTargets = ["Triple", "Block", "Push", "Inertia", "RealCount"]
+
+[[lean_lib]]
+name = "Triple"
+
+[[lean_lib]]
+name = "Block"
+
+[[lean_lib]]
+name = "Push"
+
+[[lean_lib]]
+name = "Inertia"
+
+[[lean_lib]]
+name = "RealCount"

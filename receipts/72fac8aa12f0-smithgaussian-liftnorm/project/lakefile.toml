@@ -1,0 +1,24 @@
+name = "SmithGaussian"
+version = "1.0.0"
+defaultTargets = ["Permutation", "Smith", "Product", "Spectrum", "JointLift", "JointCopies", "Transfer"]
+
+[[lean_lib]]
+name = "Permutation"
+
+[[lean_lib]]
+name = "Smith"
+
+[[lean_lib]]
+name = "Product"
+
+[[lean_lib]]
+name = "Spectrum"
+
+[[lean_lib]]
+name = "JointLift"
+
+[[lean_lib]]
+name = "JointCopies"
+
+[[lean_lib]]
+name = "Transfer"

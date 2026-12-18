@@ -1,0 +1,83 @@
+{
+  "id": "0de461be6a93",
+  "repo": "zip:TwoPointDescentV2.zip",
+  "commit_sha": "c33c63165d0b7cdcb2bf54473c54cab27d9fc837e36bf234b3a36de9efa92d95",
+  "subdir": ".",
+  "modules": [
+    "Marked15",
+    "Overgroup",
+    "Polar",
+    "TwoPoint"
+  ],
+  "theorems": [
+    "Overgroup.residue",
+    "Overgroup.atMostTwo",
+    "TwoPoint.signature",
+    "Marked15.survivors",
+    "Polar.normParity",
+    "TwoPoint.filter"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "Marked15.lean",
+        "Overgroup.lean",
+        "Polar.lean",
+        "TwoPoint.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Overgroup.residue": "∀ (q : Nat), 8 ≤ q → q * (q * q - 1) ≤ 2 * 7 * 504 → 504 ∣ q * (q * q - 1) → q = 8",
+      "Overgroup.atMostTwo": "∀ {A P : Type} (R : A → P → Prop) (side : A → P → Bool),\n  (∀ (a : A) (v w : P), R a v → R a w → v = w) →\n    (∀ (a b : A), a ≠ b → ∃ v, R a v ∧ R b v ∧ side a v ≠ side b v) → ∀ (a b c : A), a ≠ b → a ≠ c → b = c",
+      "TwoPoint.signature": "∀ (b c e d u v k : Nat),\n  d = 2 * k + 1 →\n    (0 < c → d = 7 * v) →\n      b = 1 ∧ e = 0 ∧ d % 3 ≠ 0 ∨ e = 1 ∧ (d = 9 * u + 3 ∨ d = 9 * u + 6) →\n        189 < 84 * b + 108 * c + 112 * e →\n          d * (84 * b + 108 * c + 112 * e - 189) ≤ 147 →\n            b = 1 ∧ c = 1 ∧ e = 0 ∨ b = 1 ∧ c = 0 ∧ e = 1 ∧ (d = 3 ∨ d = 15 ∨ d = 21)",
+      "Marked15.survivors": "List.filter Marked15.fits Marked15.candidates = [Marked15.h0, Marked15.h1]",
+      "Polar.normParity": "∀ (m d s y b a c e δ : Int),\n  m % 2 = 1 →\n    y = 1 + 252 * (2 * b - 2) + 126 * a + 168 * c + 224 * e →\n      δ % 28 = 0 → δ = 1 + m * m + 28 * m - 7 * d - 8 * s - y → d % 2 = 1",
+      "TwoPoint.filter": "List.filter TwoPoint.eligible TwoPoint.allPairs = [TwoPoint.first, TwoPoint.second]"
+    },
+    "map_sha256": "7ab7f1d72bb9093799adc36f17a0a3f9cb131c2d670476c19a27298a6685119f",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 28,
+      "edges": 44,
+      "external_refs": 210,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 7
+    },
+    "external": {
+      "Init.Prelude": 102,
+      "Init.Data": 47,
+      "Init.Omega": 45,
+      "Init.Core": 9,
+      "Init.GetElem": 2,
+      "Init.PropLemmas": 2,
+      "Init.SimpLemmas": 2,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797594089218,
+  "done_at": 1797594118806,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

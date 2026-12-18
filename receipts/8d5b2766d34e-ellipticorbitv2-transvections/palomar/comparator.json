@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Eleven",
+  "theorem_names": [
+    "EllProof.transvections",
+    "EllProof.relation",
+    "Passport.invariant"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

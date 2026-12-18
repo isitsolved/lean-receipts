@@ -1,0 +1,15 @@
+name = "ConicHeight"
+version = "1.0.0"
+defaultTargets = ["Addition", "Separation", "Threshold", "Count"]
+
+[[lean_lib]]
+name = "Addition"
+
+[[lean_lib]]
+name = "Separation"
+
+[[lean_lib]]
+name = "Threshold"
+
+[[lean_lib]]
+name = "Count"

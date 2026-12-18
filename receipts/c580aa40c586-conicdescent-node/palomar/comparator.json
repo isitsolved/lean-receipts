@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AtThree",
+  "theorem_names": [
+    "CuspNorm.node",
+    "CuspNorm.avoidNode",
+    "CuspNorm.trace",
+    "CuspNorm.edge",
+    "CuspNorm.orders",
+    "CuspNorm.infinity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,24 @@
+name = "EllipticOrbit"
+version = "1.0.0"
+defaultTargets = ["EllProof", "Passport", "Inner", "LocalImage", "Elliptic", "Nodal", "Five"]
+
+[[lean_lib]]
+name = "EllProof"
+
+[[lean_lib]]
+name = "Passport"
+
+[[lean_lib]]
+name = "Inner"
+
+[[lean_lib]]
+name = "LocalImage"
+
+[[lean_lib]]
+name = "Elliptic"
+
+[[lean_lib]]
+name = "Nodal"
+
+[[lean_lib]]
+name = "Five"

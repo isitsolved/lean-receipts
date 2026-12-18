@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Marked15",
+  "theorem_names": [
+    "TwoPoint.signature",
+    "Marked15.survivors",
+    "Polar.normParity",
+    "TwoPoint.filter"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "10e31adb78b7",
+  "repo": "zip:PushFamily.zip",
+  "commit_sha": "5b3c6e79fd27ce2b64b781825aec98e81fb4596587238cdaeb386a78389b9a55",
+  "subdir": ".",
+  "modules": [
+    "Block",
+    "Inertia",
+    "Push",
+    "RealCount",
+    "Triple"
+  ],
+  "theorems": [
+    "Block.shared",
+    "Block.reject",
+    "Block.isolate",
+    "Push.six",
+    "Push.stabilizerImage"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "Block.lean",
+        "Inertia.lean",
+        "Push.lean",
+        "RealCount.lean",
+        "Triple.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Block.shared": "∀ (s x : Nat), 1 < s → s ∣ Block.big → s ∣ x → x = Block.other ∨ x ∈ Block.short → s = 3 ∨ s = 19",
+      "Block.reject": "∀ (k : Nat),\n  k ∣ Block.n → 3 ≤ k ∧ Block.big * k ≤ 3 * Block.n ∨ 19 ≤ k ∧ (Block.big + Block.other) * k ≤ 19 * Block.n → False",
+      "Block.isolate": "List.filter (fun x => x % 11 == 0) Block.ls = [363] ∧\n  List.filter (fun x => x % 25 == 0) Block.ls = [425]",
+      "Push.six": "∀ {P X : Type} [inst : Push.Grp P] (A : Push.Action P X) (N : P → Prop) (x : X),\n  Push.Normal N →\n    ∀ (T : Fin 6 → P) (seed : X),\n      (∀ (y : X), Push.Visit A T seed y) →\n        (∀ (i : Fin 6), ↑i < 4 → A.act (T i) x = x) →\n          ∀ (delta : P), A.act delta x = x → N (T 4 * delta⁻¹) → N (T 5) → ∀ (y z : X), ∃ n, N n ∧ A.act n y = z",
+      "Push.stabilizerImage": "∀ {P X L : Type} [inst : Push.Grp P] [inst_1 : Push.Grp L] (A : Push.Action P X) (N : P → Prop)\n  (x : X),\n  Push.Normal N →\n    ∀ (rho : P → L),\n      (∀ (g h : P), A.act g x = x → A.act h x = x → rho (g * h) = rho g * rho h) →\n        (∀ (l : L), ∃ g, A.act g x = x ∧ rho g = l) →\n          Push.Simple L → (∃ n, N n ∧ A.act n x = x ∧ rho n ≠ 1) → ∀ (l : L), ∃ n, N n ∧ A.act n x = x ∧ rho n = l"
+    },
+    "map_sha256": "574492f3286a9d8e186d7d052a4bbc70b2396e2c703adc458ff6d08a45b7c101",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 22,
+      "edges": 62,
+      "external_refs": 171,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 5
+    },
+    "external": {
+      "Init.Prelude": 76,
+      "Init.Data": 47,
+      "Init.Omega": 31,
+      "Init.Core": 16,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797601621837,
+  "done_at": 1797601667894,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

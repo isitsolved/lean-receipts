@@ -1,0 +1,81 @@
+{
+  "id": "608f8cadd4ab",
+  "repo": "zip:EllipticOrbit.zip",
+  "commit_sha": "da5f7002aa7dcb2a19a5710902e4175e1f1009168d03445a91e14e0cd28d36e1",
+  "subdir": ".",
+  "modules": [
+    "EllProof",
+    "Elliptic",
+    "Five",
+    "Inner",
+    "LocalImage",
+    "Nodal",
+    "Passport"
+  ],
+  "theorems": [
+    "EllProof.transvections",
+    "EllProof.relation",
+    "Passport.invariant"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "EllProof.lean",
+        "Elliptic.lean",
+        "Five.lean",
+        "Inner.lean",
+        "LocalImage.lean",
+        "Nodal.lean",
+        "Passport.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "EllProof.transvections": "EllProof.m3 EllProof.R EllProof.T = EllProof.id3 ∧\n  EllProof.m3 [2, 6, 0, 0, 7, 5, 1, 5, 4] EllProof.U = EllProof.id3 ∧\n    EllProof.m3 EllProof.Z EllProof.U = EllProof.m3 EllProof.U (EllProof.el 1 4) ∧\n      EllProof.m3 (EllProof.wr [EllProof.R, EllProof.Z, EllProof.T]) EllProof.U =\n          EllProof.m3 EllProof.U (EllProof.el 5 4) ∧\n        EllProof.m3 (EllProof.wr [EllProof.T, EllProof.Z, EllProof.R]) EllProof.U =\n            EllProof.m3 EllProof.U (EllProof.el 6 4) ∧\n          4 ⊗ 4 ⊗ 4 = 5",
+      "EllProof.relation": "EllProof.gword [0, 1, 0, 1, 0, 1] = ([6, 5, 1, 7], EllProof.ix) ∧\n  EllProof.det (EllProof.delta [6, 5, 1, 7]) ≠ 0",
+      "Passport.invariant": "∀ {K : Type} [inst : Lean.Grind.CommRing K] (a b c d x y : K),\n  2 = 0 →\n    a * d - b * c = 1 →\n      x ^ 8 = x →\n        y ^ 8 = y → (a * x + b * y) ^ 4 * (c * x + d * y) ^ 4 = (a * c) ^ 4 * x + (b * d) ^ 4 * y + x ^ 4 * y ^ 4"
+    },
+    "map_sha256": "a7d7f0bede013a01a7abd14f72a727e2f36802577c0eb8c12be9b7d57c2ef1aa",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 28,
+      "edges": 65,
+      "external_refs": 110,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 6
+    },
+    "external": {
+      "Init.Prelude": 57,
+      "Init.Grind": 34,
+      "Init.Data": 11,
+      "Init.Core": 5,
+      "Init.GetElem": 2,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797590719206,
+  "done_at": 1797590729358,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

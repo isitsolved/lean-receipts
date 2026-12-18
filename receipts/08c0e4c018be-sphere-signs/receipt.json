@@ -1,0 +1,88 @@
+{
+  "id": "08c0e4c018be",
+  "repo": "zip:Sphere.zip",
+  "commit_sha": "ca3cbe317bf70b64e0c2946aa427857d88f50dafae37a83ba2e43b526d9fcc4e",
+  "subdir": ".",
+  "modules": [
+    "Model",
+    "Reduction",
+    "Shift",
+    "Sphere3",
+    "SphereCount"
+  ],
+  "theorems": [
+    "Shift.signs",
+    "Shift.divisible",
+    "SphereCount.signature",
+    "Sphere3.obstruction",
+    "Reduction.distribution",
+    "Reduction.squareTests",
+    "Shift.twoCurves"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "Model.lean",
+        "Reduction.lean",
+        "Shift.lean",
+        "Sphere3.lean",
+        "SphereCount.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Shift.signs": "∀ (a b c d e f : Fin 4),\n  Shift.check (Shift.slot 1 a) (Shift.slot 2 b) (Shift.slot 4 c) (Shift.slot 1 d) (Shift.slot 2 e) (Shift.slot 4 f) =\n    true",
+      "Shift.divisible": "∀ (a b c d e f : Fin 4) (m : Nat),\n  Shift.total (Shift.slot 1 a) (Shift.slot 2 b) (Shift.slot 4 c) (Shift.slot 1 d) (Shift.slot 2 e) (Shift.slot 4 f)\n          true %\n        7 =\n      m % 7 →\n    Shift.total (Shift.slot 1 a) (Shift.slot 2 b) (Shift.slot 4 c) (Shift.slot 1 d) (Shift.slot 2 e) (Shift.slot 4 f)\n            false %\n          7 =\n        m % 7 →\n      Shift.dot (Shift.slot 1 a) (Shift.slot 2 b) (Shift.slot 4 c) (Shift.slot 1 d) (Shift.slot 2 e) (Shift.slot 4 f) %\n            7 =\n          0 →\n        Shift.dot (Shift.slot 4 f) (Shift.slot 2 e) (Shift.slot 1 d) (Shift.slot 4 c) (Shift.slot 2 b)\n                (Shift.slot 1 a) %\n              7 =\n            0 →\n          7 ∣ m",
+      "SphereCount.signature": "∀ (a b c d : Nat),\n  1 ≤ a →\n    a ≤ 6 →\n      d % 2 = 1 →\n        (b > 0 → d % 3 = 0) →\n          (c > 0 → d % 9 = 0) →\n            6 ≤ a * d →\n              189 < 108 * a + 84 * b + 112 * c → d * (108 * a + 84 * b + 112 * c - 189) ≤ 459 → SphereCount.Raw a b c d",
+      "Sphere3.obstruction": "∀ {K : Type} [inst : Lean.Grind.Field K] [Lean.Grind.IsCharP K 2] (p : Fin 6 → K) (r : K),\n  Sphere3.Triple (p 0) (p 1) (p 2) r →\n    (∀ (i : Fin 6), ∃ j k s, i ≠ j ∧ i ≠ k ∧ j ≠ k ∧ Sphere3.Triple (p i) (p j) (p k) s) →\n      (∃ i j, p i ≠ p j) →\n        ((p 4 - r) * (p 5 - r) + (p 3 - r) * (p 5 - r) - (p 3 - r) * (p 4 - r)) ^ 2 =\n            4 * (p 3 - r) * (p 4 - r) * (p 5 - r) ^ 2 →\n          False",
+      "Reduction.distribution": "Reduction.counts 15 38 27 = [6, 9, 3, 5, 5, 3, 9] ∧\n  Reduction.counts 38 15 22 = [6, 6, 3, 8, 8, 3, 6]",
+      "Reduction.squareTests": "∀ (s : Bool) (h : Fin 3),\n  ↑h ≠ 0 →\n    ∃ i, (Reduction.disc s Reduction.roots13[↑i]! * Reduction.disc s Reduction.roots13[(↑i + ↑h) % 3]!) ^ 6 % 13 = 12",
+      "Shift.twoCurves": "∀ (g : Nat),\n  2 * g = 2 + 504 * 3 / 14 → ∀ (top : Nat), 2 * top = 2 + 504 * 51 / 14 → 7 * g + 7 * g + (7 - 1) * (7 - 1) < top"
+    },
+    "map_sha256": "f143e17502d4c6b8f9540cf2af5acc261f82b9568fd82175466470275aa180c7",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 28,
+      "edges": 39,
+      "external_refs": 256,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 7
+    },
+    "external": {
+      "Init.Prelude": 90,
+      "Init.Grind": 50,
+      "Init.Data": 48,
+      "Init.Omega": 45,
+      "Init.Core": 11,
+      "Init.SimpLemmas": 6,
+      "Init.Classical": 2,
+      "Init.GetElem": 2,
+      "Init.PropLemmas": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797600710116,
+  "done_at": 1797600763116,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

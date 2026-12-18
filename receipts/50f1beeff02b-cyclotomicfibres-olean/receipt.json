@@ -1,0 +1,34 @@
+{
+  "id": "50f1beeff02b",
+  "repo": "zip:CyclotomicFibres.zip",
+  "commit_sha": "27445db83324f87ff8ee28d48a4c22f37fa298d3abfeb24997d5b2b5ef29f218",
+  "subdir": ".",
+  "modules": [
+    "Bounds",
+    "LocalSigns",
+    "Passport",
+    "SepticGeo",
+    "Six",
+    "Small"
+  ],
+  "theorems": [
+    "Six.olean"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "ent' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [8/13] Built SepticGeo (11s)\ninfo: SepticGeo.lean:116:0: 'SepticGeo.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:117:0: 'SepticGeo.differences' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:118:0: 'SepticGeo.divide8' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:119:0: 'SepticGeo.divide10' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:120:0: 'SepticGeo.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:121:0: 'SepticGeo.disc8' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:122:0: 'SepticGeo.disc10' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:123:0: 'SepticGeo.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:124:0: 'SepticGeo.division' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:125:0: 'SepticGeo.mod11' depends on axioms: [propext]\ninfo: SepticGeo.lean:126:0: 'SepticGeo.doubleRoot' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: SepticGeo.lean:127:0: 'SepticGeo.coordinates8' depends on axioms: [propext, Classical.choice, Quot.sound]\nℹ [10/13] Built Passport (14s)\ninfo: Passport.lean:78:0: 'SepticPassport.exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Passport.lean:79:0: 'SepticPassport.eight' does not depend on any axioms\ninfo: Passport.lean:80:0: 'SepticPassport.tenA' does not depend on any axioms\ninfo: Passport.lean:81:0: 'SepticPassport.tenB' does not depend on any axioms\nℹ [12/13] Built Bounds (26s)\ninfo: Bounds.lean:64:0: 'CyclotomicBounds.large' depends on axioms: [propext, Quot.sound]\ninfo: Bounds.lean:65:0: 'CyclotomicBounds.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Bounds.lean:66:0: 'CyclotomicBounds.seven' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Bounds.lean:67:0: 'CyclotomicBounds.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: Bounds.lean:68:0: 'CyclotomicBounds.distinct' depends on axioms: [propext]\ninfo: Bounds.lean:69:0: 'CyclotomicBounds.paired' depends on axioms: [propext]\ninfo: Bounds.lean:70:0: 'CyclotomicBounds.clusters' depends on axioms: [propext]\ninfo: Bounds.lean:71:0: 'CyclotomicBounds.orbitParity' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (13 jobs).\nroot declaration Six.olean not found\n\nphase B failed, see /home/novalis78/proofmap/logs/50f1beeff02b.log\ninfo: Bounds.lean:69:0: 'CyclotomicBounds.paired' depends on axioms: [propext]\ninfo: Bounds.lean:70:0: 'CyclotomicBounds.clusters' depends on axioms: [propext]\ninfo: Bounds.lean:71:0: 'CyclotomicBounds.orbitParity' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (13 jobs).\nroot declaration Six.olean not found\n"
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797587464078,
+  "done_at": 1797587521956,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

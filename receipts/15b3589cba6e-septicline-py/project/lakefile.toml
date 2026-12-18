@@ -1,0 +1,24 @@
+name = "SepticLine"
+version = "1.0.0"
+defaultTargets = ["Fibre", "Minor", "Packed", "PackedNorm", "Twist", "Image", "Control"]
+
+[[lean_lib]]
+name = "Fibre"
+
+[[lean_lib]]
+name = "Minor"
+
+[[lean_lib]]
+name = "Packed"
+
+[[lean_lib]]
+name = "PackedNorm"
+
+[[lean_lib]]
+name = "Twist"
+
+[[lean_lib]]
+name = "Image"
+
+[[lean_lib]]
+name = "Control"

@@ -1,0 +1,24 @@
+name = "ConicDescent"
+version = "1.0.0"
+defaultTargets = ["Norm", "Torus", "Extra", "CuspNorm", "Classes", "AtThree", "Residues"]
+
+[[lean_lib]]
+name = "Norm"
+
+[[lean_lib]]
+name = "Torus"
+
+[[lean_lib]]
+name = "Extra"
+
+[[lean_lib]]
+name = "CuspNorm"
+
+[[lean_lib]]
+name = "Classes"
+
+[[lean_lib]]
+name = "AtThree"
+
+[[lean_lib]]
+name = "Residues"

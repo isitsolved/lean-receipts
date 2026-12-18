@@ -1,0 +1,21 @@
+name = "CyclotomicFibres"
+version = "1.0.0"
+defaultTargets = ["Bounds", "Small", "LocalSigns", "SepticGeo", "Six", "Passport"]
+
+[[lean_lib]]
+name = "Bounds"
+
+[[lean_lib]]
+name = "Small"
+
+[[lean_lib]]
+name = "LocalSigns"
+
+[[lean_lib]]
+name = "SepticGeo"
+
+[[lean_lib]]
+name = "Six"
+
+[[lean_lib]]
+name = "Passport"

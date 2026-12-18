@@ -1,0 +1,12 @@
+name = "TwoPointDescent"
+version = "1.0.0"
+defaultTargets = ["TwoPoint", "Marked15", "Polar"]
+
+[[lean_lib]]
+name = "TwoPoint"
+
+[[lean_lib]]
+name = "Marked15"
+
+[[lean_lib]]
+name = "Polar"

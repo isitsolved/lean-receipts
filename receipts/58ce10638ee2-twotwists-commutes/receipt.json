@@ -1,0 +1,77 @@
+{
+  "id": "58ce10638ee2",
+  "repo": "zip:TwoTwists.zip",
+  "commit_sha": "1812ffc80de5886bca2d23bc8e5d11fee7ed66d5bb9bbce8ea5cb8450aee6d07",
+  "subdir": ".",
+  "modules": [
+    "Fourier",
+    "Parameters",
+    "Selector",
+    "Support"
+  ],
+  "theorems": [
+    "Selector.commutes",
+    "Selector.noSquare",
+    "Selector.select"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "Fourier.lean",
+        "Parameters.lean",
+        "Selector.lean",
+        "Support.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Selector.commutes": "∀ {K : Type} [inst : Lean.Grind.Field K] [Lean.Grind.IsCharP K 2] {H : Type} (z : K) (d : Nat),\n  Trace47.Allowed d →\n    Trace47.Primitive47 z →\n      ∀ (conj : Nat → H → H),\n        (∀ (h : H), conj 0 h = h) →\n          ∀ (pair : H → H → K),\n            (∀ (x y : H), (∀ (t : H), pair x t = pair y t) → x = y) →\n              (∀ (x t : H), pair x t ^ 2 ^ (6 * d) = pair x t) →\n                (∀ (x t : H), ∃ a b c, ∀ (i : Nat), pair (conj i x) t = a + b * (z ^ 2) ^ i + c * (z ^ 45) ^ i) →\n                  ∀ (x : H) (i : Nat), conj i x = x",
+      "Selector.noSquare": "∀ {K : Type} [inst : Lean.Grind.Field K] (z : K) (d : Nat),\n  Trace47.Allowed d → Trace47.Primitive47 z → ∀ (j : Fin 47), ↑j ≠ 0 → ((z ^ ↑j) ^ 2) ^ 2 ^ (6 * d) ≠ (z ^ ↑j) ^ 2",
+      "Selector.select": "∀ {K : Type} [inst : Lean.Grind.Field K] [Lean.Grind.IsCharP K 2] [DecidableEq K] (t u : K),\n  t * u = 1 →\n    ∀ (q : Nat),\n      (t ^ 2) ^ q ≠ t ^ 2 →\n        ∀ (l r a b : List K),\n          (∀ (x : K), x ∈ l → x ^ q = x) →\n            (∀ (x : K), x ∈ r → x ^ q = x ∧ x ≠ 0) →\n              (∀ (x : K), x ∈ a → x ^ q = x) →\n                (∀ (x : K), x ∈ b → x ^ q = x ∧ x ≠ 0) →\n                  (List.map (fun x => u * x) l ++ List.map (fun x => t * x) r).Perm\n                      (List.map (fun x => u * x) a ++ List.map (fun x => t * x) b) →\n                    l.Perm a"
+    },
+    "map_sha256": "913190a973cf3a72efb50e8b816e9bd3db865bd0acdfe8f797532379e399f9c8",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 17,
+      "edges": 28,
+      "external_refs": 201,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 6
+    },
+    "external": {
+      "Init.Prelude": 65,
+      "Init.Grind": 55,
+      "Init.Data": 35,
+      "Init.Omega": 20,
+      "Init.Core": 15,
+      "Init.SimpLemmas": 9,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797598723710,
+  "done_at": 1797598736642,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

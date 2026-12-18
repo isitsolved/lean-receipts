@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Conic",
+  "theorem_names": [
+    "CubicDescent.table",
+    "CubicDescent.exclude",
+    "CubicDescent.genus",
+    "CubicDescent.intersection",
+    "Conic.transversal",
+    "Conic.genera"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

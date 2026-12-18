@@ -1,0 +1,96 @@
+{
+  "id": "72fac8aa12f0",
+  "repo": "zip:SmithGaussian.zip",
+  "commit_sha": "ffdd446aae3e8b17b927442ce7424aa0f427d5e2280c2381b95d44c96f43d6e6",
+  "subdir": ".",
+  "modules": [
+    "JointCopies",
+    "JointLift",
+    "Permutation",
+    "Product",
+    "Smith",
+    "Spectrum",
+    "Transfer"
+  ],
+  "theorems": [
+    "Smith.liftNorm",
+    "Smith.product",
+    "Smith.descend",
+    "Smith.detection",
+    "Smith.gaussian",
+    "Smith.packet",
+    "JointLift.joint",
+    "Smith.realize",
+    "Smith.evaluate",
+    "JointLift.simultaneous"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "JointCopies.lean",
+        "JointLift.lean",
+        "Permutation.lean",
+        "Product.lean",
+        "Smith.lean",
+        "Spectrum.lean",
+        "Transfer.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Smith.liftNorm": "∀ {C : Nat → Type u_1} [inst : (i : Nat) → Zero (C i)] [inst_1 : (i : Nat) → Add (C i)]\n  (b : Smith.Data C) (i : Nat) (x : C i), Smith.bounds b i (b.N i x) → ∃ v, b.N i (b.d i v) = b.N i x",
+      "Smith.product": "∀ {C : Nat → Type u_1} [inst : (i : Nat) → Zero (C i)] [inst_1 : (i : Nat) → Add (C i)]\n  (b : Smith.Data C) (i : Nat) (l : List (Smith.Operator b)),\n  Smith.covers b i l → ∀ (x : C i), b.Z i x → b.N i x = 0 → Smith.bounds b i (Smith.run b i x l)",
+      "Smith.descend": "∀ {C : Nat → Type u_1} [inst : (i : Nat) → Zero (C i)] [inst_1 : (i : Nat) → Add (C i)]\n  (b : Smith.Data C) (i m : Nat),\n  (∀ (j : Nat), i ≤ j → j < i + m → ∀ (x : C j), b.Z j x → ∃ y, b.d j y = b.A j x) →\n    (∀ (x : C (i + m)), b.Z (i + m) x → b.N (i + m) x = 0 → Smith.bounds b (i + m) x) →\n      ∀ (x : C i), b.Z i x → b.N i x = 0 → Smith.bounds b i (Smith.iter (b.A i) m x)",
+      "Smith.detection": "∀ {C : Nat → Type u_1} [inst : (i : Nat) → Zero (C i)] [inst_1 : (i : Nat) → Add (C i)]\n  (b : Smith.Data C) {L : Type u_2} [inst_2 : Zero L] (i m : Nat),\n  (∀ (x : C (i + m)), b.Z (i + m) x → b.N (i + m) x = 0 → Smith.bounds b (i + m) x) →\n    ∀ (f : C i → L),\n      (∀ (y : C (i + 1)), b.N (i + 1) y = 0 → f (b.d i y) = 0) →\n        (∀ (x : C i), b.Z i x → b.N i x = 0 → f (b.A i x) = f x) →\n          ∀ (x : C i), b.Z i x → b.N i x = 0 → f x ≠ 0 → ∃ j, i ≤ j ∧ j < i + m ∧ ∃ z, b.Z j z ∧ ¬∃ y, b.d j y = b.A j z",
+      "Smith.gaussian": "∀ {C : Nat → Type u_1} [inst : (i : Nat) → Zero (C i)] [inst_1 : (i : Nat) → Add (C i)]\n  (b : Smith.Data C) (a₃ a₄ a₅ a₆ : Smith.Operator b),\n  (∀ (x : C 3), b.Z 3 x → ∃ y, b.d 3 y = a₃.act 3 x) →\n    (∀ (x : C 4), b.Z 4 x → ∃ y, b.d 4 y = a₄.act 4 x) →\n      (∀ (x : C 5), b.Z 5 x → ∃ y, b.d 5 y = a₅.act 5 x) →\n        (∀ (x : C 6), b.Z 6 x → ∃ y, b.d 6 y = a₆.act 6 x) →\n          (∀ (i : Nat), 7 ≤ i → i ≤ 9 → ∀ (x : C i), b.Z i x → ∃ y, b.d i y = x) →\n            (∀ (x : C 10), b.Z 10 x → b.N 10 x = 0 → Smith.bounds b 10 x) →\n              ∀ (x : C 3), b.Z 3 x → b.N 3 x = 0 → Smith.bounds b 3 (a₆.act 3 (a₅.act 3 (a₄.act 3 (a₃.act 3 x))))",
+      "Smith.packet": "∀ {C : Nat → Type u_1} [inst : (i : Nat) → Zero (C i)] [inst_1 : (i : Nat) → Add (C i)]\n  (b : Smith.Data C) {R : Type u_2} {L : Type u_3} [inst_2 : Zero L] (A : R → Smith.Operator b) (target : R → L),\n  (∀ (i : Nat), 7 ≤ i → i ≤ 9 → ∀ (x : C i), b.Z i x → ∃ y, b.d i y = x) →\n    (∀ (x : C 10), b.Z 10 x → b.N 10 x = 0 → Smith.bounds b 10 x) →\n      ∀ (f : C 3 → L),\n        (∀ (y : C 4), b.N 4 y = 0 → f (b.d 3 y) = 0) →\n          (∀ (r : R) (x : C 3), b.Z 3 x → b.Z 3 ((A r).act 3 x)) →\n            (∀ (r : R) (x : C 3), target r ≠ 0 → b.Z 3 x → b.N 3 x = 0 → f x ≠ 0 → f ((A r).act 3 x) ≠ 0) →\n              ∀ (x : C 3),\n                b.Z 3 x → b.N 3 x = 0 → f x ≠ 0 → ∃ j, 3 ≤ j ∧ j ≤ 6 ∧ ∀ (r : R), Smith.kills b j (A r) → target r = 0",
+      "JointLift.joint": "∀ {X : Type u_1} {Y : Type u_2} {I : Type u_3} [inst : Zero X] [inst_1 : Sub X] [inst_2 : Zero Y]\n  [inst_3 : Sub Y] (xs : List X),\n  (∀ (x : X), x ∈ xs) →\n    (∀ (x : X), x - x = 0) →\n      (∀ (y : Y), y - 0 = y) →\n        ∀ (D : I → X → X),\n          (∀ (i : I) (x y : X), D i (x - y) = D i x - D i y) →\n            (∀ (i j : I) (x : X), D i (D j x) = D j (D i x)) →\n              ∀ (π : X → Y),\n                (∀ (x y : X), π (x - y) = π x - π y) →\n                  π 0 = 0 →\n                    ∀ (v : Y),\n                      v ≠ 0 →\n                        (∃ x, π x = v) →\n                          (∀ (i : I) (x : X), π x = v ∨ π x = 0 → π (D i x) = 0) → ∃ y, y ≠ 0 ∧ ∀ (i : I), D i y = 0",
+      "Smith.realize": "∀ {R : Type u_2} {L : Type u_3} [inst : Zero L] {X : Type u_1} [inst_1 : Zero X] [inst_2 : Sub X]\n  [inst_3 : Sub R] [inst_4 : Sub L] {I : Type u_4} (xs : List X),\n  (∀ (x : X), x ∈ xs) →\n    (∀ (x : X), x - x = 0) →\n      (∀ (y : L), y - 0 = y) →\n        (∀ (a c : L), a - c = 0 → a = c) →\n          ∀ (image : R → X),\n            (∀ (x : X), ∃ r, image r = x) →\n              (∀ (a c : R), image (a - c) = image a - image c) →\n                ∀ (target : R → L),\n                  (∀ (a c : R), target (a - c) = target a - target c) →\n                    (∀ (r : R), image r = 0 → target r = 0) →\n                      ∀ (one : R),\n                        target one ≠ 0 →\n                          ∀ (D : I → X → X),\n                            (∀ (i : I) (x y : X), D i (x - y) = D i x - D i y) →\n                              (∀ (i j : I) (x : X), D i (D j x) = D j (D i x)) →\n                                (∀ (i : I) (x : X), ∃ r, image r = D i x ∧ target r = 0) →\n                                  ∃ y, y ≠ 0 ∧ ∀ (i : I), D i y = 0",
+      "Smith.evaluate": "∀ {X : Type u_1} [inst : Zero X] [Sub X] {I : Type u_3} {V : Type u_2} [inst_2 : Zero V]\n  (D : I → X → X) (G : I → V → V) (act : X → V → V),\n  (∀ (a : X), (∀ (v : V), act a v = 0) → a = 0) →\n    (∀ (v : V), act 0 v = 0) →\n      (∀ (i : I) (a : X) (v : V), act (D i a) v = G i (act a v)) →\n        (∃ a, a ≠ 0 ∧ ∀ (i : I), D i a = 0) → ∃ v, v ≠ 0 ∧ ∀ (i : I), G i v = 0",
+      "JointLift.simultaneous": "∀ {X : Type u_1} {I : Type u_2} [inst : Zero X] [inst_1 : Sub X] (xs : List X),\n  (∀ (x : X), x ∈ xs) →\n    (∀ (a b : X), a - b = 0 ↔ a = b) →\n      (∀ (a b : X), a - b = b - a) →\n        (∀ (a b c d : X), a - b - (c - d) = a - c - (b - d)) →\n          ∀ (T S : I → JointLift.EndSub X),\n            (∀ (i j : I) (x : X), (T i).act ((T j).act x) = (T j).act ((T i).act x)) →\n              (∀ (i j : I) (x : X), (T i).act ((S j).act x) = (S j).act ((T i).act x)) →\n                (∀ (i j : I) (x : X), (S i).act ((S j).act x) = (S j).act ((S i).act x)) →\n                  (∀ (l : List I),\n                      ∃ x,\n                        x ≠ 0 ∧\n                          ∀ (i : I),\n                            i ∈ l →\n                              (T i).act x = (S i).act x ∨\n                                ∃ U, (T i).act x = U.act x ∧ (T i).act (U.act x) = (S i).act ((S i).act x)) →\n                    ∃ y, y ≠ 0 ∧ ∀ (i : I), (T i).act y = (S i).act y"
+    },
+    "map_sha256": "dd16b71dd6f008a7957721c959bb65718f4ab494b8404715d2ee77552ffc8518",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 35,
+      "edges": 90,
+      "external_refs": 144,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 6
+    },
+    "external": {
+      "Init.Prelude": 72,
+      "Init.Data": 22,
+      "Init.Omega": 22,
+      "Init.Core": 14,
+      "Init.SimpLemmas": 8,
+      "Init.Classical": 4,
+      "Init.PropLemmas": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797598054056,
+  "done_at": 1797598066510,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

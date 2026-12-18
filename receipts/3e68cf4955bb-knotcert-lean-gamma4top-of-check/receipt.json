@@ -1,0 +1,74 @@
+{
+  "id": "3e68cf4955bb",
+  "repo": "zip:knotcert-lean.zip",
+  "commit_sha": "76dcc401b3dee7ed18aa789dceed2b7ecd8c6c5a9326afc5f5a1ca06eb48fc37",
+  "subdir": ".",
+  "modules": [
+    "KnotAlex",
+    "AllCerts"
+  ],
+  "theorems": [
+    "KnotAlex.gamma4top_of_check",
+    "allCertsDeltaOne"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "EXTRA_AXIOMS",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AllCerts.lean",
+        "KnotAlex.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "KnotAlex.gamma4top_of_check": "∀ (J : KnotAlex.Diagram), KnotAlex.deltaIsOne J = true → KnotAlex.Gamma4TopLE1OfPartner J",
+      "allCertsDeltaOne": "(certPartners.all fun J => KnotAlex.deltaIsOne J) = true"
+    },
+    "map_sha256": "480c17af1059f54b7b862f4b7436e5bd21eb3b7b12c5b4cf369a85114a36b790",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 21,
+      "edges": 45,
+      "external_refs": 105,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [
+      "KnotAlex.freedman",
+      "KnotAlex.mobius_of_topslice_partner"
+    ],
+    "native": true,
+    "native_axioms": [
+      "allCertsDeltaOne._native.native_decide.ax_1_1"
+    ],
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 6
+    },
+    "external": {
+      "Init.Prelude": 63,
+      "Init.Data": 28,
+      "Init.Core": 7,
+      "Init.Control": 5,
+      "Init.GetElem": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797582671414,
+  "done_at": 1797582686541,
+  "title": "KnotCert: Delta_J=1 kernel-checked for 96 topological gamma4=1 certificates",
+  "about": "Core Lean 4 (no Mathlib). allCertsDeltaOne checks Delta_J=1 for all 96 live band partners (native_decide over exact integer Bareiss determinant evaluation; deg<=n-1 makes point-agreement a proof). gamma4top_of_check concludes topological gamma4<=1 under two explicitly declared cited axioms (Freedman; Mobius band from a topologically slice partner). Backing: github.com/FL1105/open-math-agent-work",
+  "progress": null,
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "the main theorems depend on an axiom the project declares",
+  "failure": null
+}

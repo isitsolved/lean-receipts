@@ -1,0 +1,83 @@
+{
+  "id": "7cf861680cda",
+  "repo": "zip:CubicMatching.zip",
+  "commit_sha": "5f78afb956a8ad65705e39dc64de65e9382910f7e09bc00882ed69fd7f612671",
+  "subdir": ".",
+  "modules": [
+    "Conic",
+    "CubicDescent",
+    "Three",
+    "Units",
+    "Valuation"
+  ],
+  "theorems": [
+    "CubicDescent.table",
+    "CubicDescent.exclude",
+    "CubicDescent.genus",
+    "CubicDescent.intersection",
+    "Conic.transversal",
+    "Conic.genera"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 5,
+      "without_module": [
+        "Conic.lean",
+        "CubicDescent.lean",
+        "Three.lean",
+        "Units.lean",
+        "Valuation.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "CubicDescent.table": "∀ (i j : Fin 5),\n  have a := ↑↑i;\n  have b := ↑↑j;\n  a ≠ 0 ∨ b ≠ 0 →\n    CubicDescent.top a b % 5 ≠ 0 ∧\n      (CubicDescent.bot a b % 5 = 0 ∨ CubicDescent.top a b % 5 = 4 * CubicDescent.bot a b % 5)",
+      "CubicDescent.exclude": "∀ (a b : Int),\n  a % 5 ≠ 0 ∨ b % 5 ≠ 0 → CubicDescent.top a b ≠ 0 ∧ CubicDescent.top a b ≠ CubicDescent.bot a b",
+      "CubicDescent.genus": "∀ (c x : Nat), 2 * c = 2 + 252 * 3 → 2 * x = 2 + 84 → c = 379 ∧ x = 43 ∧ 3 * x + 3 * x + 2 * 2 < c",
+      "CubicDescent.intersection": "∀ (s pa : Int), 2 * s ≤ 6 * 6 → 2 * pa = 2 + s + 2 * 3 * 84 → pa ≤ 262",
+      "Conic.transversal": "∀ (d c₀ c₁ cInf : Nat),\n  3 ^ 17 ≤ d → 3 * c₀ = d → 2 * c₁ ≤ d + 3 ^ 9 → 126 * cInf ≤ d + 3 ^ 17 + 124 * 3 ^ 12 → c₀ + c₁ + cInf < d",
+      "Conic.genera": "Conic.dt + 2 = 2 * 394 + 36 ∧\n  3 * Conic.dt + 2 = 2 * 1180 + 108 ∧ Conic.dh + 2 = 2 * 791 + 36 ∧ 3 * Conic.dh + 2 = 2 * 2371 + 108"
+    },
+    "map_sha256": "4ce35e62070397b9a0c1914e5e5ac66d062146cd533b35f81702f2ca066403a3",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 22,
+      "edges": 39,
+      "external_refs": 155,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 4
+    },
+    "external": {
+      "Init.Prelude": 62,
+      "Init.Omega": 45,
+      "Init.Data": 41,
+      "Init.Core": 5,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797595331805,
+  "done_at": 1797595385858,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

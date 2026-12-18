@@ -1,0 +1,69 @@
+{
+  "id": "0fd0ed059f6a",
+  "repo": "zip:Degree73.zip",
+  "commit_sha": "d66fbc3e48bf64134eead2abfc85668df0c111f3bdfe6cdbc399ade05604b67d",
+  "subdir": ".",
+  "modules": [
+    "Energy",
+    "ProjectedBudget",
+    "Radial99"
+  ],
+  "theorems": [
+    "Radial99.signs",
+    "Radial99.transform",
+    "Radial99.ratio"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "Energy.lean",
+        "ProjectedBudget.lean",
+        "Radial99.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Radial99.signs": "Radial99.u.length = 51 ∧\n  Radial99.z.length = 50 ∧\n    Radial99.xs.length = 24 ∧\n      Radial99.ys.length = 25 ∧\n        Radial99.pos (Radial99.shift 240 Radial99.u) = true ∧\n          Radial99.pos (Radial99.shift 256 Radial99.z) = true ∧\n            Radial99.pos (Radial99.shift 1 (Radial99.reverseAt Radial99.z 256).reverse) = true",
+      "Radial99.transform": "Radial99.p.length = 100 ∧ Radial99.q.length = 100 ∧ Radial99.fourier Radial99.p = Radial99.q",
+      "Radial99.ratio": "0 < Radial99.p0 ∧\n  0 < Radial99.q0 ∧ (30 * 106 * 1000) ^ 36 * Radial99.p0 < (333 * 9493) ^ 36 * Radial99.q0"
+    },
+    "map_sha256": "a49af57d994f8e611be327ddedd82e935e4770b5b840b9773fafe324e09da988",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 21,
+      "edges": 32,
+      "external_refs": 80,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 36
+    },
+    "external": {
+      "Init.Prelude": 57,
+      "Init.Data": 23
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797584305035,
+  "done_at": 1797584349434,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

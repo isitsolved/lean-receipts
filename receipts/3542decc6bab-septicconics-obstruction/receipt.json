@@ -1,0 +1,98 @@
+{
+  "id": "3542decc6bab",
+  "repo": "zip:SepticConics.zip",
+  "commit_sha": "674edbf3823b36fb1b2197b009c98352a889d7ddd31ce3ff085bc1b87e048232",
+  "subdir": ".",
+  "modules": [
+    "Elations",
+    "Gram",
+    "SeptOrder",
+    "Singer"
+  ],
+  "theorems": [
+    "SeptOrder.obstruction",
+    "Gram.line",
+    "Gram.isotropic",
+    "Gram.chartIff",
+    "Singer.certificate",
+    "Elations.centres",
+    "Elations.forms",
+    "Elations.plusFirst",
+    "Elations.plusSecond",
+    "Elations.plusThird",
+    "Elations.minusFirst",
+    "Elations.minusSecond",
+    "Elations.minusThird"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "Elations.lean",
+        "Gram.lean",
+        "SeptOrder.lean",
+        "Singer.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SeptOrder.obstruction": "∀ (s : List Nat),\n  s.length ≤ 4 →\n    1 ∈ s →\n      (∀ (i : Nat), i ∈ s → 8 * i % 73 ∈ s) →\n        ((∀ (i : Nat), i ∈ s → (73 - i) % 73 ∈ s) ∨ ∀ (i : Nat), i ∈ s → 2 * i % 73 ∈ s) → False",
+      "Gram.line": "∀ {K : Type} [inst : Lean.Grind.Field K] (a b c w t : K),\n  Gram.D (1 + t * a) (1 + t * b) (1 + t * c) = 7 * (t * w) ^ 2 ↔ t = 0 ∨ 2 * a * b * c * t = 7 * w ^ 2 - Gram.Q a b c",
+      "Gram.isotropic": "∀ {K : Type} [inst : Lean.Grind.Field K] (x y z r δ : K),\n  Gram.D x y z = 7 * r ^ 2 →\n    δ ^ 2 = -7 →\n      x ^ 2 ≠ 1 →\n        have u := Gram.Y₀ x y z r δ;\n        have v := Gram.Y₁ x y z r δ;\n        have s := Gram.Y₂ x;\n        Gram.perp x z u v s = 0 ∧ Gram.norm x y z u v s = 0 ∧ s ≠ 0",
+      "Gram.chartIff": "∀ (x y z r a b c : Rat),\n  r ≠ 0 → (Gram.Chart x y z r a b c ↔ Gram.D x y z = 7 * r ^ 2 ∧ a = (x - 1) / r ∧ b = (y - 1) / r ∧ c = (z - 1) / r)",
+      "Singer.certificate": "Singer.Orbit585 (Singer.word Singer.G1 Singer.W1) 2 ∧\n  Singer.Orbit585 (Singer.word Singer.G2 Singer.W2) 5",
+      "Elations.centres": "Elations.reflection Elations.G1[0]! Elations.u1 [0, 0, 6, 6] 2 = true ∧\n  Elations.reflection Elations.G2[0]! Elations.u2 [0, 0, 2, 2] 5 = true",
+      "Elations.forms": "Elations.independent Elations.F1 [4, 4, 1, 2, 4, 1, 0, 0, 7] = true ∧\n  Elations.independent Elations.F2 [5, 0, 5, 4, 1, 6, 2, 0, 7] = true",
+      "Elations.plusFirst": "Elations.cert Elations.G1 Elations.A1 Elations.u1 1 211 Elations.F1[0]! = true",
+      "Elations.plusSecond": "Elations.cert Elations.G1 Elations.A1 Elations.u1 2 7 Elations.F1[1]! = true",
+      "Elations.plusThird": "Elations.cert Elations.G1 Elations.A1 Elations.u1 3 29 Elations.F1[2]! = true",
+      "Elations.minusFirst": "Elations.cert Elations.G2 Elations.A2 Elations.u2 1 293 Elations.F2[0]! = true",
+      "Elations.minusSecond": "Elations.cert Elations.G2 Elations.A2 Elations.u2 2 518 Elations.F2[1]! = true",
+      "Elations.minusThird": "Elations.cert Elations.G2 Elations.A2 Elations.u2 3 281 Elations.F2[2]! = true"
+    },
+    "map_sha256": "a410a746ffcdf46f71421fa84d2ee3d6eea3390589dc5ba3543da142890935bf",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 81,
+      "edges": 216,
+      "external_refs": 300,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 9
+    },
+    "external": {
+      "Init.Grind": 104,
+      "Init.Prelude": 88,
+      "Init.Data": 57,
+      "Init.Omega": 21,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 8,
+      "Init.GrindInstances": 3,
+      "Init.GetElem": 2,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797602769108,
+  "done_at": 1797602817257,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

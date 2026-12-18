@@ -1,0 +1,18 @@
+name = "Sphere"
+version = "1.0.0"
+defaultTargets = ["SphereCount", "Sphere3", "Model", "Shift", "Reduction"]
+
+[[lean_lib]]
+name = "SphereCount"
+
+[[lean_lib]]
+name = "Sphere3"
+
+[[lean_lib]]
+name = "Model"
+
+[[lean_lib]]
+name = "Shift"
+
+[[lean_lib]]
+name = "Reduction"
