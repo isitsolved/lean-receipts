@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SwisherK3",
+  "theorem_names": [
+    "SwisherK3.lemma_2_1_wz",
+    "SwisherK3.lemma_2_1_F0_zero",
+    "SwisherK3.lemma_2_1_G0_zero_left",
+    "SwisherK3.lemma_2_1_F0_vanish",
+    "SwisherK3.lemma_2_2_identity_odd",
+    "SwisherK3.theorem1_13_3",
+    "SwisherK3.conjecture1_7_3",
+    "SwisherK3.corollary2Exact_43_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

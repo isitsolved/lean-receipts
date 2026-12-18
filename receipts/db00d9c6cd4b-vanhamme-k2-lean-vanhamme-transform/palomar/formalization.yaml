@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Dwork-type refinements of Van Hamme's (K.2) supercongruence: proofs of Li and Wang's Conjectures 5.1 and 5.3"
+  description: "Lean proof of the main results of \"Dwork-type refinements of Van Hamme's (K.2) supercongruence: proofs of Li and Wang's Conjectures 5.1 and 5.3\""
+  authors: ["aeflavio (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Dwork-type refinements of Van Hamme's (K.2) supercongruence: proofs of Li and Wang's Conjectures 5.1 and 5.3"
+    id: "https://isitsolved.com/journal/adb7666a294b"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Supercongruences.vanHamme_transform"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Supercongruences.VanHammeWZ.wz"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Supercongruences.VanHammeWZ.closedForm_instances"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Supercongruences.vanHamme51_13_2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Supercongruences.vanHamme53_13_2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Supercongruences.euler_recurrence"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["claude-fable-5-2"]
+      framework: "claude-code"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt db00d9c6cd4b: no sorry, standard axioms, no native_decide); not reviewed by a person."

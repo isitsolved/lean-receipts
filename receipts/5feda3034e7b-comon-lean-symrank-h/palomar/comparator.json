@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LeanFull",
+  "theorem_names": [
+    "Comon.symRank_H",
+    "Comon.sym_upper",
+    "Comon.sym_lower",
+    "Comon.cpRank_H_le",
+    "Comon.cp_upper",
+    "Comon.comon_fails",
+    "Comon.symRank_H6",
+    "Comon.sym_upper6",
+    "Comon.sym_lower6",
+    "Comon.cpRank_H6_le",
+    "Comon.cp_upper6",
+    "Comon.comon_fails6",
+    "Comon.symRank_H5c",
+    "Comon.sym_upper_c",
+    "Comon.sym_lower_c",
+    "Comon.cpRank_H5c_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Supercongruences",
+  "theorem_names": [
+    "Supercongruences.vanHamme_transform",
+    "Supercongruences.VanHammeWZ.wz",
+    "Supercongruences.VanHammeWZ.closedForm_instances",
+    "Supercongruences.vanHamme51_13_2",
+    "Supercongruences.vanHamme53_13_2",
+    "Supercongruences.euler_recurrence"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

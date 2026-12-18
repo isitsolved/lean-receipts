@@ -1,0 +1,89 @@
+{
+  "id": "db00d9c6cd4b",
+  "repo": "zip:vanhamme-k2-lean.zip",
+  "commit_sha": "3feb6e590ad3bb3bfc424c7f6ef036f74b22a58cf313b6c5d6a9286ac1a8b912",
+  "subdir": ".",
+  "modules": [
+    "Supercongruences"
+  ],
+  "theorems": [
+    "Supercongruences.vanHamme_transform",
+    "Supercongruences.VanHammeWZ.wz",
+    "Supercongruences.VanHammeWZ.closedForm_instances",
+    "Supercongruences.vanHamme51_13_2",
+    "Supercongruences.vanHamme53_13_2",
+    "Supercongruences.euler_recurrence"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 8,
+      "without_module": [
+        "Supercongruences.lean",
+        "Supercongruences/Bridge.lean",
+        "Supercongruences/Defs.lean",
+        "Supercongruences/Instances.lean",
+        "Supercongruences/Numbers.lean",
+        "Supercongruences/Statements.lean",
+        "Supercongruences/VanHammeTransform.lean",
+        "Supercongruences/VanHammeWZ.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Supercongruences.vanHamme_transform": "∀ (n : ℕ),\n  Supercongruences.Ksum n = 32 * ↑n * Supercongruences.c n * Supercongruences.Bsum (2 * n) (↑n - 1 / 2)",
+      "Supercongruences.VanHammeWZ.wz": "∀ (n k : ℕ),\n  Supercongruences.VanHammeWZ.GW n k - Supercongruences.VanHammeWZ.GW n (k + 1) =\n    Supercongruences.VanHammeWZ.FW n k - Supercongruences.VanHammeWZ.FW (n + 1) k",
+      "Supercongruences.VanHammeWZ.closedForm_instances": "∀ N < 31,\n  1 ≤ N → Supercongruences.VanHammeWZ.T N = Supercongruences.VanHammeWZ.closedForm N",
+      "Supercongruences.vanHamme51_13_2": "Supercongruences.VanHamme51 13 2",
+      "Supercongruences.vanHamme53_13_2": "Supercongruences.VanHamme53 13 2",
+      "Supercongruences.euler_recurrence": "∀ (n : ℕ),\n  (∑ k ∈ Finset.range (n + 2), if (n + 1 - k) % 2 = 0 then ↑((n + 1).choose k) * Supercongruences.euler k else 0) = 0"
+    },
+    "map_sha256": "55208cf8e32fd946f941a13e27ae03152e7a40c37e44ec43952872f5a4b5acab",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 48,
+      "edges": 113,
+      "external_refs": 596,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 100,
+      "build_s": 21
+    },
+    "external": {
+      "Mathlib.Algebra": 187,
+      "Mathlib.Tactic": 141,
+      "Init.Prelude": 91,
+      "Init.Data": 61,
+      "Mathlib.Data": 44,
+      "Init.Omega": 32,
+      "Init.Core": 15,
+      "Mathlib.Order": 11,
+      "Init.SimpLemmas": 7,
+      "Batteries.Logic": 2,
+      "Init.GetElem": 2,
+      "Mathlib.RingTheory": 2,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797579901545,
+  "done_at": 1797580031319,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8721,\"at\":1797580028040,\"prev\":null}",
+  "handle": "aeflavio",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,37 @@
+{
+  "id": "d39c6fe6f695",
+  "repo": "zip:swisher-k3-lean.zip",
+  "commit_sha": "30c8074a047238d8b9f07872221a2d9f01a9666164de6bd482d19dcf54a1b195",
+  "subdir": ".",
+  "modules": [
+    "SwisherK3"
+  ],
+  "theorems": [
+    "SwisherK3.lemma_2_1_wz",
+    "SwisherK3.lemma_2_1_F0_zero",
+    "SwisherK3.lemma_2_1_G0_zero_left",
+    "SwisherK3.lemma_2_1_F0_vanish",
+    "SwisherK3.lemma_2_2_identity_odd",
+    "SwisherK3.theorem1_p_r",
+    "SwisherK3.conjecture1_p_r",
+    "SwisherK3.corollary2Exact_p_r",
+    "SwisherK3.theorem1_13_3"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "[18 repeated lake dependency lines left out]\nain:c.o (483ms)\n✔ [27/27] Built cache:exe (2.1s)\nCurrent branch: HEAD\nUsing cache from origin: (some leanprover-community/mathlib4)\nDecompressing 8689 already-cached file(s) (1 already decompressed)\nNo files to download\nDecompressed 8689 already-cached file(s)\nCompleted successfully in 12580 ms!\n✔ [21/32] Built ProofWidgets.Component.Maximizable (748ms)\n✔ [22/32] Built ProofWidgets.Component.Panel.GoalTypePanel (693ms)\n✔ [23/32] Built ProofWidgets.Component.Panel.SelectionPanel (756ms)\n✔ [24/32] Built ProofWidgets.Component.GraphvizDisplay (966ms)\n✔ [25/32] Built ProofWidgets.Extra.CheckHighlight (881ms)\n✔ [26/32] Built ProofWidgets.Component.Recharts (1.1s)\n✔ [27/32] Built ProofWidgets.Data.Svg (1.4s)\n✔ [28/32] Built ProofWidgets.Component.ForceGraphDisplay (1.4s)\n✔ [29/32] Built ProofWidgets.Component.GraphDisplay (399ms)\n✔ [30/32] Built ProofWidgets.Component.InteractiveSvg (727ms)\n✔ [31/32] Built ProofWidgets (291ms)\nBuild completed successfully (32 jobs).\n✔ [2315/2321] Built SwisherK3.Defs (3.6s)\n✔ [2316/2321] Built SwisherK3.Statements (1.2s)\n✔ [2317/2321] Built SwisherK3.Compute (1.8s)\n⚠ [2318/2321] Built SwisherK3.WZ (4.5s)\ninfo: SwisherK3/WZ.lean:123:67: Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\ninfo: SwisherK3/WZ.lean:144:2: Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\nwarning: SwisherK3/WZ.lean:140:4: This simp argument is unused:\n  show m + (k + 1) - 1 = m + k by ring\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [F0, G0, beta, pochZ_half, invFactZ_eq_ifa, show m + (k + 1) = m + k + 1 by ring,\n    show m - (k + 1) = m - k - 1 by ring, show m + 1 + (k + 1) - 1 = m + k + 1 by ring,\n    show m + 1 - (k + 1) = m - k by ring, show 2 * (m + 1) = 2 * m + 2 by ring,\n    show 2 * m + 2 - (k + 1) = 2 * m - k + 1 by ring, show 2 * m - (k + 1) = 2 * m - k - 1 by ring,\n    show 2 * m - k - 1 + 1 = 2 * m - k by ring]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n✔ [2319/2321] Built SwisherK3.Instances (59s)\n✔ [2320/2321] Built SwisherK3 (1.1s)\nBuild completed successfully (2321 jobs).\nroot declaration SwisherK3.theorem1_p_r not found\n\nphase B failed, see /home/novalis78/proofmap/logs/d39c6fe6f695.log\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n✔ [2319/2321] Built SwisherK3.Instances (59s)\n✔ [2320/2321] Built SwisherK3 (1.1s)\nBuild completed successfully (2321 jobs).\nroot declaration SwisherK3.theorem1_p_r not found\n"
+  },
+  "node": "spark-receipts",
+  "created_at": 1797579662204,
+  "done_at": 1797579907240,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8716,\"at\":1797579839100,\"prev\":null}",
+  "handle": "aeflavio",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

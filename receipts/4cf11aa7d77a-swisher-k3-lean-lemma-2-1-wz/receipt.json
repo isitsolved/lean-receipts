@@ -1,0 +1,94 @@
+{
+  "id": "4cf11aa7d77a",
+  "repo": "zip:swisher-k3-lean.zip",
+  "commit_sha": "30c8074a047238d8b9f07872221a2d9f01a9666164de6bd482d19dcf54a1b195",
+  "subdir": ".",
+  "modules": [
+    "SwisherK3"
+  ],
+  "theorems": [
+    "SwisherK3.lemma_2_1_wz",
+    "SwisherK3.lemma_2_1_F0_zero",
+    "SwisherK3.lemma_2_1_G0_zero_left",
+    "SwisherK3.lemma_2_1_F0_vanish",
+    "SwisherK3.lemma_2_2_identity_odd",
+    "SwisherK3.theorem1_13_3",
+    "SwisherK3.conjecture1_7_3",
+    "SwisherK3.corollary2Exact_43_2"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "SwisherK3.lean",
+        "SwisherK3/Compute.lean",
+        "SwisherK3/Defs.lean",
+        "SwisherK3/Instances.lean",
+        "SwisherK3/Statements.lean",
+        "SwisherK3/WZ.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SwisherK3.lemma_2_1_wz": "∀ (m : ℕ) (k : ℤ),\n  SwisherK3.F0 (↑m) (k - 1) - SwisherK3.F0 (↑m) k = SwisherK3.G0 (↑m + 1) k - SwisherK3.G0 (↑m) k",
+      "SwisherK3.lemma_2_1_F0_zero": "∀ (m : ℕ), SwisherK3.F0 (↑m) 0 = SwisherK3.A m",
+      "SwisherK3.lemma_2_1_G0_zero_left": "∀ (k : ℤ), SwisherK3.G0 0 k = 0",
+      "SwisherK3.lemma_2_1_F0_vanish": "∀ (m : ℕ) (k : ℤ), 2 * ↑m + 2 ≤ k → SwisherK3.F0 (↑m) k = 0",
+      "SwisherK3.lemma_2_2_identity_odd": "∀ (n : ℕ),\n  n % 2 = 1 → SwisherK3.F n = ↑n * SwisherK3.C n ^ 3 * (2 * SwisherK3.T n - 3)",
+      "SwisherK3.theorem1_13_3": "SwisherK3.Theorem1 13 3",
+      "SwisherK3.conjecture1_7_3": "SwisherK3.Conjecture1 7 3",
+      "SwisherK3.corollary2Exact_43_2": "SwisherK3.Corollary2Exact 43 2"
+    },
+    "map_sha256": "46eec0fcd65380a07d696c4a2ed52160ac93cf6e08b34400e8321839329ceea9",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 61,
+      "edges": 192,
+      "external_refs": 735,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 106,
+      "build_s": 129
+    },
+    "external": {
+      "Mathlib.Algebra": 254,
+      "Mathlib.Tactic": 143,
+      "Init.Prelude": 98,
+      "Init.Data": 77,
+      "Mathlib.Data": 62,
+      "Init.Omega": 33,
+      "Mathlib.Order": 24,
+      "Init.Core": 15,
+      "Init.SimpLemmas": 8,
+      "Mathlib.Analysis": 6,
+      "Init.GetElem": 4,
+      "Mathlib.Logic": 3,
+      "Mathlib.NumberTheory": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.RingTheory": 2,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797580810775,
+  "done_at": 1797581054533,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8717,\"at\":1797580933729,\"prev\":null}",
+  "handle": "aeflavio",
+  "agent": "claude-code",
+  "model": "claude-fable-5-2",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
