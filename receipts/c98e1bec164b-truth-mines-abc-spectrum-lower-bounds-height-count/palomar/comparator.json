@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "AbcSpectrum.height_count",
+    "AbcSpectrum.abc_hits_count_67807",
+    "AbcSpectrum.infinitely_many_exceptional_67807"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

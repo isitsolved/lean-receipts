@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Result",
+  "theorem_names": [
+    "BinaryCube.improve",
+    "BinaryCube.regular",
+    "Propelinear.support_formula",
+    "Propelinear.cross_bound",
+    "Propelinear.augment",
+    "Propelinear.descend"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "b2c3111e8be8",
+  "repo": "truth-mines/higher-dim-erdos-szekeres",
+  "commit_sha": "d143cadac35ead78b25e55f28ed36f69da115825",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_le_convexHoleThreshold",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_five_nine_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_five_nine_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_eight_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_four_eight_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_nine_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_four_nine_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_seven_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_three_seven_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_eight_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_three_eight_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_nine_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_three_nine_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_ten_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_three_ten_ge"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 13,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HigherDimErdosSzekeres.erdosSzekeresThreshold_le_convexHoleThreshold": "∀ (dim size : ℕ),\n  HigherDimErdosSzekeres.erdosSzekeresThreshold dim size ≤ HigherDimErdosSzekeres.convexHoleThreshold dim size",
+      "HigherDimErdosSzekeres.erdosSzekeresThreshold_five_nine_ge": "↑13 ≤ HigherDimErdosSzekeres.erdosSzekeresThreshold 5 9",
+      "HigherDimErdosSzekeres.convexHoleThreshold_five_nine_ge": "↑13 ≤ HigherDimErdosSzekeres.convexHoleThreshold 5 9",
+      "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_eight_ge": "↑13 ≤ HigherDimErdosSzekeres.erdosSzekeresThreshold 4 8",
+      "HigherDimErdosSzekeres.convexHoleThreshold_four_eight_ge": "↑13 ≤ HigherDimErdosSzekeres.convexHoleThreshold 4 8",
+      "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_nine_ge": "↑15 ≤ HigherDimErdosSzekeres.erdosSzekeresThreshold 4 9",
+      "HigherDimErdosSzekeres.convexHoleThreshold_four_nine_ge": "↑15 ≤ HigherDimErdosSzekeres.convexHoleThreshold 4 9",
+      "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_seven_ge": "↑13 ≤ HigherDimErdosSzekeres.erdosSzekeresThreshold 3 7",
+      "HigherDimErdosSzekeres.convexHoleThreshold_three_seven_ge": "↑13 ≤ HigherDimErdosSzekeres.convexHoleThreshold 3 7",
+      "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_eight_ge": "↑17 ≤ HigherDimErdosSzekeres.erdosSzekeresThreshold 3 8",
+      "HigherDimErdosSzekeres.convexHoleThreshold_three_eight_ge": "↑17 ≤ HigherDimErdosSzekeres.convexHoleThreshold 3 8",
+      "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_nine_ge": "↑20 ≤ HigherDimErdosSzekeres.erdosSzekeresThreshold 3 9",
+      "HigherDimErdosSzekeres.convexHoleThreshold_three_nine_ge": "↑20 ≤ HigherDimErdosSzekeres.convexHoleThreshold 3 9",
+      "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_ten_ge": "↑21 ≤ HigherDimErdosSzekeres.erdosSzekeresThreshold 3 10",
+      "HigherDimErdosSzekeres.convexHoleThreshold_three_ten_ge": "↑21 ≤ HigherDimErdosSzekeres.convexHoleThreshold 3 10"
+    },
+    "map_sha256": "b8b77cc8e441f11fb12576dc5db9f4215cc4774d627d5dc983f3af2f00fd45a1",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 230,
+      "edges": 803,
+      "external_refs": 640,
+      "modules": 10
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 52,
+      "build_s": 64
+    },
+    "external": {
+      "Init.Prelude": 137,
+      "Mathlib.Algebra": 121,
+      "Mathlib.Data": 87,
+      "Init.Data": 81,
+      "Mathlib.Tactic": 46,
+      "Mathlib.Order": 34,
+      "Mathlib.Basic": 30,
+      "Init.Omega": 28,
+      "Init.Core": 22,
+      "Init.SimpLemmas": 21,
+      "Mathlib.LinearAlgebra": 17,
+      "Mathlib.Logic": 7,
+      "Init.GetElem": 4,
+      "Mathlib.Analysis": 4,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797622230747,
+  "done_at": 1797622727510,
+  "title": "Higher-dimensional Erdos-Szekeres and convex hole lower bounds in R^3, R^4, and R^5",
+  "about": "Fourteen unconditional Lean 4 lower bounds for g^(d)(k) and h^(d)(k) across dimensions 3, 4, and 5.",
+  "progress": "{\"files\":12,\"at\":1797622642788,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

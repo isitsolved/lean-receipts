@@ -1,0 +1,98 @@
+{
+  "id": "006779b63637",
+  "repo": "truth-mines/toeplitz-spectral-value-jumps",
+  "commit_sha": "20a2a3d30ad612b89ea12a5dad3f09bdd5e9fef6",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "ToeplitzSpectralValueJumps.toeplitzOp_laurentOfPoly",
+    "ToeplitzSpectralValueJumps.spectrum_toeplitzPolyOp",
+    "ToeplitzSpectralValueJumps.satisfiesBGConjecture23_of_isConnected_resolventSet",
+    "ToeplitzSpectralValueJumps.cubic_bgConjecture23_counterexample",
+    "ToeplitzSpectralValueJumps.cubic_orthogonalProjection_counterexample",
+    "ToeplitzSpectralValueJumps.isConnected_resolventSet_of_bandSpan_le_two",
+    "ToeplitzSpectralValueJumps.satisfiesBGConjecture23_of_bandSpan_le_two",
+    "ToeplitzSpectralValueJumps.three_le_bandSpan_cubicPoly",
+    "ToeplitzSpectralValueJumps.exists_rankOne_compact_hole_selector",
+    "ToeplitzSpectralValueJumps.exists_compact_counterexample_iff_not_isConnected_resolventSet"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ToeplitzSpectralValueJumps.toeplitzOp_laurentOfPoly": "∀ (p : Polynomial ℂ),\n  ToeplitzSpectralValueJumps.toeplitzOp (ToeplitzSpectralValueJumps.laurentOfPoly p) =\n    ToeplitzSpectralValueJumps.toeplitzPolyOp p",
+      "ToeplitzSpectralValueJumps.spectrum_toeplitzPolyOp": "∀ (p : Polynomial ℂ),\n  spectrum ℂ (ToeplitzSpectralValueJumps.toeplitzPolyOp p) = (fun z => Polynomial.eval z p) '' Metric.closedBall 0 1",
+      "ToeplitzSpectralValueJumps.satisfiesBGConjecture23_of_isConnected_resolventSet": "∀ {H : Type u_1}\n  [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] [CompleteSpace H] (A B C : H →L[ℂ] H),\n  IsCompactOperator ⇑B ∨ IsCompactOperator ⇑C →\n    IsConnected (spectrum ℂ A)ᶜ → ToeplitzSpectralValueJumps.SatisfiesBGConjecture23 A B C",
+      "ToeplitzSpectralValueJumps.cubic_bgConjecture23_counterexample": "ToeplitzSpectralValueJumps.laurentBandBound\n    (ToeplitzSpectralValueJumps.laurentOfPoly ToeplitzSpectralValueJumps.cubicPoly) 0 3 ∧\n  ∃ L,\n    have B := ToeplitzSpectralValueJumps.projE0;\n    have C := ToeplitzSpectralValueJumps.rankOneOp ToeplitzSpectralValueJumps.e0 L;\n    IsCompactOperator ⇑B ∧\n      IsCompactOperator ⇑C ∧\n        (∀ lam ∈ ToeplitzSpectralValueJumps.cubicSpecᶜ,\n            ToeplitzSpectralValueJumps.transferOp\n                (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C lam =\n              ToeplitzSpectralValueJumps.loopInterior.indicator (fun x => 1) lam • ToeplitzSpectralValueJumps.projE0) ∧\n          ¬ToeplitzSpectralValueJumps.SatisfiesBGConjecture23\n                (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C ∧\n            ((∀ (ε : ℝ),\n                  0 < ε →\n                    ε < 1 →\n                      ToeplitzSpectralValueJumps.spectralValueSetOpen\n                            (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C ε =\n                          ToeplitzSpectralValueJumps.cubicSpec ∧\n                        ToeplitzSpectralValueJumps.spectralValueSetClosed\n                            (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C ε =\n                          ToeplitzSpectralValueJumps.cubicSpec) ∧\n                (ToeplitzSpectralValueJumps.spectralValueSetOpen\n                        (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C 1 =\n                      ToeplitzSpectralValueJumps.cubicSpec ∧\n                    ToeplitzSpectralValueJumps.spectralValueSetClosed\n                        (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C 1 =\n                      ToeplitzSpectralValueJumps.cubicSpec ∪ ToeplitzSpectralValueJumps.loopInterior) ∧\n                  ∀ (ε : ℝ),\n                    1 < ε →\n                      ToeplitzSpectralValueJumps.spectralValueSetOpen\n                            (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C ε =\n                          ToeplitzSpectralValueJumps.cubicSpec ∪ ToeplitzSpectralValueJumps.loopInterior ∧\n                        ToeplitzSpectralValueJumps.spectralValueSetClosed\n                            (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C ε =\n                          ToeplitzSpectralValueJumps.cubicSpec ∪ ToeplitzSpectralValueJumps.loopInterior) ∧\n              1 / 1000 ≤\n                  Metric.hausdorffDist ToeplitzSpectralValueJumps.cubicSpec\n                    (ToeplitzSpectralValueJumps.cubicSpec ∪ ToeplitzSpectralValueJumps.loopInterior) ∧\n                IsCompact ToeplitzSpectralValueJumps.cubicSpec ∧\n                  IsCompact (ToeplitzSpectralValueJumps.cubicSpec ∪ ToeplitzSpectralValueJumps.loopInterior)",
+      "ToeplitzSpectralValueJumps.cubic_orthogonalProjection_counterexample": "∃ v,\n  v ≠ 0 ∧\n    inner ℂ v ToeplitzSpectralValueJumps.e0 = 0 ∧\n      have B := (ℂ ∙ ToeplitzSpectralValueJumps.e0).starProjection;\n      have C := (ℂ ∙ v).starProjection;\n      IsCompactOperator ⇑B ∧\n        IsCompactOperator ⇑C ∧\n          (∀ lam ∈ ToeplitzSpectralValueJumps.cubicSpecᶜ,\n              ‖ToeplitzSpectralValueJumps.transferOp\n                    (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C lam‖ =\n                ToeplitzSpectralValueJumps.loopInterior.indicator (fun x => ‖v‖⁻¹) lam) ∧\n            ¬ToeplitzSpectralValueJumps.SatisfiesBGConjecture23\n                  (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C ∧\n              (∀ (ε : ℝ),\n                  0 < ε →\n                    ∀ (lam : ℂ),\n                      lam ∈\n                          ToeplitzSpectralValueJumps.spectralValueSetOpen\n                            (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C ε ↔\n                        lam ∈ ToeplitzSpectralValueJumps.cubicSpec ∨\n                          lam ∈ ToeplitzSpectralValueJumps.loopInterior ∧ ‖v‖ < ε) ∧\n                ∀ (ε : ℝ),\n                  0 < ε →\n                    ∀ (lam : ℂ),\n                      lam ∈\n                          ToeplitzSpectralValueJumps.spectralValueSetClosed\n                            (ToeplitzSpectralValueJumps.toeplitzPolyOp ToeplitzSpectralValueJumps.cubicPoly) B C ε ↔\n                        lam ∈ ToeplitzSpectralValueJumps.cubicSpec ∨\n                          lam ∈ ToeplitzSpectralValueJumps.loopInterior ∧ ‖v‖ ≤ ε",
+      "ToeplitzSpectralValueJumps.isConnected_resolventSet_of_bandSpan_le_two": "∀ {a : ℤ →₀ ℂ} {p q : ℕ},\n  ToeplitzSpectralValueJumps.laurentBandBound a p q →\n    p + q ≤ 2 → IsConnected (spectrum ℂ (ToeplitzSpectralValueJumps.toeplitzOp a))ᶜ",
+      "ToeplitzSpectralValueJumps.satisfiesBGConjecture23_of_bandSpan_le_two": "∀ {a : ℤ →₀ ℂ} {p q : ℕ},\n  ToeplitzSpectralValueJumps.laurentBandBound a p q →\n    p + q ≤ 2 →\n      ∀ (B C : ToeplitzSpectralValueJumps.Ell2Nat →L[ℂ] ToeplitzSpectralValueJumps.Ell2Nat),\n        IsCompactOperator ⇑B ∨ IsCompactOperator ⇑C →\n          ToeplitzSpectralValueJumps.SatisfiesBGConjecture23 (ToeplitzSpectralValueJumps.toeplitzOp a) B C",
+      "ToeplitzSpectralValueJumps.three_le_bandSpan_cubicPoly": "∀ {p q : ℕ},\n  ToeplitzSpectralValueJumps.laurentBandBound\n      (ToeplitzSpectralValueJumps.laurentOfPoly ToeplitzSpectralValueJumps.cubicPoly) p q →\n    3 ≤ p + q",
+      "ToeplitzSpectralValueJumps.exists_rankOne_compact_hole_selector": "∀ (a : Polynomial ℂ) {lam₀ : ℂ},\n  lam₀ ∈ (spectrum ℂ (ToeplitzSpectralValueJumps.toeplitzPolyOp a))ᶜ →\n    Bornology.IsBounded (connectedComponentIn (spectrum ℂ (ToeplitzSpectralValueJumps.toeplitzPolyOp a))ᶜ lam₀) →\n      ∃ L,\n        have B := ToeplitzSpectralValueJumps.projE0;\n        have C := ToeplitzSpectralValueJumps.rankOneOp ToeplitzSpectralValueJumps.e0 L;\n        IsCompactOperator ⇑B ∧\n          IsCompactOperator ⇑C ∧\n            ∀ lam ∈ (spectrum ℂ (ToeplitzSpectralValueJumps.toeplitzPolyOp a))ᶜ,\n              ToeplitzSpectralValueJumps.transferOp (ToeplitzSpectralValueJumps.toeplitzPolyOp a) B C lam =\n                (connectedComponentIn (spectrum ℂ (ToeplitzSpectralValueJumps.toeplitzPolyOp a))ᶜ lam₀).indicator\n                    (fun x => 1) lam •\n                  ToeplitzSpectralValueJumps.projE0",
+      "ToeplitzSpectralValueJumps.exists_compact_counterexample_iff_not_isConnected_resolventSet": "∀ (a : Polynomial ℂ),\n  (∃ B C,\n      (IsCompactOperator ⇑B ∨ IsCompactOperator ⇑C) ∧\n        ¬ToeplitzSpectralValueJumps.SatisfiesBGConjecture23 (ToeplitzSpectralValueJumps.toeplitzPolyOp a) B C) ↔\n    ¬IsConnected (spectrum ℂ (ToeplitzSpectralValueJumps.toeplitzPolyOp a))ᶜ"
+    },
+    "map_sha256": "e863703636550e14b831b98443a0d88af051950afa48d306f98d540119cf6e2c",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 247,
+      "edges": 1137,
+      "external_refs": 2387,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 51,
+      "build_s": 48
+    },
+    "external": {
+      "Mathlib.Algebra": 717,
+      "Mathlib.Analysis": 374,
+      "Mathlib.Topology": 338,
+      "Mathlib.Tactic": 201,
+      "Mathlib.Data": 145,
+      "Mathlib.Basic": 134,
+      "Init.Prelude": 121,
+      "Mathlib.Order": 120,
+      "Mathlib.MeasureTheory": 51,
+      "Init.Data": 48,
+      "Init.Omega": 45,
+      "Init.Core": 35,
+      "Init.SimpLemmas": 16,
+      "Mathlib.LinearAlgebra": 11,
+      "Mathlib.SetTheory": 8,
+      "Mathlib.Logic": 6,
+      "Init.Classical": 5,
+      "Mathlib.GroupTheory": 4,
+      "Mathlib.FieldTheory": 3,
+      "Batteries.Logic": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797622229296,
+  "done_at": 1797622521866,
+  "title": "Sharp bandwidth threshold and hole selection for Toeplitz spectral value jumps",
+  "about": "Lean 4 refutation of Bottcher-Grudsky Conjecture 2.3 and sharp band-span threshold p + q = 3 for banded Toeplitz operators.",
+  "progress": "{\"files\":4627,\"at\":1797622463522,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

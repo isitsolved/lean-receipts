@@ -1,0 +1,82 @@
+{
+  "id": "cbcd7260fbea",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "33cab2a3aeeb414624c410b84c366eaf0bb89cb3",
+  "subdir": "results/strict-prime-mpf",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "StrictMPF.degree_rigidity",
+    "StrictMPF.odd_fibers",
+    "StrictMPF.even_fibers",
+    "StrictMPF.twist_product"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "AstraLive/Defs.lean",
+        "AstraLive/Degrees.lean",
+        "AstraLive/Odd.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Twist.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "StrictMPF.degree_rigidity": "∀ {V : Type} [Nonempty V] (h k : V → ℕ),\n  (∀ (x : V), ∃ p, Nat.Prime p ∧ 12 < p ∧ h x * k x = 2 * p) →\n    (∀ (x y : V), Relation.ReflTransGen (fun u v => h u = h v ∨ k u = k v) x y) →\n      ∃ d, (d = 1 ∨ d = 2) ∧ ((∀ (x : V), h x = d ∧ 12 < k x) ∨ ∀ (x : V), k x = d ∧ 12 < h x)",
+      "StrictMPF.odd_fibers": "∀ {I : Type} (E : I → I → Prop) (A : I × Fin 3 → I × Fin 3 → Prop) (m : I × Fin 3 → I × Fin 3),\n  (∀ (i j : I), E i j ↔ ∃ a b, A (i, a) (j, b)) →\n    Function.Involutive m →\n      (∀ (x : I × Fin 3), m x ≠ x) →\n        (∀ (x y : I × Fin 3), A x y → A (m x) (m y)) →\n          (∀ (i : I) (a : Fin 3), (m (i, a)).1 = (m (i, 0)).1) → StrictMPF.HasFlip E",
+      "StrictMPF.even_fibers": "∀ {I : Type} (E : I → I → Prop) (H : I × Bool → I × Bool → Prop),\n  (∀ (x y : I × Bool), H x y → H y x) →\n    (∀ (x : I × Bool), ¬H x x) →\n      (∀ (x : I × Bool), ∃ y z, y ≠ z ∧ H x y ∧ H x z) →\n        (∀ (x y z : I × Bool), H x y → H x z → y.1 = z.1) →\n          (∀ (x y : I × Bool), (∃ z, H x z ∧ E z.1 y.1) ↔ ∃ z, E x.1 z.1 ∧ H z y) → StrictMPF.HasFlip E",
+      "StrictMPF.twist_product": "∀ {V : Type} [inst : Fintype V] (σ : V → V),\n  Function.Involutive σ →\n    ∀ (D T : Matrix V V ℕ),\n      StrictMPF.Compatible σ D →\n        StrictMPF.Compatible σ T →\n          StrictMPF.Simple (StrictMPF.twist σ D) ∧\n            StrictMPF.Simple (StrictMPF.twist σ T) ∧ StrictMPF.twist σ D * StrictMPF.twist σ T = D * T"
+    },
+    "map_sha256": "748b4c928267d2e94d1144a0b3cf812207c3dabc7727df8bb5e53f953bd4f306",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 14,
+      "edges": 19,
+      "external_refs": 199,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 60,
+      "build_s": 16
+    },
+    "external": {
+      "Init.Prelude": 75,
+      "Init.Data": 39,
+      "Init.Omega": 37,
+      "Init.Core": 13,
+      "Mathlib.Data": 12,
+      "Mathlib.Logic": 8,
+      "Mathlib.Algebra": 4,
+      "Init.Classical": 3,
+      "Mathlib.Basic": 3,
+      "Mathlib.LinearAlgebra": 3,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797622164670,
+  "done_at": 1797622420865,
+  "title": "Bose, Maheshwari, Miraftab and Mohammadi Mohammadi, Open Problem 1 — Lean verification",
+  "about": "Strict-Prime-MPF is DP-complete even on connected triangle-free graphs with four distinct degrees, each twice an odd prime and the smallest 26. Lean checks degree rigidity, both quotient implications and the twisted product under explicit hypotheses. The graph construction, verification of hypotheses and complexity reduction are written. Vincent Zhu directed the research. OpenAI Codex developed th",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

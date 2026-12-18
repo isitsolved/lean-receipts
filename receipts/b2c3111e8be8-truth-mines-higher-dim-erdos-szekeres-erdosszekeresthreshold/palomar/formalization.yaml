@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "HigherDimErdosSzekeres.erdosSzekeresThreshold_le_convexHoleThreshold"
+  description: ""
+  authors: ["truth-mines (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "HigherDimErdosSzekeres.erdosSzekeresThreshold_le_convexHoleThreshold"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.erdosSzekeresThreshold_five_nine_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.convexHoleThreshold_five_nine_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_eight_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.convexHoleThreshold_four_eight_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_nine_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.convexHoleThreshold_four_nine_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_seven_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.convexHoleThreshold_three_seven_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_eight_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.convexHoleThreshold_three_eight_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_nine_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.convexHoleThreshold_three_nine_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_ten_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "HigherDimErdosSzekeres.convexHoleThreshold_three_ten_ge"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["multi-vendor"]
+      framework: "multi-agent"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt b2c3111e8be8: no sorry, standard axioms, no native_decide); not reviewed by a person."

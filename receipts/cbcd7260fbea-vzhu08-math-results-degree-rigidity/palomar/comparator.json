@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Solution",
+  "theorem_names": [
+    "StrictMPF.degree_rigidity",
+    "StrictMPF.odd_fibers",
+    "StrictMPF.even_fibers",
+    "StrictMPF.twist_product"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

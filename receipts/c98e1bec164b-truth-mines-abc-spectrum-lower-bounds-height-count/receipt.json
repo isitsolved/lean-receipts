@@ -1,0 +1,87 @@
+{
+  "id": "c98e1bec164b",
+  "repo": "truth-mines/abc-spectrum-lower-bounds",
+  "commit_sha": "6f5c2422931ee039bbe5741be9bfbf166d4a6e01",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "AbcSpectrum.height_count",
+    "AbcSpectrum.abc_hits_count_67807",
+    "AbcSpectrum.infinitely_many_exceptional_67807"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 36,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "AbcSpectrum.height_count": "∀ (r : ℝ),\n  0 < r →\n    0.85172 * Real.exp (-0.89510) * r ^ 2 < 16 →\n      ∀ᶠ (H : ℝ) in Filter.atTop,\n        ∀ (L U : ℝ),\n          0 ≤ L →\n            0 ≤ U →\n              L + U ≤ r * √H / Real.log H →\n                Real.exp U <\n                  ↑{t |\n                        0 < t.1 ∧\n                          0 < t.2.1 ∧\n                            t.1 + t.2.1 = t.2.2 ∧\n                              t.1.Coprime t.2.1 ∧\n                                H / 2 < Real.log ↑t.2.2 ∧\n                                  Real.log ↑t.2.2 ≤ H ∧\n                                    Real.log ↑(UniqueFactorizationMonoid.radical (t.1 * t.2.1 * t.2.2)) + L <\n                                      Real.log ↑t.2.2}.ncard",
+      "AbcSpectrum.abc_hits_count_67807": "∀ᶠ (Y : ℝ) in Filter.atTop,\n  Real.exp (6.7807 * √(Real.log Y) / Real.log (Real.log Y)) <\n    ↑{t |\n          0 < t.1 ∧\n            0 < t.2.1 ∧\n              t.1 + t.2.1 = t.2.2 ∧\n                t.1.Coprime t.2.1 ∧\n                  √Y < ↑t.2.2 ∧ ↑t.2.2 ≤ Y ∧ UniqueFactorizationMonoid.radical (t.1 * t.2.1 * t.2.2) < t.2.2}.ncard",
+      "AbcSpectrum.infinitely_many_exceptional_67807": "{c |\n    3 ≤ c ∧\n      ∃ a b,\n        0 < a ∧\n          0 < b ∧\n            a + b = c ∧\n              a.Coprime b ∧\n                ↑(UniqueFactorizationMonoid.radical (a * b * c)) *\n                    Real.exp (6.7807 * √(Real.log ↑c) / Real.log (Real.log ↑c)) <\n                  ↑c}.Infinite"
+    },
+    "map_sha256": "9c59a5086ac1f6b604738982b9fc66debfb8a8cae5b318b3b98cfa752fec7baa",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 273,
+      "edges": 857,
+      "external_refs": 2029,
+      "modules": 32
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 54,
+      "build_s": 45
+    },
+    "external": {
+      "Mathlib.Algebra": 541,
+      "Mathlib.Analysis": 255,
+      "Mathlib.Data": 192,
+      "Mathlib.Tactic": 192,
+      "Init.Prelude": 140,
+      "Mathlib.Order": 133,
+      "Mathlib.Topology": 129,
+      "Mathlib.Basic": 102,
+      "Mathlib.MeasureTheory": 95,
+      "Init.Data": 88,
+      "Init.Core": 35,
+      "Init.Omega": 33,
+      "Mathlib.LinearAlgebra": 27,
+      "Mathlib.NumberTheory": 27,
+      "Init.SimpLemmas": 15,
+      "Mathlib.RingTheory": 8,
+      "Mathlib.Logic": 5,
+      "Batteries.Logic": 3,
+      "Init.Classical": 2,
+      "AbcSpectrum.CrossPolytopePacking": 1,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1,
+      "Init.Tactics": 1,
+      "Mathlib.Combinatorics": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797622227684,
+  "done_at": 1797622342763,
+  "title": "Simultaneous count and gain lower bounds for exceptional abc triples",
+  "about": "Unconditional Lean 4 lower bounds on the count and quality of exceptional abc triples with constant r = 6.7807.",
+  "progress": null,
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

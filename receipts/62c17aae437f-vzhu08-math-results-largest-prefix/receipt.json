@@ -1,0 +1,89 @@
+{
+  "id": "62c17aae437f",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "36135e6b1ad374f6a2346a0c1afea5475f046f0f",
+  "subdir": "results/marcinkiewicz-weights",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "BlockWeight.largest_prefix",
+    "BlockWeight.greedy",
+    "BlockWeight.all_weights",
+    "BlockWeight.witness",
+    "BlockWeight.distance_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 8,
+      "without_module": [
+        "AstraLive/Blocks.lean",
+        "AstraLive/Defs.lean",
+        "AstraLive/Greedy.lean",
+        "AstraLive/Order.lean",
+        "AstraLive/Rates.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Tail.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BlockWeight.largest_prefix": "∀ {d : ℕ → ℝ},\n  Antitone d → ∀ (s : Finset ℕ), ∑ i ∈ s, d i ≤ ∑ i ∈ Finset.range s.card, d i",
+      "BlockWeight.greedy": "∀ {φ : ℕ → ℝ},\n  BlockWeight.Weight φ →\n    BlockWeight.Unbounded φ →\n      BlockWeight.Thin φ → Antitone (BlockWeight.coeff φ) ∧ BlockWeight.Saturates φ (BlockWeight.coeff φ)",
+      "BlockWeight.all_weights": "∀ {φ : ℕ → ℝ},\n  BlockWeight.Weight φ → BlockWeight.Unbounded φ → ∃ d, Antitone d ∧ BlockWeight.Saturates φ d",
+      "BlockWeight.witness": "∀ {𝕜 : Type} [inst : RCLike 𝕜] {E : ℕ → Type} [inst_1 : (i : ℕ) → NormedAddCommGroup (E i)]\n  [inst_2 : (i : ℕ) → NormedSpace 𝕜 (E i)] {φ : ℕ → ℝ},\n  BlockWeight.Weight φ →\n    ∀ {d : ℕ → ℝ},\n      BlockWeight.Saturates φ d →\n        ∀ (ν : ℕ ↪ ℕ) (f : (j : ℕ) → E (ν j) →L[𝕜] 𝕜),\n          (∀ (j : ℕ), ‖f j‖ = 1) →\n            ∃ z,\n              BlockWeight.Bounds φ z 1 ∧\n                BlockWeight.blockNorm φ z = 1 ∧ BlockWeight.distance φ z (BlockWeight.domain φ ν f) = 1",
+      "BlockWeight.distance_iff": "∀ {𝕜 : Type} [inst : RCLike 𝕜] {E : ℕ → Type} [inst_1 : (i : ℕ) → NormedAddCommGroup (E i)]\n  [inst_2 : (i : ℕ) → NormedSpace 𝕜 (E i)] {φ : ℕ → ℝ},\n  BlockWeight.Weight φ →\n    ∀ (ν : ℕ ↪ ℕ) (f : (j : ℕ) → E (ν j) →L[𝕜] 𝕜),\n      (∀ (j : ℕ), ‖f j‖ = 1) →\n        ((∃ z,\n            BlockWeight.Bounds φ z 1 ∧\n              BlockWeight.blockNorm φ z = 1 ∧ BlockWeight.distance φ z (BlockWeight.domain φ ν f) = 1) ↔\n          BlockWeight.Unbounded φ)"
+    },
+    "map_sha256": "703e5d53f9b279e1363f1c74331240ae2c383ba1bca390591ed32527483d94f2",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 34,
+      "edges": 93,
+      "external_refs": 605,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 56,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 177,
+      "Mathlib.Tactic": 83,
+      "Init.Prelude": 81,
+      "Mathlib.Order": 60,
+      "Mathlib.Data": 51,
+      "Mathlib.Analysis": 47,
+      "Mathlib.Basic": 39,
+      "Mathlib.Topology": 18,
+      "Init.Core": 16,
+      "Init.Data": 16,
+      "Init.Classical": 6,
+      "Init.SimpLemmas": 5,
+      "Mathlib.Logic": 3,
+      "Mathlib.GroupTheory": 2,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797622168631,
+  "done_at": 1797622803301,
+  "title": "Araújo, Azevedo, Barbosa and Bezerra, Question 11.1 — Lean verification",
+  "about": "A unit vector at distance one from the summability domain exists exactly when the nondecreasing normalized weight is unbounded. Lean proves the full distance equivalence for arbitrary real or complex normed blocks, injections and norm-one functionals. The quotient construction, weak nullity and concave equivalence are written. Vincent Zhu directed the research. OpenAI Codex developed the argument ",
+  "progress": "{\"files\":0,\"at\":1797622730959,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_le_convexHoleThreshold",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_five_nine_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_five_nine_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_eight_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_four_eight_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_four_nine_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_four_nine_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_seven_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_three_seven_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_eight_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_three_eight_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_nine_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_three_nine_ge",
+    "HigherDimErdosSzekeres.erdosSzekeresThreshold_three_ten_ge",
+    "HigherDimErdosSzekeres.convexHoleThreshold_three_ten_ge"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

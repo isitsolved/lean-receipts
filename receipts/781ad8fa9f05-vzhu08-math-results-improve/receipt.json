@@ -1,0 +1,100 @@
+{
+  "id": "781ad8fa9f05",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "15441ba6384710cc87dce39f8f80e38c80d79312",
+  "subdir": "results/propelinear-codes",
+  "modules": [
+    "AstraLive.Result",
+    "AstraLive.Regular",
+    "AstraLive.Solution",
+    "AstraLive.Orbit"
+  ],
+  "theorems": [
+    "BinaryCube.improve",
+    "BinaryCube.regular",
+    "Propelinear.support_formula",
+    "Propelinear.cross_bound",
+    "Propelinear.augment",
+    "Propelinear.descend"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 13,
+      "n_without_module": 13,
+      "without_module": [
+        "AstraLive/Base.lean",
+        "AstraLive/Defs.lean",
+        "AstraLive/Extension.lean",
+        "AstraLive/Matching.lean",
+        "AstraLive/Model.lean",
+        "AstraLive/Motion.lean",
+        "AstraLive/Orbit.lean",
+        "AstraLive/Regular.lean",
+        "AstraLive/Result.lean",
+        "AstraLive/Rule.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Subspace.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BinaryCube.improve": "∀ (n k d : ℕ),\n  4 ≤ n →\n    2 ≤ k →\n      k ≤ n →\n        2 ≤ d →\n          d ≤ 2 * k →\n            ∀ (F : Set (Set (BinaryCube.Vec (Fin n)))),\n              BinaryCube.LinearCode n k d F →\n                ∃ H,\n                  Propelinear.Packing (BinaryCube.origin (Fin n)) (2 ^ k) (2 ^ (k - (d + 1) / 2)) H ∧ F.ncard < H.ncard",
+      "BinaryCube.regular": "∀ (n : ℕ),\n  4 ≤ n →\n    ∃ C D,\n      Propelinear.freeAt (BinaryCube.origin (Fin n)) C ∧\n        Propelinear.freeAt (BinaryCube.origin (Fin n)) D ∧ Nat.card ↥C = 2 ^ n ∧ Nat.card ↥D = 2 ^ n ∧ C ⊓ D = ⊥",
+      "Propelinear.support_formula": "∀ {G : Type u_1} {X : Type u_2} [inst : Group G] [inst_1 : MulAction G X] [Finite G]\n  (o : X) (C D : Subgroup G),\n  Propelinear.freeAt o C →\n    Propelinear.freeAt o D →\n      (Propelinear.support o C ∩ Propelinear.support o D).ncard =\n        Nat.card ↥(C ⊓ D) * (Propelinear.differences o C D).ncard",
+      "Propelinear.cross_bound": "∀ {G : Type u_1} {X : Type u_2} [inst : Group G] [inst_1 : MulAction G X] [Finite G]\n  {P : Type u_3} [inst_3 : Group P] (π : G →* P) (o : X) (C D : Subgroup G),\n  Propelinear.freeAt o C →\n    Propelinear.freeAt o D →\n      Subgroup.map π C ⊓ Subgroup.map π D = ⊥ →\n        (Propelinear.support o C ∩ Propelinear.support o D).ncard ≤\n          Nat.card ↥(C ⊓ π.ker) * (Propelinear.differences o C D).ncard",
+      "Propelinear.augment": "∀ {G : Type u_1} {X : Type u_2} [inst : Group G] [inst_1 : MulAction G X] [Finite G] (o : X)\n  (size cap : ℕ),\n  cap < size →\n    ∀ (F H : Set (Subgroup G)),\n      Propelinear.Packing o size cap F →\n        Propelinear.Packing o size cap H →\n          (∀ C ∈ F,\n              ∀ D ∈ H,\n                (Propelinear.support o C ∩ Propelinear.support o D).ncard ≤\n                  cap * (Propelinear.differences o C D).ncard) →\n            Propelinear.Packing o size cap (F ∪ H) ∧ (F ∪ H).ncard = F.ncard + H.ncard",
+      "Propelinear.descend": "∀ {G : Type u_1} {X : Type u_2} [inst : Group G] [inst_1 : MulAction G X] [Finite G] (o : X)\n  (C D : Subgroup G) (n k : ℕ),\n  k ≤ n →\n    Propelinear.freeAt o C →\n      Propelinear.freeAt o D →\n        Nat.card ↥C = 2 ^ n →\n          Nat.card ↥D = 2 ^ n →\n            C ⊓ D = ⊥ →\n              ∃ A B,\n                A ≤ C ∧\n                  B ≤ D ∧\n                    Propelinear.freeAt o A ∧\n                      Propelinear.freeAt o B ∧ Nat.card ↥A = 2 ^ k ∧ Nat.card ↥B = 2 ^ k ∧ A ⊓ B = ⊥"
+    },
+    "map_sha256": "d5724dbe59a9ebd5e4dbb3b98d16093082c2cbc61b49c27029db0e7078fea4ef",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 67,
+      "edges": 280,
+      "external_refs": 499,
+      "modules": 13
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 89,
+      "build_s": 27
+    },
+    "external": {
+      "Init.Prelude": 118,
+      "Mathlib.Algebra": 113,
+      "Init.Data": 61,
+      "Mathlib.Data": 57,
+      "Mathlib.Order": 34,
+      "Init.Omega": 33,
+      "Init.Core": 30,
+      "Mathlib.Logic": 15,
+      "Init.SimpLemmas": 12,
+      "Mathlib.Basic": 10,
+      "Mathlib.SetTheory": 7,
+      "Init.Classical": 5,
+      "Batteries.Classes": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797622163348,
+  "done_at": 1797622300549,
+  "title": "Bailera, Crnković and Švob, Conjecture 5.5 and Problem 8.3 — Lean verification",
+  "about": "BinaryCube.improve gives a strictly larger propelinear family for every admissible binary subspace family in Conjecture 5.5. BinaryCube.regular constructs disjoint regular groups from length four. The support formula and its use in the proof cover the first alternative of Problem 8.3. The many-matching quantitative bound remains written. No claim to optimal cardinalities, the numerical gain at len",
+  "progress": "{\"files\":480,\"at\":1797622299497,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

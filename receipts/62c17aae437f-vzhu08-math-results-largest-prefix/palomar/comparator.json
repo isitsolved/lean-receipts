@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Solution",
+  "theorem_names": [
+    "BlockWeight.largest_prefix",
+    "BlockWeight.greedy",
+    "BlockWeight.all_weights",
+    "BlockWeight.witness",
+    "BlockWeight.distance_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Tests",
+  "theorem_names": [
+    "URec.hausdorff_criterion",
+    "URec.Ratio.classification",
+    "URec.hausdorff_detector",
+    "URec.Elim.endpoints",
+    "URec.Elim.level_signs",
+    "URec.Elim.removal_signs",
+    "URec.Annulus.group",
+    "URec.Annulus.remove",
+    "URec.Annulus.thick_removal",
+    "URec.Ratio.transfer",
+    "URec.Ratio.necessary",
+    "URec.Ratio.witness",
+    "URec.profile_iff",
+    "URec.shift_witness",
+    "URec.normed_removal",
+    "URec.shift_criterion"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

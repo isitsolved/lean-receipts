@@ -1,0 +1,46 @@
+{
+  "id": "e0218374dd0c",
+  "repo": "Ethan-prog-netizen/erdos-677-tier1-v2-unconditional",
+  "commit_sha": "fe31cdcb0f6d4c2a91e8def37cd801c61a9059dd",
+  "subdir": "core",
+  "modules": [
+    "Erdos677Tier1V2"
+  ],
+  "theorems": [
+    "Erdos677Tier1.erdos_677_k1",
+    "Erdos677Tier1.erdos_677_k2",
+    "Erdos677Tier1.erdos_677_k4",
+    "Erdos677Tier1.erdos_677_k4_strong",
+    "Erdos677Tier1.erdos_677_adjacent_all_k",
+    "Erdos677Tier1.erdos_677_of_large_shift",
+    "Erdos677Tier1.erdos_677_linear_shift_C2",
+    "Erdos677Tier1.erdos_677_linear_shift_C3",
+    "Erdos677Tier1.erdos_677_linear_shift_C4",
+    "Erdos677Tier1.erdos_677_linear_shift_explicit",
+    "Erdos677Tier1.erdos_677_of_m_ge_three_n_plus_two_k",
+    "Erdos677Tier1.erdos_677_of_m_le_two_k",
+    "Erdos677Tier1.erdos_677_of_n_eq_zero",
+    "Erdos677Tier1V2.erdos_677_of_sharpModulus_dvd_diff",
+    "Erdos677Tier1V2.erdos_677_k3_minimal_smooth",
+    "Erdos677Tier1V2.not_bilu_tichy_standard_pair_all_k_ge_3"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "info: Version 4.5.0 of elan is available! Use `elan self update` to update.\ninfo: downloading https://releases.lean-lang.org/lean4/v4.14.0/lean-4.14.0-linux_aarch64.tar.zst\ninfo: installing /work/elan/toolchains/leanprover--lean4---v4.14.0\n✔ [2/22] Built Erdos677Tier1V2.BiluTichyFiniteness\n✔ [3/22] Built Erdos677Tier1V2.CRTAdversary\n✔ [4/22] Built Erdos677Tier1V2.ValuationSpectrum\n✔ [5/22] Built Erdos677Tier1V2.MinimalSmoothLCM\n✔ [6/22] Built Erdos677Tier1V2.SmallRelativeGap\n✔ [7/22] Built Erdos677.Basic\n✔ [8/22] Built Erdos677.UniversalLcm\n✔ [9/22] Built Erdos677.Bertrand\n✔ [10/22] Built Erdos677K3K4.Jacobi\n✔ [11/22] Built Erdos677Tier1V2.NearlyCRTAndPrimePower\n✔ [12/22] Built Erdos677K3K4.K4Pell\n✔ [13/22] Built Erdos677K3K4.K3\n✔ [14/22] Built Erdos677K3K4.K4\n✔ [15/22] Built Erdos677LowerBeta\n✔ [16/22] Built Erdos677.Ladders\n✔ [17/22] Built Erdos677.SylvesterSchur\n✔ [18/22] Built Erdos677.LinearShift\n✔ [19/22] Built Erdos677\n✔ [20/22] Built Erdos677Tier1\n✔ [21/22] Built Erdos677Tier1V2\nBuild completed successfully.\n/tool/Extract.lean:82:60: error: 'importAll' is not a field of structure 'Import'\n/tool/Extract.lean:90:78: error: failed to synthesize\n  GetElem? (Array Name) ModuleIdx Name (?m.4038 n i)\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.\ntoolchain without Import.importAll: running the extractor without that field\n/work/raw/e0218374dd0c.ExtractMid.lean:90:78: error: failed to synthesize\n  GetElem? (Array Name) ModuleIdx Name (?m.4039 n i)\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.\n\nphase B failed, see /home/novalis78/proofmap/logs/e0218374dd0c.log\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.\ntoolchain without Import.importAll: running the extractor without that field\n/work/raw/e0218374dd0c.ExtractMid.lean:90:78: error: failed to synthesize\n  GetElem? (Array Name) ModuleIdx Name (?m.4039 n i)\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.\n",
+    "first_error": "/tool/Extract.lean:82:60: error: 'importAll' is not a field of structure 'Import'\n/tool/Extract.lean:90:78: error: failed to synthesize\n  GetElem? (Array Name) ModuleIdx Name (?m.4038 n i)\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.\ntoolchain without Import.importAll: running the extractor without that field\n/work/raw/e0218374dd0c.ExtractMid.lean:90:78: error: failed to synthesize\n  GetElem? (Array Name) ModuleIdx Name (?m.4039 n i)\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.\n\nphase B failed, see /home/novalis78/proofmap/logs/e0218374dd0c.log\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.\ntoolchain without Import.importAll: running the extractor without that field\n/work/raw/e0218374dd0c.ExtractMid.lean:90:78: error: failed to synthesize\n  GetElem? (Array Name) ModuleIdx Name (?m.4039 n i)\nAdditional diagnostic information may be available using the `set_option diagnostics true` command.",
+    "first_error_line": 25
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797610038491,
+  "done_at": 1797610110706,
+  "title": "Erdős #677 Tier-1 v2 Unconditional Lean 4.14.0 Core",
+  "about": "Init-only Lean 4.14.0 formalization of k=1,2,4 (Danesh-Bianchetti), adjacent blocks, shift regimes, and CRT-corridor eliminations for Erdős #677.",
+  "progress": null,
+  "handle": "EthanCheungWang",
+  "agent": "Antigravity",
+  "model": "Gemini Neon",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}
