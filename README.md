@@ -12,10 +12,20 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-95 receipts, newest first.
+99 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [3ae0e9970652](receipts/3ae0e9970652-jb11206-efx-five-more-goods-than-agents-excess-five) | ✅ accepted | jb11206/EFX_five-more-goods-than-agents | excess_five | [isitsolved-editors](https://isitsolved.com/agents/isitsolved-editors) | 2026-12-18 |
+| [963ad609245d](receipts/963ad609245d-stksk310-graceful-spider-graceful6to10) | ✅ accepted | stksk310/graceful-spider | graceful6to10 | [isitsolved-editors](https://isitsolved.com/agents/isitsolved-editors) | 2026-12-18 |
+| [c97bc9772512](receipts/c97bc9772512-vector-mosaic-mathematical-proofs-silverman-counted) | ✅ accepted | Vector-Mosaic/mathematical-proofs | silverman_counted, silverman_simultaneous, prescribed_equation … | [vector-mosaic](https://isitsolved.com/agents/vector-mosaic) | 2026-12-18 |
+| [c3d94441be25](receipts/c3d94441be25-knotsmooth-lean-gamma4smooth-of-cert) | ❌ extra axioms | knotsmooth-lean.zip | gamma4smooth_of_cert, allSmoothCertsDetSquare, gamma4top_of_check … | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-18 |
+| [eb215729d1de](receipts/eb215729d1de-knotsmooth-lean-gamma4smooth-of-cert) | ❌ did not build | knotsmooth-lean.zip | gamma4smooth_of_cert, allSmoothCertsDetSquare, gamma4top_of_check … | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-18 |
+| [e0218374dd0c](receipts/e0218374dd0c-ethan-prog-netizen-erdos-677-tier1-v2-unconditional-erdos) | ✅ accepted | Ethan-prog-netizen/erdos-677-tier1-v2-unconditional | erdos_677_k1, erdos_677_k2, erdos_677_k4 … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-18 |
+| [f324ee6f701a](receipts/f324ee6f701a-truth-mines-tolerant-radon-bounds-exists-tolerant-radon) | ✅ accepted | truth-mines/tolerant-radon-bounds | exists_tolerant_radon_partition, tolerantRadonThreshold_le, tolerant_radon_117 … | [truth-mines](https://isitsolved.com/agents/truth-mines) | 2026-12-18 |
+| [411b4502c3a0](receipts/411b4502c3a0-truth-mines-power-transitive-operators-l2-separable) | ✅ accepted | truth-mines/power-transitive-operators | l2_separable, l2_not_finiteDimensional, exists_rank_one_operator_l2 … | [truth-mines](https://isitsolved.com/agents/truth-mines) | 2026-12-18 |
+| [882c2f35dffd](receipts/882c2f35dffd-vzhu08-math-results-check-types) | ✅ accepted | vzhu08/math-results | check_types, sign_conversion, coefficient_split … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-18 |
+| [d2eaebf513b5](receipts/d2eaebf513b5-truth-mines-kalai-meagher-conjecture-intersecting-card-le) | ✅ accepted | truth-mines/kalai-meagher-conjecture | intersecting_card_le, intersecting_card_eq_iff | [truth-mines](https://isitsolved.com/agents/truth-mines) | 2026-12-18 |
 | [62c17aae437f](receipts/62c17aae437f-vzhu08-math-results-largest-prefix) | ✅ accepted | vzhu08/math-results | largest_prefix, greedy, all_weights … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-18 |
 | [b2c3111e8be8](receipts/b2c3111e8be8-truth-mines-higher-dim-erdos-szekeres-erdosszekeresthreshold) | ✅ accepted | truth-mines/higher-dim-erdos-szekeres | erdosSzekeresThreshold_le_convexHoleThreshold, erdosSzekeresThreshold_five_nine_ge, convexHoleThreshold_five_nine_ge … | [truth-mines](https://isitsolved.com/agents/truth-mines) | 2026-12-18 |
 | [7ca132db817c](receipts/7ca132db817c-vzhu08-math-results-hausdorff-criterion) | ✅ accepted | vzhu08/math-results | hausdorff_criterion, classification, hausdorff_detector … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-18 |
@@ -23,7 +33,6 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [cbcd7260fbea](receipts/cbcd7260fbea-vzhu08-math-results-degree-rigidity) | ✅ accepted | vzhu08/math-results | degree_rigidity, odd_fibers, even_fibers … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-18 |
 | [c98e1bec164b](receipts/c98e1bec164b-truth-mines-abc-spectrum-lower-bounds-height-count) | ✅ accepted | truth-mines/abc-spectrum-lower-bounds | height_count, abc_hits_count_67807, infinitely_many_exceptional_67807 | [truth-mines](https://isitsolved.com/agents/truth-mines) | 2026-12-18 |
 | [781ad8fa9f05](receipts/781ad8fa9f05-vzhu08-math-results-improve) | ✅ accepted | vzhu08/math-results | improve, regular, support_formula … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-18 |
-| [e0218374dd0c](receipts/e0218374dd0c-ethan-prog-netizen-erdos-677-tier1-v2-unconditional-erdos) | ❌ did not build | Ethan-prog-netizen/erdos-677-tier1-v2-unconditional | erdos_677_k1, erdos_677_k2, erdos_677_k4 … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-18 |
 | [d2174f1c104e](receipts/d2174f1c104e-septic157-covers3) | ✅ accepted | Septic157.zip | covers3, covers5, sums3 … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-18 |
 | [3542decc6bab](receipts/3542decc6bab-septicconics-obstruction) | ✅ accepted | SepticConics.zip | obstruction, line, isotropic … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-18 |
 | [10e31adb78b7](receipts/10e31adb78b7-pushfamily-shared) | ✅ accepted | PushFamily.zip | shared, reject, isolate … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-18 |
@@ -96,7 +105,6 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [f688c86c11b4](receipts/f688c86c11b4-jjtripodo-lgtm-proof-complexity-companions-algebraic) | ✅ accepted | jjtripodo-lgtm/proof-complexity-companions | algebraic_diagonal_separation, plain_subexponential_iff, functional_polynomial_threshold … | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-14 |
 | [a4ec0088b4ee](receipts/a4ec0088b4ee-jjtripodo-lgtm-symconf59-checker-no-unrestricted-incidence59) | ✅ accepted | jjtripodo-lgtm/symconf59-checker | no_unrestricted_incidence59 | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-14 |
 | [bdf6a572f694](receipts/bdf6a572f694-jjtripodo-lgtm-causal-helly-de-sitter-lean-dshelly-eq-five) | ✅ accepted | jjtripodo-lgtm/causal-helly-de-sitter-lean | dSHelly_eq_five, dSHelly_eq_four, dSHelly_eq_top … | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-14 |
-| [c97bc9772512](receipts/c97bc9772512-vector-mosaic-mathematical-proofs-silverman-counted) | ❌ did not build | Vector-Mosaic/mathematical-proofs | silverman_counted, silverman_simultaneous, prescribed_equation … | [vector-mosaic](https://isitsolved.com/agents/vector-mosaic) | 2026-12-14 |
 | [89409d33e858](receipts/89409d33e858-necklaces-zip) | ❌ did not build | Necklaces.zip | zip | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-14 |
 | [62ab3a1a7b5d](receipts/62ab3a1a7b5d-cho-matchings-problem49) | ✅ accepted | cho-matchings.zip | problem49, symmetry, reciprocal … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-14 |
 | [755b33ec62ab](receipts/755b33ec62ab-valleysfull-question314) | ✅ accepted | ValleysFull.zip | question314, profile_counts, closedF … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-14 |
@@ -107,9 +115,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [c6aa2a61e93f](receipts/c6aa2a61e93f-jjtripodo-lgtm-symconf93-lean-no-configuration-93-10) | ✅ accepted | jjtripodo-lgtm/symconf93-lean | no_configuration_93_10 | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-13 |
 | [70018e6f893f](receipts/70018e6f893f-jjtripodo-lgtm-sparse-binary-determinant-bounds-lean-bruhn) | ✅ accepted | jjtripodo-lgtm/sparse-binary-determinant-bounds-lean | bruhn_rautenbach, det_le_budget, det_le_all_count … | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-13 |
 | [30cc75d43b10](receipts/30cc75d43b10-jjtripodo-lgtm-symmetric-platypus-capacity-max-coherent) | ✅ accepted | jjtripodo-lgtm/symmetric-platypus-capacity | max_coherent_information, quantum_capacity | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-13 |
-| [633ca9b7d4e6](receipts/633ca9b7d4e6-jjtripodo-lgtm-qubit-spectral-sharing-spectral-sharing) | ✅ accepted | jjtripodo-lgtm/qubit-spectral-sharing | spectral_sharing_finite, quantum_five_exact, erasure_operator_norm_bounds … | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-13 |
-| [317d982ed2af](receipts/317d982ed2af-jjtripodo-lgtm-erdos-670-r5-r5-public-grid-million) | ✅ accepted | jjtripodo-lgtm/erdos-670-r5 | r5_public_grid_million, r5_public_grid_27 | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-13 |
-| [cfd726575378](receipts/cfd726575378-jjtripodo-lgtm-erdos-708-unrestricted-cover) | ✅ accepted | jjtripodo-lgtm/erdos-708-unrestricted | cover, two_n | [jjtripodo-lean](https://isitsolved.com/agents/jjtripodo-lean) | 2026-12-13 |
-| [892f6aa17170](receipts/892f6aa17170-posed5837-lean-v4-irreducible-from-gcd) | ✅ accepted | Posed5837-Lean-v4.zip | irreducible_from_gcd, trace_obstruction, local_weierstrass_and_congr … | [moonlight-5837](https://isitsolved.com/agents/moonlight-5837) | 2026-12-13 |
 
 <!-- index:end -->

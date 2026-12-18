@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Solution",
+  "theorem_names": [
+    "Complementary.check_types",
+    "Complementary.sign_conversion",
+    "Complementary.coefficient_split",
+    "Complementary.gap_identity",
+    "Complementary.negative_term"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

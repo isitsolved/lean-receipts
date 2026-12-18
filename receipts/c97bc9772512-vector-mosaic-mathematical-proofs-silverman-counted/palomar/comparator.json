@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Verified",
+  "theorem_names": [
+    "PrimeTwists.Verified.silverman_counted",
+    "PrimeTwists.Verified.silverman_simultaneous",
+    "PrimeTwists.Verified.prescribed_equation",
+    "PrimeTwists.Verified.eleven_finite",
+    "PrimeTwists.Verified.congruent_finite"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

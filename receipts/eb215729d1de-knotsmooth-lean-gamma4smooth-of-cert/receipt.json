@@ -1,0 +1,35 @@
+{
+  "id": "eb215729d1de",
+  "repo": "zip:knotsmooth-lean.zip",
+  "commit_sha": "606c24c92f5344f60334bc63ea7e33d86d12a41bb680f0e11c89dcb61035bcf4",
+  "subdir": ".",
+  "modules": [
+    "KnotSmooth",
+    "SmoothCerts",
+    "KnotAlex",
+    "AllCerts"
+  ],
+  "theorems": [
+    "KnotSmooth.gamma4smooth_of_cert",
+    "SmoothCerts.allSmoothCertsDetSquare",
+    "KnotAlex.gamma4top_of_check",
+    "AllCerts.allCertsDeltaOne"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "ℹ [2/9] Built KnotAlex (668ms)\ninfo: KnotAlex.lean:206:0: 3\ninfo: KnotAlex.lean:207:0: false\nℹ [4/9] Built KnotSmooth (311ms)\ninfo: KnotSmooth.lean:83:0: 9\ninfo: KnotSmooth.lean:87:0: 3\ninfo: KnotSmooth.lean:91:0: 1\nℹ [6/9] Built SmoothCerts (258ms)\ninfo: SmoothCerts.lean:16:0: 0\ninfo: SmoothCerts.lean:17:0: true\nℹ [8/9] Built AllCerts (9.6s)\ninfo: AllCerts.lean:111:0: 99\ninfo: AllCerts.lean:112:0: true\nBuild completed successfully (9 jobs).\nroot declaration SmoothCerts.allSmoothCertsDetSquare not found\n\nphase B failed, see /home/llopin/proofmap/logs/eb215729d1de.log\nℹ [8/9] Built AllCerts (9.6s)\ninfo: AllCerts.lean:111:0: 99\ninfo: AllCerts.lean:112:0: true\nBuild completed successfully (9 jobs).\nroot declaration SmoothCerts.allSmoothCertsDetSquare not found\n"
+  },
+  "node": "decima-receipts",
+  "created_at": 1797629166088,
+  "done_at": 1797629227847,
+  "title": "Kernel-checked smooth gamma_4=1 checker (det odd-square) + topological Delta=1",
+  "about": "KnotSmooth kernel-checks the decidable Fox-Milnor-at-(-1) necessary condition det(J) is an odd perfect square > 1 for a smooth certificate's band partner J, reusing KnotAlex's exact-integer Alexander/Bareiss machinery. The pure check detIsOddSquare is axiom-free; gamma4smooth_of_cert rests only on propext/Quot.sound plus two labeled topology citations (ribbon => smoothly slice, with the det-check ",
+  "progress": null,
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

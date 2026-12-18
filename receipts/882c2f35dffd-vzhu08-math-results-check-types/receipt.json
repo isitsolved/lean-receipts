@@ -1,0 +1,80 @@
+{
+  "id": "882c2f35dffd",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "d6b7df4e8fa82f670ba648a2f51b3b81136c10eb",
+  "subdir": "results/hyperpfaffian-duality",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Complementary.check_types",
+    "Complementary.sign_conversion",
+    "Complementary.coefficient_split",
+    "Complementary.gap_identity",
+    "Complementary.negative_term"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "AstraLive/Defs.lean",
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Complementary.check_types": "Complementary.valid Complementary.types = true ∧\n  Complementary.valid Complementary.dual = true ∧\n    Complementary.inversions Complementary.types.flatten = 482 ∧\n      Complementary.inversions Complementary.dual.flatten = 1208 ∧\n        Complementary.laplace Complementary.types = 256 ∧ Complementary.laplace Complementary.dual = 256",
+      "Complementary.sign_conversion": "∀ {α β : Type} [inst : Fintype α] [inst_1 : DecidableEq α] (u : Finset β)\n  (a b c d e f : β → Equiv.Perm α) (h : ℕ),\n  (∀ i ∈ u, Complementary.orient (b i) (c i) = 1) →\n    (∀ i ∈ u, Complementary.orient (d i) (e i) = 1) →\n      (∀ i ∈ u, ↑(Complementary.orient (a i) (f i)) = (-1) ^ h) →\n        ∑ i ∈ u, ↑(Complementary.orient (c i) (d i)) * ↑(Complementary.orient (e i) (f i)) =\n          (-1) ^ h * ∑ i ∈ u, ↑(Complementary.orient (a i) (b i))",
+      "Complementary.coefficient_split": "∀ {A B G : Type} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (u : Finset A)\n  (v : Finset B) (a : A → G) (b : B → G) (f : A → ℤ) (g : B → ℤ) (q : G),\n  (∑ i ∈ u, ∑ j ∈ v, if a i + b j = q then f i * g j else 0) =\n    ∑ t ∈ Finset.image a u, (∑ i ∈ u with a i = t, f i) * ∑ j ∈ v with b j = q - t, g j",
+      "Complementary.gap_identity": "∀ {α : Type} [inst : Fintype α] (τ : Equiv.Perm α) (P σ : α → ℤ),\n  (∀ (i : α), σ i ^ 2 = 1) → 2 * (∑ i, P i ^ 2 - ∑ i, σ i * P i * P (τ i)) = ∑ i, (P i - σ i * P (τ i)) ^ 2",
+      "Complementary.negative_term": "∀ (p q : ℤ),\n  24 * p = (-1) ^ Complementary.inversions Complementary.types.flatten * -107075520 →\n    24 * q = (-1) ^ Complementary.inversions Complementary.dual.flatten * 148016160 →\n      (-1) ^ Complementary.laplace Complementary.types * p * q = -27515464063200 ∧\n        (-1) ^ Complementary.laplace Complementary.types * p * q < 0 ∧ p ^ 2 = 19904803790400 ∧ p ^ 2 ≠ q ^ 2"
+    },
+    "map_sha256": "88e54b592aeb1450a4ebc4c658202514bc05f316045d991d6503ca91e04b7bc4",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 16,
+      "edges": 27,
+      "external_refs": 313,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 58,
+      "build_s": 10
+    },
+    "external": {
+      "Mathlib.Algebra": 110,
+      "Init.Prelude": 70,
+      "Mathlib.Tactic": 47,
+      "Init.Data": 29,
+      "Init.Omega": 24,
+      "Mathlib.Data": 14,
+      "Init.Core": 9,
+      "Init.SimpLemmas": 3,
+      "Mathlib.Basic": 3,
+      "Mathlib.GroupTheory": 2,
+      "Mathlib.Logic": 2
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797622170198,
+  "done_at": 1797623128559,
+  "title": "Aboud, Belbachir and Luque, Conjecture 4.4 — Lean verification",
+  "about": "A negative summand at k = 8, m = 2 refutes the termwise square conjecture. Lean verifies the explicit types and signs, an abstract sign conversion, a coefficient convolution, the gap identity and the arithmetic conditional on the two signed counts. The correspondence with layer fillings is written and the two exact counts are computed in Python. Vincent Zhu directed the research. OpenAI Codex deve",
+  "progress": "{\"files\":0,\"at\":1797623044475,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

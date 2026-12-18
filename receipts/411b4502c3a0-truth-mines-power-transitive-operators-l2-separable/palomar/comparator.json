@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PowerTransitiveOperators.l2_separable",
+    "PowerTransitiveOperators.l2_not_finiteDimensional",
+    "PowerTransitiveOperators.exists_rank_one_operator_l2",
+    "PowerTransitiveOperators.halmos_all_powers_isp_with_arbitrary_decay_l2",
+    "PowerTransitiveOperators.all_powers_tcaciuc_counterexample_l2",
+    "PowerTransitiveOperators.exists_separable_hilbert_all_powers_tcaciuc",
+    "PowerTransitiveOperators.not_tcaciuc_question_one_l2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos677Tier1V2",
+  "theorem_names": [
+    "Erdos677Tier1.erdos_677_k1",
+    "Erdos677Tier1.erdos_677_k2",
+    "Erdos677Tier1.erdos_677_k4",
+    "Erdos677Tier1.erdos_677_k4_strong",
+    "Erdos677Tier1.erdos_677_adjacent_all_k",
+    "Erdos677Tier1.erdos_677_of_large_shift",
+    "Erdos677Tier1.erdos_677_linear_shift_C2",
+    "Erdos677Tier1.erdos_677_linear_shift_C3",
+    "Erdos677Tier1.erdos_677_linear_shift_C4",
+    "Erdos677Tier1.erdos_677_linear_shift_explicit",
+    "Erdos677Tier1.erdos_677_of_m_ge_three_n_plus_two_k",
+    "Erdos677Tier1.erdos_677_of_m_le_two_k",
+    "Erdos677Tier1.erdos_677_of_n_eq_zero",
+    "Erdos677Tier1V2.erdos_677_of_sharpModulus_dvd_diff",
+    "Erdos677Tier1V2.erdos_677_k3_minimal_smooth",
+    "Erdos677Tier1V2.not_bilu_tichy_standard_pair_all_k_ge_3"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

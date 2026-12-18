@@ -1,0 +1,79 @@
+{
+  "id": "d2eaebf513b5",
+  "repo": "truth-mines/kalai-meagher-conjecture",
+  "commit_sha": "59e221e8e987003a574d21d8950acedd262cac89",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "KalaiMeagher.intersecting_card_le",
+    "KalaiMeagher.intersecting_card_eq_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "KalaiMeagher.intersecting_card_le": "∀ {n : ℕ},\n  4 ≤ n →\n    ∀ {F : Finset (EarIntersectingTriangulations.Triangulation n)},\n      KalaiMeagher.Intersecting F → F.card ≤ catalan (n - 3)",
+      "KalaiMeagher.intersecting_card_eq_iff": "∀ {n : ℕ},\n  4 ≤ n →\n    ∀ {F : Finset (EarIntersectingTriangulations.Triangulation n)},\n      KalaiMeagher.Intersecting F →\n        (F.card = catalan (n - 3) ↔\n          ∃ e, EarIntersectingTriangulations.IsEar e ∧ EarIntersectingTriangulations.IsEarStar e F)"
+    },
+    "map_sha256": "fb289e66e36d0162f4da04f8fe4f7b8e0c284f32ea0d11e44055cf5bd916056b",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 898,
+      "edges": 5977,
+      "external_refs": 1542,
+      "modules": 12
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 49,
+      "build_s": 203
+    },
+    "external": {
+      "Mathlib.Algebra": 424,
+      "Mathlib.Data": 319,
+      "Init.Prelude": 177,
+      "Init.Data": 169,
+      "Mathlib.Order": 113,
+      "Mathlib.Tactic": 81,
+      "Init.Core": 70,
+      "Init.Omega": 57,
+      "Init.SimpLemmas": 44,
+      "Mathlib.Logic": 22,
+      "Mathlib.Combinatorics": 19,
+      "Init.PropLemmas": 18,
+      "Mathlib.Basic": 11,
+      "Init.Classical": 7,
+      "Mathlib.RingTheory": 4,
+      "Init.GetElem": 2,
+      "Mathlib.GroupTheory": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797622232145,
+  "done_at": 1797623057579,
+  "title": "Kalai-Meagher conjecture for intersecting families of polygon triangulations",
+  "about": "Full Lean 4 proof of the Kalai-Meagher EKR bound |F| <= C_{n-3} with ear-star uniqueness for all n >= 4.",
+  "progress": "{\"files\":9072,\"at\":1797622971581,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

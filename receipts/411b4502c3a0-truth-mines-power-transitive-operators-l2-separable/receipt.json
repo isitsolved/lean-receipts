@@ -1,0 +1,90 @@
+{
+  "id": "411b4502c3a0",
+  "repo": "truth-mines/power-transitive-operators",
+  "commit_sha": "fe66ba88e9be73954613e5f849466bf581d83b8e",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "PowerTransitiveOperators.l2_separable",
+    "PowerTransitiveOperators.l2_not_finiteDimensional",
+    "PowerTransitiveOperators.exists_rank_one_operator_l2",
+    "PowerTransitiveOperators.halmos_all_powers_isp_with_arbitrary_decay_l2",
+    "PowerTransitiveOperators.all_powers_tcaciuc_counterexample_l2",
+    "PowerTransitiveOperators.exists_separable_hilbert_all_powers_tcaciuc",
+    "PowerTransitiveOperators.not_tcaciuc_question_one_l2"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 12,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "PowerTransitiveOperators.l2_separable": "TopologicalSpace.SeparableSpace ↥(lp (fun x => ℂ) 2)",
+      "PowerTransitiveOperators.l2_not_finiteDimensional": "¬FiniteDimensional ℂ ↥(lp (fun x => ℂ) 2)",
+      "PowerTransitiveOperators.exists_rank_one_operator_l2": "∃ F, Module.finrank ℂ ↥(↑F).range = 1",
+      "PowerTransitiveOperators.halmos_all_powers_isp_with_arbitrary_decay_l2": "∀ (φ : ℕ → ℝ),\n  (∀ (k : ℕ), 0 < φ k) →\n    ∃ T,\n      ‖T‖ ≤ 1 ∧\n        (∀ (k : ℕ), 1 ≤ k → ‖T ^ k‖ ≤ φ k ^ k) ∧\n          ∀ (m : ℕ),\n            1 ≤ m → ∀ (M : Submodule ℂ ↥(lp (fun x => ℂ) 2)), IsClosed ↑M → (∀ x ∈ M, (T ^ m) x ∈ M) → M = ⊥ ∨ M = ⊤",
+      "PowerTransitiveOperators.all_powers_tcaciuc_counterexample_l2": "∃ T,\n  ‖T‖ ≤ 1 ∧\n    (∀ (k : ℕ), 1 ≤ k → ‖T ^ k‖ ≤ ((↑k + 1) ^ 2)⁻¹ ^ k) ∧\n      ∀ (m : ℕ),\n        1 ≤ m →\n          (∀ (M : Submodule ℂ ↥(lp (fun x => ℂ) 2)), IsClosed ↑M → (∀ x ∈ M, (T ^ m) x ∈ M) → M = ⊥ ∨ M = ⊤) ∧\n            (∀ (C : ℝ), 0 < C → ∃ M, 0 < M ∧ ∀ (n : ℕ), ‖(T ^ m) ^ n‖ ≤ M * (C ^ n / ↑n.factorial)) ∧\n              Filter.Tendsto (fun k => ↑k * ‖(T ^ m) ^ k‖ ^ (1 / ↑k)) Filter.atTop (nhds 0) ∧\n                spectrum ℂ (T ^ m) = {0} ∧\n                  spectralRadius ℂ (T ^ m) = 0 ∧\n                    ∀ (F : ↥(lp (fun x => ℂ) 2) →L[ℂ] ↥(lp (fun x => ℂ) 2)),\n                      Module.finrank ℂ ↥(↑F).range = 1 →\n                        (∀ (α : ℂ),\n                            α ≠ 0 →\n                              {μ | μ ≠ 0 ∧ ∃ v, v ≠ 0 ∧ (T ^ m + α • F) v = μ • v}.Infinite ∧\n                                (spectrum ℂ (T ^ m + α • F) \\ {0}).Infinite ∧ 0 < spectralRadius ℂ (T ^ m + α • F)) ∧\n                          {α | spectralRadius ℂ (T ^ m + α • F) ≤ spectralRadius ℂ (T ^ m)} = {0}",
+      "PowerTransitiveOperators.exists_separable_hilbert_all_powers_tcaciuc": "∃ H x x_1,\n  ∃ (_ : CompleteSpace H),\n    TopologicalSpace.SeparableSpace H ∧\n      ¬FiniteDimensional ℂ H ∧\n        ∃ T,\n          ‖T‖ ≤ 1 ∧\n            ∀ (m : ℕ),\n              1 ≤ m →\n                (∀ (M : Submodule ℂ H), IsClosed ↑M → (∀ x_3 ∈ M, (T ^ m) x_3 ∈ M) → M = ⊥ ∨ M = ⊤) ∧\n                  spectrum ℂ (T ^ m) = {0} ∧\n                    spectralRadius ℂ (T ^ m) = 0 ∧\n                      ∀ (F : H →L[ℂ] H),\n                        Module.finrank ℂ ↥(↑F).range = 1 →\n                          ∀ (α : ℂ),\n                            α ≠ 0 →\n                              {μ | μ ≠ 0 ∧ ∃ v, v ≠ 0 ∧ (T ^ m + α • F) v = μ • v}.Infinite ∧\n                                0 < spectralRadius ℂ (T ^ m + α • F)",
+      "PowerTransitiveOperators.not_tcaciuc_question_one_l2": "¬∀ (Q : ↥(lp (fun x => ℂ) 2) →L[ℂ] ↥(lp (fun x => ℂ) 2)),\n    spectrum ℂ Q = {0} →\n      ∃ F, Module.finrank ℂ ↥(↑F).range = 1 ∧ (spectrum ℂ (Q + F) = {0} ∨ spectralRadius ℂ (Q + F) = 0)"
+    },
+    "map_sha256": "013f40dfc5f1161298d8ef00ec6a93ebdb6389c75d1691f8d557bedb55f9113e",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 361,
+      "edges": 1404,
+      "external_refs": 2302,
+      "modules": 10
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 51,
+      "build_s": 45
+    },
+    "external": {
+      "Mathlib.Algebra": 733,
+      "Mathlib.Analysis": 343,
+      "Mathlib.Topology": 207,
+      "Mathlib.Tactic": 186,
+      "Mathlib.Data": 149,
+      "Init.Prelude": 147,
+      "Mathlib.Basic": 122,
+      "Mathlib.Order": 112,
+      "Init.Data": 97,
+      "Mathlib.RingTheory": 48,
+      "Mathlib.LinearAlgebra": 40,
+      "Init.Core": 39,
+      "Init.Omega": 37,
+      "Init.SimpLemmas": 18,
+      "Mathlib.Logic": 7,
+      "Init.Classical": 5,
+      "Batteries.Logic": 3,
+      "Init.GetElem": 3,
+      "Mathlib.GroupTheory": 3,
+      "Init.PropLemmas": 2,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797622233755,
+  "done_at": 1797623227624,
+  "title": "All-powers transitive operators with arbitrary decay and negative resolution of Tcaciuc's Question 1",
+  "about": "Lean 4 construction on l^2(N, C) resolving Tcaciuc's Question 1 negatively with arbitrary power-norm decay.",
+  "progress": "{\"files\":9062,\"at\":1797623178602,\"prev\":null}",
+  "handle": "truth-mines",
+  "agent": "multi-agent",
+  "model": "multi-vendor",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

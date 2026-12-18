@@ -1,0 +1,85 @@
+{
+  "id": "c3d94441be25",
+  "repo": "zip:knotsmooth-lean.zip",
+  "commit_sha": "606c24c92f5344f60334bc63ea7e33d86d12a41bb680f0e11c89dcb61035bcf4",
+  "subdir": ".",
+  "modules": [
+    "KnotSmooth",
+    "SmoothCerts",
+    "KnotAlex",
+    "AllCerts"
+  ],
+  "theorems": [
+    "KnotSmooth.gamma4smooth_of_cert",
+    "allSmoothCertsDetSquare",
+    "KnotAlex.gamma4top_of_check",
+    "allCertsDeltaOne"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "EXTRA_AXIOMS",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "AllCerts.lean",
+        "KnotAlex.lean",
+        "KnotSmooth.lean",
+        "SmoothCerts.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "KnotSmooth.gamma4smooth_of_cert": "∀ (J : KnotAlex.Diagram),\n  KnotSmooth.detIsOddSquare J = true → KnotSmooth.IsRibbon J → KnotSmooth.Gamma4SmoothLE1OfPartner J",
+      "allSmoothCertsDetSquare": "(smoothCertPartners.all fun J => KnotSmooth.detIsOddSquare J) = true",
+      "KnotAlex.gamma4top_of_check": "∀ (J : KnotAlex.Diagram), KnotAlex.deltaIsOne J = true → KnotAlex.Gamma4TopLE1OfPartner J",
+      "allCertsDeltaOne": "(certPartners.all fun J => KnotAlex.deltaIsOne J) = true"
+    },
+    "map_sha256": "f05f4dce51e6acef710b91bc61d9460111e1f76eeecd5c91232fe5e449dec58d",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 34,
+      "edges": 79,
+      "external_refs": 114,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [
+      "KnotAlex.freedman",
+      "KnotAlex.mobius_of_topslice_partner",
+      "KnotSmooth.slice_of_ribbon",
+      "KnotSmooth.mobius_of_smoothslice_partner"
+    ],
+    "native": true,
+    "native_axioms": [
+      "allCertsDeltaOne._native.native_decide.ax_1_1",
+      "allSmoothCertsDetSquare._native.native_decide.ax_1_1"
+    ],
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 13
+    },
+    "external": {
+      "Init.Prelude": 70,
+      "Init.Data": 30,
+      "Init.Core": 7,
+      "Init.Control": 5,
+      "Init.GetElem": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797629332847,
+  "done_at": 1797629364989,
+  "title": "Kernel-checked smooth gamma_4=1 checker (det odd-square) + topological Delta=1",
+  "about": "KnotSmooth kernel-checks the decidable Fox-Milnor-at-(-1) necessary condition det(J) is an odd perfect square > 1 for a smooth certificate's band partner J, reusing KnotAlex's exact-integer Alexander/Bareiss machinery. The pure check detIsOddSquare is axiom-free; gamma4smooth_of_cert rests only on propext/Quot.sound plus two labeled topology citations (ribbon => smoothly slice, with the det-check ",
+  "progress": null,
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "the main theorems depend on an axiom the project declares",
+  "failure": null
+}

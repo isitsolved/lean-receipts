@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TolerantRadon.exists_tolerant_radon_partition",
+    "TolerantRadon.tolerantRadonThreshold_le",
+    "TolerantRadon.tolerant_radon_117",
+    "TolerantRadon.tolerantRadonThreshold_15_3_le",
+    "TolerantRadon.tolerantRadonThreshold_38_2_le",
+    "TolerantRadon.tolerantRadonThreshold_1000_2_le",
+    "TolerantRadon.tolerantRadonThreshold_1000_5_le",
+    "TolerantRadon.exists_neighborly_reorientation",
+    "TolerantRadon.le_neighborlyCapacity",
+    "TolerantRadon.neighborlyCapacity_le_real",
+    "TolerantRadon.neighborlyCapacity_zero",
+    "TolerantRadon.neighborlyCapacity_48_3_ge",
+    "TolerantRadon.neighborlyCapacity_78_2_ge",
+    "TolerantRadon.not_generalizedMcMullenFormula",
+    "TolerantRadon.exists_realizable_uniform_orientation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
