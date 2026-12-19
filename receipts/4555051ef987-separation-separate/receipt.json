@@ -1,0 +1,68 @@
+{
+  "id": "4555051ef987",
+  "repo": "zip:Separation.zip",
+  "commit_sha": "f5884e237e9cb6633c7ff85e2eca095d6c1055edee494a5ad89b545174f0d28b",
+  "subdir": ".",
+  "modules": [
+    "Separation"
+  ],
+  "theorems": [
+    "Separation.separate"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Separation.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Separation.separate": "∀ {a b : ℕ},\n  0 < a →\n    0 < b →\n      ∀ {d : ℤ},\n        0 < d →\n          ∀ (c : ℕ → ℤ),\n            (∀ (i : ℕ), 0 < i → ↑i * c i ≤ d) →\n              ∀ (k : ℕ), (↑k + 1) * c (k + 1) = -d → Separation.partialSum a b c (k + 1) < 0"
+    },
+    "map_sha256": "4d06c41aea95f256b59059e061c3845028a073d126f7d41d436da1e6a500cef2",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 10,
+      "edges": 20,
+      "external_refs": 310,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 93,
+      "build_s": 9
+    },
+    "external": {
+      "Mathlib.Algebra": 74,
+      "Init.Prelude": 66,
+      "Mathlib.Tactic": 52,
+      "Init.Data": 39,
+      "Init.Omega": 37,
+      "Mathlib.Data": 23,
+      "Mathlib.Order": 12,
+      "Init.Core": 7
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797695428118,
+  "done_at": 1797696373530,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

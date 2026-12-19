@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "A60.Classification",
+  "theorem_names": [
+    "A60.uniform_average_mixing_iff_parity",
+    "A60.classification",
+    "A60.finite_realization",
+    "A60.viren"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

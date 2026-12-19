@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Longest",
+  "theorem_names": [
+    "Longest.scan",
+    "Longest.sub",
+    "Longest.atLeft",
+    "Longest.twoHits",
+    "Longest.commonLetter",
+    "Longest.blockRounding",
+    "Longest.splitUpper",
+    "Longest.splitLower",
+    "Longest.decrement",
+    "Longest.nearPair",
+    "Longest.farPair",
+    "Longest.oneStep",
+    "Longest.iterate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

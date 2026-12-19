@@ -1,0 +1,100 @@
+{
+  "id": "3ab8ed5d628a",
+  "repo": "Kuprel/kitaev-bound",
+  "commit_sha": "3da5dc2da00013b8ff4afa6ee4d56320f0ea81eb",
+  "subdir": ".",
+  "modules": [
+    "Kitaev.Result"
+  ],
+  "theorems": [
+    "Theory.Kitaev457.positive",
+    "Theory.Kitaev457.first_zero_gt_457",
+    "Theory.Kitaev457.first_zero_ring",
+    "Theory.Kitaev457.critical_window"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 14,
+      "without_module": [
+        "Kitaev.lean",
+        "Kitaev/Analytic.lean",
+        "Kitaev/Block.lean",
+        "Kitaev/Check.lean",
+        "Kitaev/Limit.lean",
+        "Kitaev/Model.lean",
+        "Kitaev/Packing.lean",
+        "Kitaev/Result.lean",
+        "Kitaev/Seven.lean",
+        "Kitaev/Six.lean",
+        "Kitaev/Verify.lean",
+        "Kitaev/Witness.lean",
+        "checks/Audit.lean",
+        "checks/Negative.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Theory.Kitaev457.positive": "∀ α ∈ Set.Icc 0 (457 / 1000),\n  ∃ E e,\n    (∀ (n : ℕ), UnsolvedTargets.Kitaev.ground (n + 3) α (E n)) ∧\n      Filter.Tendsto (fun n => E n / ↑(n + 3)) Filter.atTop (nhds e) ∧ 0 < e",
+      "Theory.Kitaev457.first_zero_gt_457": "∃ a,\n  457 / 1000 < a ∧\n    a ≤ 1 / 2 ∧ Theory.KitaevLimit.densityE a = 0 ∧ ∀ (α : ℝ), 0 ≤ α → α < a → 0 < Theory.KitaevLimit.densityE α",
+      "Theory.Kitaev457.first_zero_ring": "∃ a,\n  457 / 1000 < a ∧\n    a ≤ 1 / 2 ∧\n      ∀ α ∈ Set.Icc 0 (1 / 2),\n        ∃ E e,\n          (∀ (n : ℕ), UnsolvedTargets.Kitaev.ground (n + 3) α (E n)) ∧\n            Filter.Tendsto (fun n => E n / ↑(n + 3)) Filter.atTop (nhds e) ∧ (α < a → 0 < e) ∧ (α = a → e = 0)",
+      "Theory.Kitaev457.critical_window": "∀ (a : ℝ),\n  (∀ α ∈ Set.Icc 0 (1 / 2),\n      ∃ E e,\n        (∀ (n : ℕ), UnsolvedTargets.Kitaev.ground (n + 3) α (E n)) ∧\n          Filter.Tendsto (fun n => E n / ↑(n + 3)) Filter.atTop (nhds e) ∧ (α < a → 0 < e) ∧ (a ≤ α → e = 0)) →\n    457 / 1000 < a ∧ a ≤ 1 / 2"
+    },
+    "map_sha256": "1ba82210d72d9b6834402ebdd73d7d250ffe18daa86cc894e6e77c8ef56f13cf",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 425,
+      "edges": 2411,
+      "external_refs": 1783,
+      "modules": 12
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 104,
+      "build_s": 176
+    },
+    "external": {
+      "Mathlib.Algebra": 510,
+      "Mathlib.Data": 246,
+      "Mathlib.Tactic": 190,
+      "Mathlib.Analysis": 165,
+      "Init.Prelude": 140,
+      "Init.Data": 112,
+      "Mathlib.LinearAlgebra": 100,
+      "Mathlib.Topology": 84,
+      "Mathlib.Order": 69,
+      "Init.Omega": 43,
+      "Init.Core": 38,
+      "Mathlib.RingTheory": 27,
+      "Mathlib.Logic": 23,
+      "Init.SimpLemmas": 20,
+      "Mathlib.FieldTheory": 5,
+      "Init.Classical": 4,
+      "Init.ByCases": 2,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797708357190,
+  "done_at": 1797709494432,
+  "title": "A rigorous lower bound for supersymmetry restoration in the interacting Kitaev chain",
+  "about": "Brett Kuprel proves that the limiting ground energy per site of the periodic supersymmetric Kitaev chain is strictly positive for all real couplings from 0 through 0.457. Its first zero lies in (0.457, 0.5]. The Lean project includes the thermodynamic limit and four integer matrix certificates. It leaves open whether the first zero lies in (0.46, 0.47) and whether the energy density stays zero the",
+  "progress": "{\"files\":8722,\"at\":1797709450432,\"prev\":null}",
+  "handle": "kuprel-lean",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

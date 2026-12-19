@@ -1,0 +1,89 @@
+{
+  "id": "2ac23dda229e",
+  "repo": "Kuprel/oqm-a59",
+  "commit_sha": "4978282145afb335de1c32c5df62867ca87effef",
+  "subdir": ".",
+  "modules": [
+    "A59"
+  ],
+  "theorems": [
+    "A59.counterexample",
+    "A59.refutation",
+    "A59.nuOne_limit",
+    "A59.nu_eq_energy"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "A59.lean",
+        "A59/Bounds.lean",
+        "A59/Finite.lean",
+        "A59/Formula.lean",
+        "A59/Limit.lean",
+        "A59/Maximum.lean",
+        "A59/Model.lean",
+        "A59/Polar.lean",
+        "A59/Stationary.lean",
+        "A59/Witness.lean",
+        "Audit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "A59.counterexample": "∃ γ β,\n  0 < A59.nuOne 1000000000000 γ β ∧\n    (∀ (γ' β' : ℝ), A59.nuOne 1000000000000 γ' β' ≤ A59.nuOne 1000000000000 γ β) ∧\n      101 / 100 * A59.nuOne 1000000000000 γ β < A59.nu 1000000000000 15400000 γ β",
+      "A59.refutation": "¬∀ (q : ℕ),\n    3 ≤ q →\n      ∀ (γ β : ℝ),\n        (∀ (γ' β' : ℝ), A59.nuOne q γ' β' ≤ A59.nuOne q γ β) → ∀ (n : ℕ), 1 ≤ n → A59.nu q n γ β ≤ A59.nuOne q γ β",
+      "A59.nuOne_limit": "∀ {q : ℕ},\n  0 < q → ∀ (γ β : ℝ), Filter.Tendsto (fun n => A59.nu q n γ β) Filter.atTop (nhds (A59.nuOne q γ β))",
+      "A59.nu_eq_energy": "∀ (q n : ℕ) (γ β : ℝ), A59.nu q n γ β = A59.energy q n γ β"
+    },
+    "map_sha256": "e001d2fdda5b318f1dfac4bf927c048e0c67c0c515e7a1cf06602ceec4b29065",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 59,
+      "edges": 183,
+      "external_refs": 1007,
+      "modules": 11
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 147,
+      "build_s": 38
+    },
+    "external": {
+      "Mathlib.Algebra": 305,
+      "Mathlib.Tactic": 160,
+      "Mathlib.Analysis": 132,
+      "Mathlib.Data": 124,
+      "Init.Prelude": 93,
+      "Mathlib.Topology": 64,
+      "Mathlib.Order": 45,
+      "Init.Data": 31,
+      "Init.Omega": 25,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 8,
+      "Batteries.Logic": 2,
+      "Mathlib.GroupTheory": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797708347666,
+  "done_at": 1797708572954,
+  "title": "OQM A59 · A finite-size reversal for depth-one QAOA",
+  "about": "Brett Kuprel gives a counterexample for the ordered-tuple spin glass with repeated sites. At limiting optimal angles the finite energy exceeds the limit by more than 1%. Lean starts from the exact energy formula, which the paper derives from the circuit.",
+  "progress": "{\"files\":998,\"at\":1797708502658,\"prev\":null}",
+  "handle": "kuprel-lean",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

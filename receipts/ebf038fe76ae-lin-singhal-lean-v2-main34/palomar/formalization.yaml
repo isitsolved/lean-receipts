@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "The Lin–Singhal conjecture for quartic surfaces in ℙ³: a direct proof in every characteristic with finite certificates"
-    id: "https://isitsolved.com/journal/d341970d0da1"
+    id: "https://isitsolved.com/journal/b1c4824e3808"
     type: "original-proof"
     relationship: "formalizes"
 classification:

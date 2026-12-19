@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Kitaev.Result",
+  "theorem_names": [
+    "Theory.Kitaev457.positive",
+    "Theory.Kitaev457.first_zero_gt_457",
+    "Theory.Kitaev457.first_zero_ring",
+    "Theory.Kitaev457.critical_window"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

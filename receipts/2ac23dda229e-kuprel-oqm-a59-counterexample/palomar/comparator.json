@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "A59",
+  "theorem_names": [
+    "A59.counterexample",
+    "A59.refutation",
+    "A59.nuOne_limit",
+    "A59.nu_eq_energy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

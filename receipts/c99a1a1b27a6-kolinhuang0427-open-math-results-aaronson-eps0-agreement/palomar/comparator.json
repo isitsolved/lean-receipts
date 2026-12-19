@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Aaronson2005Eps0Agreement",
+  "theorem_names": [
+    "OpenMath.Aaronson2005Eps0Agreement.aaronson_eps0_agreement_upper_bound",
+    "OpenMath.AaronsonDrucker2011QfaRational.CoinQFA.sharpness_three_state_qfa",
+    "OpenMath.MantheyReischuk2005SmoothedBst.manthey_reischuk_n4_disproof",
+    "OpenMath.Kullmann2008MatchingLean.kullmann_conj83_disproof",
+    "OpenMath.BroughCain2016SemilatticeC2.brough_cain_both_conjectures_disproved",
+    "OpenMath.Wilmott2008BinomialPeriod.wilmott_exact_minimal_period",
+    "OpenMath.Bauland2009PureGL0.readOnce_xor_of_clone_L0",
+    "OpenMath.PitassiSegerlind2007LsPlus.pitassi_segerlind_tr07_107_disproof",
+    "OpenMath.Spmh2002RomK2Swap.evalSwap_mct_bijective",
+    "OpenMath.Yspw2005PValuedToffoli.yspwExtendedGroup_eq_alternating_of_mod_four_eq_one",
+    "OpenMath.BussJohannsen2017SLinearOrd.theorem3_ajpu_sLinearRefutation",
+    "OpenMath.Goldberg150604882PathFollowing.theorem2_ppad_lexScan"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

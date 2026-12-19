@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OpenMath.Ghr95B32OneLLSU",
+  "theorem_names": [
+    "OpenMath.Ghr95B32OneLLSU.theorem_1llsu_reduction_iff",
+    "OpenMath.GajardoMoreira10121332TimeSymmetricCa.theorem_gajardo_moreira_disproof",
+    "OpenMath.Volkov250815655BinaryEulerianLb.theorem_volkov_binary_eulerian_exact",
+    "OpenMath.Kullmann14080629MaxVdegNs.theorem_kullmann_maxvdegns_exact",
+    "OpenMath.Kullmann14080629ElimLit.remark1_saturation_essential",
+    "OpenMath.Kullmann14080629ExtrSed.corollary2_extrSED_infinite_family",
+    "OpenMath.Volkov250815655A8NoInvolutions.corollary_all_n_ge_7",
+    "OpenMath.PhcomO6DisjunctiveDb.theorem2_hardness_reduction",
+    "OpenMath.PhcomGt10GeneralizedNodeDeletion.theorem1_gap_preservation",
+    "OpenMath.PhcomAn3BooleanComponentLength.no_gadget_lbit_threshold",
+    "OpenMath.Volkov250815655A7SmallRank.corollary3_pin_log_class",
+    "OpenMath.Fremont13042639AffineReachZ.theorem_fremont_end_to_end"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

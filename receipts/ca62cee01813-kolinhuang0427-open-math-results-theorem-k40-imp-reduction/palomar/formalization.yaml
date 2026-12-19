@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "OpenMath.Mundhenk11071963Bpl0K40Impl.theorem_k40_imp_reduction"
+  description: ""
+  authors: ["open-math-results (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: ""
+    type: "original-proof"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "OpenMath.Mundhenk11071963Bpl0K40Impl.theorem_k40_imp_reduction"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Hospodar2017ConvexNfaComplement.theorem_sharpness_n2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Kullmann11033693Winkler.theorem_con_winkler_refuted"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Jiraskova2011UnionFreeDifference.theorem1_union_free_difference_lower_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Dinesh180807199FormulaEnergy.theorem2_mux_tightness"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Kullmann12022600VarsingSingind.theorem_exact_equality_k2"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Gwynne13024421CollapseWrefc.tk_size_le"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Caron170703174Abintc3letters.theorem1_three_letters_necessary_abintc"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Caron170703174Abinc3letters.theorem1_three_letters_necessary_abinc"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Vandenheuvel2013ListColourMixing.main_reduction_theorem"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "OpenMath.Margulies13114066PfaffianSwap.theorem44_dangling_wires_impossible"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gemini-pro-next"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt ca62cee01813: no sorry, standard axioms, no native_decide); not reviewed by a person."

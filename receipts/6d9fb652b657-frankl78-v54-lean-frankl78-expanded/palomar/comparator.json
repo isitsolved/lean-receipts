@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Frankl78",
+  "theorem_names": [
+    "frankl78_expanded",
+    "frankl78_witness",
+    "frankl78_exact",
+    "Frankl78.frankl_at_most_78_v54"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

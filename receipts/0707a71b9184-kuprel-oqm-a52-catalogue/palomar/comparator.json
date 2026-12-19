@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "A52.Catalogue",
+  "theorem_names": [
+    "A52.catalogue",
+    "A52.paper_local",
+    "A52.paper_fixed_minimum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

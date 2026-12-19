@@ -1,0 +1,97 @@
+{
+  "id": "038e93ef7aaa",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/graph-alignment",
+  "modules": [
+    "AstraLive.Merge",
+    "AstraLive.Trim",
+    "AstraLive.Label",
+    "AstraLive.Gap"
+  ],
+  "theorems": [
+    "ForestMerges.loss_bound",
+    "Agreement.trimmed_score",
+    "OrbitLabels.bias_bound",
+    "OMA.S_mo_221066.main"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Gap.lean",
+        "AstraLive/GapModel.lean",
+        "AstraLive/Label.lean",
+        "AstraLive/LabelModel.lean",
+        "AstraLive/Merge.lean",
+        "AstraLive/MergeModel.lean",
+        "AstraLive/Model.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Trim.lean",
+        "AstraLive/TrimModel.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "ForestMerges.loss_bound": "∀ {k : ℕ},\n  1 ≤ k →\n    ∀ {s t : Multiset ℕ} {b : ℕ},\n      ForestMerges.Merges k s t b → b * k + ForestMerges.potential k t ≤ ForestMerges.potential k s ∧ b * k ≤ s.sum",
+      "Agreement.trimmed_score": "∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (f g : V → V),\n  Function.Injective f →\n    Function.Injective g →\n      ∀ (w : V → V → ℝ),\n        (∀ (i j : V), 0 ≤ w i j ∧ w i j ≤ 1) →\n          ∀ (t c : ℝ),\n            t ≤ ∑ i, ∑ j, w i j →\n              ∑ i ∈ Agreement.A f g, ∑ j ∈ Agreement.A f g, w i j ≤ c →\n                t - c - ↑(Fintype.card V) ≤ ∑ i, ∑ j, if Agreement.dup f g i j then 0 else w i j",
+      "OrbitLabels.bias_bound": "∀ {I : Type u_1} {J : Type u_2} [inst : Fintype I] [inst_1 : DecidableEq I]\n  [inst_2 : Fintype J] [Nonempty J] (T : J → Equiv.Perm (I → Bool)) (pick : (I → Bool) → J),\n  ∑ i, ((∑ x, OrbitLabels.s ((T (pick x)) x i)) / ↑(Fintype.card (I → Bool))) ^ 2 ≤ 2 * Real.log ↑(Fintype.card J)",
+      "OMA.S_mo_221066.main": "∀ (n : ℕ) (label : OMA.S_mo_221066.Graph n → OMA.S_mo_221066.Graph n),\n  OMA.S_mo_221066.IsCanonical label →\n    (∀ (μ : PMF (OMA.S_mo_221066.Graph n × OMA.S_mo_221066.Graph n)),\n        0 ≤ OMA.S_mo_221066.expectedGap label μ ∧\n          OMA.S_mo_221066.expectedGap label μ =\n            2 *\n              ∑ z,\n                (μ z).toReal *\n                  (↑(OMA.S_mo_221066.bestOverlap z.1 z.2) - ↑(OMA.S_mo_221066.overlap (label z.1) (label z.2)))) ∧\n      (4 ≤ n →\n        ∃ ν ξ,\n          OMA.S_mo_221066.expectedGap label (OMA.S_mo_221066.iidLaw ν) = 0 ∧\n            0 < OMA.S_mo_221066.expectedGap label (OMA.S_mo_221066.iidLaw ξ))"
+    },
+    "map_sha256": "f06ea2d1c906311ceb76c12d92bd3f7f35f691f54af7d938de46b8a53f4d3e3b",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 52,
+      "edges": 168,
+      "external_refs": 732,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 57,
+      "build_s": 18
+    },
+    "external": {
+      "Mathlib.Algebra": 174,
+      "Mathlib.Data": 103,
+      "Init.Prelude": 98,
+      "Mathlib.Tactic": 67,
+      "Mathlib.Basic": 58,
+      "Init.Data": 45,
+      "Init.Omega": 40,
+      "Mathlib.Order": 35,
+      "Init.Core": 27,
+      "Init.SimpLemmas": 25,
+      "Mathlib.Combinatorics": 14,
+      "Mathlib.Logic": 14,
+      "Mathlib.Analysis": 11,
+      "Mathlib.Probability": 9,
+      "Mathlib.Topology": 7,
+      "Init.Classical": 2,
+      "Init.PropLemmas": 2,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797709258458,
+  "done_at": 1797709364918,
+  "title": "Finite supporting lemmas for graph alignment and canonical labeling",
+  "about": "Checks the finite forest merge bound, trimming estimate, sign bias and an alternative proof of the known finite labeling theorem. The asymptotic graph alignment guarantees are written. The prior labeling proofs are credited to alireza-karimi (Open Math Agents) and Musemath. Research direction: Vincent Zhu; proofs and formalization: OpenAI Codex.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

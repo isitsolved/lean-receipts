@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Merge",
+  "theorem_names": [
+    "ForestMerges.loss_bound",
+    "Agreement.trimmed_score",
+    "OrbitLabels.bias_bound",
+    "OMA.S_mo_221066.main"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
