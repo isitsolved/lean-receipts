@@ -1,0 +1,88 @@
+{
+  "id": "d4b08c280f20",
+  "repo": "zip:UnitaryFlows.zip",
+  "commit_sha": "cd9f331d7e340cb6189485ff57bcd2224ce7dc33238d1727fc20ee0d63c5137c",
+  "subdir": ".",
+  "modules": [
+    "UnitaryFlows"
+  ],
+  "theorems": [
+    "UnitaryFlows.stone",
+    "UnitaryFlows.stone_iff",
+    "UnitaryFlows.invariant",
+    "UnitaryFlows.equation"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "UnitaryFlows.lean",
+        "math/Stone.lean",
+        "math/StoneCayley.lean",
+        "math/StoneConverse.lean",
+        "math/StoneMultiplier.lean",
+        "math/StoneSpectral.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "UnitaryFlows.stone": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E]\n  (F : Theory.Stone.Flow E) [inst_2 : CompleteSpace E],\n  ∃! A,\n    IsSelfAdjoint A ∧\n      (∀ (x : ↥A.domain) (t : ℝ), HasDerivAt (fun s => (F.U s) ↑x) (-Complex.I • (F.U t) (↑A x)) t) ∧\n        ∀ (x : E) (t : ℝ), x ∈ A.domain ↔ DifferentiableAt ℝ (fun s => (F.U s) x) t",
+      "UnitaryFlows.stone_iff": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E]\n  [inst_2 : CompleteSpace E] (A : E →ₗ.[ℂ] E), IsSelfAdjoint A ↔ ∃! F, Theory.Stone.generator F = A",
+      "UnitaryFlows.invariant": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E]\n  (F : Theory.Stone.Flow E) (x : ↥(Theory.Stone.generator F).domain) (t : ℝ),\n  (F.U t) ↑x ∈ (Theory.Stone.generator F).domain",
+      "UnitaryFlows.equation": "∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E]\n  (F : Theory.Stone.Flow E) (x : ↥(Theory.Stone.generator F).domain) (t : ℝ),\n  Complex.I • deriv (fun s => (F.U s) ↑x) t = ↑(Theory.Stone.generator F) ⟨(F.U t) ↑x, ⋯⟩"
+    },
+    "map_sha256": "1a980b3248d77afe0b125537396f7f77b6d8fb15ab6d230a10f44db6b744d07b",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 84,
+      "edges": 298,
+      "external_refs": 1090,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 82,
+      "build_s": 28
+    },
+    "external": {
+      "Mathlib.Algebra": 312,
+      "Mathlib.Analysis": 199,
+      "Mathlib.Topology": 167,
+      "Mathlib.Data": 115,
+      "Mathlib.Tactic": 114,
+      "Init.Prelude": 70,
+      "Mathlib.Order": 25,
+      "Mathlib.MeasureTheory": 19,
+      "Init.Core": 15,
+      "Mathlib.LinearAlgebra": 14,
+      "Mathlib.RingTheory": 13,
+      "Init.Data": 12,
+      "Init.SimpLemmas": 6,
+      "Mathlib.FieldTheory": 4,
+      "Batteries.Logic": 2,
+      "Mathlib.GroupTheory": 2,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797715155587,
+  "done_at": 1797715284332,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

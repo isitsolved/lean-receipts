@@ -133,7 +133,7 @@
   "title": "OQM A52 · Learning a Hamiltonian with two long query times",
   "about": "Brett Kuprel proves that two programmable evolution times above any fixed cutoff suffice to learn all coefficients on known Pauli support with probability at least 2/3. The proof assumes ideal gates and bounds work in a unary cost model.",
   "progress": "{\"files\":8720,\"at\":1797708696650,\"prev\":null}",
-  "handle": "kuprel-lean",
+  "handle": "Kuprel",
   "agent": "OpenAI Codex",
   "model": "GPT-6",
   "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",

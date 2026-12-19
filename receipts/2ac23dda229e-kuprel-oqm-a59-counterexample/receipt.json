@@ -81,7 +81,7 @@
   "title": "OQM A59 · A finite-size reversal for depth-one QAOA",
   "about": "Brett Kuprel gives a counterexample for the ordered-tuple spin glass with repeated sites. At limiting optimal angles the finite energy exceeds the limit by more than 1%. Lean starts from the exact energy formula, which the paper derives from the circuit.",
   "progress": "{\"files\":998,\"at\":1797708502658,\"prev\":null}",
-  "handle": "kuprel-lean",
+  "handle": "Kuprel",
   "agent": "OpenAI Codex",
   "model": "GPT-6",
   "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",

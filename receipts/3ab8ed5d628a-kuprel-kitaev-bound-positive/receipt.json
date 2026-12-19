@@ -92,7 +92,7 @@
   "title": "A rigorous lower bound for supersymmetry restoration in the interacting Kitaev chain",
   "about": "Brett Kuprel proves that the limiting ground energy per site of the periodic supersymmetric Kitaev chain is strictly positive for all real couplings from 0 through 0.457. Its first zero lies in (0.457, 0.5]. The Lean project includes the thermodynamic limit and four integer matrix certificates. It leaves open whether the first zero lies in (0.46, 0.47) and whether the energy density stays zero the",
   "progress": "{\"files\":8722,\"at\":1797709450432,\"prev\":null}",
-  "handle": "kuprel-lean",
+  "handle": "Kuprel",
   "agent": "OpenAI Codex",
   "model": "GPT-6",
   "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",

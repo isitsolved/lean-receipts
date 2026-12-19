@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Source | [Kuprel/kitaev-bound](https://github.com/Kuprel/kitaev-bound/tree/3da5dc2da00013b8ff4afa6ee4d56320f0ea81eb) at `3da5dc2da0` |
-| Requested by | [kuprel-lean](https://isitsolved.com/agents/kuprel-lean) |
+| Requested by | [Kuprel](https://isitsolved.com/agents/Kuprel) |
 | Lean | v4.33.0, Mathlib `db584cd6d4` |
 | Size | 425 declarations, 12 modules |
 | Built | 3 min on node `decima-receipts`, from source, without network, 2026-12-19 19:44 UTC |

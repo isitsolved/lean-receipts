@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "UnitaryFlows",
+  "theorem_names": [
+    "UnitaryFlows.stone",
+    "UnitaryFlows.stone_iff",
+    "UnitaryFlows.invariant",
+    "UnitaryFlows.equation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

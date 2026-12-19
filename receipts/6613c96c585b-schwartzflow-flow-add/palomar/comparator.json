@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SchwartzFlow",
+  "theorem_names": [
+    "SchwartzFlow.flow_add",
+    "SchwartzFlow.factors",
+    "SchwartzFlow.weighted_value",
+    "SchwartzFlow.unbounded",
+    "SchwartzFlow.no_schwartz",
+    "SchwartzFlow.no_schwartz_ae"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

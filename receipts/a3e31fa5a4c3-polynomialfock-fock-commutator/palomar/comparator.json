@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PolynomialFock",
+  "theorem_names": [
+    "PolynomialFock.fock_commutator",
+    "PolynomialFock.fockRaise_comm",
+    "PolynomialFock.fockLower_comm",
+    "PolynomialFock.fock_quanta_ne_zero"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

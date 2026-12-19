@@ -1,0 +1,100 @@
+{
+  "id": "b4be9e9de625",
+  "repo": "zip:RadialHydrogen.zip",
+  "commit_sha": "0bf11709d3478f4913eb953e46bd71fba91124f32c627dc58d7c4483e51a510d",
+  "subdir": ".",
+  "modules": [
+    "RadialHydrogen"
+  ],
+  "theorems": [
+    "RadialHydrogen.spectrum"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 24,
+      "n_without_module": 24,
+      "without_module": [
+        "RadialHydrogen.lean",
+        "math/AngularData.lean",
+        "math/Curvature.lean",
+        "math/Exchange.lean",
+        "math/Forces.lean",
+        "math/Gauge.lean",
+        "math/HigherSpin.lean",
+        "math/Hydrogen.lean",
+        "math/HydrogenRadial.lean",
+        "math/HydrogenSpace.lean",
+        "math/Maxwell.lean",
+        "math/QED.lean",
+        "math/QEDCoulomb.lean",
+        "math/QEDScattering.lean",
+        "math/QuantumField.lean",
+        "math/RadialGrowth.lean",
+        "math/Relativity.lean",
+        "math/Scales.lean",
+        "math/Schrodinger3.lean",
+        "math/Soft.lean",
+        "math/SolidHarmonics.lean",
+        "math/Spin.lean",
+        "math/WavePackets.lean",
+        "math/Wigner.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "RadialHydrogen.spectrum": "∀ {m q ε E : ℝ},\n  0 < m →\n    q ≠ 0 →\n      0 < ε →\n        E < 0 →\n          ((∃ l u, Theory.HydrogenRadial.State m (Theory.HydrogenSpace.coupling q ε) E l u) ↔\n            ∃ n, 0 < n ∧ E = -(m * q ^ 4) / (2 * (4 * Real.pi * ε) ^ 2 * ↑n ^ 2))"
+    },
+    "map_sha256": "199c56531cb400058f7e7142fba258f46aabd215d4c7668205b2ea120432851a",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 34,
+      "edges": 91,
+      "external_refs": 903,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 101,
+      "build_s": 208
+    },
+    "external": {
+      "Mathlib.Algebra": 281,
+      "Mathlib.Tactic": 142,
+      "Mathlib.Analysis": 133,
+      "Mathlib.Data": 74,
+      "Init.Prelude": 72,
+      "Mathlib.Topology": 49,
+      "Mathlib.Order": 47,
+      "Init.Data": 25,
+      "Init.Omega": 25,
+      "Mathlib.MeasureTheory": 24,
+      "Init.Core": 15,
+      "Init.SimpLemmas": 9,
+      "Batteries.Logic": 2,
+      "Init.PropLemmas": 2,
+      "Init.BinderNameHint": 1,
+      "Init.Classical": 1,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797715474058,
+  "done_at": 1797716342559,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8730,\"at\":1797716267676,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

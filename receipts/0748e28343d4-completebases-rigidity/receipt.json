@@ -1,0 +1,93 @@
+{
+  "id": "0748e28343d4",
+  "repo": "zip:CompleteBases.zip",
+  "commit_sha": "902331087e613e8806ce4160eb987a4e68f5b1ec15638f8bdf0471784b27fa57",
+  "subdir": ".",
+  "modules": [
+    "CompleteBases"
+  ],
+  "theorems": [
+    "CompleteBases.rigidity",
+    "CompleteBases.algebraic",
+    "CompleteBases.finite_solutions"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 13,
+      "n_without_module": 13,
+      "without_module": [
+        "CompleteBases.lean",
+        "N3/Algebraic.lean",
+        "N3/Arithmetic.lean",
+        "N3/Basic.lean",
+        "N3/Constants.lean",
+        "N3/Design.lean",
+        "N3/Energy.lean",
+        "N3/Finite.lean",
+        "N3/Gauge.lean",
+        "N3/Normal.lean",
+        "N3/Rigidity.lean",
+        "N3/Secants.lean",
+        "N3/Tangent.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "CompleteBases.rigidity": "∀ {D I : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype I] [Nonempty D]\n  {B : I → N3.Mat D},\n  N3.IsMUB B →\n    Fintype.card I = Fintype.card D + 1 →\n      ∀ {X : I → N3.Mat D},\n        N3.Stationary (N3.atoms B) X →\n          ∃ Y, ∀ (i : I) (a : D), N3.move (X i) (N3.atoms B i a) = N3.move Y (N3.atoms B i a)",
+      "CompleteBases.algebraic": "∀ {D I : Type} [inst : Fintype D] [inst_1 : DecidableEq D] {B : I → N3.Mat D} {r s : I}\n  {e : D} [inst_2 : Fintype I],\n  N3.Normal B r s e → N3.IsMUB B → Fintype.card I = Fintype.card D + 1 → N3.AlgebraicEntries B",
+      "CompleteBases.finite_solutions": "∀ {I D : Type} [inst : Fintype D] [inst_1 : DecidableEq D] [inst_2 : Fintype I]\n  (r s : I) (e : D), r ≠ s → Fintype.card I = Fintype.card D + 1 → (N3.solutions r s e).Finite"
+    },
+    "map_sha256": "027e255ed49e1c7557ae7ff64e98c91f2c40b9d95a71987cfd229aa98e9fb401",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 109,
+      "edges": 416,
+      "external_refs": 1095,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 99,
+      "build_s": 48
+    },
+    "external": {
+      "Mathlib.Algebra": 413,
+      "Mathlib.Data": 154,
+      "Mathlib.Tactic": 114,
+      "Init.Prelude": 90,
+      "Mathlib.Analysis": 79,
+      "Mathlib.Topology": 65,
+      "Mathlib.LinearAlgebra": 63,
+      "Mathlib.RingTheory": 27,
+      "Init.Data": 22,
+      "Mathlib.Order": 21,
+      "Init.Core": 16,
+      "Mathlib.FieldTheory": 10,
+      "Init.SimpLemmas": 9,
+      "Mathlib.Logic": 6,
+      "Batteries.Logic": 2,
+      "Init.Classical": 2,
+      "Mathlib.GroupTheory": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797715667486,
+  "done_at": 1797716496651,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8720,\"at\":1797716463588,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

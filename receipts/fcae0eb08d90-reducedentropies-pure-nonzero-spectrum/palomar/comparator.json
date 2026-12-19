@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ReducedEntropies",
+  "theorem_names": [
+    "ReducedEntropies.pure_nonzero_spectrum",
+    "ReducedEntropies.pure_reduced_entropy",
+    "ReducedEntropies.triangle_gap",
+    "ReducedEntropies.araki_lieb"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

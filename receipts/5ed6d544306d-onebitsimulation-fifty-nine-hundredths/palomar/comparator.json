@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OneBitSimulation",
+  "theorem_names": [
+    "OneBitSimulation.fifty_nine_hundredths",
+    "OneBitSimulation.fifty_nine_hundredths_projective",
+    "OneBitSimulation.question_iff_below_fifty_nine_hundredths",
+    "OneBitSimulation.not_question_iff_fifty_nine_hundredths_witness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

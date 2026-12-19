@@ -1,0 +1,73 @@
+{
+  "id": "f9ed710424d2",
+  "repo": "zip:ChargeCancellation.zip",
+  "commit_sha": "e58aa9d03e69b08bece428467bb37a45f11b69603bc287eb87b018c2fdd4f481",
+  "subdir": ".",
+  "modules": [
+    "ChargeCancellation"
+  ],
+  "theorems": [
+    "ChargeCancellation.family_cancel",
+    "ChargeCancellation.extra_singlet"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "ChargeCancellation.lean",
+        "math/AnomalyTraces.lean",
+        "math/Charges.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "ChargeCancellation.family_cancel": "∀ (qu qe : ℝ),\n  Theory.AnomalyTraces.Cancel (Theory.Charges.family qu qe) ↔ qu = 2 / 3 ∧ qe = -1",
+      "ChargeCancellation.extra_singlet": "∀ (qu qe : ℝ),\n  Theory.Charges.Consistent (Theory.Charges.familyWithNeutrino qu qe) ↔ 3 * qu + qe = 1"
+    },
+    "map_sha256": "d739cf757807661f858a29b302373d4d9676517b7d7dfef9e6e899d9d4ee4bed",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 32,
+      "edges": 121,
+      "external_refs": 329,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 85,
+      "build_s": 26
+    },
+    "external": {
+      "Mathlib.Tactic": 108,
+      "Mathlib.Algebra": 83,
+      "Init.Prelude": 52,
+      "Mathlib.Data": 37,
+      "Init.Data": 20,
+      "Init.Core": 12,
+      "Init.SimpLemmas": 10,
+      "Mathlib.Order": 6,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797714971399,
+  "done_at": 1797715089922,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

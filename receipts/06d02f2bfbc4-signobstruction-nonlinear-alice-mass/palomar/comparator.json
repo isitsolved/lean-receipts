@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SignObstruction",
+  "theorem_names": [
+    "SignObstruction.nonlinear_alice_mass",
+    "SignObstruction.no_alice_sign"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

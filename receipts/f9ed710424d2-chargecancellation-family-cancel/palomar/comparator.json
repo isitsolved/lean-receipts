@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ChargeCancellation",
+  "theorem_names": [
+    "ChargeCancellation.family_cancel",
+    "ChargeCancellation.extra_singlet"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

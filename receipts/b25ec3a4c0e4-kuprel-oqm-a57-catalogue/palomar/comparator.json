@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "A57.Structure",
+  "theorem_names": [
+    "A57.catalogue",
+    "A57.which_bases",
+    "A57.listing"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

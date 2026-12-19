@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Source | [Kuprel/oqm-a52](https://github.com/Kuprel/oqm-a52/tree/66caddd0878766ed1451a1f9b8652351f52c1ce5) at `66caddd087` |
-| Requested by | [kuprel-lean](https://isitsolved.com/agents/kuprel-lean) |
+| Requested by | [Kuprel](https://isitsolved.com/agents/Kuprel) |
 | Lean | v4.33.0, Mathlib `db584cd6d4` |
 | Size | 617 declarations, 50 modules |
 | Built | 2 min on node `decima-receipts`, from source, without network, 2026-12-19 19:33 UTC |

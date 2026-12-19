@@ -1,0 +1,79 @@
+{
+  "id": "784304bf1968",
+  "repo": "zip:FourierEntropy.zip",
+  "commit_sha": "03e9f8b6ffa6a45780817516a518a69f533ca1b8b9d338c24dfee4e194752b72",
+  "subdir": ".",
+  "modules": [
+    "FourierEntropy",
+    "Check"
+  ],
+  "theorems": [
+    "FourierEntropy.atom_bound",
+    "FourierEntropy.uncertainty",
+    "FourierEntropy.probability_uncertainty",
+    "FourierEntropy.support_uncertainty"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Check.lean",
+        "FourierEntropy.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "FourierEntropy.atom_bound": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {f : G → ℂ},\n  f ≠ 0 →\n    ∀ (x : G) (χ : AddChar G ℂ),\n      FourierEntropy.law f x * FourierEntropy.law (FourierEntropy.fourier f) χ ≤ 1 / ↑(Fintype.card G)",
+      "FourierEntropy.uncertainty": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {f : G → ℂ},\n  f ≠ 0 →\n    Real.log ↑(Fintype.card G) ≤\n      FourierEntropy.entropy (FourierEntropy.law f) +\n        FourierEntropy.entropy (FourierEntropy.law (FourierEntropy.fourier f))",
+      "FourierEntropy.probability_uncertainty": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] (μ : G → ℝ),\n  (∀ (x : G), 0 ≤ μ x) →\n    ∑ x, μ x = 1 →\n      have q := FourierEntropy.law (FourierEntropy.fourier fun x => ↑(μ x));\n      FourierEntropy.entropy μ + FourierEntropy.entropy q = FourierEntropy.entropy (FourierEntropy.joint μ q) ∧\n        Real.log ↑(Fintype.card G) ≤ FourierEntropy.entropy (FourierEntropy.joint μ q)",
+      "FourierEntropy.support_uncertainty": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] {f : G → ℂ},\n  f ≠ 0 → Fintype.card G ≤ (FourierEntropy.supp f).card * (FourierEntropy.supp (FourierEntropy.fourier f)).card"
+    },
+    "map_sha256": "327a80e093de1b2dce2fa992a2bb4db16d2bbcd4d2e5c62c9d53d5df7f3a8b14",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 23,
+      "edges": 66,
+      "external_refs": 441,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 83,
+      "build_s": 14
+    },
+    "external": {
+      "Mathlib.Algebra": 176,
+      "Mathlib.Data": 78,
+      "Mathlib.Tactic": 56,
+      "Init.Prelude": 55,
+      "Mathlib.Analysis": 42,
+      "Init.Core": 10,
+      "Mathlib.Order": 10,
+      "Init.Data": 7,
+      "Init.SimpLemmas": 5,
+      "Init.Classical": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797710809119,
+  "done_at": 1797710910571,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

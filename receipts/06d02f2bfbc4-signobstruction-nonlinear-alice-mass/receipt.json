@@ -1,0 +1,90 @@
+{
+  "id": "06d02f2bfbc4",
+  "repo": "zip:SignObstruction.zip",
+  "commit_sha": "6b833d93b48673a9d3a369ed84749e2fa562555bec28465cc4cff8ebcce16c5f",
+  "subdir": ".",
+  "modules": [
+    "SignObstruction"
+  ],
+  "theorems": [
+    "SignObstruction.nonlinear_alice_mass",
+    "SignObstruction.no_alice_sign"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 12,
+      "n_without_module": 12,
+      "without_module": [
+        "N18/Probes.lean",
+        "N18/Problem.lean",
+        "N18/Restriction/Cost.lean",
+        "N18/Restriction/Frequency.lean",
+        "N18/Restriction/Geometry.lean",
+        "N18/Restriction/Hemisphere.lean",
+        "N18/Restriction/Path.lean",
+        "N18/Restriction/Rays.lean",
+        "N18/Restriction/Result.lean",
+        "N18/Restriction/Tilt.lean",
+        "N18/Steering.lean",
+        "SignObstruction.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "SignObstruction.nonlinear_alice_mass": "∀ {Ω : Type} [inst : MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure μ] {f : N18.Strategy Ω} {p : ℝ},\n  1 / 2 < p →\n    p < 1 →\n      N18.Simulates p μ f →\n        ∃ S, MeasurableSet S ∧ N18.Restriction.fraction p ≤ μ.real S ∧ ∀ ω ∈ S, ¬∃ X, N18.IsSign X (f.alice ω)",
+      "SignObstruction.no_alice_sign": "∀ {Ω : Type} [inst : MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}\n  [MeasureTheory.IsProbabilityMeasure μ] {f : N18.Strategy Ω} {p : ℝ},\n  1 / 2 < p → p < 1 → N18.Simulates p μ f → ¬∀ᵐ (ω : Ω) ∂μ, ∃ X, N18.IsSign X (f.alice ω)"
+    },
+    "map_sha256": "ebfc1c12317b6effb57e86c23e202398b160153def854b9d1874b46720fb49bd",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 85,
+      "edges": 403,
+      "external_refs": 781,
+      "modules": 13
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 94,
+      "build_s": 46
+    },
+    "external": {
+      "Mathlib.Algebra": 232,
+      "Mathlib.Tactic": 157,
+      "Mathlib.Data": 81,
+      "Init.Prelude": 75,
+      "Mathlib.Order": 48,
+      "Mathlib.Topology": 48,
+      "Mathlib.Analysis": 43,
+      "Mathlib.MeasureTheory": 34,
+      "Init.Core": 24,
+      "Init.Data": 16,
+      "Init.SimpLemmas": 12,
+      "Init.Classical": 4,
+      "Batteries.Logic": 2,
+      "Init.ByCases": 2,
+      "Batteries.Classes": 1,
+      "Init.Ext": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797715671121,
+  "done_at": 1797716643836,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8721,\"at\":1797716617737,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

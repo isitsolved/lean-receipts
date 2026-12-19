@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EntropyInequality",
+  "theorem_names": [
+    "EntropyInequality.strong_subadditivity",
+    "EntropyInequality.conditional_entropy_variational"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

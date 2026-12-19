@@ -1,0 +1,93 @@
+{
+  "id": "fcae0eb08d90",
+  "repo": "zip:ReducedEntropies.zip",
+  "commit_sha": "81a932b94f24c32a49484ea1e8b7d4eeafb679b4033a62ce9aed3376f111317c",
+  "subdir": ".",
+  "modules": [
+    "ReducedEntropies"
+  ],
+  "theorems": [
+    "ReducedEntropies.pure_nonzero_spectrum",
+    "ReducedEntropies.pure_reduced_entropy",
+    "ReducedEntropies.triangle_gap",
+    "ReducedEntropies.araki_lieb"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 11,
+      "without_module": [
+        "ReducedEntropies.lean",
+        "math/CHSHMoments.lean",
+        "math/Capacity.lean",
+        "math/Composite.lean",
+        "math/ConditionalInformation.lean",
+        "math/Entanglement.lean",
+        "math/Locc.lean",
+        "math/Qubit.lean",
+        "math/Shannon.lean",
+        "math/StrongSubadditivity.lean",
+        "math/Universal.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "ReducedEntropies.pure_nonzero_spectrum": "∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A]\n  [inst_2 : Fintype B] [inst_3 : DecidableEq B] (ψ : A × B → ℂ),\n  Theory.Entanglement.nonzeroSpectrum (Theory.Composite.ptraceB (Theory.Universal.ketbra ψ ψ)) =\n    Theory.Entanglement.nonzeroSpectrum (Theory.Composite.ptraceA (Theory.Universal.ketbra ψ ψ))",
+      "ReducedEntropies.pure_reduced_entropy": "∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A]\n  [inst_2 : Fintype B] [inst_3 : DecidableEq B] (k : ℝ) (ψ : A × B → ℂ),\n  Theory.Shannon.vonNeumann k (Theory.Composite.ptraceB (Theory.Universal.ketbra ψ ψ)) =\n    Theory.Shannon.vonNeumann k (Theory.Composite.ptraceA (Theory.Universal.ketbra ψ ψ))",
+      "ReducedEntropies.triangle_gap": "∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} [inst : Fintype A]\n  [inst_1 : DecidableEq A] [inst_2 : Fintype B] [inst_3 : DecidableEq B] [inst_4 : Fintype C] [inst_5 : DecidableEq C]\n  (ψ : (A × B) × C → ℂ) {ρ : Matrix (A × B) (A × B) ℂ} (k : ℝ),\n  Theory.Composite.ptraceB (Theory.Universal.ketbra ψ ψ) = ρ →\n    Theory.Shannon.vonNeumann k ρ -\n        |Theory.Shannon.vonNeumann k (Theory.Composite.ptraceB ρ) -\n            Theory.Shannon.vonNeumann k (Theory.Composite.ptraceA ρ)| =\n      min (Theory.ConditionalInformation.mutualInformation k (Theory.Entanglement.withEnvironment ψ))\n        (Theory.ConditionalInformation.mutualInformation k\n          (Theory.Entanglement.withEnvironment (Theory.Entanglement.swapInput ψ)))",
+      "ReducedEntropies.araki_lieb": "∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A] [inst_1 : DecidableEq A]\n  [inst_2 : Fintype B] [inst_3 : DecidableEq B] {ρ : Matrix (A × B) (A × B) ℂ} (k : ℝ),\n  0 < k →\n    ρ.PosSemidef →\n      ρ.trace = 1 →\n        |Theory.Shannon.vonNeumann k (Theory.Composite.ptraceB ρ) -\n              Theory.Shannon.vonNeumann k (Theory.Composite.ptraceA ρ)| ≤\n          Theory.Shannon.vonNeumann k ρ"
+    },
+    "map_sha256": "85825e1bc76f38c1ace9f3e988692e357348fd46c5fda6c932e91a5e07272193",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 81,
+      "edges": 222,
+      "external_refs": 734,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 78,
+      "build_s": 46
+    },
+    "external": {
+      "Mathlib.Algebra": 266,
+      "Mathlib.Data": 148,
+      "Init.Prelude": 67,
+      "Mathlib.Analysis": 62,
+      "Mathlib.Tactic": 61,
+      "Mathlib.LinearAlgebra": 43,
+      "Mathlib.Order": 25,
+      "Init.Core": 22,
+      "Init.SimpLemmas": 11,
+      "Init.Data": 10,
+      "Mathlib.Topology": 9,
+      "Mathlib.Logic": 4,
+      "Mathlib.RingTheory": 2,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.ByCases": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797715168598,
+  "done_at": 1797715412699,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8724,\"at\":1797715405488,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "A50",
+  "theorem_names": [
+    "A50.bounds",
+    "A50.Five.witness",
+    "A50.Six.witness",
+    "A50.count_lower",
+    "Bound.lower37"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

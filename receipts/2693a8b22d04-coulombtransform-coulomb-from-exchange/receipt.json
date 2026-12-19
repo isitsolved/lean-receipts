@@ -1,0 +1,86 @@
+{
+  "id": "2693a8b22d04",
+  "repo": "zip:CoulombTransform.zip",
+  "commit_sha": "3b2fd8fad2305ca622f5fae3ac9ed75f47f23beda1e5667fdb13845263fdf854",
+  "subdir": ".",
+  "modules": [
+    "CoulombTransform"
+  ],
+  "theorems": [
+    "CoulombTransform.coulomb_from_exchange"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 10,
+      "n_without_module": 10,
+      "without_module": [
+        "CoulombTransform.lean",
+        "math/Curvature.lean",
+        "math/Forces.lean",
+        "math/Maxwell.lean",
+        "math/QED.lean",
+        "math/QEDCoulomb.lean",
+        "math/QEDScattering.lean",
+        "math/Scales.lean",
+        "math/Soft.lean",
+        "math/Spin.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "CoulombTransform.coulomb_from_exchange": "∀ (ξ q₁ q₂ ε : ℝ) (φ : SchwartzMap Theory.QEDCoulomb.Space ℂ),\n  ∫ (k : Theory.QEDCoulomb.Space), Theory.QEDCoulomb.staticKernel ξ q₁ q₂ ε k • (FourierTransform.fourier φ) k =\n    ∫ (x : Theory.QEDCoulomb.Space), Theory.QEDCoulomb.potential q₁ q₂ ε x • φ x"
+    },
+    "map_sha256": "33fda5f528abffa107f769073d5d570075ea129c69b40d45bd7b6d85d7abf391",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 40,
+      "edges": 104,
+      "external_refs": 809,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 93,
+      "build_s": 128
+    },
+    "external": {
+      "Mathlib.Algebra": 188,
+      "Mathlib.Analysis": 144,
+      "Mathlib.Data": 114,
+      "Mathlib.Tactic": 98,
+      "Mathlib.MeasureTheory": 82,
+      "Init.Prelude": 76,
+      "Mathlib.Topology": 35,
+      "Init.Data": 22,
+      "Mathlib.Order": 20,
+      "Init.Core": 10,
+      "Init.SimpLemmas": 6,
+      "Mathlib.LinearAlgebra": 6,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 2,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797715471029,
+  "done_at": 1797716026247,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8714,\"at\":1797715919762,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

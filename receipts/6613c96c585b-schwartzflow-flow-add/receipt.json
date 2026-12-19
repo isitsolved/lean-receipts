@@ -1,0 +1,80 @@
+{
+  "id": "6613c96c585b",
+  "repo": "zip:SchwartzFlow.zip",
+  "commit_sha": "30b29fa7571180c491344f3bf2b214dc7ca0f44d9e68995afaf8111bdea56458",
+  "subdir": ".",
+  "modules": [
+    "SchwartzFlow"
+  ],
+  "theorems": [
+    "SchwartzFlow.flow_add",
+    "SchwartzFlow.factors",
+    "SchwartzFlow.weighted_value",
+    "SchwartzFlow.unbounded",
+    "SchwartzFlow.no_schwartz",
+    "SchwartzFlow.no_schwartz_ae"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "SchwartzFlow.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SchwartzFlow.flow_add": "∀ (s t : ℝ) (p : SchwartzFlow.Point),\n  SchwartzFlow.flow (s + t) p = SchwartzFlow.flow s (SchwartzFlow.flow t p)",
+      "SchwartzFlow.factors": "∀ (t : ℝ) (p : SchwartzFlow.Point),\n  Real.exp (t * SchwartzFlow.rate p) * Real.exp (-(t * SchwartzFlow.rate p)) = 1",
+      "SchwartzFlow.weighted_value": "∀ (r : ℝ),\n  ‖(SchwartzFlow.sample r).2.2.2‖ * ‖SchwartzFlow.transported (SchwartzFlow.sample r)‖ = Real.exp (r ^ 2 - 2)",
+      "SchwartzFlow.unbounded": "∀ (B : ℝ), ∃ p, B < ‖p.2.2.2‖ * ‖SchwartzFlow.transported p‖",
+      "SchwartzFlow.no_schwartz": "¬∃ f, (fun p => f p) = SchwartzFlow.transported",
+      "SchwartzFlow.no_schwartz_ae": "∀ (μ : MeasureTheory.Measure SchwartzFlow.Point) [μ.IsOpenPosMeasure],\n  ¬∃ f, (fun p => f p) =ᵐ[μ] SchwartzFlow.transported"
+    },
+    "map_sha256": "2830598688a2c40111ce8e6fd4b7a7c29f85e8d8e80dbcc840e87a7aece51c85",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 15,
+      "edges": 47,
+      "external_refs": 345,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 149,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 83,
+      "Mathlib.Tactic": 64,
+      "Mathlib.Analysis": 57,
+      "Mathlib.Data": 44,
+      "Init.Prelude": 38,
+      "Mathlib.Topology": 23,
+      "Mathlib.Order": 12,
+      "Mathlib.MeasureTheory": 8,
+      "Init.Data": 7,
+      "Init.Core": 5,
+      "Init.SimpLemmas": 4
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797711065098,
+  "done_at": 1797711258299,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":10,\"at\":1797711207300,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

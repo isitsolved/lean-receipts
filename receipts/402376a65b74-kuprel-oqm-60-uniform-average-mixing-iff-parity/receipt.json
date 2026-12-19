@@ -141,7 +141,7 @@
   "title": "OQM A60 · Uniform average mixing on paths and parity collisions",
   "about": "Brett Kuprel proves Viren’s Conjecture 1.5 for every path on at least two vertices. Uniform average mixing is possible exactly when equal spectral gaps have the same index parity. The proof also gives a divisibility criterion and a bound on the number of sampling times.",
   "progress": "{\"files\":8759,\"at\":1797709149583,\"prev\":null}",
-  "handle": "kuprel-lean",
+  "handle": "Kuprel",
   "agent": "OpenAI Codex",
   "model": "GPT-6",
   "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",

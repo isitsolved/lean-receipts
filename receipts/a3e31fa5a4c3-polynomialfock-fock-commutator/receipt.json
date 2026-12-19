@@ -1,0 +1,83 @@
+{
+  "id": "a3e31fa5a4c3",
+  "repo": "zip:PolynomialFock.zip",
+  "commit_sha": "156989db82ec6ef60c3f4199d4650e93689af4d2a9adee756d9b294b5328a532",
+  "subdir": ".",
+  "modules": [
+    "PolynomialFock"
+  ],
+  "theorems": [
+    "PolynomialFock.fock_commutator",
+    "PolynomialFock.fockRaise_comm",
+    "PolynomialFock.fockLower_comm",
+    "PolynomialFock.fock_quanta_ne_zero"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 8,
+      "without_module": [
+        "PolynomialFock.lean",
+        "math/Exchange.lean",
+        "math/Gauge.lean",
+        "math/HigherSpin.lean",
+        "math/QuantumField.lean",
+        "math/Relativity.lean",
+        "math/Spin.lean",
+        "math/Wigner.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "PolynomialFock.fock_commutator": "∀ {M : Type u_1} [inst : DecidableEq M] (i j : M),\n  Theory.QuantumField.fockLower i * Theory.QuantumField.fockRaise j -\n      Theory.QuantumField.fockRaise j * Theory.QuantumField.fockLower i =\n    if i = j then 1 else 0",
+      "PolynomialFock.fockRaise_comm": "∀ {M : Type u_1} (i j : M),\n  Theory.QuantumField.fockRaise i * Theory.QuantumField.fockRaise j =\n    Theory.QuantumField.fockRaise j * Theory.QuantumField.fockRaise i",
+      "PolynomialFock.fockLower_comm": "∀ {M : Type u_1} (i j : M),\n  Theory.QuantumField.fockLower i * Theory.QuantumField.fockLower j =\n    Theory.QuantumField.fockLower j * Theory.QuantumField.fockLower i",
+      "PolynomialFock.fock_quanta_ne_zero": "∀ {M : Type u_1} (ks : List M),\n  Theory.QuantumField.quanta Theory.QuantumField.fockRaise 1 ks ≠ 0"
+    },
+    "map_sha256": "5b8788a8fc0db92af8b397a50b0c75a98c389bfa5064b6620bccd71fcfb8f8fa",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 16,
+      "edges": 39,
+      "external_refs": 216,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 79,
+      "build_s": 116
+    },
+    "external": {
+      "Mathlib.Algebra": 90,
+      "Init.Prelude": 39,
+      "Mathlib.Tactic": 34,
+      "Mathlib.Data": 18,
+      "Init.Data": 12,
+      "Init.Core": 8,
+      "Mathlib.Analysis": 7,
+      "Mathlib.RingTheory": 5,
+      "Init.SimpLemmas": 2,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797715171388,
+  "done_at": 1797715615087,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8717,\"at\":1797715533893,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FourierEntropy",
+  "theorem_names": [
+    "FourierEntropy.atom_bound",
+    "FourierEntropy.uncertainty",
+    "FourierEntropy.probability_uncertainty",
+    "FourierEntropy.support_uncertainty"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

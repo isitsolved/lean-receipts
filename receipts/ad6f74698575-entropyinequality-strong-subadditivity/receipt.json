@@ -1,0 +1,82 @@
+{
+  "id": "ad6f74698575",
+  "repo": "zip:EntropyInequality.zip",
+  "commit_sha": "cac913ad74b5e6979da957516970fe1cd54165f0199c3f0b7addf0aa46a61f98",
+  "subdir": ".",
+  "modules": [
+    "EntropyInequality"
+  ],
+  "theorems": [
+    "EntropyInequality.strong_subadditivity",
+    "EntropyInequality.conditional_entropy_variational"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "EntropyInequality.lean",
+        "math/CHSHMoments.lean",
+        "math/Capacity.lean",
+        "math/Composite.lean",
+        "math/Locc.lean",
+        "math/Shannon.lean",
+        "math/StrongSubadditivity.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "EntropyInequality.strong_subadditivity": "∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} [inst : Fintype A]\n  [inst_1 : DecidableEq A] [inst_2 : Fintype B] [inst_3 : DecidableEq B] [inst_4 : Fintype C] [inst_5 : DecidableEq C]\n  (k : ℝ),\n  0 ≤ k →\n    ∀ {ρ : Matrix (A × B × C) (A × B × C) ℂ},\n      ρ.PosSemidef →\n        Theory.Shannon.vonNeumann k ρ +\n            Theory.Shannon.vonNeumann k (Theory.Composite.ptraceB (Theory.Composite.ptraceA ρ)) ≤\n          Theory.Shannon.vonNeumann k (Theory.StrongSubadditivity.discardC ρ) +\n            Theory.Shannon.vonNeumann k (Theory.Composite.ptraceA ρ)",
+      "EntropyInequality.conditional_entropy_variational": "∀ {A : Type u_1} {B : Type u_2} [inst : Fintype A]\n  [inst_1 : DecidableEq A] [inst_2 : Fintype B] [inst_3 : DecidableEq B] (k : ℝ) {ρ : Matrix (A × B) (A × B) ℂ},\n  ρ.PosSemidef →\n    ∃ f,\n      IntervalIntegrable f MeasureTheory.volume 0 1 ∧\n        Theory.Shannon.vonNeumann k (Theory.Composite.ptraceA ρ) - Theory.Shannon.vonNeumann k ρ =\n            k * ∫ (t : ℝ) in 0..1, f t ∧\n          ∀ t ∈ Set.Ioo 0 1,\n            IsGreatest\n              (Set.range\n                (Theory.StrongSubadditivity.quadraticTest ρ\n                  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (Theory.Composite.ptraceA ρ)) t))\n              (t * f t)"
+    },
+    "map_sha256": "bf49d942de4619942cf4ad9cd9251c77f98d211f718e0f04d9d9f1697de8fc7c",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 61,
+      "edges": 139,
+      "external_refs": 659,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 95,
+      "build_s": 82
+    },
+    "external": {
+      "Mathlib.Algebra": 221,
+      "Mathlib.Data": 116,
+      "Mathlib.Analysis": 65,
+      "Init.Prelude": 62,
+      "Mathlib.Tactic": 55,
+      "Mathlib.LinearAlgebra": 34,
+      "Mathlib.Topology": 32,
+      "Mathlib.Order": 19,
+      "Init.Core": 16,
+      "Mathlib.MeasureTheory": 16,
+      "Init.SimpLemmas": 9,
+      "Init.Data": 7,
+      "Mathlib.Logic": 6,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797715467066,
+  "done_at": 1797715798770,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8716,\"at\":1797715736108,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
