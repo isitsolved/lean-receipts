@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Solution",
+  "theorem_names": [
+    "FamilyPacking.coherence",
+    "FamilyPacking.packing_iff",
+    "FamilyPacking.attainment_iff",
+    "FamilyPacking.vanishing",
+    "FamilyPacking.no_spare"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

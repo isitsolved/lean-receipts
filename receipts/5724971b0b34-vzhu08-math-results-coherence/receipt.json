@@ -1,0 +1,87 @@
+{
+  "id": "5724971b0b34",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "07298686472c99d86b2771d1d3536116e6d00500",
+  "subdir": "results/hereditary-packing",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "FamilyPacking.coherence",
+    "FamilyPacking.packing_iff",
+    "FamilyPacking.attainment_iff",
+    "FamilyPacking.vanishing",
+    "FamilyPacking.no_spare"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 7,
+      "without_module": [
+        "AstraLive/Compact.lean",
+        "AstraLive/Defs.lean",
+        "AstraLive/Distance.lean",
+        "AstraLive/Selection.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Tails.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "FamilyPacking.coherence": "∀ (F : Set (Finset ℕ)) (E : ℕ → Finset ℕ),\n  (∀ (j : ℕ), E j ∈ F) →\n    (∀ (k : ℕ), ∃ w, FamilyPacking.Good F w ∧ FamilyPacking.cost E w k ≤ 1 / 2) →\n      ∃ w, FamilyPacking.Good F w ∧ ∀ (k : ℕ), FamilyPacking.cost E w k ≤ 1 / 2",
+      "FamilyPacking.packing_iff": "∀ {F : Set (Finset ℕ)},\n  FamilyPacking.Family F →\n    ∀ (B : Set ℕ), FamilyPacking.Packing F B ↔ ∃ w, FamilyPacking.Good F w ∧ FamilyPacking.Saturates F B w",
+      "FamilyPacking.attainment_iff": "∀ (K : Type) [inst : RCLike K] {F : Set (Finset ℕ)},\n  FamilyPacking.Family F →\n    ∀ (B : Set ℕ) {p q : ℝ}, 1 ≤ p → 0 < q → q ≤ p → (FamilyPacking.Attains K F B p q ↔ FamilyPacking.Packing F B)",
+      "FamilyPacking.vanishing": "∀ {F : Set (Finset ℕ)},\n  FamilyPacking.Large F → ∀ {w : ℕ → ℝ}, FamilyPacking.Good F w → Filter.Tendsto w Filter.atTop (nhds 0)",
+      "FamilyPacking.no_spare": "∀ (K : Type) [inst : RCLike K] {F : Set (Finset ℕ)},\n  FamilyPacking.Family F →\n    FamilyPacking.Large F →\n      ∀ (B : Set ℕ) {p q : ℝ}, 1 ≤ p → 0 < q → q ≤ p → ¬FamilyPacking.Attains K (FamilyPacking.spare F) B p q"
+    },
+    "map_sha256": "f23123c53cc75732b455de49e9ec6d57d7e511fc3b1b47279a213239776937b2",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 26,
+      "edges": 72,
+      "external_refs": 581,
+      "modules": 7
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 71,
+      "build_s": 31
+    },
+    "external": {
+      "Mathlib.Algebra": 140,
+      "Mathlib.Tactic": 84,
+      "Init.Prelude": 70,
+      "Mathlib.Order": 61,
+      "Mathlib.Data": 53,
+      "Mathlib.Analysis": 46,
+      "Mathlib.Topology": 42,
+      "Mathlib.Basic": 39,
+      "Init.Core": 19,
+      "Init.Data": 12,
+      "Init.SimpLemmas": 10,
+      "Init.Classical": 4,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797624058920,
+  "done_at": 1797694639445,
+  "title": "Araújo, Azevedo, Barbosa and Bezerra, Question 11.4 — Lean verification",
+  "about": "For any fixed set, distance one is attained exactly when successive admissible blocks pass the fractional packing test. Lean proves this for real and complex scalars, 1 ≤ p < ∞ and summability exponent 0 < q ≤ p, and proves failure after adding one spare point. The classification for all infinite sets by single-term minimum ordinal ranks, integer covers and the quotient lift have written proofs. V",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

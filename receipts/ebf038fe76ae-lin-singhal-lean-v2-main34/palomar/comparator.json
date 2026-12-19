@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LinSinghal.Regression",
+  "theorem_names": [
+    "LS.main34",
+    "LS.main33",
+    "LS.main42",
+    "LS.main52",
+    "LS.facts34",
+    "LS.facts33",
+    "LS.facts42",
+    "LS.facts52",
+    "LS.vfacts52",
+    "LS.satisfiable",
+    "LS.not_vacuous34",
+    "LS.main34_extremal",
+    "LS.chk_of_P",
+    "LS.bound_of_cert",
+    "LS.bound_of_cert_mc"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

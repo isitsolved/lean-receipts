@@ -1,0 +1,137 @@
+From-scratch build of the Lean project (version 2), Lean 4.24.0 (Lake version 5.0.0-src+797c613 (Lean version 4.24.0)), 4-core Linux machine, 19 Dec 2026.
+Sources: the lean/ folder of this release, taken with `git archive` into an empty folder (its Lean files, lakefile.toml, lean-toolchain and lake-manifest.json are exactly those of the release); command: lake build.
+Result: exit 0, 1267 s wall time, 102 jobs. The #print axioms lines come from LinSinghal/Audit.lean.
+
+✔ [2/102] Built LinSinghal.Defs (561ms)
+✔ [3/102] Built LinSinghal.VDefs (332ms)
+✔ [4/102] Built LinSinghal.Lemmas (444ms)
+✔ [5/102] Built LinSinghal.Box (398ms)
+✔ [6/102] Built LinSinghal.Split (265ms)
+✔ [7/102] Built LinSinghal.Cases (219ms)
+✔ [8/102] Built LinSinghal.Facts (597ms)
+✔ [9/102] Built LinSinghal.Cert.C52_8 (6.3s)
+✔ [10/102] Built LinSinghal.Cert.C34_0 (6.9s)
+✔ [11/102] Built LinSinghal.Cert.C52_10 (7.4s)
+✔ [12/102] Built LinSinghal.Cert.C52_9 (8.4s)
+✔ [13/102] Built LinSinghal.Cert.C52_5 (3.7s)
+✔ [14/102] Built LinSinghal.Cert.C52_4 (3.7s)
+✔ [15/102] Built LinSinghal.Cert.C52_7 (5.8s)
+✔ [16/102] Built LinSinghal.Cert.C52_6 (6.9s)
+✔ [17/102] Built LinSinghal.Cert.C52_1 (2.2s)
+✔ [18/102] Built LinSinghal.Cert.C52_3 (3.6s)
+✔ [19/102] Built LinSinghal.Cert.C52_0 (1.8s)
+✔ [20/102] Built LinSinghal.Cert.C52_2 (3.4s)
+✔ [21/102] Built LinSinghal.MC (1.1s)
+✔ [22/102] Built LinSinghal.ModelBasic (577ms)
+✔ [23/102] Built LinSinghal.Cert.C42_0 (3.8s)
+✔ [24/102] Built LinSinghal.Cert.Cert52 (1.6s)
+✔ [25/102] Built LinSinghal.V (1.0s)
+✔ [26/102] Built LinSinghal.Model42 (4.7s)
+✔ [27/102] Built LinSinghal.Cert.C33_1 (13s)
+✔ [28/102] Built LinSinghal.Cert.C33_0 (17s)
+✔ [29/102] Built LinSinghal.Cert.Cert42 (301ms)
+✔ [30/102] Built LinSinghal.ModelV (727ms)
+✔ [31/102] Built LinSinghal.Cert.C34_1 (16s)
+✔ [32/102] Built LinSinghal.Cert.Cert33 (584ms)
+✔ [33/102] Built LinSinghal.Model34Data (19s)
+✔ [34/102] Built LinSinghal.Model33 (20s)
+✔ [35/102] Built LinSinghal.Model34W8 (6.1s)
+✔ [36/102] Built LinSinghal.Model34W6 (6.7s)
+✔ [37/102] Built LinSinghal.Cert.C34_2 (24s)
+✔ [38/102] Built LinSinghal.Model52 (25s)
+✔ [39/102] Built LinSinghal.Model34W5 (7.2s)
+✔ [40/102] Built LinSinghal.Model34W4 (6.5s)
+✔ [41/102] Built LinSinghal.Model34W3 (5.8s)
+✔ [42/102] Built LinSinghal.Model34W2 (5.7s)
+✔ [43/102] Built LinSinghal.Model34W0 (5.2s)
+✔ [44/102] Built LinSinghal.Model34W1 (5.6s)
+✔ [45/102] Built LinSinghal.Model34C26 (9.3s)
+✔ [46/102] Built LinSinghal.Model34C25 (10s)
+✔ [47/102] Built LinSinghal.Model34C24 (9.7s)
+✔ [48/102] Built LinSinghal.Model34C23 (11s)
+✔ [49/102] Built LinSinghal.Model34C22 (10s)
+✔ [50/102] Built LinSinghal.Model34C20 (9.8s)
+✔ [51/102] Built LinSinghal.Model34C21 (10s)
+✔ [52/102] Built LinSinghal.Model34C19 (8.9s)
+✔ [53/102] Built LinSinghal.Model34C18 (10s)
+✔ [54/102] Built LinSinghal.Model34C17 (9.7s)
+✔ [55/102] Built LinSinghal.Model34C15 (10s)
+✔ [56/102] Built LinSinghal.Model34C16 (11s)
+✔ [57/102] Built LinSinghal.Model34C13 (10s)
+✔ [58/102] Built LinSinghal.Model34C14 (11s)
+✔ [59/102] Built LinSinghal.Model34C11 (10s)
+✔ [60/102] Built LinSinghal.Model34C10 (10s)
+✔ [61/102] Built LinSinghal.Model34C9 (10s)
+✔ [62/102] Built LinSinghal.Model34C7 (9.9s)
+✔ [63/102] Built LinSinghal.Model34C8 (10s)
+✔ [64/102] Built LinSinghal.Model34C6 (11s)
+✔ [65/102] Built LinSinghal.Model34C5 (10s)
+✔ [66/102] Built LinSinghal.Model34C3 (10s)
+✔ [67/102] Built LinSinghal.Model34C4 (11s)
+✔ [68/102] Built LinSinghal.Model34C2 (11s)
+✔ [69/102] Built LinSinghal.Model34W7 (4.7s)
+✔ [70/102] Built LinSinghal.Model34C0 (10s)
+✔ [71/102] Built LinSinghal.Model34C1 (11s)
+✔ [72/102] Built LinSinghal.Model34C12 (9.4s)
+✔ [73/102] Built LinSinghal.Model34 (7.8s)
+✔ [74/102] Built LinSinghal.Cert.C34_3 (16s)
+✔ [75/102] Built LinSinghal.Cert.C34_4 (16s)
+✔ [76/102] Built LinSinghal.Cert.C34_5 (17s)
+✔ [77/102] Built LinSinghal.Cert.C34_6 (18s)
+✔ [78/102] Built LinSinghal.Cert.C34_7 (27s)
+✔ [79/102] Built LinSinghal.Cert.C34_8 (37s)
+✔ [80/102] Built LinSinghal.Cert.C34_9 (34s)
+✔ [81/102] Built LinSinghal.Cert.C34_10 (13s)
+✔ [82/102] Built LinSinghal.Cert.C34_11 (19s)
+✔ [83/102] Built LinSinghal.Cert.C34_12 (26s)
+✔ [84/102] Built LinSinghal.Cert.C34_13 (31s)
+✔ [85/102] Built LinSinghal.Cert.C34_14 (52s)
+✔ [86/102] Built LinSinghal.Cert.C34_15 (31s)
+✔ [87/102] Built LinSinghal.Cert.C34_16 (61s)
+✔ [88/102] Built LinSinghal.Cert.C34_17 (51s)
+✔ [89/102] Built LinSinghal.Cert.C34_18 (46s)
+✔ [90/102] Built LinSinghal.Cert.C34_19 (85s)
+✔ [91/102] Built LinSinghal.Cert.C34_20 (97s)
+✔ [92/102] Built LinSinghal.Cert.C34_21 (39s)
+✔ [93/102] Built LinSinghal.Cert.C34_22 (36s)
+✔ [94/102] Built LinSinghal.Cert.C34_23 (82s)
+✔ [95/102] Built LinSinghal.Cert.C34_24 (158s)
+✔ [96/102] Built LinSinghal.Cert.C34_25 (112s)
+✔ [97/102] Built LinSinghal.Cert.Cert34 (5.6s)
+✔ [98/102] Built LinSinghal.Main (5.9s)
+✔ [99/102] Built LinSinghal.Model (3.3s)
+✔ [100/102] Built LinSinghal.Regression (377ms)
+ℹ [101/102] Built LinSinghal.Audit (1.1s)
+info: LinSinghal/Audit.lean:12:0: 'LS.main34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LinSinghal/Audit.lean:13:0: 'LS.main33' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:14:0: 'LS.main42' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:15:0: 'LS.main52' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:16:0: 'LS.bound34' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LinSinghal/Audit.lean:17:0: 'LS.bound33' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:18:0: 'LS.bound42' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:19:0: 'LS.bound52' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:20:0: 'LS.cert34' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:21:0: 'LS.cert33' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:22:0: 'LS.cert42' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:23:0: 'LS.cert52' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:24:0: 'LS.bridge34' does not depend on any axioms
+info: LinSinghal/Audit.lean:25:0: 'LS.bridge33' does not depend on any axioms
+info: LinSinghal/Audit.lean:26:0: 'LS.bridge42' does not depend on any axioms
+info: LinSinghal/Audit.lean:27:0: 'LS.bridge52' does not depend on any axioms
+info: LinSinghal/Audit.lean:28:0: 'LS.V42list_eq' does not depend on any axioms
+info: LinSinghal/Audit.lean:29:0: 'LS.bound_of_cert' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:30:0: 'LS.bound_of_cert_mc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LinSinghal/Audit.lean:31:0: 'LS.chk_of_P' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:32:0: 'LS.extraV_ok' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:34:0: 'LS.facts_of_checks' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:35:0: 'LS.vfacts_of_checks' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:36:0: 'LS.M34_monomial_3' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:37:0: 'LS.facts34' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:38:0: 'LS.facts33' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:39:0: 'LS.facts42' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:40:0: 'LS.facts52' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:41:0: 'LS.vfacts52' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:42:0: 'LS.not_vacuous34' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:43:0: 'LS.satisfiable' depends on axioms: [propext, Quot.sound]
+info: LinSinghal/Audit.lean:44:0: 'LS.main34_extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (102 jobs).
