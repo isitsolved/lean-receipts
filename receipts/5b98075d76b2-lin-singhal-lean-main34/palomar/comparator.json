@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LinSinghal.Main",
+  "theorem_names": [
+    "LS.main34",
+    "LS.main33",
+    "LS.main42",
+    "LS.main52",
+    "LS.chk_of_P",
+    "LS.bound_of_cert",
+    "LS.bound_of_cert_mc"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

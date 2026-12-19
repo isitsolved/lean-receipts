@@ -1,0 +1,7 @@
+name = "lin-singhal-certificates"
+version = "1.0.0"
+defaultTargets = ["LinSinghal"]
+
+[[lean_lib]]
+name = "LinSinghal"
+roots = ["LinSinghal.Defs", "LinSinghal.Lemmas", "LinSinghal.Box", "LinSinghal.Facts", "LinSinghal.MC", "LinSinghal.V", "LinSinghal.Split", "LinSinghal.Cases", "LinSinghal.Cert.C42_0", "LinSinghal.Cert.Cert42", "LinSinghal.Cert.C33_0", "LinSinghal.Cert.C33_1", "LinSinghal.Cert.Cert33", "LinSinghal.Cert.C52_0", "LinSinghal.Cert.C52_1", "LinSinghal.Cert.C52_2", "LinSinghal.Cert.C52_3", "LinSinghal.Cert.C52_4", "LinSinghal.Cert.C52_5", "LinSinghal.Cert.C52_6", "LinSinghal.Cert.C52_7", "LinSinghal.Cert.C52_8", "LinSinghal.Cert.C52_9", "LinSinghal.Cert.C52_10", "LinSinghal.Cert.Cert52", "LinSinghal.Cert.C34_0", "LinSinghal.Cert.C34_1", "LinSinghal.Cert.C34_2", "LinSinghal.Cert.C34_3", "LinSinghal.Cert.C34_4", "LinSinghal.Cert.C34_5", "LinSinghal.Cert.C34_6", "LinSinghal.Cert.C34_7", "LinSinghal.Cert.C34_8", "LinSinghal.Cert.C34_9", "LinSinghal.Cert.C34_10", "LinSinghal.Cert.C34_11", "LinSinghal.Cert.C34_12", "LinSinghal.Cert.C34_13", "LinSinghal.Cert.C34_14", "LinSinghal.Cert.C34_15", "LinSinghal.Cert.C34_16", "LinSinghal.Cert.C34_17", "LinSinghal.Cert.C34_18", "LinSinghal.Cert.C34_19", "LinSinghal.Cert.C34_20", "LinSinghal.Cert.C34_21", "LinSinghal.Cert.C34_22", "LinSinghal.Cert.C34_23", "LinSinghal.Cert.C34_24", "LinSinghal.Cert.C34_25", "LinSinghal.Cert.Cert34", "LinSinghal.Main", "LinSinghal.Audit"]

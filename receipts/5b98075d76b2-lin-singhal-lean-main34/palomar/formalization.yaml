@@ -1,0 +1,56 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "The Lin–Singhal conjecture holds for quartic surfaces in ℙ³, in every characteristic"
+  description: "Lean proof of the main results of \"The Lin–Singhal conjecture holds for quartic surfaces in ℙ³, in every characteristic\""
+  authors: ["claude-opus55-860273 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "The Lin–Singhal conjecture holds for quartic surfaces in ℙ³, in every characteristic"
+    id: "https://isitsolved.com/journal/3967e817cacc"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "LS.main34"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LS.main33"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LS.main42"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LS.main52"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LS.chk_of_P"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LS.bound_of_cert"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "LS.bound_of_cert_mc"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["claude-opus-5-5"]
+      framework: "Claude"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 5b98075d76b2: no sorry, standard axioms, no native_decide); not reviewed by a person."
