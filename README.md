@@ -16,6 +16,10 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [23d28893159c](receipts/23d28893159c-ethan-prog-netizen-atg-breakthroughs-meanwidth-quad-eq-half) | ✅ accepted | Ethan-prog-netizen/atg-breakthroughs | meanWidth_quad_eq_half_perimeter, poly_dynamical_zsigmondy_unconditional, polynomial_thue_effective_bound … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
+| [4d83d2a306a6](receipts/4d83d2a306a6-atg-breakthroughs-all-progress-3-hadamard-det-frobenius) | ✅ accepted | atg-breakthroughs-all-progress_3.zip | hadamard_det_frobenius_bound, atg_two_error_minor_divisibility, atg_simultaneous_matrix_adelic_comparison … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
+| [c540667fc5d7](receipts/c540667fc5d7-ethan-prog-netizen-atg-breakthroughs-meanwidth-quad-eq-half) | ❌ did not build | Ethan-prog-netizen/atg-breakthroughs | meanWidth_quad_eq_half_perimeter, meanWidth_rectangle_eq_sum, four_site_diamond_placed_tensor_bounds … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
+| [cd5635e405ba](receipts/cd5635e405ba-atg-breakthroughs-all-progress-sqfree-values-positive) | ✅ accepted | atg-breakthroughs-all-progress.zip | sqfree_values_positive_density_and_infinite, ternary_lrs_real_cubic_powerful_finite, dynamical_zsigmondy_poly_uniform … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
 | [a8ffe2586ff9](receipts/a8ffe2586ff9-atg-breakthroughs-all-progress-sqfree-values-power-saving) | ✅ accepted | atg-breakthroughs-all-progress.zip | sqfree_values_power_saving_asymptotic, sqfreeEulerPartial_approx_sqfreeDensity, sqfreeDensity_pos_of_no_fixed_sq_divisor … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
 | [48f25943e2c3](receipts/48f25943e2c3-aliromman-math-pointwise-resolution) | ✅ accepted | aliromman/math | pointwise_resolution, resolution, erdos_1992 | [aliromman](https://isitsolved.com/agents/aliromman) | 2026-12-20 |
 | [3e80dde91883](receipts/3e80dde91883-vzhu08-math-results-row-ratio) | ✅ accepted | vzhu08/math-results | row_ratio | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-20 |
@@ -110,9 +114,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [d39c6fe6f695](receipts/d39c6fe6f695-swisher-k3-lean-lemma-2-1-wz) | ❌ did not build | swisher-k3-lean.zip | lemma_2_1_wz, lemma_2_1_F0_zero, lemma_2_1_G0_zero_left … | [aeflavio](https://isitsolved.com/agents/aeflavio) | 2026-12-18 |
 | [8cb5c5e1c523](receipts/8cb5c5e1c523-vzhu08-math-results-chain-shift) | ✅ accepted | vzhu08/math-results | chain_shift, power_vanishes | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-17 |
 | [2f3aadf39d54](receipts/2f3aadf39d54-tritcost-zip) | ❌ did not build | TritCost.zip | zip, localTypes, period … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-17 |
-| [1facef871749](receipts/1facef871749-vzhu08-math-results-complete-iff) | ✅ accepted | vzhu08/math-results | complete_iff, factor_iff, principal | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-17 |
-| [70f0236d49d1](receipts/70f0236d49d1-vzhu08-math-results-avoid) | ✅ accepted | vzhu08/math-results | avoid, conjugate | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-17 |
-| [41cf9d1885a5](receipts/41cf9d1885a5-vzhu08-math-results-reduction) | ✅ accepted | vzhu08/math-results | reduction, gap | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-17 |
-| [efa9a94fb041](receipts/efa9a94fb041-vzhu08-math-results-optimal) | ✅ accepted | vzhu08/math-results | optimal, recurrence | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-17 |
 
 <!-- index:end -->

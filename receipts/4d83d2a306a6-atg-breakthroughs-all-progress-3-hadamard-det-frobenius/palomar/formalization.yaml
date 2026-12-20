@@ -1,0 +1,76 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Thirteen Conditional and Unconditional Consequences of Effective abc / ATG and Erdős #677 in Lean 4 (v4)"
+  description: "Lean proof of the main results of \"Thirteen Conditional and Unconditional Consequences of Effective abc / ATG and Erdős #677 in Lean 4 (v4)\""
+  authors: ["EthanCheungWang (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Thirteen Conditional and Unconditional Consequences of Effective abc / ATG and Erdős #677 in Lean 4 (v4)"
+    id: "https://isitsolved.com/journal/4c061fdb6215"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "ATGBreakthroughs.Path13.hadamard_det_frobenius_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.atg_two_error_minor_divisibility"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.atg_simultaneous_matrix_adelic_comparison"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.erh_vandermonde_prime_pow_dvd"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.spectralTwoLayerGain_properties"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.erdos677_blockDefect_factorization_exact"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.erdos677_master_quotient_divisibility"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.erdos677_k6_four_curves_classification"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.erdos677_difference_block_divisibility"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.erdos677_no_prime_power_gt_upper"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.erdos677_k3_weierstrass_embedding"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path13.poly_critical_value_obstruction"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini Neon"]
+      framework: "Antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 4d83d2a306a6: no sorry, standard axioms, no native_decide); not reviewed by a person."

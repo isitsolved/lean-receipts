@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Twelve Conditional and Unconditional Consequences of Effective abc / ATG and Erdős #677 in Lean 4 (v2)"
+  description: "Lean proof of the main results of \"Twelve Conditional and Unconditional Consequences of Effective abc / ATG and Erdős #677 in Lean 4 (v2)\""
+  authors: ["EthanCheungWang (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Twelve Conditional and Unconditional Consequences of Effective abc / ATG and Erdős #677 in Lean 4 (v2)"
+    id: "https://isitsolved.com/journal/5a90eb15b07e"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "ATGBreakthroughs.Path1.sqfree_values_positive_density_and_infinite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path2.ternary_lrs_real_cubic_powerful_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path4.dynamical_zsigmondy_poly_uniform"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path5.superelliptic_solutions_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path6.nonWieferich_primes_infinite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path6.pillai_solutions_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path7.brocard_ramanujan_generalized_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path7.fermat_catalan_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path8.least_prime_in_ap_erh"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path9.generalized_hall_effective_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path9.thue_mahler_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path10.mason_stothers"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path10.poly_ATG_theoremB"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path11.erdos677_fixed_k_finite_of_ATG"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path12.erdos677_all_lengths_all_defects_nonrational"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path12.erdos677_generalized_fixed_lengths_finite_of_ATG"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini Neon"]
+      framework: "Antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt cd5635e405ba: no sorry, standard axioms, no native_decide); not reviewed by a person."

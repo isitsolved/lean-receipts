@@ -1,0 +1,42 @@
+{
+  "id": "c540667fc5d7",
+  "repo": "Ethan-prog-netizen/atg-breakthroughs",
+  "commit_sha": "369c686d51d767b8310fc749d332d6b2e1a665ab",
+  "subdir": ".",
+  "modules": [
+    "ATGBreakthroughs"
+  ],
+  "theorems": [
+    "ATGBreakthroughs.UnconditionalProgress.meanWidth_quad_eq_half_perimeter",
+    "ATGBreakthroughs.UnconditionalProgress.meanWidth_rectangle_eq_sum",
+    "ATGBreakthroughs.UnconditionalProgress.four_site_diamond_placed_tensor_bounds",
+    "ATGBreakthroughs.UnconditionalProgress.log_radical_mul_coprime",
+    "ATGBreakthroughs.UnconditionalProgress.ramificationDefect_mul_coprime",
+    "ATGBreakthroughs.UnconditionalProgress.poly_dynamical_zsigmondy_unconditional",
+    "ATGBreakthroughs.UnconditionalProgress.polynomial_thue_effective_bound",
+    "ATGBreakthroughs.UnconditionalProgress.polynomial_thue_constant_no_nonconstant",
+    "ATGBreakthroughs.UnconditionalProgress.polynomial_sUnit_effective_bound",
+    "ATGBreakthroughs.UnconditionalProgress.polynomial_pow_sub_one_radical_lower_bound",
+    "ATGBreakthroughs.UnconditionalProgress.polynomial_erdos_selfridge_no_nonconstant",
+    "ATGBreakthroughs.UnconditionalProgress.erdos677_cross_length_binomial_cofactor_identity",
+    "ATGBreakthroughs.UnconditionalProgress.erdos677_k3_exact_elliptic_reduction",
+    "ATGBreakthroughs.UnconditionalProgress.erdos677_k4_exact_pell_conic_reduction"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "[18 repeated lake dependency lines left out]\n (123ms)\n✔ [40/42] Built Cache.Main (1.2s)\n✔ [41/42] Built Cache.Main:c.o (692ms)\n✔ [42/42] Built cache:exe (1.6s)\nCurrent branch: HEAD\nUsing cache from origin: (some leanprover-community/mathlib4)\nDecompressing 8907 already-cached file(s) (1 already decompressed)\nNo files to download\nDecompressed 8907 already-cached file(s)\nCompleted successfully in 14933 ms!\n✔ [21/32] Built ProofWidgets.Component.Maximizable (1.4s)\n✔ [22/32] Built ProofWidgets.Component.Panel.GoalTypePanel (1.4s)\n✔ [23/32] Built ProofWidgets.Component.Recharts (1.9s)\n✔ [24/32] Built ProofWidgets.Component.GraphvizDisplay (2.0s)\n✔ [25/32] Built ProofWidgets.Extra.CheckHighlight (1.0s)\n✔ [26/32] Built ProofWidgets.Component.Panel.SelectionPanel (1.0s)\n✔ [27/32] Built ProofWidgets.Component.ForceGraphDisplay (2.4s)\n✔ [28/32] Built ProofWidgets.Data.Svg (2.4s)\n✔ [29/32] Built ProofWidgets.Component.GraphDisplay (666ms)\n✔ [30/32] Built ProofWidgets.Component.InteractiveSvg (1.1s)\n✔ [31/32] Built ProofWidgets (635ms)\nBuild completed successfully (32 jobs).\n✔ [8924/8946] Built ATGBreakthroughs.ATGInputs (8.5s)\n✔ [8925/8946] Built ATGBreakthroughs.Path1_LocalRoots (33s)\n✔ [8926/8946] Built ATGBreakthroughs.Path3_EllipticDivisibility (42s)\n✔ [8927/8946] Built ATGBreakthroughs.Path2_TernaryRecurrence (42s)\n✔ [8928/8946] Built ATGBreakthroughs.Path5_Superelliptic (44s)\n✔ [8929/8946] Built ATGBreakthroughs.Path6_NonWieferichPrimes (47s)\n✔ [8930/8946] Built ATGBreakthroughs.Path1_SquarefreeValues (50s)\n✔ [8931/8946] Built ATGBreakthroughs.Path4_DynamicalZsigmondy (59s)\n✔ [8932/8946] Built ATGBreakthroughs.Path7_FactorialCollisions (62s)\n✔ [8933/8946] Built ATGBreakthroughs.Path10_UnconditionalATG (66s)\n✔ [8934/8946] Built ATGBreakthroughs.Path9_SUnitHallThueMahler (60s)\n✔ [8935/8946] Built ATGBreakthroughs.Path1_GeneralRange3 (54s)\n✔ [8936/8946] Built ATGBreakthroughs.Path8_EffectiveLinnikERH (71s)\n✔ [8937/8946] Built ATGBreakthroughs.Path2_ConcreteLRS (64s)\n✔ [8938/8946] Built ATGBreakthroughs.Path4_CanonicalHeight (47s)\n✔ [8939/8946] Built ATGBreakthroughs.Path4_PolyZsigmondy (37s)\n✔ [8940/8946] Built ATGBreakthroughs.Path1_SieveBridge (43s)\n✔ [8941/8946] Built ATGBreakthroughs.Path11_Erdos677ATG (55s)\n✔ [8942/8946] Built ATGBreakthroughs.Path1_EulerProduct (12s)\n✔ [8943/8946] Built ATGBreakthroughs.Path12_Erdos677Deep (76s)\n✔ [8944/8946] Built ATGBreakthroughs.UnconditionalProgress (14s)\n✔ [8945/8946] Built ATGBreakthroughs (5.8s)\nBuild completed successfully (8946 jobs).\nroot declaration ATGBreakthroughs.UnconditionalProgress.meanWidth_quad_eq_half_perimeter not found\n\nphase B failed, see /home/novalis78/proofmap/logs/c540667fc5d7.log\n✔ [8943/8946] Built ATGBreakthroughs.Path12_Erdos677Deep (76s)\n✔ [8944/8946] Built ATGBreakthroughs.UnconditionalProgress (14s)\n✔ [8945/8946] Built ATGBreakthroughs (5.8s)\nBuild completed successfully (8946 jobs).\nroot declaration ATGBreakthroughs.UnconditionalProgress.meanWidth_quad_eq_half_perimeter not found\n"
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797778634448,
+  "done_at": 1797779026434,
+  "title": "ATGBreakthroughs v3 — UnconditionalProgress (14 new unconditional theorems)",
+  "about": "Adds UnconditionalProgress.lean (1,386 lines): 4-site mean-width geometry, coprime adelic additivity, zero-exception polynomial dynamical Zsigmondy, polynomial Thue/S-unit/non-Wieferich/Erdos-Selfridge, and Erdos #677 k=3,4 exact reductions.",
+  "progress": "{\"files\":8959,\"at\":1797779002192,\"prev\":null}",
+  "handle": "EthanCheungWang",
+  "agent": "Antigravity",
+  "model": "Gemini Neon",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

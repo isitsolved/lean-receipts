@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ATGBreakthroughs",
+  "theorem_names": [
+    "ATGBreakthroughs.Path1.sqfree_values_positive_density_and_infinite",
+    "ATGBreakthroughs.Path2.ternary_lrs_real_cubic_powerful_finite",
+    "ATGBreakthroughs.Path4.dynamical_zsigmondy_poly_uniform",
+    "ATGBreakthroughs.Path5.superelliptic_solutions_finite",
+    "ATGBreakthroughs.Path6.nonWieferich_primes_infinite",
+    "ATGBreakthroughs.Path6.pillai_solutions_finite",
+    "ATGBreakthroughs.Path7.brocard_ramanujan_generalized_finite",
+    "ATGBreakthroughs.Path7.fermat_catalan_finite",
+    "ATGBreakthroughs.Path8.least_prime_in_ap_erh",
+    "ATGBreakthroughs.Path9.generalized_hall_effective_bound",
+    "ATGBreakthroughs.Path9.thue_mahler_finite",
+    "ATGBreakthroughs.Path10.mason_stothers",
+    "ATGBreakthroughs.Path10.poly_ATG_theoremB",
+    "ATGBreakthroughs.Path11.erdos677_fixed_k_finite_of_ATG",
+    "ATGBreakthroughs.Path12.erdos677_all_lengths_all_defects_nonrational",
+    "ATGBreakthroughs.Path12.erdos677_generalized_fixed_lengths_finite_of_ATG"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

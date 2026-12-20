@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ATGBreakthroughs",
+  "theorem_names": [
+    "ATGBreakthroughs.Path13.hadamard_det_frobenius_bound",
+    "ATGBreakthroughs.Path13.atg_two_error_minor_divisibility",
+    "ATGBreakthroughs.Path13.atg_simultaneous_matrix_adelic_comparison",
+    "ATGBreakthroughs.Path13.erh_vandermonde_prime_pow_dvd",
+    "ATGBreakthroughs.Path13.spectralTwoLayerGain_properties",
+    "ATGBreakthroughs.Path13.erdos677_blockDefect_factorization_exact",
+    "ATGBreakthroughs.Path13.erdos677_master_quotient_divisibility",
+    "ATGBreakthroughs.Path13.erdos677_k6_four_curves_classification",
+    "ATGBreakthroughs.Path13.erdos677_difference_block_divisibility",
+    "ATGBreakthroughs.Path13.erdos677_no_prime_power_gt_upper",
+    "ATGBreakthroughs.Path13.erdos677_k3_weierstrass_embedding",
+    "ATGBreakthroughs.Path13.poly_critical_value_obstruction"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
