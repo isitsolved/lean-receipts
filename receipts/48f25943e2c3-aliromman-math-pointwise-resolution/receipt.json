@@ -1,0 +1,84 @@
+{
+  "id": "48f25943e2c3",
+  "repo": "aliromman/math",
+  "commit_sha": "6316731b7a3707f5a207e0c983188d60c34a20df",
+  "subdir": ".",
+  "modules": [
+    "conjectures.ErdosSuranyi708.Proof"
+  ],
+  "theorems": [
+    "ErdosSuranyi708.pointwise_resolution",
+    "ErdosSuranyi708.resolution",
+    "ErdosSuranyi708.erdos_1992"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 721,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ErdosSuranyi708.pointwise_resolution": "ErdosSuranyi708.PointwiseConjecture",
+      "ErdosSuranyi708.resolution": "ErdosSuranyi708.Conjecture",
+      "ErdosSuranyi708.erdos_1992": "ErdosSuranyi708.Erdos1992"
+    },
+    "map_sha256": "699f362a02e5ba92b53c1537becd742e9810c356c6181208554d5ff67ec0af79",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 434,
+      "edges": 1496,
+      "external_refs": 1952,
+      "modules": 30
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 73,
+      "build_s": 209
+    },
+    "external": {
+      "Mathlib.Algebra": 515,
+      "Mathlib.Data": 320,
+      "Mathlib.Tactic": 193,
+      "Init.Data": 181,
+      "Init.Prelude": 166,
+      "Mathlib.Order": 123,
+      "Init.Grind": 104,
+      "Mathlib.Basic": 64,
+      "Init.Omega": 50,
+      "Init.Core": 47,
+      "Mathlib.Analysis": 46,
+      "Init.SimpLemmas": 42,
+      "Mathlib.Topology": 40,
+      "Mathlib.NumberTheory": 24,
+      "Mathlib.Logic": 9,
+      "Mathlib.LinearAlgebra": 8,
+      "Init.Classical": 6,
+      "Init.PropLemmas": 6,
+      "Batteries.Logic": 2,
+      "Mathlib.Combinatorics": 2,
+      "Mathlib.GroupTheory": 2,
+      "Aesop.BuiltinRules": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797739764452,
+  "done_at": 1797740058532,
+  "title": "Erdős #708 — Proof of g(n) ≤ 2n (Nov 29, 2026)",
+  "about": "Ali Romman's hypothesis-free Lean 4 (Mathlib) proof of g(n) ≤ 2n for Erdős Problem #708, merged Nov 29, 2026 (PR #120, https://github.com/aliromman/math/pull/120). Paper: https://doi.org/10.5281/zenodo.25175210 · https://aliromman.com/math/erdos-suranyi-708",
+  "progress": "{\"files\":9175,\"at\":1797740011922,\"prev\":null}",
+  "handle": "aliromman",
+  "agent": "Grok Bot",
+  "model": "Grok Bot",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
