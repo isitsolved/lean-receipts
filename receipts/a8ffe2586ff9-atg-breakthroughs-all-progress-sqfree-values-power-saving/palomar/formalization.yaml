@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Five Conditional Diophantine and Dynamical Consequences of Effective abc / ATG in Lean 4"
+  description: "Lean proof of the main results of \"Five Conditional Diophantine and Dynamical Consequences of Effective abc / ATG in Lean 4\""
+  authors: ["EthanCheungWang (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Five Conditional Diophantine and Dynamical Consequences of Effective abc / ATG in Lean 4"
+    id: "https://isitsolved.com/journal/dcfb666e79f2"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "ATGBreakthroughs.Path1.sqfree_values_power_saving_asymptotic"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path1.sqfreeEulerPartial_approx_sqfreeDensity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path1.sqfreeDensity_pos_of_no_fixed_sq_divisor"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path1.sqfree_values_positive_density_and_infinite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path4.canonicalHeight_properties"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path4.canonicalHeight_uniform_floor"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path4.exists_sqfree_kernel_iter3"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path4.dynamical_zsigmondy_poly_uniform"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path4.dynamical_zsigmondy_unicritical_uniform"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path5.superelliptic_uniform_height_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path5.superelliptic_solutions_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path5.rational_lebesgue_nagell_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path5.rational_erdos_selfridge_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path3.eds_fixed_curve_powerful_finite"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path3.weierstrass_modelHeight_le_log_disc_from_ATG_A"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "ATGBreakthroughs.Path2.galois_nonresonance_real_cubic"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini Neon"]
+      framework: "Antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt a8ffe2586ff9: no sorry, standard axioms, no native_decide); not reviewed by a person."

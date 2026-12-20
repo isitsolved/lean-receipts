@@ -1,0 +1,219 @@
+================================================================
+ATG BREAKTHROUGHS — FULL LEAN 4 VERIFICATION & KERNEL AXIOM AUDIT
+Date: 2026-12-20 10:11:16 UTC
+Toolchain: leanprover/lean4:v4.34.1
+================================================================
+
+=== 1. LINE COUNTS ===
+    12 ATGBreakthroughs.lean
+   304 ATGBreakthroughs/ATGInputs.lean
+   646 ATGBreakthroughs/Path1_EulerProduct.lean
+   632 ATGBreakthroughs/Path1_GeneralRange3.lean
+   812 ATGBreakthroughs/Path1_LocalRoots.lean
+  1014 ATGBreakthroughs/Path1_SieveBridge.lean
+  1095 ATGBreakthroughs/Path1_SquarefreeValues.lean
+   579 ATGBreakthroughs/Path2_TernaryRecurrence.lean
+   849 ATGBreakthroughs/Path3_EllipticDivisibility.lean
+   621 ATGBreakthroughs/Path4_CanonicalHeight.lean
+   373 ATGBreakthroughs/Path4_DynamicalZsigmondy.lean
+  1090 ATGBreakthroughs/Path4_PolyZsigmondy.lean
+   952 ATGBreakthroughs/Path5_Superelliptic.lean
+  8979 total
+
+=== 2. SAFETY SCAN (sorry / axiom / admit / native_decide / unsafe / implemented_by) ===
+ATGBreakthroughs/ATGInputs.lean:12:structures and introduce zero custom axioms and zero `sorry`s.
+
+=== 3. FULL THEOREM & STRUCTURE INDEX ===
+ATGBreakthroughs/Path4_DynamicalZsigmondy.lean:33:theorem disjoint_backward_fibers_of_not_periodic {α : Type*} (φ : α → α) (z₀ : α)
+ATGBreakthroughs/Path4_DynamicalZsigmondy.lean:78:theorem backward_orbit_size_lower_bound {d : ℕ} (hd : 2 ≤ d) (a R : ℕ → ℕ)
+ATGBreakthroughs/Path4_DynamicalZsigmondy.lean:156:theorem backward_orbit_depth4_ge_sq {d : ℕ} (hd : 2 ≤ d) (a R : ℕ → ℕ)
+ATGBreakthroughs/Path4_DynamicalZsigmondy.lean:169:theorem non_primitive_dichotomy {V α : Type*} (φ : α → α) (z₀ : α)
+ATGBreakthroughs/Path4_DynamicalZsigmondy.lean:189:theorem effective_northcott_height_floor {α : Type*} (φ : α → α) {d : ℕ} (hd : 2 ≤ d)
+ATGBreakthroughs/Path4_DynamicalZsigmondy.lean:249:theorem effective_uniform_dynamical_zsigmondy
+ATGBreakthroughs/Path5_Superelliptic.lean:31:theorem superelliptic_gap_ge_one {d m : ℕ} (hd : 3 ≤ d) (hg : SuperellipticGenus2 d m) :
+ATGBreakthroughs/Path5_Superelliptic.lean:89:theorem superelliptic_gap_ge_third {d m : ℕ} (hg : SuperellipticGenus2 d m) :
+ATGBreakthroughs/Path5_Superelliptic.lean:197:theorem superelliptic_prime_powers {f : Polynomial ℤ} {a u : ℤ} {b v m : ℕ}
+ATGBreakthroughs/Path5_Superelliptic.lean:319:theorem superelliptic_uniform_height_bound (hB : ATGTheoremB_Proj)
+ATGBreakthroughs/Path5_Superelliptic.lean:476:theorem superelliptic_exponent_bound {f : Polynomial ℤ} {d m : ℕ} (hdeg : f.natDegree = d)
+ATGBreakthroughs/Path5_Superelliptic.lean:562:theorem rational_lebesgue_nagell_uniform_bound (hB : ATGTheoremB_Proj)
+ATGBreakthroughs/Path5_Superelliptic.lean:699:theorem rational_erdos_selfridge_uniform_bound (hB : ATGTheoremB_Proj)
+ATGBreakthroughs/Path5_Superelliptic.lean:779:theorem superelliptic_solutions_finite (hB : ATGTheoremB_Proj)
+ATGBreakthroughs/Path5_Superelliptic.lean:895:theorem rational_lebesgue_nagell_finite (hB : ATGTheoremB_Proj) {c : ℤ} (hc : c ≠ 0) :
+ATGBreakthroughs/Path5_Superelliptic.lean:935:theorem rational_erdos_selfridge_finite (hB : ATGTheoremB_Proj) {k : ℕ} (hk : 2 ≤ k) :
+ATGBreakthroughs/Path4_PolyZsigmondy.lean:314:theorem exists_sqfree_kernel_iter3 {f : Polynomial ℤ} (hd : 2 ≤ f.natDegree)
+ATGBreakthroughs/Path4_PolyZsigmondy.lean:834:theorem dynamical_zsigmondy_poly_uniform (hB : ATGTheoremB_Proj)
+ATGBreakthroughs/Path4_PolyZsigmondy.lean:1012:theorem dynamical_zsigmondy_unicritical_uniform (hB : ATGTheoremB_Proj)
+ATGBreakthroughs/Path2_TernaryRecurrence.lean:41:theorem galois_nonresonance_real_cubic {K : Type*} [Field K]
+ATGBreakthroughs/Path2_TernaryRecurrence.lean:138:theorem distinct_monomial_rates_real_cubic {K : Type*} [Field K]
+ATGBreakthroughs/Path2_TernaryRecurrence.lean:172:theorem galois_nonresonance_complex_cubic {K : Type*} [Field K]
+ATGBreakthroughs/Path2_TernaryRecurrence.lean:224:theorem dominant_monomial_effective_zero_bound {ι : Type*} [DecidableEq ι]
+ATGBreakthroughs/Path2_TernaryRecurrence.lean:361:theorem complex_dominant_layer_effective_zero_bound
+ATGBreakthroughs/Path2_TernaryRecurrence.lean:436:theorem spowerful_radical_log_bound (S₀ : Finset ℕ) {z : ℤ} (hpow : IsSPowerful S₀ z) :
+ATGBreakthroughs/Path2_TernaryRecurrence.lean:502:theorem ternary_lrs_effective_finiteness {ι : Type*}
+ATGBreakthroughs/Path2_TernaryRecurrence.lean:562:theorem ternary_lrs_effective_perfect_powers {ι : Type*}
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:39:theorem ratPoint_proj_primitive {E : WeierstrassModel} (Q : E.RatPoint) :
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:54:theorem naive_reduction_at_O_iff {E : WeierstrassModel} (Q : E.RatPoint) {p : ℕ} (hp : p.Prime) :
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:97:theorem eds_fixed_curve_effective_bound (hC : ATGTheoremC_Elliptic)
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:108:theorem eds_fixed_curve_powerful_finite (hC : ATGTheoremC_Elliptic)
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:167:theorem eds_fixed_curve_perfect_powers_finite (hC : ATGTheoremC_Elliptic)
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:462:theorem minimal_weierstrass_szpiro_log_from_ATG_A (hA : ATGTheoremA) {E : WeierstrassModel}
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:521:theorem weierstrass_hall_szpiro_log_from_ATG_A (hA : ATGTheoremA) {E : WeierstrassModel}
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:640:theorem weierstrass_modelHeight_le_log_disc_from_ATG_A (hA : ATGTheoremA)
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:773:theorem eds_uniform_non_powerfulness (hA : ATGTheoremA) (hC : ATGTheoremC_Elliptic)
+ATGBreakthroughs/Path3_EllipticDivisibility.lean:833:theorem eds_uniform_no_perfect_powers (hA : ATGTheoremA) (hC : ATGTheoremC_Elliptic)
+ATGBreakthroughs/Path1_SquarefreeValues.lean:237:theorem pairPoly_squarefree_Q {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_SquarefreeValues.lean:275:theorem eval_ne_zero_of_irreducible_deg_ge_two {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_SquarefreeValues.lean:300:theorem pairPoly_eval_ne_zero {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_SquarefreeValues.lean:404:theorem polyCoeffHeight_pairPoly_le (f : Polynomial ℤ) {h : ℕ} (hh : 1 ≤ h) :
+ATGBreakthroughs/Path1_SquarefreeValues.lean:458:theorem pigeonhole_close_pair {S : Finset ℕ} {L X H : ℕ} (hH : 1 ≤ H)
+ATGBreakthroughs/Path1_SquarefreeValues.lean:520:theorem largeSqDivSet_power_saving (hB : ATGTheoremB_Affine) {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_SquarefreeValues.lean:811:theorem largeSqDivPrimeSet_power_saving (hB : ATGTheoremB_Affine) {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_SquarefreeValues.lean:851:theorem range2_medium_primes_bound (X Y₁ Y₂ B_ρ : ℕ) (hY₁ : 1 ≤ Y₁) :
+ATGBreakthroughs/Path1_SquarefreeValues.lean:945:theorem range1_ERH_sieve_error (hERH : ATGERH_Dirichlet) (X Y₁ : ℕ) (hX : 2 ≤ X)
+ATGBreakthroughs/Path1_SquarefreeValues.lean:1007:theorem power_saving_assembly (hB : ATGTheoremB_Affine) {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_GeneralRange3.lean:182:theorem exists_max_bad_shift {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_GeneralRange3.lean:293:theorem pigeonhole_close_pair_min_gap {S : Finset ℕ} {L X H h₀ : ℕ} (hH : 1 ≤ H)
+ATGBreakthroughs/Path1_GeneralRange3.lean:346:theorem largeSqDivSetNonzero_power_saving (hB : ATGTheoremB_Affine) {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_LocalRoots.lean:173:theorem exists_bezout_deriv {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_LocalRoots.lean:424:theorem rho_prime_pow_le_good {f A B : Polynomial ℤ} {R p t : ℕ}
+ATGBreakthroughs/Path1_LocalRoots.lean:456:theorem rho_prime_pow_le_all {f A B : Polynomial ℤ} {R p t : ℕ}
+ATGBreakthroughs/Path1_LocalRoots.lean:518:theorem rho_mul_of_coprime (f : Polynomial ℤ) {m n : ℕ} (hm : 1 ≤ m) (hn : 1 ≤ n)
+ATGBreakthroughs/Path1_LocalRoots.lean:616:theorem rho_sq_le_rpow {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_LocalRoots.lean:732:theorem divisor_count_le_rpow {δ : ℝ} (hδ : 0 < δ) :
+ATGBreakthroughs/Path1_EulerProduct.lean:170:theorem sqfreeEulerPartial_approx_sqfreeDensity {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_EulerProduct.lean:444:theorem sqfreeDensity_pos_of_no_fixed_sq_divisor {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_EulerProduct.lean:552:theorem sqfree_values_positive_density_and_infinite (hB : ATGTheoremB_Affine)
+ATGBreakthroughs/Path1_SieveBridge.lean:110:theorem sqfreeDensity_summable_and_tail {f : Polynomial ℤ}
+ATGBreakthroughs/Path1_SieveBridge.lean:700:theorem sqfree_values_power_saving_asymptotic (hB : ATGTheoremB_Affine)
+ATGBreakthroughs/Path4_CanonicalHeight.lean:231:theorem exists_ratHeight_evalQ_bound {f : Polynomial ℤ} (hd : 1 ≤ f.natDegree) :
+ATGBreakthroughs/Path4_CanonicalHeight.lean:521:theorem canonicalHeight_properties {f : Polynomial ℤ} (hd : 2 ≤ f.natDegree) :
+ATGBreakthroughs/Path4_CanonicalHeight.lean:599:theorem canonicalHeight_uniform_floor {f : Polynomial ℤ} (hd : 2 ≤ f.natDegree) :
+ATGBreakthroughs/ATGInputs.lean:60:structure WeierstrassModel : Type where
+ATGBreakthroughs/ATGInputs.lean:99:structure RatPoint (E : WeierstrassModel) : Type where
+ATGBreakthroughs/ATGInputs.lean:244:structure ATGTheoremA : Type where
+ATGBreakthroughs/ATGInputs.lean:254:structure ATGTheoremB_Affine : Type where
+ATGBreakthroughs/ATGInputs.lean:268:structure ATGTheoremB_Proj : Type where
+ATGBreakthroughs/ATGInputs.lean:285:structure ATGTheoremC_Elliptic : Type where
+ATGBreakthroughs/ATGInputs.lean:297:structure ATGERH_Dirichlet : Type where
+
+=== 4. KERNEL #print axioms AUDIT (ALL HEADLINE THEOREMS ACROSS PATHS 1-5) ===
+'ATGBreakthroughs.Path1.largeSqDivSet_power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.largeSqDivSetNonzero_power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.exists_bezout_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.rho_prime_pow_le_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.rho_prime_pow_le_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.rho_mul_of_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.rho_sq_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.divisor_count_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.sqfreeDensity_summable_and_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path1.sqfree_values_power_saving_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path1.sqfreeEulerPartial_approx_sqfreeDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path1.sqfreeDensity_pos_of_no_fixed_sq_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path1.sqfree_values_positive_density_and_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path2.galois_nonresonance_real_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path2.galois_nonresonance_complex_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path2.dominant_monomial_effective_zero_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path2.complex_dominant_layer_effective_zero_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path2.ternary_lrs_effective_finiteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path2.ternary_lrs_effective_perfect_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path3.naive_reduction_at_O_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path3.eds_fixed_curve_effective_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path3.eds_fixed_curve_powerful_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path3.eds_fixed_curve_perfect_powers_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path3.weierstrass_modelHeight_le_log_disc_from_ATG_A' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path3.eds_uniform_non_powerfulness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path3.eds_uniform_no_perfect_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path4.backward_orbit_size_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path4.effective_uniform_dynamical_zsigmondy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path4.exists_ratHeight_evalQ_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path4.canonicalHeight_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path4.canonicalHeight_uniform_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path4.exists_sqfree_kernel_iter3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path4.dynamical_zsigmondy_poly_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path4.dynamical_zsigmondy_unicritical_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ATGBreakthroughs.Path5.superelliptic_uniform_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path5.superelliptic_solutions_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path5.rational_lebesgue_nagell_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATGBreakthroughs.Path5.rational_erdos_selfridge_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATGBreakthroughs.Path1.sqfree_values_power_saving_asymptotic : ∀ (hB : ATGBreakthroughs.ATGTheoremB_Affine)
+  {f : Polynomial ℤ},
+  Squarefree (Polynomial.map (Int.castRingHom ℚ) f) →
+    2 ≤ f.natDegree →
+      ∃ X₀ K,
+        0 < K ∧
+          ∀ (X : ℕ),
+            X₀ ≤ X →
+              |↑(ATGBreakthroughs.Path1.sqfreeCount f X) - ATGBreakthroughs.Path1.sqfreeDensity f * ↑X| ≤
+                K * ↑X ^ (1 - ATGBreakthroughs.Path1.range3Exponent hB f.natDegree / 2)
+ATGBreakthroughs.Path1.sqfree_values_positive_density_and_infinite : ∀ (hB : ATGBreakthroughs.ATGTheoremB_Affine)
+  {f : Polynomial ℤ},
+  Squarefree (Polynomial.map (Int.castRingHom ℚ) f) →
+    2 ≤ f.natDegree →
+      (∀ (p : ℕ), Nat.Prime p → ∃ n, ¬↑(p ^ 2) ∣ Polynomial.eval n f) →
+        0 < ATGBreakthroughs.Path1.sqfreeDensity f ∧
+          (∃ X₁,
+              ∀ (X : ℕ),
+                X₁ ≤ X → ATGBreakthroughs.Path1.sqfreeDensity f / 2 * ↑X ≤ ↑(ATGBreakthroughs.Path1.sqfreeCount f X)) ∧
+            {n | Squarefree (Polynomial.eval (↑n) f).natAbs}.Infinite
+ATGBreakthroughs.Path3.eds_fixed_curve_powerful_finite : ∀ (hC : ATGBreakthroughs.ATGTheoremC_Elliptic)
+  {E : ATGBreakthroughs.WeierstrassModel}, E.disc ≠ 0 → {Q | ATGBreakthroughs.IsPowerful Q.B}.Finite
+ATGBreakthroughs.Path3.eds_fixed_curve_perfect_powers_finite : ∀ (hC : ATGBreakthroughs.ATGTheoremC_Elliptic)
+  {E : ATGBreakthroughs.WeierstrassModel}, E.disc ≠ 0 → {Q | ∃ y m, 2 ≤ m ∧ Q.B = y ^ m}.Finite
+ATGBreakthroughs.Path4.dynamical_zsigmondy_poly_uniform : ∀ (hB : ATGBreakthroughs.ATGTheoremB_Proj) {f : Polynomial ℤ},
+  2 ≤ f.natDegree →
+    Polynomial.eval 0 f ≠ 0 →
+      Polynomial.eval 0 (f.comp f) ≠ 0 →
+        Polynomial.eval 0 (f.comp (f.comp f)) ≠ 0 →
+          ∃ N_eff,
+            ∀ (a : ℚ),
+              (∀ (i j : ℕ), i < j → (ATGBreakthroughs.Path4.evalQ f)^[i] a ≠ (ATGBreakthroughs.Path4.evalQ f)^[j] a) →
+                ∀ (n : ℕ),
+                  N_eff < n →
+                    (ATGBreakthroughs.Path4.evalQ f)^[n] a ≠ 0 ∧ ATGBreakthroughs.Path4.HasPrimitivePrimeDivisor f a n
+ATGBreakthroughs.Path4.dynamical_zsigmondy_unicritical_uniform : ∀ (hB : ATGBreakthroughs.ATGTheoremB_Proj) {d : ℕ},
+  2 ≤ d →
+    ∀ {c : ℤ},
+      c ≠ 0 →
+        c ≠ -1 →
+          have f := Polynomial.X ^ d + Polynomial.C c;
+          ∃ N_eff,
+            ∀ (a : ℚ),
+              (∀ (i j : ℕ), i < j → (ATGBreakthroughs.Path4.evalQ f)^[i] a ≠ (ATGBreakthroughs.Path4.evalQ f)^[j] a) →
+                ∀ (n : ℕ),
+                  N_eff < n →
+                    (ATGBreakthroughs.Path4.evalQ f)^[n] a ≠ 0 ∧ ATGBreakthroughs.Path4.HasPrimitivePrimeDivisor f a n
+ATGBreakthroughs.Path5.superelliptic_solutions_finite : ∀ (hB : ATGBreakthroughs.ATGTheoremB_Proj) {f : Polynomial ℤ},
+  2 ≤ f.natDegree →
+    Squarefree (Polynomial.map (Int.castRingHom ℚ) f) →
+      {t |
+          ATGBreakthroughs.Path5.SuperellipticGenus2 f.natDegree t.2.2 ∧
+            t.2.1 ≠ 0 ∧
+              t.2.1 ≠ 1 ∧
+                t.2.1 ≠ -1 ∧ t.2.1 ^ t.2.2 = Polynomial.eval t.1 (Polynomial.map (Int.castRingHom ℚ) f)}.Finite
+ATGBreakthroughs.Path5.rational_lebesgue_nagell_finite : ∀ (hB : ATGBreakthroughs.ATGTheoremB_Proj) {c : ℤ},
+  c ≠ 0 → {t | 5 ≤ t.2.2 ∧ t.2.1 ≠ 0 ∧ t.2.1 ≠ 1 ∧ t.2.1 ≠ -1 ∧ t.2.1 ^ t.2.2 = t.1 ^ 2 + ↑c}.Finite
+ATGBreakthroughs.Path5.rational_erdos_selfridge_finite : ∀ (hB : ATGBreakthroughs.ATGTheoremB_Proj) {k : ℕ},
+  2 ≤ k →
+    {t |
+        ATGBreakthroughs.Path5.SuperellipticGenus2 k t.2.2 ∧
+          t.2.1 ≠ 0 ∧ t.2.1 ≠ 1 ∧ t.2.1 ≠ -1 ∧ t.2.1 ^ t.2.2 = ∏ j ∈ Finset.range k, (t.1 + ↑j)}.Finite

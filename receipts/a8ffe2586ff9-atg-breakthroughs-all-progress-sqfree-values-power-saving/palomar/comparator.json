@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ATGBreakthroughs",
+  "theorem_names": [
+    "ATGBreakthroughs.Path1.sqfree_values_power_saving_asymptotic",
+    "ATGBreakthroughs.Path1.sqfreeEulerPartial_approx_sqfreeDensity",
+    "ATGBreakthroughs.Path1.sqfreeDensity_pos_of_no_fixed_sq_divisor",
+    "ATGBreakthroughs.Path1.sqfree_values_positive_density_and_infinite",
+    "ATGBreakthroughs.Path4.canonicalHeight_properties",
+    "ATGBreakthroughs.Path4.canonicalHeight_uniform_floor",
+    "ATGBreakthroughs.Path4.exists_sqfree_kernel_iter3",
+    "ATGBreakthroughs.Path4.dynamical_zsigmondy_poly_uniform",
+    "ATGBreakthroughs.Path4.dynamical_zsigmondy_unicritical_uniform",
+    "ATGBreakthroughs.Path5.superelliptic_uniform_height_bound",
+    "ATGBreakthroughs.Path5.superelliptic_solutions_finite",
+    "ATGBreakthroughs.Path5.rational_lebesgue_nagell_finite",
+    "ATGBreakthroughs.Path5.rational_erdos_selfridge_finite",
+    "ATGBreakthroughs.Path3.eds_fixed_curve_powerful_finite",
+    "ATGBreakthroughs.Path3.weierstrass_modelHeight_le_log_disc_from_ATG_A",
+    "ATGBreakthroughs.Path2.galois_nonresonance_real_cubic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
