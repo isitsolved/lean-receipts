@@ -1,0 +1,69 @@
+{
+  "id": "3e80dde91883",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/occupancy",
+  "modules": [
+    "Tilt"
+  ],
+  "theorems": [
+    "OccupancyTilt.row_ratio"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Tilt.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "OccupancyTilt.row_ratio": "∀ {ι : Type u_1} [inst : Fintype ι] (p : ι → ℝ) (w : ι → ℂ) (s : Finset ι) (u : ℝ) (z t : ℂ),\n  (∀ (i : ι), 0 ≤ p i) →\n    ∑ i, p i = 1 →\n      (∀ (i : ι), ‖w i - 1‖ ≤ 1 / 16) →\n        u = ∑ i ∈ s, p i → z = ∑ i, ↑(p i) * w i → t = ∑ i ∈ s, ↑(p i) * w i → z ≠ 0 ∧ ‖(z - t) / z‖ ≤ 1 - u / 2"
+    },
+    "map_sha256": "3960faac28d561fc703d894a15584ee613c96f318de26d1d7720cec18319ca4e",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 295,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 70,
+      "build_s": 21
+    },
+    "external": {
+      "Mathlib.Algebra": 87,
+      "Mathlib.Tactic": 64,
+      "Mathlib.Basic": 41,
+      "Init.Prelude": 36,
+      "Mathlib.Analysis": 31,
+      "Mathlib.Data": 16,
+      "Init.Data": 7,
+      "Mathlib.Order": 7,
+      "Init.Core": 6
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797728712000,
+  "done_at": 1797731074716,
+  "title": "occupancy - supporting Lean declaration(s)",
+  "about": "One-row tilt contraction only. The normal approximation and joint statements require separate proofs. Vincent Zhu directed the research, with OpenAI Codex contributions.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

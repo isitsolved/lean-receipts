@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LindbladGenerators",
+  "theorem_names": [
+    "LindbladGenerators.characterization",
+    "LindbladGenerators.generator",
+    "LindbladGenerators.exponential"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

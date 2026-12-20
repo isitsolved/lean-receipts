@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EntropyObstruction",
+  "theorem_names": [
+    "EntropyObstruction.obstruction",
+    "EntropyObstruction.sharp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

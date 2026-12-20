@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "QuarticScalar",
+  "theorem_names": [
+    "QuarticScalar.field_construction",
+    "QuarticScalar.converges",
+    "QuarticScalar.schwinger_construction",
+    "QuarticScalar.support",
+    "QuarticScalar.interacting"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "045de3dafcdc",
+  "repo": "zip:CodeSupport.zip",
+  "commit_sha": "603af4fc5a83edf6243084e3835e361a2c2d4d1489db4e5406ffa6290bba64fa",
+  "subdir": ".",
+  "modules": [
+    "CodeSupport"
+  ],
+  "theorems": [
+    "CodeSupport.uniform_twenty_five",
+    "CodeSupport.pair_space_25",
+    "CodeSupport.occupied_bounds73"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 18,
+      "n_without_module": 18,
+      "without_module": [
+        "A49/AllSupport.lean",
+        "A49/Capped.lean",
+        "A49/Cube.lean",
+        "A49/Frobenius.lean",
+        "A49/Occupied.lean",
+        "A49/Pair.lean",
+        "A49/PureSupport.lean",
+        "A49/Radius.lean",
+        "A49/Rank25.lean",
+        "A49/Seven.lean",
+        "A49/Slice.lean",
+        "A49/Sphere.lean",
+        "A49/Subcode.lean",
+        "A49/Uniform.lean",
+        "CodeSupport.lean",
+        "OqpA49/Defs.lean",
+        "OqpA49/PauliAlgebra.lean",
+        "OqpA49/WeightEnumerators.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "CodeSupport.uniform_twenty_five": "∀ {Q : A49.Op 7},\n  OqpA49.IsQuantumCode 7 25 Q → ∀ (i j : Fin 7), OqpA49.blochNormSq Q 25 i = OqpA49.blochNormSq Q 25 j",
+      "CodeSupport.pair_space_25": "∀ {P : A49.Op 7},\n  OqpA49.IsQuantumCode 7 25 P →\n    ∀ {i j : Fin 7},\n      i ≠ j →\n        ∃ S,\n          16 ≤ Module.finrank ℂ ↥S ∧\n            ∀ x ∈ S,\n              ∀ (p : Fin 4),\n                Matrix.mulVec (A49.missing i P (A49.response P 25 i)) (Matrix.mulVec (A49.gate j p) x) = 0 ∧\n                  Matrix.mulVec (A49.missing j P (A49.response P 25 j)) (Matrix.mulVec (A49.gate i p) x) = 0",
+      "CodeSupport.occupied_bounds73": "∀ {P : A49.Op 7},\n  OqpA49.IsQuantumCode 7 25 P →\n    73 ≤ (A49.occupied P).card ∧\n      ∀ (i : Fin 7), 18 ≤ (A49.occupied P ∩ Finset.image (A49.toggle i) (A49.occupied P)).card"
+    },
+    "map_sha256": "b3825ccabb093ce13ba212004b9fda270bf855699ee664fd11c3f07727a77621",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 291,
+      "edges": 1551,
+      "external_refs": 1592,
+      "modules": 19
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 93,
+      "build_s": 60
+    },
+    "external": {
+      "Mathlib.Algebra": 474,
+      "Mathlib.Data": 341,
+      "Mathlib.Tactic": 193,
+      "Init.Prelude": 149,
+      "Init.Data": 98,
+      "Mathlib.LinearAlgebra": 94,
+      "Mathlib.Order": 53,
+      "Init.Omega": 41,
+      "Mathlib.Analysis": 38,
+      "Init.SimpLemmas": 37,
+      "Init.Core": 36,
+      "Mathlib.Logic": 18,
+      "Mathlib.RingTheory": 4,
+      "Batteries.Logic": 3,
+      "Init.ByCases": 3,
+      "Init.PropLemmas": 3,
+      "Mathlib.GroupTheory": 2,
+      "Batteries.Tactic": 1,
+      "Init.Classical": 1,
+      "Init.Ext": 1,
+      "Init.SizeOf": 1,
+      "Lean.Elab": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797717192662,
+  "done_at": 1797725542949,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8723,\"at\":1797725506053,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,19 @@
+name = "CodeSupport"
+version = "1.0.0"
+defaultTargets = ["CodeSupport"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.0"
+
+[[lean_lib]]
+name = "A49"
+globs = ["A49.+"]
+
+[[lean_lib]]
+name = "OqpA49"
+globs = ["OqpA49.+"]
+
+[[lean_lib]]
+name = "CodeSupport"

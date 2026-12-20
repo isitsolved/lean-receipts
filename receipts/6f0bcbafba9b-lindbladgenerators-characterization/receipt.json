@@ -1,0 +1,98 @@
+{
+  "id": "6f0bcbafba9b",
+  "repo": "zip:LindbladGenerators.zip",
+  "commit_sha": "a3503dea3c4680b0e44b49846fa02089bd78b0a2465ac666865a190e3a4fd7f2",
+  "subdir": ".",
+  "modules": [
+    "LindbladGenerators"
+  ],
+  "theorems": [
+    "LindbladGenerators.characterization",
+    "LindbladGenerators.generator",
+    "LindbladGenerators.exponential"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 17,
+      "n_without_module": 17,
+      "without_module": [
+        "LindbladGenerators.lean",
+        "math/CHSHMoments.lean",
+        "math/Capacity.lean",
+        "math/ChoiRank.lean",
+        "math/CodeRecovery.lean",
+        "math/Composite.lean",
+        "math/ConditionalChoi.lean",
+        "math/LindbladFlow.lean",
+        "math/LindbladSplit.lean",
+        "math/Locc.lean",
+        "math/QuantumChannels.lean",
+        "math/Qubit.lean",
+        "math/RelativeEntropy.lean",
+        "math/SemigroupGenerator.lean",
+        "math/Shannon.lean",
+        "math/StrongSubadditivity.lean",
+        "math/Universal.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "LindbladGenerators.characterization": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] [Nonempty n]\n  (L : Theory.Lindblad.Op n), Theory.Lindblad.ExponentialChannels L ↔ Theory.Lindblad.GKSL L",
+      "LindbladGenerators.generator": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n] [Nonempty n]\n  {f : ℝ → Theory.Lindblad.Op n},\n  Theory.Lindblad.Semigroup f → ∃ L, Theory.Lindblad.GKSL L ∧ ∀ (t : ℝ), 0 ≤ t → f t = NormedSpace.exp (t • L)",
+      "LindbladGenerators.exponential": "∀ {n : Type u_1} [inst : Fintype n] [inst_1 : DecidableEq n]\n  (L : Theory.Lindblad.Op n), Theory.Lindblad.GKSL L → Theory.Lindblad.Semigroup fun t => NormedSpace.exp (t • L)"
+    },
+    "map_sha256": "4abe92e08d7f75d86598928aac8b1e771419098d596f779a338782945d8ce015",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 79,
+      "edges": 298,
+      "external_refs": 1045,
+      "modules": 10
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 92,
+      "build_s": 125
+    },
+    "external": {
+      "Mathlib.Algebra": 294,
+      "Mathlib.Analysis": 145,
+      "Mathlib.Data": 136,
+      "Mathlib.Tactic": 112,
+      "Mathlib.Topology": 105,
+      "Init.Prelude": 72,
+      "Mathlib.LinearAlgebra": 63,
+      "Mathlib.Order": 39,
+      "Mathlib.MeasureTheory": 16,
+      "Init.Data": 15,
+      "Init.Core": 14,
+      "Init.SimpLemmas": 12,
+      "Mathlib.Logic": 7,
+      "Mathlib.RingTheory": 7,
+      "Mathlib.GroupTheory": 4,
+      "Init.ByCases": 2,
+      "Batteries.Logic": 1,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797717003085,
+  "done_at": 1797725384948,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8718,\"at\":1797725282423,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

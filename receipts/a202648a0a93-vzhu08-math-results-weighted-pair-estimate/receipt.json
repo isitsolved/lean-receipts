@@ -1,0 +1,72 @@
+{
+  "id": "a202648a0a93",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "79d1bbf77f0b8052091f4482c37aeba7611acc38",
+  "subdir": "results/monochromatic-poisson",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Monochromatic.weighted_pair_estimate",
+    "Monochromatic.quantitative_absorption"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Monochromatic.weighted_pair_estimate": "∀ {ι : Type u_1} (P : Finset ι) (u v w : ι → ℝ) (D H : ℝ),\n  (∀ i ∈ P, 0 ≤ u i) →\n    (∀ i ∈ P, 0 ≤ v i) →\n      (∀ i ∈ P, 0 ≤ w i) →\n        0 ≤ D →\n          0 ≤ H →\n            ∑ i ∈ P, u i * v i ≤ D ^ 2 / 2 →\n              ∑ i ∈ P, w i ^ 2 ≤ H → (2 * ∑ i ∈ P, w i * min (u i) (v i)) ^ 2 ≤ 2 * D ^ 2 * H",
+      "Monochromatic.quantitative_absorption": "∀ (B V x y C : ℝ),\n  0 ≤ B →\n    0 ≤ V → 0 ≤ x → 0 ≤ y → 0 < C → B ≤ C * (x + √(V * y)) → V ≤ C * (x + B + √(V * y)) → B + V ≤ (C + 1) ^ 4 * (x + y)"
+    },
+    "map_sha256": "feefe6d447cbfd0ac5b6fbf46d297a48f376ed5757b6fadc6c9b611522d31a77",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 244,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 75,
+      "build_s": 28
+    },
+    "external": {
+      "Mathlib.Algebra": 74,
+      "Mathlib.Tactic": 73,
+      "Init.Prelude": 31,
+      "Mathlib.Basic": 31,
+      "Mathlib.Order": 14,
+      "Mathlib.Data": 10,
+      "Init.Data": 6,
+      "Mathlib.Analysis": 3,
+      "Init.Core": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797728710990,
+  "done_at": 1797730976838,
+  "title": "monochromatic poisson - supporting Lean declaration(s)",
+  "about": "Deterministic pair-weight estimate and coupled square-root absorption inequality used in Section 3. Probability laws and limits remain written. Vincent Zhu directed the research, with OpenAI Codex contributions.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

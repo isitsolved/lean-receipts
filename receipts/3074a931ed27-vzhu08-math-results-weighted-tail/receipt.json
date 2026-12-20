@@ -1,0 +1,71 @@
+{
+  "id": "3074a931ed27",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "79d1bbf77f0b8052091f4482c37aeba7611acc38",
+  "subdir": "results/rare-patterns",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "RarePatterns.weighted_tail"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "RarePatterns.weighted_tail": "∀ (u : ℕ → ℝ) (N : ℕ) (lam : ℝ),\n  0 ≤ lam →\n    ∑ k ∈ Finset.range (N + 1), ↑k ^ 2 * |∑ j ∈ Finset.range (N + 1), if k ≤ j then u j else 0| ≤\n      2 * ∑ j ∈ Finset.range N, (↑j + 1) ^ 2 * |(↑j + 1) * u (j + 1) - lam * u j| +\n        2 * lam * (8 * lam + 1) ^ 2 * ∑ j ∈ Finset.range (N + 1), |u j|"
+    },
+    "map_sha256": "c658f84699375ee5d02464be0d55f84ea990a76f8b51a9ce5d37abfaabcd58dc",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 5,
+      "edges": 4,
+      "external_refs": 419,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 87,
+      "build_s": 21
+    },
+    "external": {
+      "Mathlib.Algebra": 130,
+      "Mathlib.Tactic": 87,
+      "Init.Prelude": 67,
+      "Mathlib.Basic": 31,
+      "Mathlib.Data": 28,
+      "Init.Omega": 25,
+      "Init.Data": 17,
+      "Mathlib.Order": 17,
+      "Init.Core": 9,
+      "Init.SimpLemmas": 7,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797728707817,
+  "done_at": 1797728834861,
+  "title": "rare patterns - supporting Lean declaration(s)",
+  "about": "Finite weighted-tail estimate (8.1) for signed sequences and nonnegative parameter only. Probability theorems and limits have written proofs. Vincent Zhu directed the research, with OpenAI Codex contributions.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

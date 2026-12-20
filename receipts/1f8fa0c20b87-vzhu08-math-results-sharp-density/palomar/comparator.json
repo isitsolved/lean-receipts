@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Density",
+  "theorem_names": [
+    "FibSums.Gap.sharp_density",
+    "FibSums.Gap.lower_limit",
+    "FibSums.Gap.maximum_count",
+    "FibSums.Gap.finite_upper",
+    "FibSums.Gap.mstd",
+    "FibSums.Gap.lacunary_gap",
+    "FibSums.exact_counts",
+    "FibSums.all_r",
+    "FibSums.half_limit",
+    "FibSums.symmetric_extension",
+    "FibSums.excess_one",
+    "FibSums.size_bounds",
+    "FibSums.star_deficit",
+    "FibSums.difference_gap"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

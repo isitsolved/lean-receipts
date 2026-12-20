@@ -1,0 +1,111 @@
+{
+  "id": "fd90d6ec6e47",
+  "repo": "zip:CliffordStrips.zip",
+  "commit_sha": "9102016a1156d1c77366a158ebbd2d5f7362dd8d4a38dae60bd44e358f608597",
+  "subdir": ".",
+  "modules": [
+    "CliffordStrips"
+  ],
+  "theorems": [
+    "CliffordStrips.uniform_failure",
+    "CliffordStrips.refutation_every_depth",
+    "CliffordStrips.refutation"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 26,
+      "n_without_module": 26,
+      "without_module": [
+        "A43/Basic.lean",
+        "A43/Born.lean",
+        "A43/BranchMass.lean",
+        "A43/Circuit.lean",
+        "A43/CircuitMass.lean",
+        "A43/Clifford/Bridge.lean",
+        "A43/Clifford/Comparison.lean",
+        "A43/Clifford/Discrete.lean",
+        "A43/Clifford/Flat.lean",
+        "A43/Clifford/GateRank.lean",
+        "A43/Clifford/Gates.lean",
+        "A43/Clifford/Geometry.lean",
+        "A43/Clifford/Main.lean",
+        "A43/Clifford/Moment.lean",
+        "A43/Clifford/Pauli.lean",
+        "A43/Clifford/Product.lean",
+        "A43/Clifford/Purity.lean",
+        "A43/Clifford/Reorder.lean",
+        "A43/Clifford/Scrooge.lean",
+        "A43/Clifford/Symplectic.lean",
+        "A43/Comb.lean",
+        "A43/Cut.lean",
+        "A43/Grid.lean",
+        "A43/Rank.lean",
+        "A43/State.lean",
+        "CliffordStrips.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "CliffordStrips.uniform_failure": "∀ (d : ℕ) {c : ℝ},\n  0 < c →\n    ∀ᶠ (m : ℕ) in Filter.atTop,\n      ∀ ε < 1,\n        ∀ {Ω : Type} [inst : Fintype Ω] (μ : Ω → ℝ) (ls : Ω → List (A43.Circuit.Layer (A43.Comb.L m))) {Ω' : Type}\n          [inst_1 : Fintype Ω'] (ν : Ω → Ω' → ℝ) (ls' : Ω → Ω' → List (A43.Circuit.Layer (A43.Comb.L m))),\n          (∀ (ω : Ω), 0 ≤ μ ω) →\n            ∑ ω, μ ω = 1 →\n              (∀ (ω : Ω), A43.Strip.Valid d (ls ω)) →\n                (∀ (ω : Ω) (ω' : Ω'), 0 ≤ ν ω ω') →\n                  (∀ (ω : Ω), ∑ ω', ν ω ω' = 1) →\n                    (∀ (ω : Ω) (ω' : Ω'),\n                        A43.Strip.Valid d (ls' ω ω') ∧\n                          A43.Strip.Resample (ls ω) (ls' ω ω') (A43.Strip.A m ∪ A43.Strip.B m)) →\n                      ∃ j,\n                        1 ≤ j ∧\n                          j < A43.Strip.tests d c ∧\n                            ∑ ω,\n                                μ ω *\n                                  A43.Strip.freshMass c ε (ls ω) (ν ω) (ls' ω)\n                                    (A43.Clifford.test (A43.Strip.Ecut m (A43.Strip.tests d c) j)) ≤\n                              1 - 1 / (↑(A43.Strip.tests d c) - 1)",
+      "CliffordStrips.refutation_every_depth": "∀ (d : ℕ), ¬A43.Strip.fixedAt d ∧ ¬A43.Strip.freshAt d",
+      "CliffordStrips.refutation": "¬A43.Strip.fixedClaim ∧ ¬A43.Strip.freshClaim"
+    },
+    "map_sha256": "7e1927b3ff3933eddda591fe018df8fc022f1bff1656ead5070afbcdc3047c8a",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 562,
+      "edges": 3432,
+      "external_refs": 1868,
+      "modules": 24
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 105,
+      "build_s": 169
+    },
+    "external": {
+      "Mathlib.Algebra": 555,
+      "Mathlib.Data": 365,
+      "Mathlib.Tactic": 174,
+      "Init.Prelude": 143,
+      "Init.Data": 133,
+      "Mathlib.Analysis": 126,
+      "Mathlib.LinearAlgebra": 83,
+      "Mathlib.Order": 71,
+      "Init.Core": 53,
+      "Init.SimpLemmas": 52,
+      "Init.Omega": 44,
+      "Mathlib.Logic": 20,
+      "Init.PropLemmas": 17,
+      "Init.Classical": 8,
+      "Mathlib.Topology": 7,
+      "Init.GetElem": 6,
+      "Init.ByCases": 4,
+      "Batteries.Logic": 2,
+      "Init.Ext": 2,
+      "Init.BinderNameHint": 1,
+      "Lean.Elab": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797716456979,
+  "done_at": 1797723627110,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8736,\"at\":1797723589578,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,107 @@
+{
+  "id": "01bf36be87b3",
+  "repo": "zip:WernerEnclosures.zip",
+  "commit_sha": "9ce8406ece7fc07a9317396e3c731c8608f4d96b6011c3f010607e268bc970dd",
+  "subdir": ".",
+  "modules": [
+    "WernerEnclosures"
+  ],
+  "theorems": [
+    "WernerEnclosures.visibility",
+    "WernerEnclosures.certified",
+    "WernerEnclosures.exact_series",
+    "WernerEnclosures.truncation",
+    "WernerEnclosures.endpoint",
+    "WernerEnclosures.povm_upper"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 18,
+      "n_without_module": 18,
+      "without_module": [
+        "WernerEnclosures.lean",
+        "math/BellEnumeration.lean",
+        "math/BellGrid.lean",
+        "math/BellMomentBounds.lean",
+        "math/BellMoments.lean",
+        "math/CHSHMoments.lean",
+        "math/Capacity.lean",
+        "math/Composite.lean",
+        "math/GrothendieckThree.lean",
+        "math/Locc.lean",
+        "math/Measurement.lean",
+        "math/MomentVisibility.lean",
+        "math/NoisyBell.lean",
+        "math/Qubit.lean",
+        "math/VisibilitySeries.lean",
+        "math/WernerLocality.lean",
+        "math/WernerProjectors.lean",
+        "math/WernerVisibility.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "WernerEnclosures.visibility": "sSup\n    {v | v ∈ Set.Icc 0 1 ∧ Theory.WernerLocality.ProjectorLocal (Theory.NoisyBell.state v)} =\n  1 / Theory.GrothendieckThree.K",
+      "WernerEnclosures.certified": "Theory.WernerLocality.projectiveVisibility = 1 / Theory.GrothendieckThree.K ∧\n  ∀ (n : ℕ),\n    ↑(Theory.BellEnumeration.lo n) ≤ Theory.WernerLocality.projectiveVisibility ∧\n      Theory.WernerLocality.projectiveVisibility ≤ ↑(Theory.BellEnumeration.hi n) ∧\n        Theory.BellEnumeration.hi n - Theory.BellEnumeration.lo n ≤ (1 / 2) ^ n",
+      "WernerEnclosures.exact_series": "Theory.WernerLocality.projectiveVisibility = Theory.MomentVisibility.thresholdValue",
+      "WernerEnclosures.truncation": "∀ (j : ℕ),\n  0 ≤\n      Theory.WernerLocality.projectiveVisibility -\n        Theory.VisibilitySeries.partialValue Theory.MomentVisibility.terms j ∧\n    Theory.WernerLocality.projectiveVisibility - Theory.VisibilitySeries.partialValue Theory.MomentVisibility.terms j ≤\n      10 * (1 / 4) ^ j",
+      "WernerEnclosures.endpoint": "Theory.WernerLocality.ProjectorLocal\n  (Theory.NoisyBell.state Theory.MomentVisibility.thresholdValue)",
+      "WernerEnclosures.povm_upper": "Theory.WernerLocality.povmVisibility ≤ Theory.MomentVisibility.thresholdValue"
+    },
+    "map_sha256": "a947c5a5a1b0c99e4a80ad0b59f02acc1aa4d0827ac803655ce7a27dd8f5504f",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 183,
+      "edges": 805,
+      "external_refs": 1364,
+      "modules": 16
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 113,
+      "build_s": 86
+    },
+    "external": {
+      "Mathlib.Algebra": 440,
+      "Mathlib.Data": 253,
+      "Mathlib.Tactic": 171,
+      "Init.Prelude": 123,
+      "Init.Data": 70,
+      "Mathlib.Analysis": 55,
+      "Mathlib.Order": 51,
+      "Mathlib.Topology": 40,
+      "Mathlib.LinearAlgebra": 39,
+      "Init.Core": 34,
+      "Init.Omega": 33,
+      "Init.SimpLemmas": 29,
+      "Mathlib.Logic": 11,
+      "Batteries.Logic": 3,
+      "Init.Classical": 3,
+      "Mathlib.GroupTheory": 3,
+      "Init.PropLemmas": 2,
+      "Mathlib.RingTheory": 2,
+      "Batteries.Classes": 1,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797716999480,
+  "done_at": 1797725161499,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8713,\"at\":1797725077367,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

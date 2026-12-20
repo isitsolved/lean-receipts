@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "MagicIntegerTest",
+  "theorem_names": [
+    "MagicIntegerTest.integer_criterion",
+    "MagicIntegerTest.appendix_exclusions"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

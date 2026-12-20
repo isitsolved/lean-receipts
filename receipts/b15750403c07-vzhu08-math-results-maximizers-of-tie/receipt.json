@@ -1,0 +1,70 @@
+{
+  "id": "b15750403c07",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "79d1bbf77f0b8052091f4482c37aeba7611acc38",
+  "subdir": "results/clique-phases",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "DiscreteArgmax.maximizers_of_tie",
+    "DiscreteArgmax.unique_maximizer_of_neighbors"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "DiscreteArgmax.maximizers_of_tie": "∀ {F d : ℕ → ℝ} {a s : ℕ},\n  StrictMonoOn d (Set.Ici a) →\n    StrictAntiOn (DiscreteArgmax.forwardSlope F d) (Set.Ici a) →\n      a ≤ s →\n        F s = F (s + 1) →\n          (∀ (t : ℕ), DiscreteArgmax.Maximizes F a t ↔ t = s ∨ t = s + 1) ∧\n            ∀ (t : ℕ), a ≤ t → t ≠ s → t ≠ s + 1 → F t < F s",
+      "DiscreteArgmax.unique_maximizer_of_neighbors": "∀ {F d : ℕ → ℝ} {a s : ℕ},\n  StrictMonoOn d (Set.Ici a) →\n    StrictAntiOn (DiscreteArgmax.forwardSlope F d) (Set.Ici a) →\n      a ≤ s →\n        (a < s → F (s - 1) < F s) →\n          F (s + 1) < F s → (∀ (t : ℕ), DiscreteArgmax.Maximizes F a t ↔ t = s) ∧ ∀ (t : ℕ), a ≤ t → t ≠ s → F t < F s"
+    },
+    "map_sha256": "5359fc5937224f247724eacf54febeab83536f119767e3487e7f398ea37c53e2",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 8,
+      "edges": 14,
+      "external_refs": 144,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 76,
+      "build_s": 11
+    },
+    "external": {
+      "Init.Prelude": 43,
+      "Mathlib.Algebra": 42,
+      "Mathlib.Order": 20,
+      "Mathlib.Basic": 17,
+      "Init.Core": 12,
+      "Mathlib.Data": 5,
+      "Init.Data": 4,
+      "Init.SimpLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797728710046,
+  "done_at": 1797730867666,
+  "title": "clique phases - supporting Lean declaration(s)",
+  "about": "Discrete maximizer comparisons under strict increase of coordinate and strict decrease of normalized slopes. Allocation, finite-host and asymptotic results remain written. Vincent Zhu directed the research, with OpenAI Codex contributions.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

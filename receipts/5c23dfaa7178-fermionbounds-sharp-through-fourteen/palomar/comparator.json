@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FermionBounds",
+  "theorem_names": [
+    "FermionBounds.sharp_through_fourteen",
+    "FermionBounds.all_eight",
+    "FermionBounds.sharp_eight",
+    "FermionBounds.sharp_two_holes"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

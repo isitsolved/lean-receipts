@@ -1,0 +1,97 @@
+{
+  "id": "f998ef4e74e7",
+  "repo": "zip:FiveQubitDecoder.zip",
+  "commit_sha": "38002625d4bd3a2d51c439a911f2b6336459931e7692432b02816218474352e0",
+  "subdir": ".",
+  "modules": [
+    "FiveQubitDecoder"
+  ],
+  "theorems": [
+    "FiveQubitDecoder.corrects_one_qubit",
+    "FiveQubitDecoder.isometry",
+    "FiveQubitDecoder.criterion",
+    "FiveQubitDecoder.exact_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 13,
+      "n_without_module": 13,
+      "without_module": [
+        "FiveQubitDecoder.lean",
+        "math/CHSHMoments.lean",
+        "math/Capacity.lean",
+        "math/CodeRecovery.lean",
+        "math/Composite.lean",
+        "math/FiveGraph.lean",
+        "math/Locc.lean",
+        "math/QuantumChannels.lean",
+        "math/Qubit.lean",
+        "math/RelativeEntropy.lean",
+        "math/Shannon.lean",
+        "math/StrongSubadditivity.lean",
+        "math/Universal.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "FiveQubitDecoder.corrects_one_qubit": "∃ R,\n  Theory.QuantumChannels.IsChannel R ∧\n    ∀ (i : Theory.QuantumCode.Five.Site) (ι : Type) [inst : Fintype ι] (K : ι → Theory.QuantumCode.Five.Gate),\n      ∑ j, Matrix.conjTranspose (K j) * K j = 1 →\n        ∀ (ρ : Theory.QuantumCode.Five.Gate),\n          R\n              (Theory.QuantumChannels.evolve (fun j => Theory.QuantumCode.Five.site i (K j))\n                (Theory.QuantumCode.Five.encode * ρ * Theory.QuantumCode.Five.encode.conjTranspose)) =\n            ρ",
+      "FiveQubitDecoder.isometry": "Theory.QuantumCode.Five.encode.conjTranspose * Theory.QuantumCode.Five.encode = 1",
+      "FiveQubitDecoder.criterion": "Theory.QuantumCode.ScalarBlocks Theory.QuantumCode.Five.pauli",
+      "FiveQubitDecoder.exact_iff": "∀ {n : Type u_1} {k : Type u_2} {ι : Type u_3} [inst : Fintype n] [inst_1 : Fintype k]\n  [Fintype ι] [DecidableEq n] [inst_4 : DecidableEq k] [Nonempty k] (A : ι → Matrix n k ℂ),\n  Theory.QuantumCode.Correctable A ↔ Theory.QuantumCode.ScalarBlocks A"
+    },
+    "map_sha256": "9f8223ad76f3ab15dd4d5d8939b70a55734f9d27fed7105af29ceb77410f39c1",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 82,
+      "edges": 335,
+      "external_refs": 822,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 91,
+      "build_s": 97
+    },
+    "external": {
+      "Mathlib.Algebra": 287,
+      "Mathlib.Data": 117,
+      "Mathlib.Analysis": 96,
+      "Init.Prelude": 86,
+      "Mathlib.Tactic": 86,
+      "Mathlib.LinearAlgebra": 41,
+      "Init.Data": 26,
+      "Init.Core": 23,
+      "Init.SimpLemmas": 17,
+      "Mathlib.Topology": 12,
+      "Mathlib.RingTheory": 8,
+      "Mathlib.Logic": 7,
+      "Init.Classical": 3,
+      "Init.PropLemmas": 3,
+      "Mathlib.GroupTheory": 3,
+      "Mathlib.Order": 3,
+      "Init.ByCases": 2,
+      "Init.BinderNameHint": 1,
+      "math.CodeRecovery": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797716462290,
+  "done_at": 1797723821477,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8717,\"at\":1797723748026,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

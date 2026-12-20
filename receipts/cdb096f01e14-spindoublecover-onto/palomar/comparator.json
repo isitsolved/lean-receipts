@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SpinDoubleCover",
+  "theorem_names": [
+    "SpinDoubleCover.onto",
+    "SpinDoubleCover.two_lifts",
+    "SpinDoubleCover.covering"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

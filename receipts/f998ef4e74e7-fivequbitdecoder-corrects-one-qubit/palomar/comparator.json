@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FiveQubitDecoder",
+  "theorem_names": [
+    "FiveQubitDecoder.corrects_one_qubit",
+    "FiveQubitDecoder.isometry",
+    "FiveQubitDecoder.criterion",
+    "FiveQubitDecoder.exact_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

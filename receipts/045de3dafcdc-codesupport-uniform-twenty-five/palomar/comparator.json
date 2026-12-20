@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CodeSupport",
+  "theorem_names": [
+    "CodeSupport.uniform_twenty_five",
+    "CodeSupport.pair_space_25",
+    "CodeSupport.occupied_bounds73"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

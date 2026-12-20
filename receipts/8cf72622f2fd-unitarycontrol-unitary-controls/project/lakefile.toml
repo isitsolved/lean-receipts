@@ -1,0 +1,19 @@
+name = "UnitaryControl"
+version = "1.0.0"
+defaultTargets = ["UnitaryControl"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.0"
+
+[[lean_lib]]
+name = "math"
+globs = ["math.+"]
+
+[[lean_lib]]
+name = "physics"
+globs = ["physics.+"]
+
+[[lean_lib]]
+name = "UnitaryControl"

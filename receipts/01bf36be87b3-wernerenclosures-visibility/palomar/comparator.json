@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "WernerEnclosures",
+  "theorem_names": [
+    "WernerEnclosures.visibility",
+    "WernerEnclosures.certified",
+    "WernerEnclosures.exact_series",
+    "WernerEnclosures.truncation",
+    "WernerEnclosures.endpoint",
+    "WernerEnclosures.povm_upper"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

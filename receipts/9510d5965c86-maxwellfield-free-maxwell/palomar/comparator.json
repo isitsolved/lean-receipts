@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "MaxwellField",
+  "theorem_names": [
+    "MaxwellField.free_maxwell",
+    "MaxwellField.spacelike_commutation",
+    "MaxwellField.free_vacuum",
+    "MaxwellField.hilbert_commutation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AbsoluteSeparability",
+  "theorem_names": [
+    "AbsoluteSeparability.singular_absolute",
+    "AbsoluteSeparability.rank_two_endpoint"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

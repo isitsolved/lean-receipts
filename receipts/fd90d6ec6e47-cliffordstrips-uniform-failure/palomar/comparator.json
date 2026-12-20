@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "CliffordStrips",
+  "theorem_names": [
+    "CliffordStrips.uniform_failure",
+    "CliffordStrips.refutation_every_depth",
+    "CliffordStrips.refutation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

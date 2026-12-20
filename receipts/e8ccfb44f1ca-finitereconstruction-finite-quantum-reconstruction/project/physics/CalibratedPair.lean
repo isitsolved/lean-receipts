@@ -1,0 +1,63 @@
+import math.PairCalibration
+import math.ProbabilityChart
+import math.CalibratedPair
+import physics.PairReadout
+import physics.BinarySubspaces
+
+namespace Theory.CalibratedPair
+noncomputable section
+open Set StateCount Laboratory Reconstruction CompleteReadouts
+open PairTables WeightedReachability Axioms
+open scoped TensorProduct
+
+variable {F : ℕ → StateCount.System} {T : Tomography F} {L : Labs T}
+  (D : Dynamics L) (X : Complete (observed D 2) 2) (J : Joint X X (observed D 4))
+
+local notation "P" => StateCount.System.Space (F 4)
+local notation "B" => StateCount.System.Space (F 2)
+
+variable {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℝ V]
+    {S : Set V} (C : WeightedChart (F 2) S) (cal : UnitOnBase (L.tests 2).weight C)
+
+local notation "one" => AffineMap.const ℝ V (1:ℝ)
+
+include cal in
+/-- Construct the agreement face with its actual test and
+weight. Only the two successive zero sets and restricted tests enter. -/
+theorem pair_face (rem : MeasurementMixtures.Faces (observed D)) (prod : Products D X J.toCoupling) :
+    ∃ M : PairFaceIsBit C (Laboratory.pair L),
+      homog C M.test = X.p 0 := by
+  obtain ⟨e,he⟩ := rule D X C
+  let a := (C.coords (X.x 0)).2
+  have ha := coords_mem D C cal (X.state 0)
+  have yes : e a = 1 := by
+    rw [← homog_unit C e (unit D C cal (X.state 0)),he]
+    simp [X.exact_on]
+  have no : ∃ b ∈ S, e b = 0 := by
+    refine ⟨_,coords_mem D C cal (X.state 1),?_⟩
+    rw [← homog_unit C e (unit D C cal (X.state 1)),he]
+    simp [X.exact_on]
+  have valid (v) (hv : v ∈ S) : 0 ≤ e v ∧ e v ≤ 1 := by
+    obtain ⟨x,hx,eq⟩ := BinarySubspaces.preparation D C cal hv
+    rw [← homog_unit C e eq,he]
+    exact (observed D 2).valid _ (X.test 0) hx
+  have single := BinarySubspaces.single_level_face D C (BinarySubspaces.of_faces _ rem) cal e (by rw [he]; exact X.test 0) no
+  have pure := pure_of_unique e valid ha yes single
+  obtain ⟨Q,j,h15,read⟩ := PairReadout.disagreement (observed D) rem X X J
+  have bit : (observed D 2).states = Apart.base (weight C) :=
+    ProbabilityChart.base_eq (L.tests 2).weight C cal
+  have pair : (observed D 4).states = Apart.base (L.tests 4).weight := rfl
+  let face : ProperFace (F 2) (F 4) := {
+    embed := j
+    faithful := WeightedOmission.faithful bit pair h15
+    effect := Q.p 0 + Q.p 1
+    nonneg := fun y hy => add_nonneg (WeightedOmission.nonnegative pair (Q.test 0) y hy)
+      (WeightedOmission.nonnegative pair (Q.test 1) y hy)
+    face := WeightedOmission.zero_face bit pair h15
+    possible := ⟨Q.x 0,(Q.state 0).1,by simp [Q.exact_on]⟩ }
+  have wt (x : B) : PairTables.total C (Laboratory.pair L) (j x) = (C.coords x).1 := by
+    rw [← total D X J.toCoupling C cal prod]
+    exact LinearMap.congr_fun (WeightedOmission.preserves bit pair h15) x
+  exact ⟨⟨face,e,valid,a,pure,yes,no,wt,mismatch D X J.toCoupling C cal prod e he _ read⟩,he⟩
+end
+end Theory.CalibratedPair

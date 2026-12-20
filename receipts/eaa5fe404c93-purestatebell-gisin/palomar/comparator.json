@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PureStateBell",
+  "theorem_names": [
+    "PureStateBell.gisin",
+    "PureStateBell.manyCopyNonlocality_pure",
+    "PureStateBell.manyCopyNonlocality_of_mixed"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
