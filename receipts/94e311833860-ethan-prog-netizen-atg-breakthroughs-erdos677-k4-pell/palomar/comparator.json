@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ATGBreakthroughs",
+  "theorem_names": [
+    "ATGBreakthroughs.Path14.erdos677_k4_pell_descent_exact",
+    "ATGBreakthroughs.Path14.erdos677_k4_atg_placed_tensor_width",
+    "ATGBreakthroughs.Path14.erdos677_k4_complete_classification",
+    "ATGBreakthroughs.Path14.erdos677_k4_unconditional",
+    "ATGBreakthroughs.Path14.erdos677_rough_smooth_exact_invariance",
+    "ATGBreakthroughs.Path14.erdos677_atg_placed_tensor_smooth_rough_comparison",
+    "ATGBreakthroughs.Path14.erdos677_atg_vandermonde_two_block_log_bound",
+    "ATGBreakthroughs.Path14.erdos677_atg_adelic_matrix_block_comparison",
+    "ATGBreakthroughs.Path14.monic_poly_exact_dth_root_decomp",
+    "ATGBreakthroughs.Path14.blockPolyQ_dth_root_remainder_ne_zero",
+    "ATGBreakthroughs.Path14.runge_dth_power_ratio_effective_finite",
+    "ATGBreakthroughs.Path14.erdos677_k9_ratio_1_8_no_solutions",
+    "ATGBreakthroughs.Path14.runge_cross_length_even_l2_effective_finite",
+    "ATGBreakthroughs.Path14.poly_erdos_woods_degree_sandwich",
+    "ATGBreakthroughs.Path14.poly_erdos_woods_equal_deg_forces_equal_len",
+    "ATGBreakthroughs.Path14.poly_erdos_woods_linear_complete_classification"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

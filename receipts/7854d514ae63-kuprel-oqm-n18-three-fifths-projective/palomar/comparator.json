@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "N18.Coupled.Result",
+  "theorem_names": [
+    "N18.three_fifths_projective",
+    "N18.three_fifths",
+    "N18.question_iff_below_three_fifths",
+    "N18.not_question_iff_three_fifths_witness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

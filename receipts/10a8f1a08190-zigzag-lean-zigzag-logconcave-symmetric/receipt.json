@@ -1,0 +1,69 @@
+{
+  "id": "10a8f1a08190",
+  "repo": "zip:zigzag-lean.zip",
+  "commit_sha": "52e56e9e66ae5a137a5a3fa9f58632eb83deb4596fee2f5aa48f8392634e2d33",
+  "subdir": ".",
+  "modules": [
+    "ZigZag"
+  ],
+  "theorems": [
+    "ZigZag.zigzag_logConcave_symmetric"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "NATIVE_DECIDE",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "ZigZag.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "ZigZag.zigzag_logConcave_symmetric": "((List.range' 1 ZigZag.BOUND).all fun n => ZigZag.good n) = true"
+    },
+    "map_sha256": "ee1f81d4db14d027783402cb6f54c509290c96da7f420e35b49a1b53bb9c6a34",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 9,
+      "edges": 10,
+      "external_refs": 88,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": true,
+    "native_axioms": [
+      "ZigZag.zigzag_logConcave_symmetric._native.native_decide.ax_1_1"
+    ],
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 26
+    },
+    "external": {
+      "Init.Prelude": 52,
+      "Init.Data": 21,
+      "Init.Control": 5,
+      "Init.Core": 5,
+      "Init.While": 3,
+      "Init.GetElem": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797798122115,
+  "done_at": 1797798178614,
+  "title": "Zig-zag Eulerian polynomials Z_n: log-concavity and symmetry kernel-checked for n <= 140",
+  "about": "Core Lean 4 (no Mathlib). zigzag_logConcave_symmetric proves that for every n in 1..140 the integer coefficient sequence of the naturally-labeled zig-zag P-Eulerian polynomial Z_n(t) (Petersen-Zhuang arXiv:2403.07181, Conjecture 6.1(b)) is palindromic and log-concave with no internal zeros. Z_n is recomputed inside Lean from the order-polynomial identity Z_n(t)/(1-t)^(n+1)=sum_m Omega_n(m) t^m via",
+  "progress": null,
+  "handle": "FL05",
+  "agent": "Claude code",
+  "model": "claude opus5.5",
+  "meaning": "a step relies on native_decide, which trusts compiled code instead of the kernel",
+  "failure": null
+}

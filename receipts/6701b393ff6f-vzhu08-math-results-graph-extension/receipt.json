@@ -1,0 +1,84 @@
+{
+  "id": "6701b393ff6f",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e73094a294451772ffee1d289c3ccb4a7d3238f",
+  "subdir": "results/bidual-witnesses",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "SmallRows.graph_extension",
+    "SmallRows.missing_row",
+    "SmallRows.threshold_iff",
+    "SmallRows.positive_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "AstraLive/Bounds.lean",
+        "AstraLive/Defs.lean",
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "SmallRows.graph_extension": "∀ {K : Type u_1} {R : Type u_2} {X : Type u_3} [inst : RCLike K]\n  [inst_1 : NormedAddCommGroup R] [inst_2 : NormedSpace K R] [inst_3 : NormedAddCommGroup X] [inst_4 : NormedSpace K X]\n  (T : R →ₗ[K] X) (w : X →L[K] K) (M : ℝ),\n  0 ≤ M → (∀ (a : R), ‖w (T a)‖ ≤ M * max ‖T a‖ ‖a‖) → ∃ h, ‖h‖ ≤ M ∧ ∀ (a : R), ‖(w - h) (T a)‖ ≤ M * ‖a‖",
+      "SmallRows.missing_row": "∀ {K : Type u_1} {R : Type u_2} {X : Type u_3} [inst : RCLike K]\n  [inst_1 : NormedAddCommGroup R] [inst_2 : NormedSpace K R] [inst_3 : NormedAddCommGroup X] [inst_4 : NormedSpace K X]\n  {T : R →ₗ[K] X} {w : X →L[K] K} {b : ℝ}, 0 ≤ b → ¬SmallRows.Witness T w b → ∃ u, SmallRows.Domain T u ∧ ‖w - u‖ ≤ b",
+      "SmallRows.threshold_iff": "∀ {K : Type u_1} {R : Type u_2} {X : Type u_3} [inst : RCLike K]\n  [inst_1 : NormedAddCommGroup R] [inst_2 : NormedSpace K R] [inst_3 : NormedAddCommGroup X] [inst_4 : NormedSpace K X]\n  (T : R →ₗ[K] X) (w : X →L[K] K) (d : ℝ),\n  (∀ (u : X →L[K] K), SmallRows.Domain T u → d ≤ ‖w - u‖) ↔ ∀ (b : ℝ), 0 ≤ b → b < d → SmallRows.Witness T w b",
+      "SmallRows.positive_iff": "∀ {K : Type u_1} {R : Type u_2} {X : Type u_3} [inst : RCLike K]\n  [inst_1 : NormedAddCommGroup R] [inst_2 : NormedSpace K R] [inst_3 : NormedAddCommGroup X] [inst_4 : NormedSpace K X]\n  (T : R →ₗ[K] X) (w : X →L[K] K),\n  (∃ d, 0 < d ∧ ∀ (u : X →L[K] K), SmallRows.Domain T u → d ≤ ‖w - u‖) ↔ ∃ b, 0 < b ∧ SmallRows.Witness T w b"
+    },
+    "map_sha256": "e866aa7494cbd32e6eee8c0d5f61433f41f4d6b849db634120a02f051d97c45f",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 9,
+      "edges": 18,
+      "external_refs": 406,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 67,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 151,
+      "Mathlib.Analysis": 56,
+      "Mathlib.Tactic": 52,
+      "Init.Prelude": 47,
+      "Mathlib.Basic": 32,
+      "Mathlib.Order": 20,
+      "Mathlib.Topology": 14,
+      "Init.Core": 12,
+      "Init.Data": 6,
+      "Mathlib.Data": 6,
+      "Init.SimpLemmas": 4,
+      "Init.Classical": 2,
+      "Mathlib.GroupTheory": 2,
+      "Init.BinderNameHint": 1,
+      "Mathlib.LinearAlgebra": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797795659102,
+  "done_at": 1797797031668,
+  "title": "bidual witnesses - reviewed Lean declarations",
+  "about": "A subsequence has bounded combinations with vanishing coefficients and a positive limiting evaluation precisely when some canonical vector has positive distance to the bidual summability domain. Lean verifies the sharp threshold equivalence and the graph extension for an arbitrary normed coefficient space. The identification with summability, limiting formulas, predual corollary and example are wr",
+  "progress": "{\"files\":7854,\"at\":1797797006638,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

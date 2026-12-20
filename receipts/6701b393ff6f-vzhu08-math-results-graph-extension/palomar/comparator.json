@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Solution",
+  "theorem_names": [
+    "SmallRows.graph_extension",
+    "SmallRows.missing_row",
+    "SmallRows.threshold_iff",
+    "SmallRows.positive_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

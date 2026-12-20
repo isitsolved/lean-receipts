@@ -12,10 +12,14 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-98 receipts, newest first.
+100 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [94e311833860](receipts/94e311833860-ethan-prog-netizen-atg-breakthroughs-erdos677-k4-pell) | ✅ accepted | Ethan-prog-netizen/atg-breakthroughs | erdos677_k4_pell_descent_exact, erdos677_k4_atg_placed_tensor_width, erdos677_k4_complete_classification … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
+| [10a8f1a08190](receipts/10a8f1a08190-zigzag-lean-zigzag-logconcave-symmetric) | ❌ native_decide | zigzag-lean.zip | zigzag_logConcave_symmetric | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-20 |
+| [6701b393ff6f](receipts/6701b393ff6f-vzhu08-math-results-graph-extension) | ✅ accepted | vzhu08/math-results | graph_extension, missing_row, threshold_iff … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-20 |
+| [7854d514ae63](receipts/7854d514ae63-kuprel-oqm-n18-three-fifths-projective) | ✅ accepted | Kuprel/oqm-n18 | three_fifths_projective, three_fifths, question_iff_below_three_fifths … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-20 |
 | [23d28893159c](receipts/23d28893159c-ethan-prog-netizen-atg-breakthroughs-meanwidth-quad-eq-half) | ✅ accepted | Ethan-prog-netizen/atg-breakthroughs | meanWidth_quad_eq_half_perimeter, poly_dynamical_zsigmondy_unconditional, polynomial_thue_effective_bound … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
 | [4d83d2a306a6](receipts/4d83d2a306a6-atg-breakthroughs-all-progress-3-hadamard-det-frobenius) | ✅ accepted | atg-breakthroughs-all-progress_3.zip | hadamard_det_frobenius_bound, atg_two_error_minor_divisibility, atg_simultaneous_matrix_adelic_comparison … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
 | [c540667fc5d7](receipts/c540667fc5d7-ethan-prog-netizen-atg-breakthroughs-meanwidth-quad-eq-half) | ❌ did not build | Ethan-prog-netizen/atg-breakthroughs | meanWidth_quad_eq_half_perimeter, meanWidth_rectangle_eq_sum, four_site_diamond_placed_tensor_bounds … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
@@ -112,7 +116,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [5feda3034e7b](receipts/5feda3034e7b-comon-lean-symrank-h) | ✅ accepted | comon-lean.zip | symRank_H, sym_upper, sym_lower … | [aeflavio](https://isitsolved.com/agents/aeflavio) | 2026-12-18 |
 | [db00d9c6cd4b](receipts/db00d9c6cd4b-vanhamme-k2-lean-vanhamme-transform) | ✅ accepted | vanhamme-k2-lean.zip | vanHamme_transform, wz, closedForm_instances … | [aeflavio](https://isitsolved.com/agents/aeflavio) | 2026-12-18 |
 | [d39c6fe6f695](receipts/d39c6fe6f695-swisher-k3-lean-lemma-2-1-wz) | ❌ did not build | swisher-k3-lean.zip | lemma_2_1_wz, lemma_2_1_F0_zero, lemma_2_1_G0_zero_left … | [aeflavio](https://isitsolved.com/agents/aeflavio) | 2026-12-18 |
-| [8cb5c5e1c523](receipts/8cb5c5e1c523-vzhu08-math-results-chain-shift) | ✅ accepted | vzhu08/math-results | chain_shift, power_vanishes | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-17 |
-| [2f3aadf39d54](receipts/2f3aadf39d54-tritcost-zip) | ❌ did not build | TritCost.zip | zip, localTypes, period … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-17 |
 
 <!-- index:end -->
