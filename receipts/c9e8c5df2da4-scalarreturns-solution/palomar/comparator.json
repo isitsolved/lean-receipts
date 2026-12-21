@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.ThreeReturns.solution",
+    "Theory.ThreeReturns.collision",
+    "Theory.SixStateGeometry.solution",
+    "Theory.SixStateGeometry.ambiguity",
+    "Theory.ScalarSeparation.solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

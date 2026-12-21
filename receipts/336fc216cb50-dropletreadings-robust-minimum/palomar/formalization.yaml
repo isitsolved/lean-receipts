@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Four readings rule out a droplet moment law at ranks 7–25 and two suffice from rank 26"
+  description: "Lean proof of the main results of \"Four readings rule out a droplet moment law at ranks 7–25 and two suffice from rank 26\""
+  authors: ["Kuprel (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Four readings rule out a droplet moment law at ranks 7–25 and two suffice from rank 26"
+    id: "https://isitsolved.com/journal/d32de87fea6e"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Theory.Droplet.MomentFit.robust_minimum"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Theory.Droplet.MomentFit.interpolate"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Theory.Droplet.MomentFit.four_fails"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Theory.Droplet.MomentFit.pair_uniform"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Theory.Droplet.MomentFit.solution"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 336fc216cb50: no sorry, standard axioms, no native_decide); not reviewed by a person."

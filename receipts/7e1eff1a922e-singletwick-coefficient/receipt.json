@@ -1,0 +1,80 @@
+{
+  "id": "7e1eff1a922e",
+  "repo": "zip:SingletWick.zip",
+  "commit_sha": "40f47f980b3758e52253f2f7ea84da852cbdc055f9a03bf63ca0fe6416a2039a",
+  "subdir": ".",
+  "modules": [
+    "Theory",
+    "SingletWick"
+  ],
+  "theorems": [
+    "Theory.SingletFour.coefficient",
+    "Theory.SingletFour.solution"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "SingletWick.lean",
+        "Theory.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.SingletFour.coefficient": "∀ {D : ℕ},\n  0 < D →\n    ∀ (G : UnsolvedTargets.SingletProbe.Propagator),\n      UnsolvedTargets.SingletProbe.wick D G - UnsolvedTargets.SingletProbe.free G =\n        4 / ↑D * UnsolvedTargets.SingletProbe.cross G",
+      "Theory.SingletFour.solution": "UnsolvedTargets.singletFourPoint"
+    },
+    "map_sha256": "0eb6518249f96aefcb4230e23a7f1717ad7e55f572c06446d027d569c2463d04",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 21,
+      "edges": 66,
+      "external_refs": 489,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 118,
+      "build_s": 42
+    },
+    "external": {
+      "Mathlib.Algebra": 145,
+      "Mathlib.Tactic": 103,
+      "Init.Prelude": 70,
+      "Mathlib.Data": 50,
+      "Init.Data": 28,
+      "Init.Grind": 24,
+      "Init.Omega": 24,
+      "Init.Core": 10,
+      "Mathlib.Order": 10,
+      "Init.SimpLemmas": 7,
+      "Mathlib.Analysis": 7,
+      "Mathlib.Logic": 6,
+      "Batteries.Logic": 2,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797884635155,
+  "done_at": 1797885194163,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8713,\"at\":1797885142148,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

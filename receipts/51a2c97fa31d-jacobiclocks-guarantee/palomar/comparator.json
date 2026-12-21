@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.JacobiBounds.guarantee",
+    "Theory.JacobiBounds.altered_report",
+    "Theory.JacobiBounds.impossible",
+    "Theory.JacobiBounds.solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

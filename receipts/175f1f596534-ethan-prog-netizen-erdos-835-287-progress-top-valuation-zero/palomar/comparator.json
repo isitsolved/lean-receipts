@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ErdosProgress.Erdos287",
+  "theorem_names": [
+    "ErdosProgress.Erdos287.top_valuation_zero_sum",
+    "ErdosProgress.Erdos287.forbidden_depth1",
+    "ErdosProgress.Erdos287.forbidden_depth2",
+    "ErdosProgress.Erdos287.forbidden_depth6",
+    "ErdosProgress.Erdos287.forbidden_depth10",
+    "ErdosProgress.Erdos287.harmonic_stretch_543_200",
+    "ErdosProgress.Erdos287.forbidden_consecutive_pair_excludes",
+    "ErdosProgress.Erdos287.pocklington_prime",
+    "ErdosProgress.Erdos287.certified_link_excludes",
+    "ErdosProgress.Erdos287.certified_chain_excludes"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

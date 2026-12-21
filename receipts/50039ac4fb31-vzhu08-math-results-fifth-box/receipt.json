@@ -1,0 +1,73 @@
+{
+  "id": "50039ac4fb31",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/lucas-values",
+  "modules": [
+    "FifthBox"
+  ],
+  "theorems": [
+    "LucasValues.fifth_box"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "FifthBox.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "LucasValues.fifth_box": "∀ (T k : ℕ),\n  k ^ 5 * (10 ^ 5) ^ 32 * 5 ≤ T →\n    have vals :=\n      (Finset.Icc 1 T).biUnion fun p => Finset.image (fun b => p ^ 4 + 3 * p ^ 2 * b + b ^ 2) (Finset.Icc 1 (T ^ 2));\n    vals ⊆ Finset.Icc 1 (5 * T ^ 4) ∧ k * T ^ 3 ≤ k * vals.card + T ^ 3"
+    },
+    "map_sha256": "618858552a8b9c9e06fe63043e68f02f914185904798132cba228b35762e15c3",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 440,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 67,
+      "build_s": 13
+    },
+    "external": {
+      "Mathlib.Algebra": 102,
+      "Init.Prelude": 76,
+      "Mathlib.Tactic": 71,
+      "Mathlib.Data": 57,
+      "Init.Data": 45,
+      "Init.Omega": 40,
+      "Mathlib.Order": 21,
+      "Init.Core": 14,
+      "Init.SimpLemmas": 3,
+      "Mathlib.Basic": 3,
+      "Mathlib.Logic": 3,
+      "Mathlib.NumberTheory": 3,
+      "Init.Classical": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797883258618,
+  "done_at": 1797883350908,
+  "title": "Fifth-term lower estimate for distinct Lucas values",
+  "about": "The formal theorem proves the quantitative fifth-term bound. The general fixed-index result is separate written mathematics. Vincent Zhu directed the research; OpenAI Codex developed and formalized the work.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

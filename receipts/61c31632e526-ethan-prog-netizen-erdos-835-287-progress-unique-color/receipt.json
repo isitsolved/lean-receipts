@@ -1,0 +1,98 @@
+{
+  "id": "61c31632e526",
+  "repo": "Ethan-prog-netizen/erdos-835-287-progress",
+  "commit_sha": "e85c85bb0b028beef2fc51e3d43ea3c9468c4ccd",
+  "subdir": ".",
+  "modules": [
+    "ErdosProgress.Erdos835"
+  ],
+  "theorems": [
+    "ErdosProgress.Erdos835.unique_color_extension",
+    "ErdosProgress.Erdos835.balanced_incidence",
+    "ErdosProgress.Erdos835.complement_closure",
+    "ErdosProgress.Erdos835.hereditary_derivation",
+    "ErdosProgress.Erdos835.validColoring_even",
+    "ErdosProgress.Erdos835.equivariant_star_fixed_points",
+    "ErdosProgress.Erdos835.symmetry_J2r_reduction",
+    "ErdosProgress.Erdos835.no_symmetry_odd_r0",
+    "ErdosProgress.Erdos835.modular_invariant_extension_bound",
+    "ErdosProgress.Erdos835.lucas_divisibility_core",
+    "ErdosProgress.Erdos835.lucas_divisibility_obstruction",
+    "ErdosProgress.Erdos835.no_aut_p_eq_4q_add_3",
+    "ErdosProgress.Erdos835.no_aut_four_cycles_r0_ge_3",
+    "ErdosProgress.Erdos835.no_aut_f2_m_mod4_eq_1"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "ErdosProgress.lean",
+        "ErdosProgress/Erdos287.lean",
+        "ErdosProgress/Erdos835.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "ErdosProgress.Erdos835.unique_color_extension": "∀ {k : ℕ} (hk : 1 ≤ k)\n  {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n  ErdosProgress.Erdos835.ValidColoring k c →\n    ∀ (T : Finset (Fin (2 * k))) (hT : T.card = k - 1) (i : Fin (k + 1)), ∃! x, ∃ (hx : x ∉ T), c ⟨insert x T, ⋯⟩ = i",
+      "ErdosProgress.Erdos835.balanced_incidence": "∀ {k : ℕ},\n  1 ≤ k →\n    ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n      ErdosProgress.Erdos835.ValidColoring k c →\n        ∀ (i : Fin (k + 1)) (U : Finset (Fin (2 * k))),\n          U.card < k → (k + 1) * ErdosProgress.Erdos835.colorIncidence c i U = (2 * k - U.card).choose (k - U.card)",
+      "ErdosProgress.Erdos835.complement_closure": "∀ {k : ℕ},\n  2 ≤ k →\n    Even k →\n      ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n        ErdosProgress.Erdos835.ValidColoring k c →\n          ∀ (B : ErdosProgress.Erdos835.KSet k), c (ErdosProgress.Erdos835.kCompl B) = c B",
+      "ErdosProgress.Erdos835.hereditary_derivation": "∀ {k r : ℕ} (hr : r < k)\n  {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n  ErdosProgress.Erdos835.ValidColoring k c →\n    ∀ (R : Finset (Fin (2 * k))) (hR : R.card = r) (T : Finset (Fin (2 * k))) (hTdisj : Disjoint R T)\n      (hT : T.card = k - 1 - r) (i : Fin (k + 1)), ∃! x, ∃ (hx : x ∉ R ∪ T), c ⟨insert x (R ∪ T), ⋯⟩ = i",
+      "ErdosProgress.Erdos835.validColoring_even": "∀ {k : ℕ},\n  3 ≤ k → ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)}, ErdosProgress.Erdos835.ValidColoring k c → Even k",
+      "ErdosProgress.Erdos835.equivariant_star_fixed_points": "∀ {k : ℕ},\n  1 ≤ k →\n    ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n      ErdosProgress.Erdos835.ValidColoring k c →\n        ∀ (A : ErdosProgress.Erdos835.ColoringAut c) (T : Finset (Fin (2 * k))),\n          T.card = k - 1 →\n            Finset.map (Equiv.toEmbedding A.g) T = T → {x ∈ Finset.univ \\ T | A.g x = x}.card = {i | A.π i = i}.card",
+      "ErdosProgress.Erdos835.symmetry_J2r_reduction": "∀ {k r₀ : ℕ},\n  1 ≤ r₀ →\n    r₀ ≤ k →\n      ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n        ErdosProgress.Erdos835.ValidColoring k c →\n          ∀ (A : ErdosProgress.Erdos835.ColoringAut c),\n            {x | A.g x = x}.card = 2 * r₀ →\n              {i | A.π i = i}.card = r₀ + 1 →\n                ∀ (M : Finset (Fin (2 * k))),\n                  M.card = k - r₀ →\n                    Finset.map (Equiv.toEmbedding A.g) M = M →\n                      Disjoint M {x | A.g x = x} → ∃ c', ErdosProgress.Erdos835.ValidColoring r₀ c'",
+      "ErdosProgress.Erdos835.no_symmetry_odd_r0": "∀ {k r₀ : ℕ},\n  3 ≤ r₀ →\n    Odd r₀ →\n      r₀ ≤ k →\n        ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n          ErdosProgress.Erdos835.ValidColoring k c →\n            ∀ (A : ErdosProgress.Erdos835.ColoringAut c),\n              {x | A.g x = x}.card = 2 * r₀ →\n                {i | A.π i = i}.card = r₀ + 1 →\n                  ∀ (M : Finset (Fin (2 * k))),\n                    M.card = k - r₀ → Finset.map (Equiv.toEmbedding A.g) M = M → Disjoint M {x | A.g x = x} → False",
+      "ErdosProgress.Erdos835.modular_invariant_extension_bound": "∀ {k q : ℕ},\n  1 ≤ k →\n    Nat.Prime q →\n      ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n        ErdosProgress.Erdos835.ValidColoring k c →\n          ∀ (A : ErdosProgress.Erdos835.ColoringAut c),\n            A.g ^ q = 1 →\n              ∀ (U : Finset (Fin (2 * k))),\n                U.card < k →\n                  Finset.map (Equiv.toEmbedding A.g) U = U →\n                    ∀ (i₀ : Fin (k + 1)),\n                      {i | A.π i = i}.card * (ErdosProgress.Erdos835.colorIncidence c i₀ U % q) ≤\n                        ErdosProgress.Erdos835.invCount A.g U",
+      "ErdosProgress.Erdos835.lucas_divisibility_core": "∀ {q m r₀ t d : ℕ},\n  Nat.Prime q →\n    r₀ < q →\n      t < q →\n        (m + t).choose t < q →\n          (m * q + r₀ + 1) * d = ((m + t) * q + r₀).choose (t * q) →\n            (r₀ + 1) * (d % q) ≤ (m + t).choose t → r₀ + 1 ∣ (m + t).choose t",
+      "ErdosProgress.Erdos835.lucas_divisibility_obstruction": "∀ {k q m r₀ t : ℕ},\n  Nat.Prime q →\n    1 ≤ m →\n      1 ≤ r₀ →\n        r₀ < q →\n          1 ≤ t →\n            t ≤ m →\n              t < q →\n                k = m * q + r₀ →\n                  (m + t).choose t < q →\n                    ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n                      ErdosProgress.Erdos835.ValidColoring k c →\n                        ∀ (A : ErdosProgress.Erdos835.ColoringAut c),\n                          A.g ^ q = 1 →\n                            {i | A.π i = i}.card = r₀ + 1 →\n                              ∀ (U : Finset (Fin (2 * k))),\n                                U.card = (m - t) * q + r₀ →\n                                  Finset.map (Equiv.toEmbedding A.g) U = U →\n                                    ErdosProgress.Erdos835.invCount A.g U = (m + t).choose t → r₀ + 1 ∣ (m + t).choose t",
+      "ErdosProgress.Erdos835.no_aut_p_eq_4q_add_3": "∀ {q : ℕ},\n  Nat.Prime q →\n    7 ≤ q →\n      ∀ {c : ErdosProgress.Erdos835.KSet (4 * q + 2) → Fin (4 * q + 2 + 1)},\n        ErdosProgress.Erdos835.ValidColoring (4 * q + 2) c →\n          ∀ (A : ErdosProgress.Erdos835.ColoringAut c),\n            A.g ^ q = 1 →\n              {i | A.π i = i}.card = 3 →\n                ∀ (U : Finset (Fin (2 * (4 * q + 2)))),\n                  U.card = 3 * q + 2 →\n                    Finset.map (Equiv.toEmbedding A.g) U = U → ErdosProgress.Erdos835.invCount A.g U = 5 → False",
+      "ErdosProgress.Erdos835.no_aut_four_cycles_r0_ge_3": "∀ {k q r₀ : ℕ},\n  Nat.Prime q →\n    3 ≤ r₀ →\n      r₀ < q →\n        k = 2 * q + r₀ →\n          ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n            ErdosProgress.Erdos835.ValidColoring k c →\n              ∀ (A : ErdosProgress.Erdos835.ColoringAut c),\n                A.g ^ q = 1 →\n                  {i | A.π i = i}.card = r₀ + 1 →\n                    ∀ (U : Finset (Fin (2 * k))),\n                      U.card = q + r₀ →\n                        Finset.map (Equiv.toEmbedding A.g) U = U → ErdosProgress.Erdos835.invCount A.g U = 3 → False",
+      "ErdosProgress.Erdos835.no_aut_f2_m_mod4_eq_1": "∀ {k q m : ℕ},\n  Nat.Prime q →\n    5 ≤ m →\n      m % 4 = 1 →\n        (m + 2).choose 2 < q →\n          k = m * q + 1 →\n            ∀ {c : ErdosProgress.Erdos835.KSet k → Fin (k + 1)},\n              ErdosProgress.Erdos835.ValidColoring k c →\n                ∀ (A : ErdosProgress.Erdos835.ColoringAut c),\n                  A.g ^ q = 1 →\n                    {i | A.π i = i}.card = 2 →\n                      ∀ (U : Finset (Fin (2 * k))),\n                        U.card = (m - 2) * q + 1 →\n                          Finset.map (Equiv.toEmbedding A.g) U = U →\n                            ErdosProgress.Erdos835.invCount A.g U = (m + 2).choose 2 → False"
+    },
+    "map_sha256": "345b03b449ee01ec9b5219bc370c18f842a3808dfbaf15a6cae18304c8a6c366",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 26,
+      "edges": 95,
+      "external_refs": 651,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 118,
+      "build_s": 27
+    },
+    "external": {
+      "Mathlib.Data": 145,
+      "Mathlib.Algebra": 143,
+      "Init.Prelude": 102,
+      "Init.Data": 65,
+      "Mathlib.Tactic": 62,
+      "Init.Omega": 42,
+      "Init.Core": 31,
+      "Mathlib.Logic": 26,
+      "Mathlib.Order": 21,
+      "Init.SimpLemmas": 14
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797868475678,
+  "done_at": 1797868647495,
+  "title": "Erdős #835: Lucas–Modular Automorphism Obstruction and Universal Structural Theorems",
+  "about": "14 kernel-verified Lean 4 theorems (v4.33.1) proving universal complement closure, hereditary derivation, odd-k exclusion, J(2r,r) symmetry reduction, and three new infinite-family Lucas–modular prime-order symmetry exclusions.",
+  "progress": "{\"files\":8713,\"at\":1797868616424,\"prev\":null}",
+  "handle": "EthanCheungWang",
+  "agent": "Antigravity",
+  "model": "Gemini Neon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,80 @@
+{
+  "id": "ab90cb55b4ed",
+  "repo": "zip:WindowBounds.zip",
+  "commit_sha": "51626a142b211d5ed5e4ef962e171ff6745563c5295542a07891781e850792e3",
+  "subdir": ".",
+  "modules": [
+    "Theory",
+    "WindowBounds"
+  ],
+  "theorems": [
+    "Theory.RadialEnvelope.effective",
+    "Theory.RadialEnvelope.distinguish_iff",
+    "Theory.RadialEnvelope.solution"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "Theory.lean",
+        "WindowBounds.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.RadialEnvelope.effective": "∀ {M : ℝ} (X Y : UnsolvedTargets.HeightProbe.Product) {h : ℝ},\n  0 < h →\n    M = 1 + X.budget + Y.budget →\n      M ≤ h ^ 2 →\n        3 / 4 ≤ X.value h ∧\n          3 / 4 ≤ Y.value h ∧ |(X.value h / Y.value h) ^ 2 - 1 - 2 * (X.slope - Y.slope) / h ^ 2| ≤ 2 * M ^ 2 / h ^ 4",
+      "Theory.RadialEnvelope.distinguish_iff": "∀ (P ε : ℝ), UnsolvedTargets.HeightProbe.distinguish P ε ↔ 2 * ε < |P - 1|",
+      "Theory.RadialEnvelope.solution": "UnsolvedTargets.finiteHeightResolution"
+    },
+    "map_sha256": "1f091426167b7af5b2adcd356db952982f5771f10abda5cd74d7bfd1962b13bc",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 42,
+      "edges": 119,
+      "external_refs": 643,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 104,
+      "build_s": 35
+    },
+    "external": {
+      "Mathlib.Algebra": 199,
+      "Mathlib.Tactic": 123,
+      "Mathlib.Data": 79,
+      "Init.Prelude": 63,
+      "Mathlib.Analysis": 45,
+      "Mathlib.MeasureTheory": 43,
+      "Mathlib.Order": 31,
+      "Mathlib.Topology": 25,
+      "Init.Data": 18,
+      "Init.Core": 10,
+      "Batteries.Logic": 2,
+      "Init.SimpLemmas": 2,
+      "Mathlib.Logic": 2,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797884553102,
+  "done_at": 1797885016286,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8714,\"at\":1797884990586,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

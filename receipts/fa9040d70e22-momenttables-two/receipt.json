@@ -1,0 +1,83 @@
+{
+  "id": "fa9040d70e22",
+  "repo": "zip:MomentTables.zip",
+  "commit_sha": "da2c22dab292bf501a052675f2b83e18e4d307c276d79e7b18beb03215a055ae",
+  "subdir": ".",
+  "modules": [
+    "Theory",
+    "MomentTables"
+  ],
+  "theorems": [
+    "Theory.MomentApproximation.two",
+    "Theory.MomentApproximation.combine",
+    "Theory.MomentApproximation.finite_prefix",
+    "Theory.MomentApproximation.three_fifths"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "MomentTables.lean",
+        "Theory.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.MomentApproximation.two": "∀ {ι : Type u_1} [inst : LinearOrder ι] [inst_1 : Fintype ι] [Nonempty ι]\n  {s M : ι → ℝ},\n  StrictMono s →\n    (∀ (i : ι), 0 < M i) →\n      (Theory.MomentApproximation.OrderedSlopes s fun i => Real.log (M i)) →\n        ∃ a x,\n          (∀ (i : ι), 0 ≤ a i) ∧\n            (∀ (i : ι), 0 < x i) ∧ ∀ (j : ι), M j < ∑ i, a i * x i ^ s j ∧ ∑ i, a i * x i ^ s j < 2 * M j",
+      "Theory.MomentApproximation.combine": "∀ {ι : Type u_1} [inst : LinearOrder ι] [inst_1 : Fintype ι] [Nonempty ι]\n  {K : ι → ι → ℝ},\n  Theory.MomentApproximation.Peaks K →\n    ∃ w, (∀ (i : ι), 0 ≤ w i) ∧ ∀ (j : ι), 1 < ∑ i, w i * K i j ∧ ∑ i, w i * K i j < 2",
+      "Theory.MomentApproximation.finite_prefix": "∀ {M : ℕ → ℝ},\n  (∀ (i : ℕ), 0 < M i) →\n    Theory.SymmetricMoments.Adjacent M →\n      ∀ (m : ℕ),\n        ∃ a x,\n          (∀ (i : Fin (m + 1)), 0 ≤ a i) ∧\n            (∀ (i : Fin (m + 1)), 0 < x i) ∧ ∀ j ≤ m, M j < ∑ i, a i * x i ^ j ∧ ∑ i, a i * x i ^ j < 2 * M j",
+      "Theory.MomentApproximation.three_fifths": "∀ {A B C D g : ℝ},\n  0 < A →\n    0 < B →\n      0 < g →\n        A < C →\n          C < 2 * A →\n            B < D →\n              D < 2 * B →\n                (1 - 3 / 5) * (g * (A / B)) < 4 / 5 * g * (C / D) ∧ 4 / 5 * g * (C / D) < (1 + 3 / 5) * (g * (A / B))"
+    },
+    "map_sha256": "8601b3ec8fc78ecadbaca583fb934346a6fe6c70eecc632df4213b53f5d3f7eb",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 34,
+      "edges": 57,
+      "external_refs": 631,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 106,
+      "build_s": 35
+    },
+    "external": {
+      "Mathlib.Algebra": 199,
+      "Mathlib.Data": 108,
+      "Mathlib.Tactic": 94,
+      "Init.Prelude": 79,
+      "Mathlib.Order": 48,
+      "Mathlib.Topology": 28,
+      "Mathlib.Analysis": 24,
+      "Init.Core": 18,
+      "Init.Data": 14,
+      "Init.SimpLemmas": 7,
+      "Mathlib.RingTheory": 5,
+      "Init.Classical": 3,
+      "Mathlib.GroupTheory": 2,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797884461198,
+  "done_at": 1797884867378,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8714,\"at\":1797884840588,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,86 @@
+{
+  "id": "c9e8c5df2da4",
+  "repo": "zip:ScalarReturns.zip",
+  "commit_sha": "c978dba0429ea396afb7c7c696924fab228eaf81a9fc2186dc8dc5bb9c2c9d3d",
+  "subdir": ".",
+  "modules": [
+    "Theory",
+    "ScalarReturns"
+  ],
+  "theorems": [
+    "Theory.ThreeReturns.solution",
+    "Theory.ThreeReturns.collision",
+    "Theory.SixStateGeometry.solution",
+    "Theory.SixStateGeometry.ambiguity",
+    "Theory.ScalarSeparation.solution"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "ScalarReturns.lean",
+        "Theory.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.ThreeReturns.solution": "UnsolvedTargets.threeReturnClock",
+      "Theory.ThreeReturns.collision": "Theory.ThreeReturns.first.read 1 = 1 / 256 ∧\n  Theory.ThreeReturns.second.read 1 = 1 / 256 ∧\n    Theory.ThreeReturns.first.read 2 = 1 / 6561 ∧\n      Theory.ThreeReturns.second.read 2 = 1 / 6561 ∧\n        Theory.ThreeReturns.first.read 3 = (3 / 28) ^ 4 ∧ Theory.ThreeReturns.second.read 3 = 1 / 256",
+      "Theory.SixStateGeometry.solution": "UnsolvedTargets.sixStateGeometry",
+      "Theory.SixStateGeometry.ambiguity": "∃ a b,\n  a.table = b.table ∧\n    a.d = 2 ∧ b.d = 4 ∧ ∀ (i j : Fin 5), i ≠ j → a.distance i j = Real.arcosh 7 ∧ b.distance i j = Real.arcosh 3",
+      "Theory.ScalarSeparation.solution": "UnsolvedTargets.scalarResolution"
+    },
+    "map_sha256": "e9be466155db2c2e5f3b9e21e388294f9b989f39b17b9c4c9880cf7f576676a1",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 91,
+      "edges": 272,
+      "external_refs": 1082,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 96,
+      "build_s": 35
+    },
+    "external": {
+      "Mathlib.Algebra": 314,
+      "Mathlib.Analysis": 178,
+      "Mathlib.Tactic": 160,
+      "Mathlib.Data": 105,
+      "Init.Prelude": 102,
+      "Mathlib.Order": 61,
+      "Init.Data": 38,
+      "Init.Omega": 31,
+      "Mathlib.Topology": 26,
+      "Mathlib.LinearAlgebra": 22,
+      "Init.Core": 20,
+      "Init.SimpLemmas": 8,
+      "Mathlib.RingTheory": 7,
+      "Mathlib.Logic": 6,
+      "Batteries.Logic": 2,
+      "Init.Classical": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797884253230,
+  "done_at": 1797884571424,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8715,\"at\":1797884553478,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "DropletReadings",
+  "theorem_names": [
+    "Theory.Droplet.MomentFit.robust_minimum",
+    "Theory.Droplet.MomentFit.interpolate",
+    "Theory.Droplet.MomentFit.four_fails",
+    "Theory.Droplet.MomentFit.pair_uniform",
+    "Theory.Droplet.MomentFit.solution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

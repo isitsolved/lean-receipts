@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ErdosProgress.Erdos835",
+  "theorem_names": [
+    "ErdosProgress.Erdos835.unique_color_extension",
+    "ErdosProgress.Erdos835.balanced_incidence",
+    "ErdosProgress.Erdos835.complement_closure",
+    "ErdosProgress.Erdos835.hereditary_derivation",
+    "ErdosProgress.Erdos835.validColoring_even",
+    "ErdosProgress.Erdos835.equivariant_star_fixed_points",
+    "ErdosProgress.Erdos835.symmetry_J2r_reduction",
+    "ErdosProgress.Erdos835.no_symmetry_odd_r0",
+    "ErdosProgress.Erdos835.modular_invariant_extension_bound",
+    "ErdosProgress.Erdos835.lucas_divisibility_core",
+    "ErdosProgress.Erdos835.lucas_divisibility_obstruction",
+    "ErdosProgress.Erdos835.no_aut_p_eq_4q_add_3",
+    "ErdosProgress.Erdos835.no_aut_four_cycles_r0_ge_3",
+    "ErdosProgress.Erdos835.no_aut_f2_m_mod4_eq_1"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

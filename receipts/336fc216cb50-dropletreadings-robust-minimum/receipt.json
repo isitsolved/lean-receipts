@@ -1,0 +1,85 @@
+{
+  "id": "336fc216cb50",
+  "repo": "zip:DropletReadings.zip",
+  "commit_sha": "e477ee6eef9d853a491a050abc423e5b4f764d2009d2e5db6a9c7b87d3d12936",
+  "subdir": ".",
+  "modules": [
+    "DropletReadings"
+  ],
+  "theorems": [
+    "Theory.Droplet.MomentFit.robust_minimum",
+    "Theory.Droplet.MomentFit.interpolate",
+    "Theory.Droplet.MomentFit.four_fails",
+    "Theory.Droplet.MomentFit.pair_uniform",
+    "Theory.Droplet.MomentFit.solution"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "DropletReadings.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.Droplet.MomentFit.robust_minimum": "∀ {N n : ℕ} {δ : ℝ},\n  2 ≤ N → 0 ≤ δ → δ ≤ 7 / 10000 → (Theory.Droplet.MomentFit.excludes N n δ ↔ 7 ≤ N ∧ 4 ≤ n ∨ 26 ≤ N ∧ 2 ≤ n)",
+      "Theory.Droplet.MomentFit.interpolate": "∀ {X Y Z : ℝ} {p q r : ℕ},\n  0 < X →\n    X < Y →\n      Y < Z →\n        0 < p →\n          0 < r →\n            0 < q →\n              ∀ (m : ℕ),\n                ∃ A g,\n                  Theory.Droplet.MomentFit.Represents A ∧\n                    0 < g ∧\n                      g * (A (m + q) / A m) = X ∧\n                        g * (A (m + p + q) / A (m + p)) = Y ∧ g * (A (m + p + r + q) / A (m + p + r)) = Z",
+      "Theory.Droplet.MomentFit.four_fails": "∀ {N : ℕ},\n  7 ≤ N → ∀ {δ : ℝ}, δ ≤ 7 / 10000 → ¬Theory.Droplet.MomentFit.compatible N Theory.Droplet.MomentFit.four δ",
+      "Theory.Droplet.MomentFit.pair_uniform": "∀ {δ : ℝ},\n  (∀ (N : ℕ), 26 ≤ N → ¬Theory.Droplet.MomentFit.compatible N {(6, 2), (5, 2)} δ) ↔\n    δ < Theory.Droplet.MomentFit.pairMargin",
+      "Theory.Droplet.MomentFit.solution": "UnsolvedTargets.dropletMomentThreshold"
+    },
+    "map_sha256": "a05fc6b6a330c795706a4b6a1de6f8618d64f9955f10125f6728b0d33e0ee1ce",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 149,
+      "edges": 526,
+      "external_refs": 1079,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 108,
+      "build_s": 106
+    },
+    "external": {
+      "Mathlib.Algebra": 287,
+      "Mathlib.Tactic": 185,
+      "Mathlib.Data": 145,
+      "Init.Prelude": 107,
+      "Mathlib.Order": 69,
+      "Mathlib.Analysis": 55,
+      "Init.Data": 53,
+      "Mathlib.Topology": 53,
+      "Init.Omega": 39,
+      "Mathlib.MeasureTheory": 31,
+      "Init.Core": 26,
+      "Init.SimpLemmas": 15,
+      "Init.Classical": 4,
+      "Mathlib.Logic": 4,
+      "Batteries.Logic": 3,
+      "Init.PropLemmas": 2,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797883897948,
+  "done_at": 1797884121036,
+  "title": "Four readings rule out a droplet moment law at ranks 7–25 and two suffice from rank 26",
+  "about": "Classifies the minimum number of calibrated vacancy powers needed to exclude a positive moment model at every rank, with relative error up to 0.07%.",
+  "progress": "{\"files\":8713,\"at\":1797884020587,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

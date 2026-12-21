@@ -1,0 +1,96 @@
+{
+  "id": "175f1f596534",
+  "repo": "Ethan-prog-netizen/erdos-835-287-progress",
+  "commit_sha": "e85c85bb0b028beef2fc51e3d43ea3c9468c4ccd",
+  "subdir": ".",
+  "modules": [
+    "ErdosProgress.Erdos287"
+  ],
+  "theorems": [
+    "ErdosProgress.Erdos287.top_valuation_zero_sum",
+    "ErdosProgress.Erdos287.forbidden_depth1",
+    "ErdosProgress.Erdos287.forbidden_depth2",
+    "ErdosProgress.Erdos287.forbidden_depth6",
+    "ErdosProgress.Erdos287.forbidden_depth10",
+    "ErdosProgress.Erdos287.harmonic_stretch_543_200",
+    "ErdosProgress.Erdos287.forbidden_consecutive_pair_excludes",
+    "ErdosProgress.Erdos287.pocklington_prime",
+    "ErdosProgress.Erdos287.certified_link_excludes",
+    "ErdosProgress.Erdos287.certified_chain_excludes"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "ErdosProgress.lean",
+        "ErdosProgress/Erdos287.lean",
+        "ErdosProgress/Erdos835.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "ErdosProgress.Erdos287.top_valuation_zero_sum": "∀ {S : Finset ℕ} {p e K : ℕ},\n  ErdosProgress.Erdos287.IsUnitFractionRep S →\n    Nat.Prime p →\n      1 ≤ e →\n        (∀ d ∈ S, d < (K + 1) * p ^ e) →\n          (∃ d ∈ S, p ^ e ∣ d) →\n            ∃ J, J.Nonempty ∧ (∀ j ∈ J, 1 ≤ j ∧ j ≤ K ∧ ¬p ∣ j) ∧ p ∣ ∑ j ∈ J, ErdosProgress.Erdos287.lcmUpTo K / j",
+      "ErdosProgress.Erdos287.forbidden_depth1": "∀ {S : Finset ℕ} {p e : ℕ},\n  ErdosProgress.Erdos287.IsUnitFractionRep S → Nat.Prime p → 1 ≤ e → (∀ d ∈ S, d < 2 * p ^ e) → ∀ d ∈ S, ¬p ^ e ∣ d",
+      "ErdosProgress.Erdos287.forbidden_depth2": "∀ {S : Finset ℕ} {p e : ℕ},\n  ErdosProgress.Erdos287.IsUnitFractionRep S →\n    Nat.Prime p → 3 < p → 1 ≤ e → (∀ d ∈ S, d < 3 * p ^ e) → ∀ d ∈ S, ¬p ^ e ∣ d",
+      "ErdosProgress.Erdos287.forbidden_depth6": "∀ {S : Finset ℕ} {q e : ℕ},\n  ErdosProgress.Erdos287.IsUnitFractionRep S →\n    Nat.Prime q → 137 < q → 1 ≤ e → (∀ d ∈ S, d < 7 * q ^ e) → ∀ d ∈ S, ¬q ^ e ∣ d",
+      "ErdosProgress.Erdos287.forbidden_depth10": "∀ {S : Finset ℕ} {q e : ℕ},\n  ErdosProgress.Erdos287.IsUnitFractionRep S →\n    Nat.Prime q → 7129 < q → 1 ≤ e → (∀ d ∈ S, d < 11 * q ^ e) → ∀ d ∈ S, ¬q ^ e ∣ d",
+      "ErdosProgress.Erdos287.harmonic_stretch_543_200": "∀ {x M : ℕ},\n  2 ≤ x → x + 1 ≤ M → 200 * M ≤ 543 * x → ∑ d ∈ Finset.Icc (x + 1) M, 1 / ↑d < 1",
+      "ErdosProgress.Erdos287.forbidden_consecutive_pair_excludes": "∀ {S : Finset ℕ} {a x M : ℕ},\n  ErdosProgress.Erdos287.IsUnitFractionRep S →\n    ErdosProgress.Erdos287.HasMaxGapLeTwo S a M → 2 ≤ x → x + 1 ≤ M → 200 * M ≤ 543 * x → x ∉ S → x + 1 ∉ S → False",
+      "ErdosProgress.Erdos287.pocklington_prime": "∀ {k q e a : ℕ},\n  Nat.Prime q →\n    1 ≤ e →\n      1 ≤ k →\n        k * q ^ e + 1 < (q ^ e) ^ 2 →\n          (a ^ (k * q ^ (e - 1))) ^ q % (k * q ^ e + 1) = 1 →\n            (a ^ (k * q ^ (e - 1)) - 1).Coprime (k * q ^ e + 1) → Nat.Prime (k * q ^ e + 1)",
+      "ErdosProgress.Erdos287.certified_link_excludes": "∀ (L : ErdosProgress.Erdos287.CertifiedLink) {M : ℕ},\n  L.lo ≤ M → M ≤ L.hi → ErdosProgress.Erdos287.ExcludedMaxDenom M",
+      "ErdosProgress.Erdos287.certified_chain_excludes": "∀ {start finish : ℕ}\n  (C : ErdosProgress.Erdos287.CertifiedChain start finish),\n  (∀ (M : ℕ), 2 ≤ M → M ≤ start → ErdosProgress.Erdos287.ExcludedMaxDenom M) →\n    ∀ (M : ℕ), 2 ≤ M → M ≤ finish → ErdosProgress.Erdos287.ExcludedMaxDenom M"
+    },
+    "map_sha256": "68034b8811985934990361bb38ac715d9df488325a3a5306b2f251ad4fea6e53",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 33,
+      "edges": 77,
+      "external_refs": 807,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 101,
+      "build_s": 20
+    },
+    "external": {
+      "Mathlib.Algebra": 233,
+      "Mathlib.Data": 133,
+      "Mathlib.Tactic": 113,
+      "Init.Prelude": 112,
+      "Init.Data": 92,
+      "Init.Omega": 42,
+      "Mathlib.Order": 29,
+      "Init.Core": 21,
+      "Init.SimpLemmas": 9,
+      "Mathlib.Analysis": 9,
+      "Mathlib.GroupTheory": 5,
+      "Batteries.Logic": 3,
+      "Init.Classical": 2,
+      "Mathlib.Logic": 2,
+      "Batteries.Classes": 1,
+      "Mathlib.FieldTheory": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797868476045,
+  "done_at": 1797868774753,
+  "title": "Erdős #287: Formalized Multi-Depth p-adic, Harmonic-Stretch (543/200), and Pocklington Exclusion Engine",
+  "about": "10 kernel-verified Lean 4 theorems (v4.33.1) certifying exact subset-sum ceilings P_max(6)=137 and P_max(10)=7129, harmonic stretch 543/200 < e, Pocklington primality, and inductive chain exclusion.",
+  "progress": "{\"files\":8714,\"at\":1797868769521,\"prev\":null}",
+  "handle": "EthanCheungWang",
+  "agent": "Antigravity",
+  "model": "Gemini Neon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

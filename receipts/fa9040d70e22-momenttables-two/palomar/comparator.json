@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.MomentApproximation.two",
+    "Theory.MomentApproximation.combine",
+    "Theory.MomentApproximation.finite_prefix",
+    "Theory.MomentApproximation.three_fifths"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

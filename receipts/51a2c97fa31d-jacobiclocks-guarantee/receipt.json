@@ -1,0 +1,80 @@
+{
+  "id": "51a2c97fa31d",
+  "repo": "zip:JacobiClocks.zip",
+  "commit_sha": "e76d0e4a9f7266952cdd1ab322399e870258b957dce51b5bc6c88a4f9e3330a7",
+  "subdir": ".",
+  "modules": [
+    "Theory",
+    "JacobiClocks"
+  ],
+  "theorems": [
+    "Theory.JacobiBounds.guarantee",
+    "Theory.JacobiBounds.altered_report",
+    "Theory.JacobiBounds.impossible",
+    "Theory.JacobiBounds.solution"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "JacobiClocks.lean",
+        "Theory.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.JacobiBounds.guarantee": "∀ {h ε : ℝ},\n  0 < h → h ≤ 1 / 1000 → ε ∈ Set.Icc 0 (h ^ 2) → UnsolvedTargets.MovingProbe.succeeds h ε (1200 * h + 20 * (ε / h ^ 2))",
+      "Theory.JacobiBounds.altered_report": "∀ {h ε : ℝ} (hh : 0 < h) (hi : h ≤ 1 / 1000) (he : ε ∈ Set.Icc 0 (h ^ 2)),\n  (Theory.JacobiBounds.altered hh hi he).reports ε (Theory.JacobiBounds.observation h)",
+      "Theory.JacobiBounds.impossible": "∀ {h ε : ℝ},\n  0 < h →\n    h ≤ 1 / 1000 →\n      ε ∈ Set.Icc 0 (h ^ 2) →\n        ∀ {R : ℝ}, 2 * R < 3 * (h + ε / h ^ 2) / 1000 → ¬UnsolvedTargets.MovingProbe.succeeds h ε R",
+      "Theory.JacobiBounds.solution": "UnsolvedTargets.movingClockDensity"
+    },
+    "map_sha256": "619b4f6628f596252d61d0691686881849add5c3a7eaa738f824452864b6842c",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 71,
+      "edges": 280,
+      "external_refs": 638,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 89,
+      "build_s": 36
+    },
+    "external": {
+      "Mathlib.Algebra": 216,
+      "Mathlib.Tactic": 144,
+      "Mathlib.Data": 70,
+      "Init.Prelude": 65,
+      "Mathlib.Analysis": 63,
+      "Mathlib.Order": 28,
+      "Mathlib.Topology": 17,
+      "Init.Data": 15,
+      "Init.Core": 11,
+      "Init.SimpLemmas": 5,
+      "Batteries.Logic": 2,
+      "Mathlib.Logic": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797884177659,
+  "done_at": 1797884429703,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8715,\"at\":1797884417774,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

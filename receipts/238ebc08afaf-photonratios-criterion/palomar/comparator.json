@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.PhotonStatistics.criterion",
+    "Theory.PhotonStatistics.optimal",
+    "Theory.PhotonStatistics.strict_example",
+    "Theory.PhotonStatistics.any_three",
+    "Theory.PhotonStatistics.beyond_adjacent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

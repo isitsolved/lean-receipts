@@ -1,0 +1,80 @@
+{
+  "id": "14a887707950",
+  "repo": "zip:ExpandingClocks.zip",
+  "commit_sha": "c10385f7c49b074c54c1d8150bf147e70ad9f7217b46fcc6ae338fa2469812e2",
+  "subdir": ".",
+  "modules": [
+    "Theory",
+    "ExpandingClocks"
+  ],
+  "theorems": [
+    "Theory.ExpandingHistory.solution",
+    "Theory.ExpandingHistory.inverse",
+    "Theory.ExpandingHistory.exact_parameters"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "ExpandingClocks.lean",
+        "Theory.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.ExpandingHistory.solution": "UnsolvedTargets.threeConstantRecovery",
+      "Theory.ExpandingHistory.inverse": "∀ {P Q : UnsolvedTargets.ExpandingProbe.Parameters}\n  (A : UnsolvedTargets.ExpandingProbe.History P) (B : UnsolvedTargets.ExpandingProbe.History Q) {x y : Fin 3 → ℝ}\n  {ε : ℝ},\n  UnsolvedTargets.ExpandingProbe.times x →\n    UnsolvedTargets.ExpandingProbe.times y →\n      UnsolvedTargets.ExpandingProbe.close A B x y ε →\n        |P.κ - Q.κ| + |P.Λ - Q.Λ| + |P.k - Q.k| ≤ Theory.ExpandingHistory.stability * ε",
+      "Theory.ExpandingHistory.exact_parameters": "∀ {P Q : UnsolvedTargets.ExpandingProbe.Parameters}\n  (A : UnsolvedTargets.ExpandingProbe.History P) (B : UnsolvedTargets.ExpandingProbe.History Q) {x y : Fin 3 → ℝ},\n  UnsolvedTargets.ExpandingProbe.times x →\n    UnsolvedTargets.ExpandingProbe.times y →\n      UnsolvedTargets.ExpandingProbe.close A B x y 0 → P.κ = Q.κ ∧ P.Λ = Q.Λ ∧ P.k = Q.k"
+    },
+    "map_sha256": "9132b29a46cf10f7d826f5d7481c4570a0ea65ca752fb02adebe08259ecc16cc",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 140,
+      "edges": 732,
+      "external_refs": 789,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 97,
+      "build_s": 39
+    },
+    "external": {
+      "Mathlib.Algebra": 212,
+      "Mathlib.Tactic": 153,
+      "Init.Prelude": 90,
+      "Mathlib.Data": 78,
+      "Mathlib.Topology": 65,
+      "Mathlib.Analysis": 60,
+      "Mathlib.Order": 51,
+      "Init.Data": 27,
+      "Init.Omega": 19,
+      "Init.Core": 15,
+      "Mathlib.MeasureTheory": 12,
+      "Init.SimpLemmas": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.Logic": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797884372948,
+  "done_at": 1797884716882,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8715,\"at\":1797884694523,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
