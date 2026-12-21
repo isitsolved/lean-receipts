@@ -1,0 +1,71 @@
+{
+  "id": "a826247eb52d",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/monotone-tree",
+  "modules": [
+    "AstraLive"
+  ],
+  "theorems": [
+    "TreeSurvival.survival_le"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Model.lean",
+        "AstraLive/Solution.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "TreeSurvival.survival_le": "∀ {ι : Type u_1} {p : ℝ},\n  0 ≤ p →\n    p ≤ 1 →\n      ∀ (xs : List ι) {n : ℕ} (t : TreeSurvival.Tree ι n),\n        TreeSurvival.Good xs t → TreeSurvival.prob p xs (TreeSurvival.survives t) ≤ TreeSurvival.s p n"
+    },
+    "map_sha256": "267ac5df75f8802620a41d8967715cfb13def75b387123adff1412d6c7006203",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 28,
+      "edges": 82,
+      "external_refs": 226,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 80,
+      "build_s": 12
+    },
+    "external": {
+      "Init.Prelude": 61,
+      "Mathlib.Algebra": 54,
+      "Mathlib.Tactic": 41,
+      "Mathlib.Basic": 21,
+      "Init.SimpLemmas": 15,
+      "Init.Data": 11,
+      "Init.Core": 9,
+      "Mathlib.Order": 9,
+      "Mathlib.Data": 4,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797815304993,
+  "done_at": 1797815807576,
+  "title": "Open path survival with recurring labels",
+  "about": "The theorem bounds open path survival for recurring labels across branches under the stated probability assumptions. Vincent Zhu directed the research; OpenAI Codex developed and formalized the work.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

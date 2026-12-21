@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Tafula",
+  "theorem_names": [
+    "Tafula.obstruction",
+    "Tafula.regularity",
+    "Tafula.no_triples",
+    "Tafula.counterexample"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

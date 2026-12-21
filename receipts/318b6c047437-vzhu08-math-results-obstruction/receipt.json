@@ -1,0 +1,79 @@
+{
+  "id": "318b6c047437",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "6040c12e64f5b6252ae827ee9704323f2ddfc9aa",
+  "subdir": "results/representation-range",
+  "modules": [
+    "Tafula"
+  ],
+  "theorems": [
+    "Tafula.obstruction",
+    "Tafula.regularity",
+    "Tafula.no_triples",
+    "Tafula.counterexample"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Tafula.obstruction": "∀ (A : Set ℕ) {a m : ℕ},\n  a ∈ A →\n    ∀ {B : ℝ}, 0 ≤ B → (∀ (n : ℕ), a ≤ n → n ≤ a + m → ↑(Tafula.triples A n) ≤ B) → ↑(Tafula.triples A m) ≤ (↑m + 1) * B",
+      "Tafula.regularity": "∀ {x : ℝ},\n  2 ≤ x → Tafula.f x / 4 ≤ ∫ (t : ℝ) in 1..x, Tafula.f t / t ∧ ∫ (t : ℝ) in 1..x, Tafula.f t / t ≤ 8 * Tafula.f x",
+      "Tafula.no_triples": "∀ (A : Set ℕ), ¬Tafula.Fits A Tafula.f",
+      "Tafula.counterexample": "∃ g,\n  MonotoneOn g (Set.Ici 1) ∧\n    (∀ (x : ℝ),\n        1 ≤ x →\n          0 < g x ∧\n            g x ≤ x ∧\n              x * Real.log x ≤ 8 * g x ^ 3 ∧\n                IntervalIntegrable g MeasureTheory.volume 1 x ∧\n                  IntervalIntegrable (fun t => g t / t) MeasureTheory.volume 1 x) ∧\n      (∀ (x : ℝ), 2 ≤ x → g x / 4 ≤ ∫ (t : ℝ) in 1..x, g t / t ∧ ∫ (t : ℝ) in 1..x, g t / t ≤ 8 * g x) ∧\n        ∀ (A : Set ℕ), ¬Tafula.Fits A g"
+    },
+    "map_sha256": "85b7d2ac5856c40d5ae362210e2b2c49b94376bfe2200c6d31458cc9eb72e22f",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 33,
+      "edges": 107,
+      "external_refs": 678,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 74,
+      "build_s": 15
+    },
+    "external": {
+      "Mathlib.Algebra": 172,
+      "Mathlib.Tactic": 125,
+      "Init.Prelude": 97,
+      "Mathlib.Order": 57,
+      "Mathlib.Basic": 40,
+      "Mathlib.Data": 37,
+      "Init.Omega": 34,
+      "Init.Data": 31,
+      "Mathlib.Analysis": 31,
+      "Mathlib.Topology": 18,
+      "Mathlib.MeasureTheory": 14,
+      "Init.Core": 12,
+      "Init.SimpLemmas": 6,
+      "Batteries.Logic": 2,
+      "Init.Classical": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797815296851,
+  "done_at": 1797815709593,
+  "title": "A counterexample to the enlarged ternary representation range",
+  "about": "The four declarations prove the ternary counterexample and its regularity and obstruction lemmas. The original Theorem 1.4 stands; the all-orders characterization is separate. Vincent Zhu directed the research; OpenAI Codex developed and formalized the work.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

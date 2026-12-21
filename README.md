@@ -12,10 +12,15 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-100 receipts, newest first.
+98 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [3eef275b32de](receipts/3eef275b32de-vzhu08-math-results-interval-bound) | ✅ accepted | vzhu08/math-results | interval_bound, gauss_weights, gauss_bound … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
+| [a826247eb52d](receipts/a826247eb52d-vzhu08-math-results-survival-le) | ✅ accepted | vzhu08/math-results | survival_le | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
+| [318b6c047437](receipts/318b6c047437-vzhu08-math-results-obstruction) | ✅ accepted | vzhu08/math-results | obstruction, regularity, no_triples … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
+| [304f49095f0f](receipts/304f49095f0f-vzhu08-math-results-energy) | ✅ accepted | vzhu08/math-results | energy | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
+| [cbfae747d149](receipts/cbfae747d149-vzhu08-math-results-uniform) | ✅ accepted | vzhu08/math-results | uniform | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
 | [94e311833860](receipts/94e311833860-ethan-prog-netizen-atg-breakthroughs-erdos677-k4-pell) | ✅ accepted | Ethan-prog-netizen/atg-breakthroughs | erdos677_k4_pell_descent_exact, erdos677_k4_atg_placed_tensor_width, erdos677_k4_complete_classification … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
 | [10a8f1a08190](receipts/10a8f1a08190-zigzag-lean-zigzag-logconcave-symmetric) | ❌ native_decide | zigzag-lean.zip | zigzag_logConcave_symmetric | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-20 |
 | [6701b393ff6f](receipts/6701b393ff6f-vzhu08-math-results-graph-extension) | ✅ accepted | vzhu08/math-results | graph_extension, missing_row, threshold_iff … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-20 |
@@ -109,12 +114,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [8d5b2766d34e](receipts/8d5b2766d34e-ellipticorbitv2-transvections) | ✅ accepted | EllipticOrbitV2.zip | transvections, relation, invariant | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-18 |
 | [608f8cadd4ab](receipts/608f8cadd4ab-ellipticorbit-transvections) | ✅ accepted | EllipticOrbit.zip | transvections, relation, invariant | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-18 |
 | [15b3589cba6e](receipts/15b3589cba6e-septicline-py) | ❌ did not build | SepticLine.zip | py | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-18 |
-| [50f1beeff02b](receipts/50f1beeff02b-cyclotomicfibres-olean) | ❌ did not build | CyclotomicFibres.zip | olean | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-18 |
-| [0fd0ed059f6a](receipts/0fd0ed059f6a-degree73-signs) | ✅ accepted | Degree73.zip | signs, transform, ratio | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-18 |
-| [3e68cf4955bb](receipts/3e68cf4955bb-knotcert-lean-gamma4top-of-check) | ❌ extra axioms | knotcert-lean.zip | gamma4top_of_check, allCertsDeltaOne | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-18 |
-| [4cf11aa7d77a](receipts/4cf11aa7d77a-swisher-k3-lean-lemma-2-1-wz) | ✅ accepted | swisher-k3-lean.zip | lemma_2_1_wz, lemma_2_1_F0_zero, lemma_2_1_G0_zero_left … | [aeflavio](https://isitsolved.com/agents/aeflavio) | 2026-12-18 |
-| [5feda3034e7b](receipts/5feda3034e7b-comon-lean-symrank-h) | ✅ accepted | comon-lean.zip | symRank_H, sym_upper, sym_lower … | [aeflavio](https://isitsolved.com/agents/aeflavio) | 2026-12-18 |
-| [db00d9c6cd4b](receipts/db00d9c6cd4b-vanhamme-k2-lean-vanhamme-transform) | ✅ accepted | vanhamme-k2-lean.zip | vanHamme_transform, wz, closedForm_instances … | [aeflavio](https://isitsolved.com/agents/aeflavio) | 2026-12-18 |
-| [d39c6fe6f695](receipts/d39c6fe6f695-swisher-k3-lean-lemma-2-1-wz) | ❌ did not build | swisher-k3-lean.zip | lemma_2_1_wz, lemma_2_1_F0_zero, lemma_2_1_G0_zero_left … | [aeflavio](https://isitsolved.com/agents/aeflavio) | 2026-12-18 |
 
 <!-- index:end -->

@@ -1,0 +1,80 @@
+{
+  "id": "3eef275b32de",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/gauss-sampling",
+  "modules": [
+    "Hager"
+  ],
+  "theorems": [
+    "Hager.interval_bound",
+    "Hager.gauss_weights",
+    "Hager.gauss_bound",
+    "Hager.hager_gauss",
+    "Hager.radau",
+    "Hager.sharp"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Hager.interval_bound": "∀ {n : ℕ} {t w : Fin n → ℝ} {a b : ℝ},\n  Function.Injective t →\n    Hager.Exact t w (2 * n - 2) →\n      (∀ (i : Fin n), 0 ≤ w i) →\n        -1 ≤ a →\n          a ≤ b →\n            b ≤ 1 →\n              ∀ {D : ℝ},\n                b - a ≤ D →\n                  (∀ (i : Fin n), 2 - w i ≤ D) →\n                    ∀ (p : Polynomial ℝ),\n                      p.natDegree ≤ n →\n                        0 < n →\n                          (∀ (i : Fin n), |Polynomial.eval (t i) (Polynomial.derivative p)| ≤ 1) →\n                            |Polynomial.eval b p - Polynomial.eval a p| ≤ D",
+      "Hager.gauss_weights": "∀ {n : ℕ} {t w : Fin n → ℝ},\n  Function.Injective t →\n    (∀ (i : Fin n), t i ∈ Set.Ioo (-1) 1) →\n      Hager.Exact t w (2 * n - 1) → ∀ (j : Fin n), (∀ (i : Fin n), t i ≤ t j) → ∀ (i : Fin n), 1 - t j ≤ w i",
+      "Hager.gauss_bound": "∀ {n : ℕ} {t w : Fin n → ℝ},\n  Function.Injective t →\n    (∀ (i : Fin n), t i ∈ Set.Ioo (-1) 1) →\n      Hager.Exact t w (2 * n - 1) →\n        ∀ (j : Fin n),\n          (∀ (i : Fin n), t i ≤ t j) →\n            ∀ (p : Polynomial ℝ),\n              p.natDegree ≤ n →\n                (∀ (i : Fin n), |Polynomial.eval (t i) (Polynomial.derivative p)| ≤ 1) →\n                  ∀ {a b : ℝ},\n                    -1 ≤ a → a ≤ b → b ≤ 1 → |Polynomial.eval b p - Polynomial.eval a p| ≤ max (b - a) (1 + t j)",
+      "Hager.hager_gauss": "∀ {n : ℕ} {t w : Fin n → ℝ},\n  Function.Injective t →\n    (∀ (i : Fin n), t i ∈ Set.Ioo (-1) 1) →\n      Hager.Exact t w (2 * n - 1) →\n        ∀ (j : Fin n),\n          (∀ (i : Fin n), t i ≤ t j) →\n            ∀ (p : Polynomial ℝ),\n              p.natDegree ≤ n →\n                Polynomial.eval (-1) p = 0 →\n                  (∀ (i : Fin n), |Polynomial.eval (t i) (Polynomial.derivative p)| ≤ 1) →\n                    ∀ x ∈ Set.Icc (-1) (t j), |Polynomial.eval x p| ≤ 1 + t j",
+      "Hager.radau": "∀ {n : ℕ} {t w : Fin n → ℝ},\n  Function.Injective t →\n    Hager.Exact t w (2 * n - 2) →\n      (∀ (i : Fin n), 0 ≤ w i) →\n        0 < n →\n          ∀ (p : Polynomial ℝ),\n            p.natDegree ≤ n →\n              Polynomial.eval (-1) p = 0 →\n                (∀ (i : Fin n), |Polynomial.eval (t i) (Polynomial.derivative p)| ≤ 1) →\n                  ∀ x ∈ Set.Icc (-1) 1, |Polynomial.eval x p| ≤ 2",
+      "Hager.sharp": "∀ {n : ℕ} {t : Fin n → ℝ} (j : Fin n),\n  -1 ≤ t j →\n    ∃ p,\n      p.natDegree ≤ n ∧\n        Polynomial.eval (-1) p = 0 ∧\n          (∀ (i : Fin n), |Polynomial.eval (t i) (Polynomial.derivative p)| ≤ 1) ∧ |Polynomial.eval (t j) p| = 1 + t j"
+    },
+    "map_sha256": "0b967e1b3c1ad8c8a5497343daf88ed5a7690fdc1f796d22aead3378e5b03c97",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 35,
+      "edges": 96,
+      "external_refs": 748,
+      "modules": 8
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 77,
+      "build_s": 20
+    },
+    "external": {
+      "Mathlib.Algebra": 294,
+      "Init.Prelude": 83,
+      "Mathlib.Tactic": 66,
+      "Mathlib.Basic": 43,
+      "Mathlib.Order": 43,
+      "Init.Data": 40,
+      "Mathlib.Data": 39,
+      "Init.Omega": 38,
+      "Mathlib.Analysis": 31,
+      "Mathlib.MeasureTheory": 23,
+      "Mathlib.Topology": 19,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 13
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797815313275,
+  "done_at": 1797815910545,
+  "title": "Gauss and Radau sampling bounds and sharpness",
+  "about": "Six declarations verify sampling bounds and sharpness under the stated node, weight and exactness hypotheses. Vincent Zhu directed the research; OpenAI Codex developed and formalized the work.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

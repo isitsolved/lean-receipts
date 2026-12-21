@@ -1,0 +1,66 @@
+{
+  "id": "304f49095f0f",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/rare-counts",
+  "modules": [
+    "Projection"
+  ],
+  "theorems": [
+    "RareProjection.energy"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Projection.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "RareProjection.energy": "∀ {J : Type u_1} {A : Type u_2} {I : Type u_3} {Ω : Type u_4} [inst : Fintype J]\n  [inst_1 : Fintype A] [inst_2 : Fintype I] [inst_3 : Fintype Ω] [inst_4 : DecidableEq I] (m : ℕ) (D : J → Finset A)\n  (g : A → I) (p : Ω → ℝ) (w : A → Ω → ℝ) (q : I → Ω → ℝ) (x : J → A → ℝ) (z : J → ℝ),\n  (∀ (o : Ω), 0 ≤ p o) →\n    (∀ (a : A) (o : Ω), 0 ≤ w a o) →\n      (∀ (i : I) (o : Ω), ∑ a with g a = i, w a o ≤ q i o) →\n        (∀ (j : J), (D j).card ≤ m) →\n          (∀ (j : J), z j ≤ (∑ a ∈ D j, x j a) ^ 2) →\n            (∀ (a : A), ∑ j, x j a ^ 2 ≤ ∑ o, p o * w a o ^ 2) → ∑ j, z j ≤ ↑m * ∑ o, p o * ∑ i, q i o ^ 2"
+    },
+    "map_sha256": "4e325690dbb5982cc7c0d5b0a19c91175842ca02d4b7198ec3059aaf7da44fd2",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 128,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 83,
+      "build_s": 10
+    },
+    "external": {
+      "Mathlib.Algebra": 58,
+      "Init.Prelude": 23,
+      "Mathlib.Basic": 21,
+      "Mathlib.Data": 12,
+      "Mathlib.Order": 8,
+      "Init.Core": 3,
+      "Init.Data": 3
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797815287692,
+  "done_at": 1797815613690,
+  "title": "Projected martingale energy estimate",
+  "about": "This supporting finite theorem bounds the sum of projected martingale energies using row and column hypotheses. Vincent Zhu directed the research; OpenAI Codex developed and formalized the work.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

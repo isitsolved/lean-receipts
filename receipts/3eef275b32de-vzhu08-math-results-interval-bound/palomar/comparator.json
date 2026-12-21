@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Hager",
+  "theorem_names": [
+    "Hager.interval_bound",
+    "Hager.gauss_weights",
+    "Hager.gauss_bound",
+    "Hager.hager_gauss",
+    "Hager.radau",
+    "Hager.sharp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
