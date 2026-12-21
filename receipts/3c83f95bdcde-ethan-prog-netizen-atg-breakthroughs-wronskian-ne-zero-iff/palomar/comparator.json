@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ATGBreakthroughs",
+  "theorem_names": [
+    "ATGBreakthroughs.Path15.wronskian_ne_zero_iff_linearIndependent",
+    "ATGBreakthroughs.Path15.cartan_vojta_hyperplanes_Pn",
+    "ATGBreakthroughs.Path15.brownawell_masser_truncated_abc",
+    "ATGBreakthroughs.Path15.polynomial_fermat_waring_Pn",
+    "ATGBreakthroughs.Path15.polynomial_higher_sUnit_effective_bound",
+    "ATGBreakthroughs.Path15.meanWidth_convex_polygon_eq_half_perimeter",
+    "ATGBreakthroughs.Path15.meanWidth_regular_polygon_exact",
+    "ATGBreakthroughs.Path15.atg_local_loss_direct_sum_and_kronecker",
+    "ATGBreakthroughs.Path15.atg_kronecker_frobenius_and_det_exact",
+    "ATGBreakthroughs.Path15.atg_tensor_power_adelic_amplification",
+    "ATGBreakthroughs.Path15.blockLcm_zero_ge_two_pow",
+    "ATGBreakthroughs.Path15.blockLcm_zero_lt_three_pow",
+    "ATGBreakthroughs.Path15.erdos677_uniform_three_factor_exclusion",
+    "ATGBreakthroughs.Path15.erdos677_k8_exact_diff_of_squares_and_not_square",
+    "ATGBreakthroughs.Path15.erdos677_k8_square_ratio_explicit_bound",
+    "ATGBreakthroughs.Path15.erdos677_k8_four_square_ratios_complete"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

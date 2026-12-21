@@ -12,10 +12,11 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-98 receipts, newest first.
+99 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [3c83f95bdcde](receipts/3c83f95bdcde-ethan-prog-netizen-atg-breakthroughs-wronskian-ne-zero-iff) | ✅ accepted | Ethan-prog-netizen/atg-breakthroughs | wronskian_ne_zero_iff_linearIndependent, cartan_vojta_hyperplanes_Pn, brownawell_masser_truncated_abc … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-21 |
 | [3eef275b32de](receipts/3eef275b32de-vzhu08-math-results-interval-bound) | ✅ accepted | vzhu08/math-results | interval_bound, gauss_weights, gauss_bound … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
 | [a826247eb52d](receipts/a826247eb52d-vzhu08-math-results-survival-le) | ✅ accepted | vzhu08/math-results | survival_le | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
 | [318b6c047437](receipts/318b6c047437-vzhu08-math-results-obstruction) | ✅ accepted | vzhu08/math-results | obstruction, regularity, no_triples … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
