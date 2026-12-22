@@ -1,0 +1,84 @@
+{
+  "id": "9f1301205ab1",
+  "repo": "zip:TorusCorrection.zip",
+  "commit_sha": "4acdc87f83e718c621b35914d7fdcf9728e8335b76bf3a82276e86a2f488a991",
+  "subdir": ".",
+  "modules": [
+    "Theory"
+  ],
+  "theorems": [
+    "Theory.EuclideanWord.Strings.summandSU_exact",
+    "Theory.EuclideanWord.Strings.content_transpose",
+    "Theory.EuclideanWord.Strings.torusZSU_first_order",
+    "Theory.EuclideanWord.Strings.torusZSU_second_order",
+    "Theory.EuclideanWord.Strings.torusCorrection_pos",
+    "Theory.EuclideanWord.Strings.torusCorrection_closed"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Theory.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Theory.EuclideanWord.Strings.summandSU_exact": "∀ {N : ℕ},\n  1 ≤ N →\n    ∀ (t : ℝ) {δ δ' : Theory.EuclideanWord.Strings.Diagram},\n      8 * (Theory.EuclideanWord.Strings.size δ + Theory.EuclideanWord.Strings.size δ') ≤ N →\n        Theory.EuclideanWord.Strings.summandSU N t (δ, δ') =\n          Real.exp (-(t / 2 * ↑(Theory.EuclideanWord.Strings.size δ + Theory.EuclideanWord.Strings.size δ'))) *\n            Real.exp\n              (-(t * ↑(Theory.EuclideanWord.Strings.content δ + Theory.EuclideanWord.Strings.content δ')) / ↑N +\n                t / 2 * (↑(Theory.EuclideanWord.Strings.size δ) - ↑(Theory.EuclideanWord.Strings.size δ')) ^ 2 / ↑N ^ 2)",
+      "Theory.EuclideanWord.Strings.content_transpose": "∀ (δ : Theory.EuclideanWord.Strings.Diagram),\n  Theory.EuclideanWord.Strings.content (Theory.EuclideanWord.Strings.transpose δ) =\n    -Theory.EuclideanWord.Strings.content δ",
+      "Theory.EuclideanWord.Strings.torusZSU_first_order": "∀ {t : ℝ},\n  0 < t →\n    Filter.Tendsto\n      (fun N => ↑N * (Theory.EuclideanWord.Strings.torusZSU N t - (Theory.ThermalCircle.euler (t / 2))⁻¹ ^ 2))\n      Filter.atTop (nhds 0)",
+      "Theory.EuclideanWord.Strings.torusZSU_second_order": "∀ {t : ℝ},\n  0 < t →\n    Filter.Tendsto\n      (fun N => ↑N ^ 2 * (Theory.EuclideanWord.Strings.torusZSU N t - (Theory.ThermalCircle.euler (t / 2))⁻¹ ^ 2))\n      Filter.atTop (nhds (Theory.EuclideanWord.Strings.torusCorrection t))",
+      "Theory.EuclideanWord.Strings.torusCorrection_pos": "∀ {t : ℝ},\n  0 < t → 0 < Theory.EuclideanWord.Strings.torusCorrection t",
+      "Theory.EuclideanWord.Strings.torusCorrection_closed": "∀ {t : ℝ},\n  0 < t →\n    Theory.EuclideanWord.Strings.torusCorrection t =\n      t ^ 2 * (Theory.ThermalCircle.euler (t / 2))⁻¹ *\n          ∑' (δ : Theory.EuclideanWord.Strings.Diagram),\n            ↑(Theory.EuclideanWord.Strings.content δ) ^ 2 * Real.exp (-(t / 2)) ^ Theory.EuclideanWord.Strings.size δ +\n        t * (Theory.ThermalCircle.euler (t / 2))⁻¹ ^ 2 *\n          ∑' (n : ℕ+), ↑↑n * ↑((ArithmeticFunction.sigma 1) ↑n) * Real.exp (-(t / 2)) ^ ↑n"
+    },
+    "map_sha256": "58efa8840c57a1cd75732b995003b9f730d9ace150ed1eeac15b83cbd49d9549",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 183,
+      "edges": 748,
+      "external_refs": 1154,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 122,
+      "build_s": 65
+    },
+    "external": {
+      "Mathlib.Algebra": 350,
+      "Mathlib.Data": 173,
+      "Mathlib.Tactic": 139,
+      "Init.Prelude": 109,
+      "Mathlib.Topology": 90,
+      "Mathlib.Analysis": 76,
+      "Mathlib.Order": 67,
+      "Init.Data": 56,
+      "Init.Omega": 42,
+      "Init.Core": 26,
+      "Init.SimpLemmas": 9,
+      "Mathlib.NumberTheory": 9,
+      "Mathlib.Logic": 5,
+      "Init.Classical": 2,
+      "Init.Ext": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797981658839,
+  "done_at": 1797981866830,
+  "title": "The first finite-rank correction to the SU(N) Yang–Mills partition function on a torus",
+  "about": "At fixed positive area, the SU(N) torus representation sum has a positive second-order correction with a content moment and a divisor sum.",
+  "progress": "{\"files\":8710,\"at\":1797981795095,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

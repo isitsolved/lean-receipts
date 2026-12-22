@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Crossings",
+  "theorem_names": [
+    "Crossings.reconstruction_counterexample",
+    "Crossings.realize",
+    "Crossings.realize_reliability",
+    "Crossings.prescribe",
+    "Crossings.exactly",
+    "Crossings.subtree_realization",
+    "Crossings.tree_reliability",
+    "Crossings.tree_prescribe",
+    "Crossings.tree_exactly",
+    "NodeReliability.tree_one",
+    "NodeReliability.tree_three",
+    "NodeReliability.counterexample",
+    "NodeReliability.brown_mol_false"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

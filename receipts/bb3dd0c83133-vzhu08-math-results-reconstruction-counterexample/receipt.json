@@ -1,0 +1,105 @@
+{
+  "id": "bb3dd0c83133",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/subtree-polynomials",
+  "modules": [
+    "Crossings",
+    "Crossings.Inflections"
+  ],
+  "theorems": [
+    "Crossings.reconstruction_counterexample",
+    "Crossings.realize",
+    "Crossings.realize_reliability",
+    "Crossings.prescribe",
+    "Crossings.exactly",
+    "Crossings.subtree_realization",
+    "Crossings.tree_reliability",
+    "Crossings.tree_prescribe",
+    "Crossings.tree_exactly",
+    "NodeReliability.tree_one",
+    "NodeReliability.tree_three",
+    "NodeReliability.counterexample",
+    "NodeReliability.brown_mol_false"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 30,
+      "n_without_module": 1,
+      "without_module": [
+        "InflectionCertificate.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Crossings.reconstruction_counterexample": "∃ V W x x_1 G H,\n  G.IsTree ∧\n    H.IsTree ∧\n      Fintype.card V = 30 ∧\n        Fintype.card W = 30 ∧\n          IsEmpty (G ≃g H) ∧\n            (∀ (x_2 : ℝ), Crossings.C G x_2 = Crossings.C H x_2) ∧\n              ∃ e, ∀ (v : V) (x_2 : ℝ), Crossings.rooted G v x_2 = Crossings.rooted H (e v) x_2",
+      "Crossings.realize": "∀ (P : Polynomial ℤ), Crossings.Realizes fun x => x ^ 3 * Crossings.value P x",
+      "Crossings.realize_reliability": "∀ (P : Polynomial ℤ),\n  ∃ V W x x_1 G H,\n    G.Connected ∧\n      H.Connected ∧\n        P.natDegree + 4 ≤ Fintype.card V ∧\n          Fintype.card V = Fintype.card W ∧\n            Nat.card ↑G.edgeSet = Nat.card ↑H.edgeSet ∧\n              ∀ p < 1,\n                Crossings.reliability G p - Crossings.reliability H p =\n                  p ^ 3 * (1 - p) ^ (Fintype.card V - (P.natDegree + 3)) * Crossings.value P p",
+      "Crossings.prescribe": "∀ {k : ℕ} (r : Fin k → ℚ),\n  ∃ V W x x_1 G H,\n    G.Connected ∧\n      H.Connected ∧\n        Fintype.card V = Fintype.card W ∧\n          Nat.card ↑G.edgeSet = Nat.card ↑H.edgeSet ∧\n            ∀ (p : ℝ),\n              0 < p →\n                p < 1 →\n                  (Crossings.reliability G p = Crossings.reliability H p ↔ ∃ i, p = ↑(r i)) ∧\n                    ∃ a, 0 < a ∧ Crossings.reliability G p - Crossings.reliability H p = a * ∏ i, (p - ↑(r i))",
+      "Crossings.exactly": "∀ (k : ℕ),\n  ∃ V W x x_1 G H,\n    G.Connected ∧\n      H.Connected ∧\n        Fintype.card V = Fintype.card W ∧\n          Nat.card ↑G.edgeSet = Nat.card ↑H.edgeSet ∧\n            Nonempty (Fin k ≃ { p // 0 < p ∧ p < 1 ∧ Crossings.reliability G p = Crossings.reliability H p })",
+      "Crossings.subtree_realization": "∀ (P : Polynomial ℤ), Crossings.TwinGap fun x => x ^ 3 * Crossings.value P x",
+      "Crossings.tree_reliability": "∀ (P : Polynomial ℤ),\n  ∃ t u,\n    Crossings.Matched t u ∧\n      P.natDegree + 4 ≤ t.size ∧\n        ∀ p < 1,\n          Crossings.reliability t.G p - Crossings.reliability u.G p =\n            p ^ 3 * (1 - p) ^ (t.size - (P.natDegree + 3)) * Crossings.value P p",
+      "Crossings.tree_prescribe": "∀ {k : ℕ} (r : Fin k → ℚ),\n  ∃ t u,\n    Crossings.Matched t u ∧\n      ∀ (p : ℝ),\n        0 < p →\n          p < 1 →\n            (Crossings.reliability t.G p = Crossings.reliability u.G p ↔ ∃ i, p = ↑(r i)) ∧\n              ∃ a, 0 < a ∧ Crossings.reliability t.G p - Crossings.reliability u.G p = a * ∏ i, (p - ↑(r i))",
+      "Crossings.tree_exactly": "∀ (k : ℕ),\n  ∃ t u,\n    Crossings.Matched t u ∧\n      Nonempty (Fin k ≃ { p // 0 < p ∧ p < 1 ∧ Crossings.reliability t.G p = Crossings.reliability u.G p })",
+      "NodeReliability.tree_one": "∀ (m : ℕ),\n  1 ≤ m → m ≤ 29 → ∃! t, NodeReliability.Inflection (NodeReliability.reliability (NodeReliability.tree m)) t",
+      "NodeReliability.tree_three": "∀ (m : ℕ),\n  30 ≤ m → NodeReliability.ExactlyThree (NodeReliability.reliability (NodeReliability.tree m))",
+      "NodeReliability.counterexample": "Fintype.card (NodeReliability.V 30) = 33 ∧\n  (NodeReliability.tree 30).IsTree ∧\n    NodeReliability.ExactlyThree (NodeReliability.reliability (NodeReliability.tree 30))",
+      "NodeReliability.brown_mol_false": "¬∀ (α : Type) [inst : Fintype α] (G : SimpleGraph α),\n    G.IsTree → 4 ≤ Fintype.card α → ∃! t, NodeReliability.Inflection (NodeReliability.reliability G) t"
+    },
+    "map_sha256": "6c59d241a62705147a561e4d5729878938ab2cbfd377f2cbd9f5349b5984a78f",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 215,
+      "edges": 827,
+      "external_refs": 1401,
+      "modules": 30
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 97,
+      "build_s": 44
+    },
+    "external": {
+      "Mathlib.Algebra": 340,
+      "Mathlib.Data": 215,
+      "Mathlib.Tactic": 166,
+      "Init.Prelude": 130,
+      "Mathlib.Combinatorics": 84,
+      "Mathlib.Order": 76,
+      "Init.Data": 70,
+      "Mathlib.Basic": 60,
+      "Mathlib.Analysis": 51,
+      "Init.Core": 50,
+      "Mathlib.Topology": 38,
+      "Init.SimpLemmas": 31,
+      "Init.Omega": 30,
+      "Mathlib.Logic": 19,
+      "Init.Grind": 15,
+      "Init.PropLemmas": 11,
+      "Init.Classical": 5,
+      "Mathlib.SetTheory": 4,
+      "Batteries.Logic": 3,
+      "Init.Ext": 2,
+      "Batteries.Classes": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797969659888,
+  "done_at": 1797969825333,
+  "title": "Tree reconstruction counterexample, polynomial crossings and inflections",
+  "about": "These thirteen published Lean declarations verify the 30-vertex reconstruction counterexample, graph and tree polynomial crossing realizations and prescribed roots, plus one- and three-inflection tree statements and the Brown–Mol counterexample. The asymptotic profile estimates remain written. Vincent Zhu directed the research; AI systems developed and checked the proofs.",
+  "progress": "{\"files\":9175,\"at\":1797969797936,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

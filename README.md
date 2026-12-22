@@ -12,10 +12,12 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-98 receipts, newest first.
+100 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [9f1301205ab1](receipts/9f1301205ab1-toruscorrection-summandsu-exact) | ✅ accepted | TorusCorrection.zip | summandSU_exact, content_transpose, torusZSU_first_order … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-22 |
+| [bb3dd0c83133](receipts/bb3dd0c83133-vzhu08-math-results-reconstruction-counterexample) | ✅ accepted | vzhu08/math-results | reconstruction_counterexample, realize, realize_reliability … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-22 |
 | [a94844561f01](receipts/a94844561f01-ethan-prog-netizen-erdos-404-progress-erdos404-two-sided) | ✅ accepted | Ethan-prog-netizen/erdos-404-progress | erdos404_two_sided_phase_transition, erdos404_odd_prime_superpoly_integer_density, KpMod_density_lower_bound_explicit … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-22 |
 | [4158cca2a11e](receipts/4158cca2a11e-quantum-escape-iii-public-theorem-iv) | ✅ accepted | quantum-escape-III-public.zip | theorem_IV | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
 | [bc8379ae0c4b](receipts/bc8379ae0c4b-quantum-escape-ii-public-zero-ballistic) | ✅ accepted | quantum-escape-II-public.zip | zero_ballistic | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
