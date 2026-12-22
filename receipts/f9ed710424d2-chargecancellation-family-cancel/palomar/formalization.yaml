@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Anomaly cancellation fixes both charges in a two-parameter family"
-    id: "https://isitsolved.com/journal/1c1483c0828b"
+    id: "https://isitsolved.com/journal/9d22fd01976e"
     type: "original-proof"
     relationship: "formalizes"
 classification:

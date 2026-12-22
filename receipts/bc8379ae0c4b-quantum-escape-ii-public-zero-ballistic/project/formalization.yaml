@@ -1,0 +1,61 @@
+version: v0.4
+project:
+  name: Theorem II — Loss of Ballistic Escape
+  description: Conditional randomness of the site energies eliminates the invariant
+    current in the stationary real finite-range model. In the scalar Anderson model,
+    at each fixed nonzero coupling with a nondegenerate i.i.d. law, the probability
+    of escape beyond every positive ballistic speed tends to zero almost surely.
+  authors:
+  - Bruce A. Bassett
+  license: Apache-2.0
+  responsible_maintainers:
+  - Bruce A. Bassett
+classification:
+  arxiv:
+  - math-ph
+  msc2020:
+  - 81Q10
+  - 47B80
+sources:
+- title: What Does It Mean for a Quantum Particle to Escape?
+  authors:
+  - Bruce A. Bassett
+  type: manuscript
+  location: Appendix B
+  relationship: formalizes
+related_formalizations: []
+status:
+  scope: The full-probability event covers every initial state and speed at that coupling.
+    The general result conditions on every other matrix entry. The moment conclusion
+    requires finite initial second moment. No localisation or decay rate is asserted.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    tool_setup: AI-assisted Lean formalisation and review
+  notes: Human-directed mathematical research with AI assistance.
+fidelity:
+  divergences: The full-probability event covers
+    every initial state and speed at that coupling. The general result conditions
+    on every other matrix entry. The moment conclusion requires finite initial second
+    moment. No localisation or decay rate is asserted.
+review:
+  status: self-assessed
+  notes: See the README for build instructions and axiom checks.
+alignment:
+  namespace: TransportI
+  statements:
+  - source: Theorem II
+    lean: TransportI.zero_ballistic
+    module: Localisation_I_Solution_v001
+    status: proved
+    note: The full-probability event covers every initial state and speed at that
+      coupling. The general result conditions on every other matrix entry. The moment
+      conclusion requires finite initial second moment. No localisation or decay rate
+      is asserted.
+acknowledgements: Lean and Mathlib contributors.

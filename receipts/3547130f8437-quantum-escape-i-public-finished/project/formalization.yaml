@@ -1,0 +1,59 @@
+version: v0.4
+project:
+  name: Theorem I — Escape on a Line
+  description: For a scalar Schrödinger operator on the integer or real line with
+    a bounded real potential, the lower limit of the probability outside any sublinearly
+    growing interval centred at the origin is at least the initial absolutely continuous
+    spectral weight.
+  authors:
+  - Bruce A. Bassett
+  license: Apache-2.0
+  responsible_maintainers:
+  - Bruce A. Bassett
+classification:
+  arxiv:
+  - math-ph
+  msc2020:
+  - 81Q10
+  - 47B80
+sources:
+- title: What Does It Mean for a Quantum Particle to Escape?
+  authors:
+  - Bruce A. Bassett
+  type: manuscript
+  location: Appendix D
+  relationship: formalizes
+related_formalizations: []
+status:
+  scope: Both time directions are covered. The continuum potential is measurable.
+    The upper moment bounds use the stated position and regularity domains. No limiting
+    velocity operator is asserted.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    tool_setup: AI-assisted Lean formalisation and review
+  notes: Human-directed mathematical research with AI assistance.
+fidelity:
+  divergences: Both time directions are covered.
+    The continuum potential is measurable. The upper moment bounds use the stated
+    position and regularity domains. No limiting velocity operator is asserted.
+review:
+  status: self-assessed
+  notes: See the README for build instructions and axiom checks.
+alignment:
+  namespace: FinishII
+  statements:
+  - source: Theorem I
+    lean: FinishII.finished
+    module: Localisation_II_S_v001
+    status: proved
+    note: Both time directions are covered. The continuum potential is measurable.
+      The upper moment bounds use the stated position and regularity domains. No limiting
+      velocity operator is asserted.
+acknowledgements: Lean and Mathlib contributors.

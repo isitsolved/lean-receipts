@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Solution.rankAtLeastFour",
+    "Solution.two_primary_torsion",
+    "Solution.lemma1_model",
+    "Solution.lemma2_formulas",
+    "Solution.lemma3_points",
+    "Solution.s_sum",
+    "Solution.lemma5_bridge",
+    "Solution.descentHom",
+    "Solution.two_torsion_source",
+    "Solution.linearIndependent_of_descent",
+    "Solution.rankAtLeastFour_second",
+    "Solution.no_common_square"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

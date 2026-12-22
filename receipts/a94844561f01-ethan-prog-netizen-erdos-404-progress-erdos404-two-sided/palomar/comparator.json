@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404.Foundations",
+  "theorem_names": [
+    "Erdos404.OddPrimePositiveMeasure.erdos404_two_sided_phase_transition",
+    "Erdos404.OddPrimePositiveMeasure.erdos404_odd_prime_superpoly_integer_density",
+    "Erdos404.OddPrimePositiveMeasure.KpMod_density_lower_bound_explicit",
+    "Erdos404.OddPrimeTailEngine.I_tail_bound",
+    "Erdos404.QuantitativeCriticalPrimeTwo.K2Mod_density_explicit_dyadic",
+    "Erdos404.QuantitativeCriticalPrimeTwo.K2Mod_density_explicit_log",
+    "Erdos404.QuantitativeCriticalPrimeTwo.erdos404_p2_quantitative_finite_gain_density",
+    "Erdos404.QuantitativeCriticalPrimeTwo.erdos404_p2_quantitative_infinite_density",
+    "Erdos404.Q3TransferAndL2.steinhaus_L2_split_implies_Q3",
+    "Erdos404.Q3TransferAndL2.exists_start_Q3_iff_nonzero_padic_zero_sum",
+    "Erdos404.Q3TransferAndL2.ruelle_transfer_lt_two_implies_Q3",
+    "Erdos404.SuperpolyFixedStart.erdos404_fixed_start_power_saving_first_row",
+    "Erdos404.SuperpolyFixedStart.erdos404_p2_almost_all_sub_omega",
+    "Erdos404.HankelShortProducts.short_rising_prod_covers_mod",
+    "Erdos404.CriticalPrimeTwo.erdos404_p2_almost_all_finite",
+    "Erdos404.Foundations.Kp_empty_interior"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "A local quartic scalar field with a mass gap in 1+1 dimensions"
-    id: "https://isitsolved.com/journal/f325fd699dfb"
+    id: "https://isitsolved.com/journal/01d2a4d9329e"
     type: "original-proof"
     relationship: "formalizes"
 classification:

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.AdSAnalytic.lowest_mode_solution",
+    "Theory.AdSSeries.solution_unique",
+    "Theory.AdSAnalytic.centre_coefficient",
+    "Theory.AdSConverge.hyp_all",
+    "Theory.AdSConverge.convergentSolution",
+    "Theory.DoubleSeriesEval.evalCalculus",
+    "Theory.AdSRegular.lt_one_of_data",
+    "Theory.AdSRegular.evolution_solves",
+    "Theory.AdSAnalytic.exists_nontrivial_evolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

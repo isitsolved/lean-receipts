@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.EuclideanWord.Strings.torusZSU_even_bound",
+    "Theory.EuclideanWord.Strings.torusZSU_even_orders",
+    "Theory.EuclideanWord.Strings.coefSU_odd",
+    "Theory.EuclideanWord.Hurwitz.coverCount_eq",
+    "Theory.EuclideanWord.Hurwitz.coverCount_eq_trace",
+    "Theory.EuclideanWord.Hurwitz.cutJoin",
+    "Theory.EuclideanWord.Hurwitz.independent",
+    "Theory.EuclideanWord.Strings.hasSum_coefSU_covers",
+    "Theory.EuclideanWord.Strings.torusZSU_even_bound_covers",
+    "Theory.EuclideanWord.Strings.sheetCoef_odd",
+    "Theory.EuclideanWord.Strings.coefSU_lower",
+    "Theory.EuclideanWord.Strings.expansion_diverges"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

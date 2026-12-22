@@ -1,0 +1,83 @@
+{
+  "id": "bc8379ae0c4b",
+  "repo": "zip:quantum-escape-II-public.zip",
+  "commit_sha": "e0671f1718ff8097af9cef144edc8983756f6df6565d0a46b9de7f5dce3927ac",
+  "subdir": "quantum-escape-II-public",
+  "modules": [
+    "Localisation_I_Solution_v001"
+  ],
+  "theorems": [
+    "TransportI.zero_ballistic"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 63,
+      "n_without_module": 1,
+      "without_module": [
+        "checks/Inspect.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "TransportI.zero_ballistic": "∀ {d : TransportI.Parameters} (P : MeasureTheory.Measure (Ballistic.Cell.Base d))\n  [inst : MeasureTheory.IsProbabilityMeasure P],\n  TransportI.Stationary P →\n    Ballistic.siteRandom P →\n      ∃ U J, TransportI.Dynamics U J ∧ TransportI.ZeroProjection P U J ∧ TransportI.Transport P U J"
+    },
+    "map_sha256": "a7117b8e3deeba5acf136de969a1d18309d71c910b2b2033cc03f16f4015cffb",
+    "toolchain": "leanprover/lean4:v4.37.0",
+    "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+    "counts": {
+      "project_decls": 503,
+      "edges": 5353,
+      "external_refs": 2136,
+      "modules": 45
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 94,
+      "build_s": 223
+    },
+    "external": {
+      "Mathlib.Algebra": 563,
+      "Mathlib.Analysis": 320,
+      "Mathlib.Topology": 242,
+      "Mathlib.MeasureTheory": 239,
+      "Mathlib.Tactic": 139,
+      "Mathlib.Basic": 126,
+      "Mathlib.Order": 118,
+      "Init.Prelude": 115,
+      "Mathlib.Data": 98,
+      "Init.Data": 43,
+      "Init.Omega": 38,
+      "Init.Core": 25,
+      "Init.SimpLemmas": 15,
+      "Mathlib.Logic": 14,
+      "Mathlib.Probability": 11,
+      "Mathlib.LinearAlgebra": 7,
+      "Mathlib.Dynamics": 6,
+      "Batteries.Logic": 5,
+      "Init.Classical": 5,
+      "Mathlib.GroupTheory": 3,
+      "Init.Ext": 2,
+      "Init.ByCases": 1,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797931875216,
+  "done_at": 1797933762210,
+  "title": "Quantum Escape — Theorem II — Loss of Ballistic Escape",
+  "about": "Conditional site randomness eliminates the ballistic current in a stationary real finite-range lattice model.",
+  "progress": "{\"files\":9289,\"at\":1797933683074,\"prev\":null}",
+  "handle": "quantum-escape-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

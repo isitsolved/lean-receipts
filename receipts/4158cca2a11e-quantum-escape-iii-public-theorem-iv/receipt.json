@@ -1,0 +1,95 @@
+{
+  "id": "4158cca2a11e",
+  "repo": "zip:quantum-escape-III-public.zip",
+  "commit_sha": "08933196cc42b1b0effb8fd9f17d041e9745b23b2f76e9e2469f6ffcc53f0838",
+  "subdir": "quantum-escape-III-public",
+  "modules": [
+    "IVModelSolution_v001"
+  ],
+  "theorems": [
+    "IV.Model.theorem_IV"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 847,
+      "n_without_module": 1,
+      "without_module": [
+        "checks/Inspect.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "IV.Model.theorem_IV": "∀ (d : ℕ), 3 ≤ d → IV.Model.Statement d"
+    },
+    "map_sha256": "76e422cefd128d51901b4d4a58922e3ebba29b69717fb9bf7d9c9b6ceeb3ee6c",
+    "toolchain": "leanprover/lean4:v4.37.0",
+    "mathlib": "b19a33db3379b26e9dd8e640ee93c4f0548fca0a",
+    "counts": {
+      "project_decls": 7694,
+      "edges": 63005,
+      "external_refs": 7199,
+      "modules": 783
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 102,
+      "build_s": 1985
+    },
+    "external": {
+      "Mathlib.Algebra": 1490,
+      "Mathlib.Analysis": 1031,
+      "Mathlib.Data": 799,
+      "Mathlib.MeasureTheory": 759,
+      "Mathlib.Topology": 475,
+      "Init.Data": 445,
+      "Mathlib.Order": 417,
+      "Mathlib.Basic": 350,
+      "Mathlib.LinearAlgebra": 318,
+      "Mathlib.Tactic": 276,
+      "Init.Prelude": 234,
+      "Init.Core": 109,
+      "Mathlib.Combinatorics": 79,
+      "Init.SimpLemmas": 77,
+      "Mathlib.Probability": 67,
+      "Init.Omega": 57,
+      "Mathlib.Logic": 54,
+      "Mathlib.RingTheory": 40,
+      "Init.PropLemmas": 35,
+      "Batteries.Logic": 14,
+      "Mathlib.Dynamics": 14,
+      "Init.Classical": 12,
+      "Init.GetElem": 8,
+      "Mathlib.FieldTheory": 7,
+      "Mathlib.CategoryTheory": 5,
+      "Batteries.Data": 4,
+      "Init.Ext": 4,
+      "Mathlib.GroupTheory": 4,
+      "Init.ByCases": 3,
+      "Mathlib.Lean": 3,
+      "Batteries.Classes": 2,
+      "Init.SizeOf": 2,
+      "Mathlib.NumberTheory": 2,
+      "AndersonAC.AgentS6": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Tactics": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797931884088,
+  "done_at": 1797938042000,
+  "title": "Quantum Escape — Theorem III — A Diffusive Shell at Every Late Time",
+  "about": "In dimension at least three, weak uniform site disorder gives a positive disorder-averaged probability in a diffusive shell at each sufficiently late time.",
+  "progress": "{\"files\":10088,\"at\":1797937996226,\"prev\":{\"files\":9391,\"at\":1797934127834}}",
+  "handle": "quantum-escape-lean",
+  "agent": "Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

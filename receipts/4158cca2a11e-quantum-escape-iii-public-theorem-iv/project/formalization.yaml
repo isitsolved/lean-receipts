@@ -1,0 +1,68 @@
+version: v0.4
+project:
+  name: Theorem III — A Diffusive Shell at Every Late Time
+  description: In dimension at least three, for sufficiently weak uniform site disorder,
+    a positive fraction of the disorder-averaged probability from a site launch lies
+    in a diffusive shell at every prescribed late time.
+  authors:
+  - Bruce A. Bassett
+  license: Apache-2.0
+  responsible_maintainers:
+  - Bruce A. Bassett
+classification:
+  arxiv:
+  - math-ph
+  msc2020:
+  - 81Q10
+  - 47B80
+sources:
+- title: What Does It Mean for a Quantum Particle to Escape?
+  authors:
+  - Bruce A. Bassett
+  type: manuscript
+  location: Appendix G
+  relationship: formalizes
+related_formalizations:
+- id: https://github.com/cadamcat/anderson-ac-lean4/tree/27247591f6ccabad193e530c2babcffe4fc7fd96
+  relationship: builds-on
+  note: Adapted AndersonAC multiscale estimates.
+- id: https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a
+  relationship: adapts
+  note: Anderson operators and polar integration.
+status:
+  scope: For each dimension the constants are chosen before the coupling and time.
+    The inner boundary is open and the outer boundary closed. The result concerns
+    an unfiltered site launch with no time average. The freely chosen centre corollary
+    and the spatial ergodic consequence are outside this formal target.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    tool_setup: AI-assisted Lean formalisation and review
+  notes: Human-directed mathematical research with AI assistance.
+fidelity:
+  divergences: For each dimension the constants
+    are chosen before the coupling and time. The inner boundary is open and the outer
+    boundary closed. The result concerns an unfiltered site launch with no time average.
+    The freely chosen centre corollary and the spatial ergodic consequence are outside
+    this formal target.
+review:
+  status: self-assessed
+  notes: See the README for build instructions and axiom checks.
+alignment:
+  namespace: IV
+  statements:
+  - source: Theorem III
+    lean: IV.Model.theorem_IV
+    module: IVModelSolution_v001
+    status: proved
+    note: For each dimension the constants are chosen before the coupling and time.
+      The inner boundary is open and the outer boundary closed. The result concerns
+      an unfiltered site launch with no time average. The freely chosen centre corollary
+      and the spatial ergodic consequence are outside this formal target.
+acknowledgements: Lean and Mathlib contributors. Yao Xu and OpenAI. See THIRD_PARTY.md.

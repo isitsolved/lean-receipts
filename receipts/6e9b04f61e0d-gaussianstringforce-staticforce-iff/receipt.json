@@ -1,0 +1,94 @@
+{
+  "id": "6e9b04f61e0d",
+  "repo": "zip:GaussianStringForce.zip",
+  "commit_sha": "b4777ff234ef72ae243b48e43663df3e30a480988a7c75f8b9a03076611d862b",
+  "subdir": ".",
+  "modules": [
+    "Theory"
+  ],
+  "theorems": [
+    "Theory.GaussianString.staticForce_iff",
+    "Theory.GaussianString.force_eq",
+    "Theory.GaussianString.zeroPoint_eq",
+    "Theory.GaussianString.abs_zeroTemp_sub_le",
+    "Theory.GaussianString.tendsto_thermalDiff",
+    "Theory.GaussianString.tendsto_force",
+    "Theory.GaussianString.thermalLimit_pos",
+    "Theory.GaussianString.tendsto_thermalLimit",
+    "Theory.GaussianString.confiningStringForce_gaussian"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "Theory.lean",
+        "Theory/GaussianString.lean",
+        "Theory/GaussianStringCot.lean",
+        "Theory/GaussianStringKernel.lean",
+        "Theory/GaussianStringThermal.lean",
+        "Theory/UnsolvedTargets.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.GaussianString.staticForce_iff": "∀ (σ : ℝ) {R : ℕ},\n  0 < R → ∀ (z : ℝ), (Theory.GaussianString.gaussianLoops σ).staticForce R z ↔ z = σ + Real.pi / (12 * ↑R ^ 2)",
+      "Theory.GaussianString.force_eq": "∀ (σ : ℝ) {R T : ℕ},\n  1 ≤ R →\n    1 ≤ T →\n      ∀ (v k : ℕ),\n        (Theory.GaussianString.gaussianLoops σ).force R T v k =\n          σ + Theory.GaussianString.zeroTemp ↑R ↑(k + 1) + ↑(k + 1) ^ 2 * Theory.GaussianString.thermalDiff R T (k + 1)",
+      "Theory.GaussianString.zeroPoint_eq": "∀ {r : ℕ},\n  1 ≤ r → Theory.GaussianString.zeroPoint r = (Real.pi / (4 * ↑r)).cot - 1",
+      "Theory.GaussianString.abs_zeroTemp_sub_le": "∀ {R d : ℝ},\n  1 ≤ R → 1 ≤ d → |Theory.GaussianString.zeroTemp R d - Real.pi / (12 * R ^ 2)| ≤ (Real.pi / 12 + Real.pi ^ 3 / 32) / d",
+      "Theory.GaussianString.tendsto_thermalDiff": "∀ {R T : ℕ},\n  1 ≤ R →\n    1 ≤ T →\n      Filter.Tendsto (fun d => ↑d ^ 2 * Theory.GaussianString.thermalDiff R T d) Filter.atTop\n        (nhds (Theory.GaussianString.thermalLimit R T))",
+      "Theory.GaussianString.tendsto_force": "∀ (σ : ℝ) {R T : ℕ},\n  1 ≤ R →\n    1 ≤ T →\n      ∀ (v : ℕ),\n        Filter.Tendsto (fun k => (Theory.GaussianString.gaussianLoops σ).force R T v k) Filter.atTop\n          (nhds (σ + Real.pi / (12 * ↑R ^ 2) + Theory.GaussianString.thermalLimit R T))",
+      "Theory.GaussianString.thermalLimit_pos": "∀ {R T : ℕ}, 1 ≤ R → 1 ≤ T → 0 < Theory.GaussianString.thermalLimit R T",
+      "Theory.GaussianString.tendsto_thermalLimit": "∀ {R : ℕ},\n  1 ≤ R → Filter.Tendsto (fun T => Theory.GaussianString.thermalLimit R T) Filter.atTop (nhds 0)",
+      "Theory.GaussianString.confiningStringForce_gaussian": "∀ {σ : ℝ},\n  0 < σ → UnsolvedTargets.confiningStringForce fun x => Theory.GaussianString.gaussianLoops σ"
+    },
+    "map_sha256": "1dcd2908a9aa3d62ed03464ffb27b9b671f1ea92473c3f7b123ad3625757193b",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 78,
+      "edges": 251,
+      "external_refs": 862,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 120,
+      "build_s": 52
+    },
+    "external": {
+      "Mathlib.Algebra": 265,
+      "Mathlib.Tactic": 149,
+      "Mathlib.Analysis": 99,
+      "Init.Prelude": 85,
+      "Mathlib.Data": 76,
+      "Mathlib.Topology": 54,
+      "Mathlib.Order": 51,
+      "Init.Data": 33,
+      "Init.Omega": 26,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 4,
+      "Batteries.Logic": 2,
+      "Init.Classical": 2
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797913207684,
+  "done_at": 1797913393705,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8713,\"at\":1797913336904,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

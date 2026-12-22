@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Stone’s theorem in both directions for strongly continuous unitary groups"
-    id: "https://isitsolved.com/journal/421b754e752b"
+    id: "https://isitsolved.com/journal/ad381a2edbf1"
     type: "original-proof"
     relationship: "formalizes"
 classification:

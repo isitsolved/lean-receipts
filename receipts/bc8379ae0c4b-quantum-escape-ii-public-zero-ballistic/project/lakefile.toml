@@ -1,0 +1,192 @@
+name = "LocalisationI"
+version = "0.4.0"
+defaultTargets = ["Localisation_I_Solution_v001"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[lean_lib]]
+name = "Localisation_I_Action_v001"
+
+[[lean_lib]]
+name = "Localisation_I_AlmostSure_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Anderson_v001"
+
+[[lean_lib]]
+name = "Localisation_I_BandMotion_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Bands_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Binary_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Blocks_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Carrier_v001"
+
+[[lean_lib]]
+name = "Localisation_I_CellAction_v001"
+
+[[lean_lib]]
+name = "Localisation_I_CellHilbert_v001"
+
+[[lean_lib]]
+name = "Localisation_I_CellLimit_v001"
+
+[[lean_lib]]
+name = "Localisation_I_CellTests_v001"
+
+[[lean_lib]]
+name = "Localisation_I_CellTrace_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Challenge_v001"
+
+[[lean_lib]]
+name = "Localisation_I_ComplexTrace_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Conditional_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Covariant_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Current_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Dictionary_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Domain_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Dynamics_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Dyson_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Elimination_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Ensemble_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Events_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Fields_v001"
+
+[[lean_lib]]
+name = "Localisation_I_FiniteCurrent_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Gauge_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Generator_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Information_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Integral_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Invariance_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Lattice_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Lift_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Matrix_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Maximal_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Model_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Motion_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Observables_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Orbit_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Original_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Pair_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Pairing_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Paper_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Phase_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Position_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Projection_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Radius_v001"
+
+[[lean_lib]]
+name = "Localisation_I_RandomFlow_v001"
+
+[[lean_lib]]
+name = "Localisation_I_RandomSite_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Representative_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Representatives_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Resampling_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Shift_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Solution_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Stationary_v001"
+
+[[lean_lib]]
+name = "Localisation_I_StrongLimit_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Theorem_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Trace_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Tracial_v001"
+
+[[lean_lib]]
+name = "Localisation_I_Unitary_v001"

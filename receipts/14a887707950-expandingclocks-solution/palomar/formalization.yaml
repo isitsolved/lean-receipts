@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Six fringe readings stably determine three parameters of an expanding clock model"
-    id: "https://isitsolved.com/journal/c47f1f6d8f0d"
+    id: "https://isitsolved.com/journal/198e88829e08"
     type: "original-proof"
     relationship: "formalizes"
 classification:

@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404.Foundations",
+  "theorem_names": [
+    "Erdos404.SuperpolyFixedStart.erdos404_fixed_start_power_saving_first_row",
+    "Erdos404.SuperpolyFixedStart.erdos404_fixed_start_almost_all_first_row",
+    "Erdos404.SuperpolyFixedStart.erdos404_fixed_start_superpoly",
+    "Erdos404.SuperpolyFixedStart.erdos404_fixed_start_beats_every_power",
+    "Erdos404.SuperpolyFixedStart.erdos404_p2_almost_all_sub_omega",
+    "Erdos404.HankelShortProducts.short_rising_prod_covers_mod",
+    "Erdos404.Q3TransferAndL2.ruelleIter_eval_zero",
+    "Erdos404.Q3TransferAndL2.ruelle_transfer_lt_two_implies_Q3",
+    "Erdos404.Q3TransferAndL2.collision_excess_implies_Q3",
+    "Erdos404.Q3TransferAndL2.coprime_fixed_horizon_spike_obstruction",
+    "Erdos404.CriticalPrimeTwo.erdos404_p2_almost_all_finite",
+    "Erdos404.CriticalPrimeTwo.K2_finite_density_tendsto_zero",
+    "Erdos404.UnboundedMultiRow.unbounded_multirow_implies_Q3",
+    "Erdos404.UnboundedMultiRow.global_fourier_L1_implies_Q3",
+    "Erdos404.Foundations.Kp_empty_interior",
+    "Erdos404.MultiRowLifting.p5_complete_first_row_dichotomy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

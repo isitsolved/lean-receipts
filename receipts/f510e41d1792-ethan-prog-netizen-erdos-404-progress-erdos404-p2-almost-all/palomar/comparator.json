@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404.Foundations",
+  "theorem_names": [
+    "Erdos404.CriticalPrimeTwo.erdos404_p2_almost_all_finite",
+    "Erdos404.CriticalPrimeTwo.erdos404_p2_finite_subset_density",
+    "Erdos404.CriticalPrimeTwo.K2_finite_density_tendsto_zero",
+    "Erdos404.CriticalPrimeTwo.unified_simple_branch_cover",
+    "Erdos404.CriticalPrimeTwo.double_root_branch_cover",
+    "Erdos404.CriticalPrimeTwo.case4bii_structure",
+    "Erdos404.CriticalPrimeTwo.odd_deriv_simple_modes",
+    "Erdos404.CriticalPrimeTwo.stopping_time_valuation_nat",
+    "Erdos404.UnboundedMultiRow.unbounded_multirow_implies_Q3",
+    "Erdos404.UnboundedMultiRow.global_fourier_L1_implies_Q3",
+    "Erdos404.Foundations.Kp_empty_interior",
+    "Erdos404.Foundations.erdos404_compactness_equiv",
+    "Erdos404.Foundations.exact_freeze_mod16_p2",
+    "Erdos404.MultiRowLifting.multirow_jump_induction_with_bonus",
+    "Erdos404.MultiRowLifting.fourier_L1_implies_full_cover",
+    "Erdos404.MultiRowLifting.p5_complete_first_row_dichotomy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

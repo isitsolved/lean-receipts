@@ -1,0 +1,383 @@
+name = "LocalisationIICompleted"
+version = "1.0.0"
+defaultTargets = ["Localisation_II_S_v001"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[lean_lib]]
+name = "Localisation_II_Crossings_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Translation_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Polynomial_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Spec_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Transfer_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Lattice_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Volterra_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Continuum_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Spectral_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Dirichlet_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Intervals_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Packets_v001"
+
+[[lean_lib]]
+name = "Localisation_II_HalfLine_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Exhaustion_v001"
+
+[[lean_lib]]
+name = "Localisation_II_TransferChecks_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Transform_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Evolution_v001"
+
+[[lean_lib]]
+name = "Localisation_II_StateMeasure_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Dynamics_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Projection_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Mixed_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Speed_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Semicircle_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Free_v001"
+
+[[lean_lib]]
+name = "Localisation_II_DynamicsChecks_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Flow_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Correlation_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Trim_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Samples_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Smooth_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Estimate_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Comparison_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Wave_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Cut_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Line_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Asymptotes_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Absolute_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Whole_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Position_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Upper_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Dipole_v001"
+
+[[lean_lib]]
+name = "Localisation_II_CutChecks_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Fourier_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Cyclic_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Modulation_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Band_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Generator_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Primitive_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Slope_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Reading_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Mixture_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Force_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Identification_v001"
+
+[[lean_lib]]
+name = "Localisation_II_EndpointNorm_v001"
+
+[[lean_lib]]
+name = "Localisation_II_PacketData_v001"
+
+[[lean_lib]]
+name = "Localisation_II_OrbitEscape_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Regular_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Domain_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Normalisation_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Physical_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Consistency_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Assembly_v001"
+
+[[lean_lib]]
+name = "Localisation_II_FullInput_v001"
+
+[[lean_lib]]
+name = "Localisation_II_AllPairings_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Resolution_v001"
+
+[[lean_lib]]
+name = "Localisation_II_OrbitChecks_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Boundary_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Green_v001"
+
+[[lean_lib]]
+name = "Localisation_II_ClosedRange_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Resolvent_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Defect_v001"
+
+[[lean_lib]]
+name = "Localisation_II_OneCut_v001"
+
+[[lean_lib]]
+name = "Localisation_II_TwoSides_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Splice_v001"
+
+[[lean_lib]]
+name = "Localisation_II_RealCut_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Group_v001"
+
+[[lean_lib]]
+name = "Localisation_II_ComparisonFlow_v001"
+
+[[lean_lib]]
+name = "Localisation_II_ComparisonLimit_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Match_v001"
+
+[[lean_lib]]
+name = "Localisation_II_SpectralBridge_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Corrector_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Launch_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Uncut_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Channel_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Scattering_v001"
+
+[[lean_lib]]
+name = "Localisation_II_FullEscape_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Disjoint_v001"
+
+[[lean_lib]]
+name = "Localisation_II_LawProjection_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Distribution_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Transport_v001"
+
+[[lean_lib]]
+name = "Localisation_II_CutAudit_v001"
+
+[[lean_lib]]
+name = "Localisation_II_ClosedSpan_v001"
+
+
+[[lean_lib]]
+name = "Localisation_II_Form_v001"
+
+[[lean_lib]]
+name = "Localisation_II_HalfClip_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Flux_v001"
+
+[[lean_lib]]
+name = "Localisation_II_DomainFlow_v001"
+
+[[lean_lib]]
+name = "Localisation_II_GraphUpper_v001"
+
+[[lean_lib]]
+name = "Localisation_II_FormRecovery_v001"
+
+[[lean_lib]]
+name = "Localisation_II_MomentLimit_v001"
+
+[[lean_lib]]
+name = "Localisation_II_EnergyIntegral_v001"
+
+[[lean_lib]]
+name = "Localisation_II_UpperCheck_v001"
+
+[[lean_lib]]
+name = "Localisation_II_RangeGraph_v001"
+
+[[lean_lib]]
+name = "Localisation_II_FreeShift_v001"
+
+[[lean_lib]]
+name = "Localisation_II_LocalAC_v001"
+
+[[lean_lib]]
+name = "Localisation_II_LocalEnergy_v001"
+
+[[lean_lib]]
+name = "Localisation_II_TailInput_v001"
+
+[[lean_lib]]
+name = "Localisation_II_TraceSolver_v001"
+
+[[lean_lib]]
+name = "Localisation_II_FreePair_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Domains_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Canonical_v001"
+
+[[lean_lib]]
+name = "Localisation_II_OperatorCheck_v001"
+
+[[lean_lib]]
+name = "Localisation_II_ShiftFamily_v001"
+
+[[lean_lib]]
+name = "Localisation_II_StrongLimit_v001"
+
+[[lean_lib]]
+name = "Localisation_II_BoundedFlow_v001"
+
+[[lean_lib]]
+name = "Localisation_II_GroupLimit_v001"
+
+[[lean_lib]]
+name = "Localisation_II_TimeDerivative_v001"
+
+[[lean_lib]]
+name = "Localisation_II_GroupExists_v001"
+
+[[lean_lib]]
+name = "Localisation_II_FlowUniqueness_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Intrinsic_v001"
+
+[[lean_lib]]
+name = "Localisation_II_ContinuumCheck_v001"
+
+[[lean_lib]]
+name = "Localisation_II_Target_v001"
+
+[[lean_lib]]
+name = "Localisation_II_AssemblyCheck_v001"
+
+[[lean_lib]]
+name = "Localisation_II_D_v001"
+
+[[lean_lib]]
+name = "Localisation_II_S_v001"

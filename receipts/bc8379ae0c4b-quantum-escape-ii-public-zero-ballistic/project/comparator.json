@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Localisation_I_Challenge_v001",
+  "solution_module": "Localisation_I_Solution_v001",
+  "theorem_names": ["TransportI.zero_ballistic"],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

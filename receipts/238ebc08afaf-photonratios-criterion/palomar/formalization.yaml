@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "A sharp noise threshold for testing Poisson mixtures with four photon-count ratios"
-    id: "https://isitsolved.com/journal/f342a877cae1"
+    id: "https://isitsolved.com/journal/2c294075aec3"
     type: "original-proof"
     relationship: "formalizes"
 classification:

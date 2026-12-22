@@ -1,0 +1,10 @@
+Theorem III — A Diffusive Shell at Every Late Time
+Copyright © 2026 Bruce A. Bassett for original contributions.
+Licensed under the Apache License, Version 2.0.
+
+Built using Lean 4 and Mathlib. See lake-manifest.json for dependency revisions.
+
+Contains modified Lean sources from Yao Xu’s AndersonAC and OpenAI math, both under Apache-2.0.
+https://github.com/cadamcat/anderson-ac-lean4/tree/27247591f6ccabad193e530c2babcffe4fc7fd96
+https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a
+See THIRD_PARTY.md and third-party/MODIFICATIONS.tsv for details.

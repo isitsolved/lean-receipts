@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "A factor of two suffices to approximate finite log-convex tables by moments"
-    id: "https://isitsolved.com/journal/0981b31e64df"
+    id: "https://isitsolved.com/journal/877d692d418b"
     type: "original-proof"
     relationship: "formalizes"
 classification:

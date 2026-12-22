@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Sharp recovery rates for two Jacobi probes with unknown observation times"
-    id: "https://isitsolved.com/journal/4cedfe204a61"
+    id: "https://isitsolved.com/journal/3871875360cd"
     type: "original-proof"
     relationship: "formalizes"
 classification:

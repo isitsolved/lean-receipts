@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "The connected four-point term for a free complex quadratic singlet in Lean"
-    id: "https://isitsolved.com/journal/9fc0c0db0e84"
+    id: "https://isitsolved.com/journal/84d1bae5dde5"
     type: "original-proof"
     relationship: "formalizes"
 classification:

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite this Lean formalisation and its accompanying manuscript.
+title: What Does It Mean for a Quantum Particle to Escape? — Theorem III — A Diffusive
+  Shell at Every Late Time
+type: software
+authors:
+- given-names: Bruce A.
+  family-names: Bassett
+license: Apache-2.0

@@ -1,0 +1,7 @@
+# Sources and modifications
+
+This distribution includes 696 adapted modules under [AndersonAC](AndersonAC) from [Yao Xu’s formalisation](https://github.com/cadamcat/anderson-ac-lean4/tree/27247591f6ccabad193e530c2babcffe4fc7fd96) and the adapted [Anderson certificate definitions](OAI/MathematicalPhysics/Anderson/Certificates.lean) from [OpenAI math](https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a). Both projects use Apache-2.0. The upstream mathematical result is OpenAI’s *Absolutely Continuous Spectrum for Weak-Disorder Anderson Models in Dimensions at Least Three*.
+
+The [modification inventory](third-party/MODIFICATIONS.tsv) identifies each changed upstream file by path and SHA-256 before and after adaptation. Changes include Lean module headers, imports, compatibility with the pinned Mathlib and proof adjustments. [UniformFinite.lean](UniformFinite.lean) supplies finite uniform measure support. The polar integration helper in AndersonAC/S3/PolarIntegration.lean credits OpenAI's NormSquareBand proof. IVStandalone_v001.lean adapts the operator definitions. Additional H1, H2 and IV files retain their individual source credits.
+
+The original [Xu authorship record](third-party/Xu/AUTHORS.md), [dependency credits](third-party/Xu/THIRD_PARTY.md) and [licence](third-party/Xu/LICENSE) describe the upstream project. Its references to external dependencies and paths concern that original tree. This release vendors the subset listed above and fetches Mathlib via Lake.

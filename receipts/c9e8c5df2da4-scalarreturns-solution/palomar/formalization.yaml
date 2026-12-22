@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Three time lags or six directions identify the exponent of a scalar return law"
-    id: "https://isitsolved.com/journal/c25058451842"
+    id: "https://isitsolved.com/journal/46dd2593aaeb"
     type: "original-proof"
     relationship: "formalizes"
 classification:

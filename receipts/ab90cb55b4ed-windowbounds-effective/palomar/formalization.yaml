@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "A uniform finite-height error bound for squared ratios of signed radial window sums"
-    id: "https://isitsolved.com/journal/57ad9de7dbb5"
+    id: "https://isitsolved.com/journal/2a48b4452af8"
     type: "original-proof"
     relationship: "formalizes"
 classification:

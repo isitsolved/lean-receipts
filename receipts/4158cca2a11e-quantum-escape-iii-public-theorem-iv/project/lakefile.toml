@@ -1,0 +1,614 @@
+name = "LocalisationIV"
+version = "0.2.0"
+defaultTargets = ["IVModelSolution_v001"]
+allowNonModules = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
+
+[[lean_lib]]
+name = "AndersonAC"
+globs = ["AndersonAC.+"]
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Aggregate_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1All_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Cayley_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1CompressionTarget_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Compression_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Disk_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Dual_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Family_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Fourier_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Frame_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Initial_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1JointTarget_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Joint_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Mask_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1ModeTarget_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Modes_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Physical_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Rank_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Reserve_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Run_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Schedule_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Target_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H1Trace_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Checks_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Complete_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Digits_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Exact_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Joint_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Law_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Local_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Run_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Sweep_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H21Target_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Box_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Clear_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Cut_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Event_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Joint_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Link_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Rates_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Schedule_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Slot_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Solution_v002"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Target_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H22Visit_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Block_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Box_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Event_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2ExactTarget_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Exact_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Initial_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Named_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Rate_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Run_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "H2Schedule_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVAbel_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVAnnulus_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVApprox_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVAtoms_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVAveraging_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVBand_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVBarycenter_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVBirth_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVBox_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVBridge_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVCauchy_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVCenter_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVClock_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVColError_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVCommon_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVConjugate_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVCover_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVDamping_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVDecay_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVEnergy_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVEntry_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVEuler_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVEvolve_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVExpect_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVFiber_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVFiltered_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVFiniteAbel_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVFinitePair_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVFrozen_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVGood_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVGrid_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVHopping_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVIntegrate_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVInterpolate_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVIntervals_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVJGTarget_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVJG_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVJ_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVLattice_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVLawPair_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVLaw_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVLimits_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVLinkProof_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVLoss_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVMass_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVMeasure_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVMix_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVModelChallenge_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVModelSolution_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVMoving_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVNested_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVObservable_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVOmitted_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPacket_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPairSum_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPairs_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPaperModel_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPaper_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPointwise_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPole_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPowers_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVPsi_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVRange_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVRatio_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVReduction_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVRefMean_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVRisk_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVRounded_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVSandwich_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVScalar_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVScaleLimit_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVSchur_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVSelection_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVShell_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVShort_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVSpectral_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVStandalone_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVSum_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVSymbol_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTail_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTent_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTheorem_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTight_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTimeTarget_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTraceMean_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTransfer_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTriple_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVTwoTimes_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVUniform_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVWard_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVWeightJoint_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVWeightTarget_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "IVWeight_v001"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "OAI"
+globs = ["OAI.+"]
+
+[[lean_lib]]
+name = "UniformFinite"

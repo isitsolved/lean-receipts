@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Sharp dimension bounds from Petz overlaps"
-    id: "https://isitsolved.com/journal/b9fc09463e80"
+    id: "https://isitsolved.com/journal/a5fc3316870a"
     type: "original-proof"
     relationship: "formalizes"
 classification:

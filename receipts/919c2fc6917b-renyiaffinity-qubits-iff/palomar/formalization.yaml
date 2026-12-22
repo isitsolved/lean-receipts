@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Sharp ranges and stability for symmetric Rényi divergences"
-    id: "https://isitsolved.com/journal/df347cdc5ecf"
+    id: "https://isitsolved.com/journal/a91d82719be7"
     type: "original-proof"
     relationship: "formalizes"
 classification:

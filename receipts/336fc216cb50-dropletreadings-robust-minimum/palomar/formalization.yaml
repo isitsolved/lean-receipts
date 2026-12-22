@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Four readings rule out a droplet moment law at ranks 7–25 and two suffice from rank 26"
-    id: "https://isitsolved.com/journal/d32de87fea6e"
+    id: "https://isitsolved.com/journal/a9d0424b343e"
     type: "original-proof"
     relationship: "formalizes"
 classification:

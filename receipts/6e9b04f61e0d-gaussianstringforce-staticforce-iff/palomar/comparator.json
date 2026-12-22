@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.GaussianString.staticForce_iff",
+    "Theory.GaussianString.force_eq",
+    "Theory.GaussianString.zeroPoint_eq",
+    "Theory.GaussianString.abs_zeroTemp_sub_le",
+    "Theory.GaussianString.tendsto_thermalDiff",
+    "Theory.GaussianString.tendsto_force",
+    "Theory.GaussianString.thermalLimit_pos",
+    "Theory.GaussianString.tendsto_thermalLimit",
+    "Theory.GaussianString.confiningStringForce_gaussian"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
