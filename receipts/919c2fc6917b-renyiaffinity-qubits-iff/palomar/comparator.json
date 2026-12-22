@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.RenyiRange.qubits_iff",
+    "Theory.RenyiRange.spectral_pair",
+    "Theory.RenyiRange.exact_range",
+    "Theory.RenyiRange.quantum_window",
+    "Theory.RenyiRange.quantum_log"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

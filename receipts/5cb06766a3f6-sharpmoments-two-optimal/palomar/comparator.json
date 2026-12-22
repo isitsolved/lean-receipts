@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.MomentSharp.two_optimal",
+    "Theory.MomentSharp.factor_iff",
+    "Theory.MomentSharp.ratio_readings",
+    "Theory.MomentSharp.universal_iff",
+    "Theory.MomentSharp.line_slopes",
+    "Theory.MomentSharp.no_universal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

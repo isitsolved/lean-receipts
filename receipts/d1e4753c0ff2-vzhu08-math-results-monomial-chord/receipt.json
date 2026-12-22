@@ -1,0 +1,72 @@
+{
+  "id": "d1e4753c0ff2",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "fbafc24d1b5edf10d5baeb21e409ba021dd55330",
+  "subdir": "results/monomial-envelopes",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "AstraLive.monomial_chord"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "AstraLive.monomial_chord": "∀ (n i : ℕ),\n  2 ≤ n → i ≤ n → ∀ (r : ℝ), 1 ≤ r → (1 + ↑i / ↑n * (r - 1)) ^ n - r ^ i ≤ (1 + r ^ n) / 2 - ((1 + r) / 2) ^ n"
+    },
+    "map_sha256": "472c5d1eaf6bbbb98db1e0e43fe19007e4cdc9ae8fdbecdc3e4cc1bf9de7c577",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 527,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 82,
+      "build_s": 12
+    },
+    "external": {
+      "Mathlib.Algebra": 156,
+      "Mathlib.Tactic": 134,
+      "Init.Prelude": 74,
+      "Mathlib.Basic": 36,
+      "Mathlib.Data": 35,
+      "Init.Data": 32,
+      "Init.Omega": 26,
+      "Mathlib.Order": 14,
+      "Init.Core": 7,
+      "Mathlib.Analysis": 6,
+      "Init.SimpLemmas": 5,
+      "Batteries.Logic": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797902886200,
+  "done_at": 1797903244544,
+  "title": "A supporting monomial lower-envelope chord inequality",
+  "about": "For n at least 2, i between 0 and n and real r at least 1, AstraLive.monomial_chord establishes the stated midpoint chord-gap estimate. The AGX application and general diagonal and two-plane results remain written. Vincent Zhu directed the research; Codex AI developed and checked the proofs.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

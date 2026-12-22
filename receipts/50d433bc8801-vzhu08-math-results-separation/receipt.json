@@ -1,0 +1,73 @@
+{
+  "id": "50d433bc8801",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/weiss",
+  "modules": [
+    "AstraLive"
+  ],
+  "theorems": [
+    "Weiss.separation",
+    "Weiss.band_weights"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Bands.lean",
+        "AstraLive/Separation.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Weiss.separation": "∀ (a : ℕ → ℝ),\n  (∀ (j : ℕ), 0 < a j) →\n    (∀ (j : ℕ), a (j + 1) = a j / 2) →\n      ∀ (M N : ℕ) (r w : ℕ → ℝ),\n        (∀ (k : ℕ), 0 < r k) →\n          (∀ (k : ℕ), 0 ≤ w k) →\n            ∑ k ∈ Finset.range M, w k ≤ 1 →\n              ∑ k ∈ Finset.range M, w k * ∑ j ∈ Finset.range N, r k * a j / (r k ^ 2 + a j ^ 2) ≤ 4 ∧\n                ∑ j ∈ Finset.range N, a j / a j = ↑N ∧ ∑ j ∈ Finset.range N, a j * a j / (a j + a j) ^ 2 = ↑N / 4",
+      "Weiss.band_weights": "∀ (r a t : ℝ),\n  0 < r →\n    0 < a →\n      0 ≤ t →\n        (r ≤ a → a ≤ 2 * r → 2 / 9 ≤ r * a / (r + a) ^ 2) ∧\n          r * a / (r ^ 2 + a ^ 2 + t) ≤ 1 / 2 ∧\n            r * a / (r ^ 2 + a ^ 2 + t) ≤ a / r ∧ r * a / (r ^ 2 + a ^ 2 + t) ≤ r / a"
+    },
+    "map_sha256": "d06c201bc6d8c2a2ca71fa32654155730234f7512dc1893ed1331645c93fb0ee",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 382,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 85,
+      "build_s": 12
+    },
+    "external": {
+      "Mathlib.Algebra": 133,
+      "Mathlib.Tactic": 117,
+      "Init.Prelude": 52,
+      "Mathlib.Basic": 29,
+      "Mathlib.Order": 16,
+      "Mathlib.Data": 15,
+      "Init.Data": 12,
+      "Init.Core": 5,
+      "Init.SimpLemmas": 2,
+      "Batteries.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797902885217,
+  "done_at": 1797903143780,
+  "title": "Finite scalar separation and band-weight bounds",
+  "about": "Weiss.separation proves the finite weighted estimate and diagonal sums; Weiss.band_weights proves scalar band bounds. Operator-theoretic and infinite-sum claims remain written. Vincent Zhu directed the research; Codex AI developed and checked the proofs.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

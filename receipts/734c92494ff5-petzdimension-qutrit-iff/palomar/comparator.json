@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.OverlapDimension.qutrit_iff",
+    "Theory.OverlapDimension.compress_three",
+    "Theory.OverlapDimension.minimal",
+    "Theory.OverlapDimension.half_error",
+    "Theory.OverlapDimension.relative",
+    "Theory.OverlapDimension.witness",
+    "Theory.OverlapDimension.Bands.dimension",
+    "Theory.OverlapDimension.Bands.Orders.sharp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

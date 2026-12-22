@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive",
+  "theorem_names": [
+    "FreudShooting.three",
+    "FreudArrays.step",
+    "FreudArrays.propagate"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

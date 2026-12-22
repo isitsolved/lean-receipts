@@ -1,0 +1,83 @@
+{
+  "id": "919c2fc6917b",
+  "repo": "zip:RenyiAffinity.zip",
+  "commit_sha": "09132d7524bdc9aef8acac6eaea7bc2312c385f9ec771d4abbec7039100ffeea",
+  "subdir": ".",
+  "modules": [
+    "Theory"
+  ],
+  "theorems": [
+    "Theory.RenyiRange.qubits_iff",
+    "Theory.RenyiRange.spectral_pair",
+    "Theory.RenyiRange.exact_range",
+    "Theory.RenyiRange.quantum_window",
+    "Theory.RenyiRange.quantum_log"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Theory.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.RenyiRange.qubits_iff": "∀ {α f v : ℝ},\n  0 < |2 * α - 1| →\n    |2 * α - 1| ≠ 1 → 0 < f → (Theory.RenyiRange.qubits α f v ↔ Theory.RenyiRange.window |2 * α - 1| f v)",
+      "Theory.RenyiRange.spectral_pair": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {ρ σ : Matrix ι ι ℂ},\n  ρ.PosDef →\n    σ.PosDef →\n      ρ.trace = 1 →\n        σ.trace = 1 →\n          ∃ W P Q,\n            Theory.RenyiRange.Pair W P Q ∧\n              Theory.RenyiRange.quantumAffinity ρ σ = Theory.RenyiRange.affinity W P Q ∧\n                (∀ (α : ℝ), Theory.RenyiRange.petz ρ σ α = Theory.RenyiRange.directed W P Q α) ∧\n                  ∀ (α : ℝ), Theory.RenyiRange.petz σ ρ α = Theory.RenyiRange.directed W Q P α",
+      "Theory.RenyiRange.exact_range": "∀ {f v α : ℝ},\n  0 < |2 * α - 1| →\n    |2 * α - 1| ≠ 1 → 0 < f → (Theory.RenyiRange.feasible α f v ↔ Theory.RenyiRange.window |2 * α - 1| f v)",
+      "Theory.RenyiRange.quantum_window": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {ρ σ : Matrix ι ι ℂ}\n  {α : ℝ},\n  ρ.PosDef →\n    σ.PosDef →\n      ρ.trace = 1 →\n        σ.trace = 1 →\n          0 < |2 * α - 1| →\n            |2 * α - 1| ≠ 1 →\n              0 < Theory.RenyiRange.quantumAffinity ρ σ ∧\n                Theory.RenyiRange.window |2 * α - 1| (Theory.RenyiRange.quantumAffinity ρ σ)\n                  (Theory.RenyiRange.symmetric ρ σ α)",
+      "Theory.RenyiRange.quantum_log": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {ρ σ : Matrix ι ι ℂ},\n  ρ.PosDef →\n    σ.PosDef →\n      ρ.trace = 1 →\n        σ.trace = 1 → ∀ (α : ℝ), Theory.RenyiRange.symD ρ σ α = Real.log (Theory.RenyiRange.symmetric ρ σ α) / (α - 1)"
+    },
+    "map_sha256": "0c683dce2cf309272b73df534e5f76e4e38153bcd09aaaccb55824d8ef2dea9d",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 113,
+      "edges": 381,
+      "external_refs": 982,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 96,
+      "build_s": 44
+    },
+    "external": {
+      "Mathlib.Algebra": 263,
+      "Mathlib.Analysis": 144,
+      "Mathlib.Tactic": 141,
+      "Mathlib.Data": 131,
+      "Init.Prelude": 88,
+      "Mathlib.Order": 54,
+      "Mathlib.Topology": 52,
+      "Mathlib.MeasureTheory": 38,
+      "Init.Data": 19,
+      "Mathlib.LinearAlgebra": 19,
+      "Init.Core": 18,
+      "Mathlib.RingTheory": 7,
+      "Init.SimpLemmas": 5,
+      "Batteries.Logic": 2,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797894942498,
+  "done_at": 1797896984848,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8714,\"at\":1797896959380,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,70 @@
+{
+  "id": "2c47ac6ecebc",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/cotrain",
+  "modules": [
+    "AstraLive"
+  ],
+  "theorems": [
+    "PairLaw.query",
+    "PairLaw.packing"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Solution.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "PairLaw.query": "∀ (r Q L A G : ℝ),\n  0 ≤ r →\n    (∀ (t : ℝ), 0 ≤ Q - 2 * t * L + t ^ 2) →\n      Q ≤ 4 * r ^ 2 → -r ≤ A - G → A - G ≤ r → -3 * r ≤ L + A - G ∧ L + A - G ≤ 3 * r",
+      "PairLaw.packing": "∀ (s d e u v b : ℝ),\n  0 < s → 31 * s < d → 2 * d ≤ e → u ≤ 3 * s → v ≤ 3 * s → e - b ≤ 4 * (u + v) → 38 * s < b"
+    },
+    "map_sha256": "40c9f62d9dd26a9a28e27c2e6e75753a3d8be620003cfc89f6ca145f2c037afc",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 183,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 89,
+      "build_s": 11
+    },
+    "external": {
+      "Mathlib.Tactic": 59,
+      "Mathlib.Algebra": 49,
+      "Init.Prelude": 26,
+      "Mathlib.Basic": 25,
+      "Mathlib.Order": 8,
+      "Mathlib.Data": 7,
+      "Init.Data": 6,
+      "Init.Core": 3
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797902886957,
+  "done_at": 1797903353243,
+  "title": "Two scalar estimates for co-training query and packing bounds",
+  "about": "PairLaw.query and PairLaw.packing verify the arithmetic of the total query error and separation inequalities. The probabilistic, simulation and complexity guarantees remain written. Vincent Zhu directed the research; Codex AI developed and checked the proofs.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

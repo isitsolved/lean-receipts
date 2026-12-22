@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.BellSigns.manyCopyNonlocality_of_gain",
+    "Theory.BellSigns.manyCopyNonlocality_of_score",
+    "Theory.BellSigns.manyCopyNonlocality_ppt_qutrit",
+    "Theory.BellSigns.delayed_nonlocality",
+    "Theory.BellSigns.ppt_no_uniform_copy_bound",
+    "Theory.BellSigns.manyCopyNonlocality_iff_full_rank_gain"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

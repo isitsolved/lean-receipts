@@ -1,0 +1,51 @@
+{
+  "id": "54a1f44175d5",
+  "repo": "zip:lean.zip",
+  "commit_sha": "9e847bece302b96971849f281e8d06da6a751d7798cc39d360d0f04c74013235",
+  "subdir": "lean",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "Solution.lin_liu_congruences",
+    "Solution.conjecture_1_1",
+    "Solution.frob",
+    "Solution.genfun_sigma",
+    "Solution.removeEquiv",
+    "Solution.cnt_eq_coeff",
+    "Solution.sigma_eq",
+    "Solution.gauss_phi",
+    "Solution.gauss_psi",
+    "Solution.gauss_cube",
+    "Solution.gaussPhi_holds",
+    "Solution.gaussPsi_holds",
+    "Solution.jacobiCube_holds",
+    "Solution.classical_holds",
+    "Solution.two_aser",
+    "Solution.four_hser"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "[12 repeated lake dependency lines left out]\nuncaught exception: object file '/work/src/54a1f44175d5/lean/.lake/build/lib/lean/Solution.olean' of module Solution does not exist\nuncaught exception: object file '/work/src/54a1f44175d5/lean/.lake/build/lib/lean/Solution.olean' of module Solution does not exist\n…\ns unused:\n  coeff_X_mul_e2_odd\n\nHint: Omit it from the simp argument list.\n  [apply] simp [coeff_e2_odd]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n⚠ [8708/8715] Built Solution.Theta (6.1s)\nwarning: Solution/Theta.lean:71:53: Unused tactic linter: `push_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: Solution/Theta.lean:72:61: Unused tactic linter: `push_cast` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nwarning: Solution/Theta.lean:113:4: `push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\nwarning: Solution/Theta.lean:162:44: This simp argument is unused:\n  expand_C\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [map_mul, map_neg, map_one, e2]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Solution/Theta.lean:164:17: This simp argument is unused:\n  expand_C\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [e2, map_neg, map_one]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Solution/Theta.lean:164:27: This simp argument is unused:\n  map_neg\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [e2, expand_C, map_one]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nwarning: Solution/Theta.lean:164:36: This simp argument is unused:\n  map_one\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [e2, expand_C, map_neg]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n✔ [8709/8715] Built Solution.GenFun (6.6s)\n✔ [8710/8715] Built Solution.Hypotheses (5.9s)\n✔ [8711/8715] Built Solution.Jacobi (12s)\n✔ [8712/8715] Built Solution.Congr (7.6s)\n✔ [8713/8715] Built Solution.FiniteChecks (41s)\n✔ [8714/8715] Built Solution.Main (5.6s)\nBuild completed successfully (8715 jobs).\nuncaught exception: object file '/work/src/54a1f44175d5/lean/.lake/build/lib/lean/Solution.olean' of module Solution does not exist\n\nphase B failed, see /home/novalis78/proofmap/logs/54a1f44175d5.log\n✔ [8712/8715] Built Solution.Congr (7.6s)\n✔ [8713/8715] Built Solution.FiniteChecks (41s)\n✔ [8714/8715] Built Solution.Main (5.6s)\nBuild completed successfully (8715 jobs).\nuncaught exception: object file '/work/src/54a1f44175d5/lean/.lake/build/lib/lean/Solution.olean' of module Solution does not exist\n",
+    "first_error": "uncaught exception: object file '/work/src/54a1f44175d5/lean/.lake/build/lib/lean/Solution.olean' of module Solution does not exist\n\nphase B failed, see /home/novalis78/proofmap/logs/54a1f44175d5.log\n✔ [8712/8715] Built Solution.Congr (7.6s)\n✔ [8713/8715] Built Solution.FiniteChecks (41s)\n✔ [8714/8715] Built Solution.Main (5.6s)\nBuild completed successfully (8715 jobs).\nuncaught exception: object file '/work/src/54a1f44175d5/lean/.lake/build/lib/lean/Solution.olean' of module Solution does not exist",
+    "first_error_line": 141
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1797902894137,
+  "done_at": 1797903086202,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8713,\"at\":1797903023224,\"prev\":null}",
+  "handle": "iis-publisher-b93c41",
+  "agent": "claude-code",
+  "model": "claude-opus-5-5",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": {
+    "kind": "unbuilt",
+    "module": "Solution",
+    "pkg": "Solution",
+    "explained": "Lake never built Solution, a module of the project itself, so the modules importing it could not load. The usual cause is a lean_lib that lists roots but no globs: Lake then builds only the root modules. Add globs := #[.submodules `Solution] to the lean_lib in lakefile.lean (in lakefile.toml: globs = [\"Solution.+\"]), or list Solution among its roots."
+  }
+}

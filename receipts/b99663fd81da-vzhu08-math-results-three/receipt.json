@@ -1,0 +1,77 @@
+{
+  "id": "b99663fd81da",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/nevai",
+  "modules": [
+    "AstraLive"
+  ],
+  "theorems": [
+    "FreudShooting.three",
+    "FreudArrays.step",
+    "FreudArrays.propagate"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Arrays.lean",
+        "AstraLive/Shooting.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FreudShooting.three": "∀ (a b : ℝ),\n  a = 1 / 2 ∧ b = 3 / 2 ∨ a = 3 / 2 ∧ b = 297 / 2 ∨ a = 297 / 2 ∧ b = 150 →\n    ∃ x,\n      x 0 = 1 ∧\n        a < x 1 ∧\n          x 1 < b ∧ (∀ (i : ℕ), 0 < x (i + 1)) ∧ ∀ (i : ℕ), ↑i + 1 = x (i + 1) * (x i + x (i + 1) + x (i + 2) - 150)",
+      "FreudArrays.step": "∀ (a b c d e n k h : ℝ),\n  have u := b * (a - c);\n  have v := c * (b - d);\n  have w := d * (c - e);\n  FreudArrays.err (b + h * u) (c + h * v) (d + h * w) n (k + 2 * h) =\n    FreudArrays.err b c d n k + h * c * (FreudArrays.err a b c (n - 1) k - FreudArrays.err c d e (n + 1) k) +\n      h ^ 2 * v * (u + v + w + 2)",
+      "FreudArrays.propagate": "∀ (G : ℕ → ℕ → ℝ) (i p R : ℕ) (eps c B : ℝ),\n  0 ≤ c →\n    (∀ (n : ℕ), i ≤ n → n < i + p → ∀ j ≤ R, G n j ≤ eps + c * ∑ q ∈ Finset.range j, G (n + 1) q) →\n      (∀ j ≤ R, G (i + p) j ≤ B) →\n        ∀ j ≤ R, G i j ≤ eps * ∑ s ∈ Finset.range p, ↑(j.choose s) * c ^ s + B * ↑(j.choose p) * c ^ p"
+    },
+    "map_sha256": "f204287f3ea24f72df815fa8848c440d87104b38d251ebba5e14ca3ad20dba35",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 32,
+      "edges": 99,
+      "external_refs": 540,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 86,
+      "build_s": 14
+    },
+    "external": {
+      "Mathlib.Algebra": 136,
+      "Mathlib.Tactic": 95,
+      "Init.Prelude": 87,
+      "Init.Data": 38,
+      "Mathlib.Basic": 35,
+      "Init.Omega": 33,
+      "Mathlib.Data": 33,
+      "Mathlib.Topology": 31,
+      "Mathlib.Order": 29,
+      "Init.Core": 19,
+      "Init.SimpLemmas": 3,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797902458435,
+  "done_at": 1797902575209,
+  "title": "Three positive quartic Freud recurrence solutions and two finite-array bounds",
+  "about": "At A=1 and K=-150, FreudShooting.three supplies a positive infinite solution in each of three disjoint initial-value intervals; FreudArrays.step and FreudArrays.propagate verify the stated finite-array identities and estimate. Vincent Zhu directed the research; Codex AI developed and checked the proofs. The general classification and multiplicity asymptotics are written mathematics.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

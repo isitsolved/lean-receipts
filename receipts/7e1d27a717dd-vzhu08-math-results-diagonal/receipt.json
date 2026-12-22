@@ -1,0 +1,73 @@
+{
+  "id": "7e1d27a717dd",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/slice-als",
+  "modules": [
+    "AstraLive"
+  ],
+  "theorems": [
+    "SliceALS.diagonal",
+    "SliceALS.transfer"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 3,
+      "n_without_module": 3,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Diagonal.lean",
+        "AstraLive/Transfer.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SliceALS.diagonal": "∀ {r m : ℕ},\n  0 < r →\n    2 * r ≤ m + 1 →\n      ∀ (d : Fin r → ℝ) (t : Fin m → ℝ),\n        Function.Injective d →\n          Function.Injective t →\n            (∀ (a : Fin m) (i : Fin r), t a ≠ d i) →\n              ∀ (K : Fin r → Fin r → ℝ),\n                (∀ (a : Fin m), ∑ i, ∑ j, K i j / ((t a - d i) * (t a - d j)) = 0) → ∀ (i : Fin r), K i i = 0",
+      "SliceALS.transfer": "∀ {n r : ℕ} (a b : Fin n → Fin r → ℝ) (l w u : Fin r → ℝ) (c : ℝ),\n  (∀ (v v' : Fin r → ℝ), (∀ (i : Fin n), ∑ k, a i k * v k = ∑ k, a i k * v' k) → v = v') →\n    (∀ (v v' : Fin r → ℝ), (∀ (j : Fin n), ∑ k, b j k * v k = ∑ k, b j k * v' k) → v = v') →\n      (∀ (k : Fin r), l k ≠ 0) →\n        (∀ (k : Fin r), w k ≠ 0) →\n          (∀ (k : Fin r), c * w k + l k ≠ 0) →\n            ∀ (e f g d s x : Fin n → Fin r → ℝ) (z : Fin n → ℝ),\n              ((∀ (i j : Fin n), ∑ k, a i k * e j k = ∑ k, a i k * (l k * b j k)) ∧\n                  (∀ (i j : Fin n), ∑ k, a i k / w k * f j k = ∑ k, a i k * b j k) ∧\n                    (∀ (j : Fin n) (k : Fin r), g j k = c * f j k + e j k) ∧\n                      (∀ (i j : Fin n), ∑ k, d i k * e j k = ∑ k, a i k * (l k * b j k)) ∧\n                        (∀ (i j : Fin n), ∑ k, s i k * f j k + ∑ k, x i k * g j k = ∑ k, a i k * b j k) ∧\n                          (∀ (i : Fin n) (k : Fin r), s i k = 0) ∧ ∀ (i : Fin n), z i = ∑ k, x i k * u k) ↔\n                (∀ (j : Fin n) (k : Fin r), e j k = l k * b j k) ∧\n                  (∀ (j : Fin n) (k : Fin r), f j k = w k * b j k) ∧\n                    (∀ (j : Fin n) (k : Fin r), g j k = (c * w k + l k) * b j k) ∧\n                      (∀ (i : Fin n) (k : Fin r), d i k = a i k) ∧\n                        (∀ (i : Fin n) (k : Fin r), s i k = 0) ∧\n                          (∀ (i : Fin n) (k : Fin r), x i k = a i k / (c * w k + l k)) ∧\n                            ∀ (i : Fin n), z i = ∑ k, a i k / (c * w k + l k) * u k"
+    },
+    "map_sha256": "346f98e1768a9a8b6207a8aabe91eb3f9e3b88c45e6b368839b4c39f159d5015",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 335,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 84,
+      "build_s": 13
+    },
+    "external": {
+      "Mathlib.Algebra": 140,
+      "Init.Prelude": 63,
+      "Init.Omega": 30,
+      "Mathlib.Basic": 26,
+      "Mathlib.Tactic": 24,
+      "Init.Data": 21,
+      "Mathlib.Data": 13,
+      "Init.Core": 10,
+      "Mathlib.Order": 6,
+      "Init.SimpLemmas": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797902883954,
+  "done_at": 1797903040594,
+  "title": "Slice ALS diagonal span and sweep-step equations",
+  "about": "The two Lean lemmas verify the finite interpolation span and sweep-step equations under the stated algebraic conditions. The broader algorithmic argument is outside these declarations. Vincent Zhu directed the research; OpenAI Codex developed and checked the proofs.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

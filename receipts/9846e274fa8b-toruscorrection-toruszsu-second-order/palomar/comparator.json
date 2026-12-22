@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Theory",
+  "theorem_names": [
+    "Theory.EuclideanWord.Strings.torusZSU_second_order",
+    "Theory.EuclideanWord.Strings.summandSU_exact",
+    "Theory.EuclideanWord.Strings.torusZSU_first_order",
+    "Theory.EuclideanWord.Strings.content_transpose",
+    "Theory.EuclideanWord.Strings.torusCorrection_pos",
+    "Theory.EuclideanWord.Strings.torusCorrection_closed"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

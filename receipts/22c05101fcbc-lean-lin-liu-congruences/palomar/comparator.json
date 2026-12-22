@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Solution.lin_liu_congruences",
+    "Solution.conjecture_1_1",
+    "Solution.frob",
+    "Solution.genfun_sigma",
+    "Solution.removeEquiv",
+    "Solution.cnt_eq_coeff",
+    "Solution.sigma_eq",
+    "Solution.gauss_phi",
+    "Solution.gauss_psi",
+    "Solution.gauss_cube",
+    "Solution.gaussPhi_holds",
+    "Solution.gaussPsi_holds",
+    "Solution.jacobiCube_holds",
+    "Solution.classical_holds",
+    "Solution.two_aser",
+    "Solution.four_hser"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

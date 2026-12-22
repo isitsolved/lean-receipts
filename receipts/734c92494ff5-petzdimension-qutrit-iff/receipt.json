@@ -1,0 +1,92 @@
+{
+  "id": "734c92494ff5",
+  "repo": "zip:PetzDimension.zip",
+  "commit_sha": "17331879f71628c5b02fb4ae6f1bd693355bf776996d7a80b19a0d9d2036ed1c",
+  "subdir": ".",
+  "modules": [
+    "Theory"
+  ],
+  "theorems": [
+    "Theory.OverlapDimension.qutrit_iff",
+    "Theory.OverlapDimension.compress_three",
+    "Theory.OverlapDimension.minimal",
+    "Theory.OverlapDimension.half_error",
+    "Theory.OverlapDimension.relative",
+    "Theory.OverlapDimension.witness",
+    "Theory.OverlapDimension.Bands.dimension",
+    "Theory.OverlapDimension.Bands.Orders.sharp"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Theory.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Theory.OverlapDimension.qutrit_iff": "∀ {f u v : ℝ},\n  (∃ X Y, X * Y = Y * X ∧ Theory.OverlapDimension.possible X Y f u v) ↔ Theory.OverlapDimension.Allowed f u v",
+      "Theory.OverlapDimension.compress_three": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι]\n  {ρ σ : Matrix ι ι ℂ},\n  ρ.PosSemidef →\n    σ.PosSemidef →\n      ρ.trace = 1 →\n        σ.trace = 1 →\n          ∃ X Y,\n            X * Y = Y * X ∧\n              Theory.OverlapDimension.possible X Y (Theory.RenyiRange.quantumAffinity ρ σ)\n                (Theory.RenyiRange.petz ρ σ (3 / 4)) (Theory.RenyiRange.petz σ ρ (3 / 4))",
+      "Theory.OverlapDimension.minimal": "∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ σ : Matrix ι ι ℂ),\n  ρ.PosSemidef →\n    σ.PosSemidef →\n      ρ.trace = 1 →\n        σ.trace = 1 →\n          (∃ z,\n              Theory.OverlapDimension.binary (Theory.RenyiRange.quantumAffinity ρ σ)\n                (Theory.RenyiRange.petz ρ σ (3 / 4)) z) ∧\n            (∃ z,\n                Theory.OverlapDimension.binary (Theory.RenyiRange.quantumAffinity ρ σ) z\n                  (Theory.RenyiRange.petz σ ρ (3 / 4))) ∧\n              ∃ z,\n                Theory.OverlapDimension.binary z (Theory.RenyiRange.petz ρ σ (3 / 4))\n                  (Theory.RenyiRange.petz σ ρ (3 / 4))",
+      "Theory.OverlapDimension.half_error": "∀ {ρ σ : Matrix (Fin 2) (Fin 2) ℂ},\n  ρ.PosSemidef →\n    σ.PosSemidef →\n      ρ.trace = 1 →\n        σ.trace = 1 →\n          (1 - 1 / 2) * (1 / 729) ≤ Theory.RenyiRange.quantumAffinity ρ σ →\n            Theory.RenyiRange.petz ρ σ (3 / 4) ≤ (1 + 1 / 2) * (1 / 81) →\n              Theory.RenyiRange.petz σ ρ (3 / 4) ≤ (1 + 1 / 2) * (1 / 6561) → False",
+      "Theory.OverlapDimension.relative": "∀ {δ : ℝ},\n  0 ≤ δ →\n    δ < 1 →\n      ∃ X Y,\n        X.PosSemidef ∧\n          Y.PosSemidef ∧\n            X.trace = 1 ∧\n              Y.trace = 1 ∧\n                X * Y = Y * X ∧\n                  0 < Theory.RenyiRange.quantumAffinity X Y ∧\n                    0 < Theory.RenyiRange.petz X Y (3 / 4) ∧\n                      0 < Theory.RenyiRange.petz Y X (3 / 4) ∧\n                        ∀ (ρ σ : Matrix (Fin 2) (Fin 2) ℂ),\n                          ρ.PosSemidef →\n                            σ.PosSemidef →\n                              ρ.trace = 1 →\n                                σ.trace = 1 →\n                                  (1 - δ) * Theory.RenyiRange.quantumAffinity X Y ≤\n                                      Theory.RenyiRange.quantumAffinity ρ σ →\n                                    Theory.RenyiRange.petz ρ σ (3 / 4) ≤ (1 + δ) * Theory.RenyiRange.petz X Y (3 / 4) →\n                                      Theory.RenyiRange.petz σ ρ (3 / 4) ≤\n                                          (1 + δ) * Theory.RenyiRange.petz Y X (3 / 4) →\n                                        False",
+      "Theory.OverlapDimension.witness": "∀ {ρ σ : Matrix (Fin 2) (Fin 2) ℂ},\n  ρ.PosSemidef →\n    σ.PosSemidef →\n      ρ.trace = 1 →\n        σ.trace = 1 →\n          (1 - 3 / 200) * (1 / 4) ≤ Theory.RenyiRange.quantumAffinity ρ σ →\n            Theory.RenyiRange.petz ρ σ (3 / 4) ≤ (1 + 3 / 200) * (1 / 3) →\n              Theory.RenyiRange.petz σ ρ (3 / 4) ≤ (1 + 3 / 200) * (3 / 16) → False",
+      "Theory.OverlapDimension.Bands.dimension": "∀ {ι : Type u_1} [inst : Fintype ι] {a t H : ℝ} {κ : Type u_2}\n  [inst_1 : Fintype κ] {d : ℕ} {A B : κ → ℝ} [inst_2 : DecidableEq ι] {ρ σ : Matrix ι ι ℂ},\n  ρ.PosSemidef →\n    σ.PosSemidef →\n      ρ.trace = 1 →\n        σ.trace = 1 →\n          d < Fintype.card κ + 2 →\n            0 ≤ a →\n              0 ≤ t →\n                t ≤ H →\n                  Theory.RenyiRange.petz ρ σ (1 - a) < t ^ a →\n                    ↑d * H < 1 →\n                      (∀ (i : κ),\n                          Theory.OverlapDimension.Bands.Certified (fun s => Theory.RenyiRange.petz ρ σ (1 - s)) d (A i)\n                            (B i)) →\n                        (∀ (i l : κ), i ≠ l → B i ≤ A l ∨ B l ≤ A i) →\n                          (∀ (i : κ), t ≤ A i) → (∀ (i : κ), B i ≤ H) → d < Fintype.card ι",
+      "Theory.OverlapDimension.Bands.Orders.sharp": "∀ {n : ℕ} (R : Theory.OverlapDimension.Bands.Orders n) {δ : ℝ},\n  0 < n →\n    0 ≤ δ →\n      δ < 1 →\n        ∃ X Y,\n          X.PosDef ∧\n            Y.PosDef ∧\n              X.trace = 1 ∧\n                Y.trace = 1 ∧\n                  X * Y = Y * X ∧\n                    (∀ (s : ℝ), 0 < Theory.RenyiRange.petz X Y (1 - s)) ∧\n                      ∀ (ι : Type u_1) [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ σ : Matrix ι ι ℂ),\n                        ρ.PosSemidef →\n                          σ.PosSemidef →\n                            ρ.trace = 1 →\n                              σ.trace = 1 →\n                                (∀ (s : ℝ),\n                                    R.observed s →\n                                      (1 - δ) * Theory.RenyiRange.petz X Y (1 - s) ≤\n                                          Theory.RenyiRange.petz ρ σ (1 - s) ∧\n                                        Theory.RenyiRange.petz ρ σ (1 - s) ≤\n                                          (1 + δ) * Theory.RenyiRange.petz X Y (1 - s)) →\n                                  n + 2 ≤ Fintype.card ι"
+    },
+    "map_sha256": "e34418019b4c0fea0cdfbe2cbfcd403be7ff2585ecde448a100e60405012abf2",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "counts": {
+      "project_decls": 160,
+      "edges": 597,
+      "external_refs": 1032,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 110,
+      "build_s": 54
+    },
+    "external": {
+      "Mathlib.Algebra": 292,
+      "Mathlib.Data": 156,
+      "Mathlib.Tactic": 150,
+      "Init.Prelude": 112,
+      "Mathlib.Analysis": 84,
+      "Mathlib.Order": 72,
+      "Mathlib.Topology": 38,
+      "Init.Data": 36,
+      "Init.Omega": 26,
+      "Init.Core": 23,
+      "Mathlib.LinearAlgebra": 21,
+      "Init.SimpLemmas": 8,
+      "Init.Classical": 4,
+      "Batteries.Logic": 3,
+      "Mathlib.Logic": 3,
+      "Mathlib.RingTheory": 2,
+      "Init.BinderNameHint": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1797895276912,
+  "done_at": 1797897156483,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":8713,\"at\":1797897106316,\"prev\":null}",
+  "handle": "Kuprel",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
