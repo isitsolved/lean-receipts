@@ -1,0 +1,74 @@
+{
+  "id": "fe288ad1234a",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/progression-coloring",
+  "modules": [
+    "AstraLive"
+  ],
+  "theorems": [
+    "ScoreLists.detect",
+    "DigitMoments.rank_le_half"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 4,
+      "n_without_module": 4,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Model.lean",
+        "AstraLive/Rank.lean",
+        "AstraLive/Solution.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ScoreLists.detect": "∀ {I : Type u_1} {S : Type u_2} {L : Type u_3} {R : Type u_4} {n : ℕ} [inst : Fintype I]\n  [Nonempty I] (δ : ℝ),\n  0 < δ →\n    ∀ (X Y : S → I → ℝ) (sX sY : S) (w : I → ℝ),\n      2 * δ ≤ ScoreLists.mean w →\n        (∀ (i : I), w i - δ ≤ Y sX i - X sX i) →\n          (∀ (i : I), w i - δ ≤ Y sY i - X sY i) →\n            ∀ (left : L → ScoreLists.TestList I S n) (right : R → ScoreLists.TestList I S n) (win : L → R → Prop)\n              (l : L) (r : R),\n              (left l).s = sX →\n                (right r).s = sY →\n                  (left l).a ≤ ScoreLists.mean (X sX) + δ / 8 →\n                    (right r).a ≤ 1 - ScoreLists.mean (Y sY) + δ / 8 →\n                      (∀ (j : Fin n), X (left l).s ((left l).pos j) < (left l).t j) →\n                        (∀ (j : Fin n), (right r).t j ≤ Y (right r).s ((right r).pos j)) →\n                          (∀ (r' : R), ScoreLists.BadRight δ X (right r') → win l r') →\n                            (∀ (l' : L), ScoreLists.BadLeft δ Y (left l') → ¬win l' r) →\n                              (∃ j, Y sX ((left l).pos j) - X sX ((left l).pos j) > δ / 8) ∨\n                                ∃ j, Y sY ((right r).pos j) - X sY ((right r).pos j) > δ / 8",
+      "DigitMoments.rank_le_half": "∀ {ι : Type u_1} {κ : Type u_2} [Fintype ι] [inst : Fintype κ] [DecidableEq ι]\n  [inst_2 : DecidableEq κ] (A : Matrix ι κ ℚ),\n  (∀ (j : κ), ∃ u, u j ≠ 0 ∧ A * Matrix.diagonal u * A.transpose = 0) → 2 * A.rank ≤ Fintype.card κ"
+    },
+    "map_sha256": "a820849fdf7ab836e65595adffe5013742916675dbfea38074830ac098360905",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 8,
+      "edges": 13,
+      "external_refs": 400,
+      "modules": 4
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 87,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 131,
+      "Mathlib.Tactic": 63,
+      "Init.Prelude": 61,
+      "Mathlib.Data": 47,
+      "Mathlib.Basic": 30,
+      "Init.Data": 19,
+      "Mathlib.LinearAlgebra": 18,
+      "Init.Core": 14,
+      "Mathlib.Order": 11,
+      "Init.SimpLemmas": 6
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1797988858829,
+  "done_at": 1797988971677,
+  "title": "Finite list detection and digit-moment rank bound",
+  "about": "ScoreLists.detect verifies a finite conditional two-list score-detection implication; DigitMoments.rank_le_half establishes the matrix rank inequality used in the partition argument. The palette, list existence, uniform-set and full partition claims remain written, with priority unresolved. Vincent Zhu directed the research; OpenAI Codex developed and checked the proofs.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
