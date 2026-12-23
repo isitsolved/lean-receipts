@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Rank",
+  "theorem_names": [
+    "Letac.transfer",
+    "Letac.response",
+    "Letac.commonStart",
+    "Letac.parameters",
+    "Letac.noPositive",
+    "Letac.firstBlocks",
+    "Letac.lastParameter",
+    "Letac.upperInner",
+    "Letac.rigidity",
+    "Letac.collapse",
+    "Letac.flipStep",
+    "Letac.alphaZero",
+    "Letac.obstruction",
+    "Letac.residue",
+    "Letac.cuspCoefficient",
+    "Letac.cuspBound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

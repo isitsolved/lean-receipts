@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Guard",
+  "theorem_names": [
+    "Letac.noQuadraticFirst",
+    "Letac.Progression.single",
+    "Letac.Progression.bitCopy",
+    "Letac.Progression.guard_of_supply",
+    "Letac.Progression.propagation",
+    "Letac.Progression.firstUnit",
+    "Letac.Progression.noOffGrid",
+    "Letac.ninth"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

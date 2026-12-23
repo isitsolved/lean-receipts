@@ -1,0 +1,84 @@
+{
+  "id": "d51d949dcf71",
+  "repo": "zip:Guard.zip",
+  "commit_sha": "1c6ebad31fdf6c0fd90f2b9f84d0c840539a75459606909feae49bc2a38a58d1",
+  "subdir": ".",
+  "modules": [
+    "Guard"
+  ],
+  "theorems": [
+    "Letac.noQuadraticFirst",
+    "Letac.Progression.single",
+    "Letac.Progression.bitCopy",
+    "Letac.Progression.guard_of_supply",
+    "Letac.Progression.propagation",
+    "Letac.Progression.firstUnit",
+    "Letac.Progression.noOffGrid",
+    "Letac.ninth"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Guard.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.noQuadraticFirst": "∀ (a : ℝ) (tr norm : ℤ),\n  0 < a → a < 1 → 1 ≤ 2 * tr → 2 * tr ≤ 3 → a ^ 2 - ↑tr * a + ↑norm = 0 → False",
+      "Letac.Progression.single": "∀ (D g : ℕ → ℤ) (i j : ℕ),\n  Letac.Progression.UniqueThrough D (i + 1) →\n    (∀ (k : ℕ), Letac.Progression.Bit (D k)) → j ≤ i → D j = 1 → Letac.Progression.copies D g i = g (i - j)",
+      "Letac.Progression.bitCopy": "∀ (D g : ℕ → ℤ) (i : ℕ),\n  Letac.Progression.UniqueThrough D (i + 1) →\n    (∀ (k : ℕ), Letac.Progression.Bit (D k)) →\n      (∀ (k : ℕ), Letac.Progression.Bit (g k)) → Letac.Progression.Bit (Letac.Progression.copies D g i)",
+      "Letac.Progression.guard_of_supply": "∀ (D G H g h : ℕ → ℤ) (B : ℕ → Prop) (r N : ℕ),\n  0 < r →\n    (∀ (d : ℕ), 0 < d → d < N → Letac.Progression.Supply g h B r d) →\n      Letac.Progression.Compatible D G H B r N → Letac.Progression.Guard D G H g h N",
+      "Letac.Progression.propagation": "∀ (D G H g h e : ℕ → ℤ) (N : ℕ) (r : ℤ),\n  2 ≤ r →\n    (∀ (i : ℕ), Letac.Progression.Bit (D i)) →\n      (∀ (i : ℕ), Letac.Progression.Bit (h i)) →\n        (∀ (i : ℕ), Letac.Progression.Bit (H i)) →\n          Letac.Progression.Guard D G H g h N →\n            (∀ i < N,\n                (∀ j < i, e j = 0) →\n                  G i = Letac.Progression.copies D g i + e i ∧ H i = Letac.Progression.copies D h i + r * e i) →\n              Letac.Progression.Stream D G H g h e N",
+      "Letac.Progression.firstUnit": "∀ (supp unit : ℕ → Prop) (z : ℕ → ℤ),\n  (∀ (i : ℕ), (∀ j < i, ¬supp j) → supp i → 0 < z i ∧ z i ≤ 1 ∧ (z i = 1 → unit i)) →\n    ∀ (n : ℕ), supp n → ∃ i ≤ n, unit i",
+      "Letac.Progression.noOffGrid": "∀ (P Q U V : ℕ → Prop) (N : ℕ),\n  (∀ (i : ℕ), P i → ∃ j ≤ i, U j) →\n    (∀ (i : ℕ), Q i → ∃ j ≤ i, V j) →\n      (∀ (j k : ℕ), j + k + 1 ≤ N → U j → V k → False) → ∀ (i j : ℕ), i + j + 1 = N → P i → Q j → False",
+      "Letac.ninth": "∀ (a x y z t p q : ℝ),\n  0 < a →\n    a < 1 →\n      a ^ 4 + a = 1 →\n        x = 0 ∨ x = a ∨ x = a ^ 2 →\n          z = 0 ∨ z = a ∨ z = a ^ 2 →\n            p = 0 ∨ p = a ∨ p = a ^ 2 →\n              y = 0 ∨ y = 1 - a ∨ y = 1 - a + a ^ 3 ∨ y = a ^ 3 →\n                t = 0 ∨ t = 1 - a ∨ t = 1 - a + a ^ 3 ∨ t = a ^ 3 →\n                  q = 0 ∨ q = 1 - a ∨ q = 1 - a + a ^ 3 ∨ q = a ^ 3 →\n                    x + y + a ^ 2 * a ^ 3 + a ^ 2 * (1 - a) = 1 →\n                      z + t + a * y + a ^ 2 * (1 - a) + x * (1 - a) = 1 →\n                        p + q + a * t + a ^ 2 * y + a ^ 2 * (1 - a + a ^ 3) + x * (1 - a) + z * (1 - a) = 1 → False"
+    },
+    "map_sha256": "c798777cc46993d5312478916bf9feb07a5948b5767f714c7e16d6020badac88",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 16,
+      "edges": 27,
+      "external_refs": 383,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 129,
+      "build_s": 23
+    },
+    "external": {
+      "Mathlib.Algebra": 93,
+      "Mathlib.Tactic": 68,
+      "Init.Prelude": 62,
+      "Mathlib.Data": 53,
+      "Init.Omega": 40,
+      "Init.Data": 30,
+      "Mathlib.Order": 16,
+      "Init.Core": 12,
+      "Init.SimpLemmas": 6,
+      "Mathlib.Logic": 2,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798031609699,
+  "done_at": 1798031778675,
+  "title": "Residue propagation and the ninth total in Letac's three-against-four problem",
+  "about": "Conditional propagation of two stripped indicators, transfer of support to units, the quadratic trace test and the final quartic word through nine. Separate from the written reductions and the exact eleven-total computation.",
+  "progress": "{\"files\":8115,\"at\":1798031741200,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

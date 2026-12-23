@@ -1,0 +1,68 @@
+{
+  "id": "a2f140c22bd1",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "8d491c2b88546bb3c749eda1cf1f7f8511c9ab5c",
+  "subdir": "results/legendre-bounds/moment",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "LegendreMoment.partial_moment"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LegendreMoment.partial_moment": "∀ (m : ℕ) (b x : ℕ → ℝ) (C : ℝ),\n  0 < m →\n    0 ≤ b 0 →\n      b 0 < 1 →\n        b m = 1 →\n          (∀ j ∈ Finset.range m, b j < b (j + 1)) →\n            (∀ j ∈ Finset.range m, (b j + b (j + 1)) / 2 < x j) →\n              (∀ j ∈ Finset.range m, x j < C * ((b j + b (j + 1)) / 2)) →\n                1 < (2 * ∑ j ∈ Finset.range m, x j * (b (j + 1) - b j)) / (1 - b 0 ^ 2) ∧\n                  (2 * ∑ j ∈ Finset.range m, x j * (b (j + 1) - b j)) / (1 - b 0 ^ 2) < C"
+    },
+    "map_sha256": "58349e7088141f3b1466426221f9bdd0ca69712cf611d9fd46661f5b67bb425f",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 186,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 86,
+      "build_s": 20
+    },
+    "external": {
+      "Mathlib.Algebra": 97,
+      "Init.Prelude": 32,
+      "Mathlib.Basic": 31,
+      "Mathlib.Data": 11,
+      "Mathlib.Order": 5,
+      "Init.Core": 4,
+      "Init.Data": 4,
+      "Init.SimpLemmas": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798022719620,
+  "done_at": 1798022878098,
+  "title": "Conditional finite-sum Gauss–Legendre partial moment transfer",
+  "about": "LegendreMoment.partial_moment proves the strict weighted ratio for a nonempty nonnegative suffix assuming the strict midpoint bounds. Analytic node estimates, quadrature identification and reflection remain outside the statement. Vincent Zhu directed the formalization; Codex reviewed the statement and GPT-6.3 drafted the proof.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

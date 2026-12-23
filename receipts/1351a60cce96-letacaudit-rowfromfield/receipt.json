@@ -1,0 +1,99 @@
+{
+  "id": "1351a60cce96",
+  "repo": "zip:LetacAudit.zip",
+  "commit_sha": "14af76ff8b495f04161a477a74e1c797d9a02cc1c0f0a3e8cee54fbbd22a57ed",
+  "subdir": ".",
+  "modules": [
+    "LetacAudit"
+  ],
+  "theorems": [
+    "DiceAudit.rowFromField",
+    "DiceAudit.rowComplete",
+    "DiceAudit.rowSound",
+    "DiceAudit.rowCount",
+    "DiceAudit.interval0",
+    "DiceAudit.interval1",
+    "DiceAudit.interval2",
+    "DiceAudit.interval3",
+    "DiceAudit.testSound",
+    "DiceAudit.scoreExclusion",
+    "DiceAudit.formalInverse",
+    "DiceAudit.crossing",
+    "DiceAudit.cubicTrace",
+    "DiceAudit.interpolation",
+    "DiceAudit.energyContradiction",
+    "DiceAudit.latticeSplit"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "LetacAudit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "DiceAudit.rowFromField": "∀ {K : Type} [inst : CommRing K] (a : K),\n  a ^ 3 + a = 1 →\n    (∀ (x y w : ℤ), ↑x + ↑y * a + ↑w * a ^ 2 = 0 → x = 0 ∧ y = 0 ∧ w = 0) →\n      ∀ (z : DiceAudit.Row),\n        0 ≤ z.o ∧ 0 ≤ z.j ∧ 0 ≤ z.r ∧ 0 ≤ z.h ∧ 0 ≤ z.s ∧ 0 ≤ z.i ∧ 0 ≤ z.k ∧ 0 ≤ z.l ∧ 0 ≤ z.g ∧ 0 ≤ z.p →\n          ↑z.o + ↑z.j * (1 - a) + ↑z.r * (a ^ 2 - 1 + a) + ↑z.h * (1 - 2 * a ^ 2) + ↑z.s * (2 * a ^ 2 - a) + ↑z.i * a +\n                      ↑z.k * a * (1 - a) +\n                    ↑z.l * a * (a ^ 2 - 1 + a) +\n                  ↑z.g * a * (1 - 2 * a ^ 2) +\n                ↑z.p * a * (2 * a ^ 2 - a) =\n              1 →\n            z ∈ DiceAudit.rows",
+      "DiceAudit.rowComplete": "∀ (z : DiceAudit.Row), z.Valid → z ∈ DiceAudit.rows",
+      "DiceAudit.rowSound": "∀ z ∈ DiceAudit.rows, z.Valid",
+      "DiceAudit.rowCount": "DiceAudit.rows.length = 123",
+      "DiceAudit.interval0": "(DiceAudit.Test DiceAudit.left0 && DiceAudit.Test DiceAudit.middle0 &&\n    DiceAudit.Test DiceAudit.right0) =\n  true",
+      "DiceAudit.interval1": "(DiceAudit.Test DiceAudit.left1 && DiceAudit.Test DiceAudit.middle1 &&\n    DiceAudit.Test DiceAudit.right1) =\n  true",
+      "DiceAudit.interval2": "(DiceAudit.Test DiceAudit.left2 && DiceAudit.Test DiceAudit.middle2 &&\n    DiceAudit.Test DiceAudit.right2) =\n  true",
+      "DiceAudit.interval3": "(DiceAudit.Test DiceAudit.left3 && DiceAudit.Test DiceAudit.middle3 &&\n    DiceAudit.Test DiceAudit.right3) =\n  true",
+      "DiceAudit.testSound": "∀ {v : DiceAudit.Row → ℤ},\n  DiceAudit.Test v = true → (∀ (z : DiceAudit.Row), z.Valid → v z ≤ 0) ∧ v DiceAudit.forced < 0",
+      "DiceAudit.scoreExclusion": "∀ {ι : Type} (s : Finset ι) (z : ι → DiceAudit.Row) (x y : ℤ),\n  0 ≤ x →\n    0 ≤ y →\n      0 < x + y →\n        ∀ (L M R : DiceAudit.Row → ℤ),\n          DiceAudit.Test L = true →\n            DiceAudit.Test M = true →\n              DiceAudit.Test R = true →\n                (∀ i ∈ s, (z i).Valid) →\n                  (∃ i ∈ s, z i = DiceAudit.forced) →\n                    0 ≤ ∑ i ∈ s, DiceAudit.mix x y (L (z i)) (M (z i)) (R (z i)) → False",
+      "DiceAudit.formalInverse": "∀ {K : Type} [inst : CommRing K] (a t : K),\n  a ^ 3 + a = 1 → (1 + a * t) * (1 - a * t + (1 + a ^ 2) * t ^ 2) = 1 + t ^ 2 + t ^ 3",
+      "DiceAudit.crossing": "∀ (x y u v : ℤ), x - u = y - v ↔ x + v = y + u",
+      "DiceAudit.cubicTrace": "∀ (tr b n i : ℤ),\n  tr = 0 ∨ tr = 1 → 1 ≤ n → n ≤ b - tr → 0 ≤ i → b + i * tr = 0 ∨ b + i * tr = 1 → tr = 0 ∧ b = 1 ∧ n = 1",
+      "DiceAudit.interpolation": "∀ (x y l r a b c d : ℤ),\n  DiceAudit.mix x y (10 * l + a) (10 * (l + r) + b + c) (10 * r + d) =\n    10 * (x + y) * (x * l + y * r) + x * (x * a + y * b) + y * (x * c + y * d)",
+      "DiceAudit.energyContradiction": "∀ {K : Type} [inst : CommRing K] [inst_1 : LinearOrder K] [IsStrictOrderedRing K]\n  {ι : Type} (s : Finset ι) (w r l : ι → K) (N : K),\n  ∑ i ∈ s, w i = N →\n    ∑ i ∈ s, r i = N →\n      ∑ i ∈ s, l i = N → (∀ i ∈ s, 25 * l i ≤ 18 * w i + 7 * r i) → (∃ i ∈ s, 25 * l i < 18 * w i + 7 * r i) → False",
+      "DiceAudit.latticeSplit": "∀ {ι : Type} [inst : DecidableEq ι] (F : (ι → ℕ) → ℤ) (m : ι → ℕ) (E : Finset ι) (j : ι),\n  (∀ (y : ι → ℕ), (∀ i ∉ E.erase j, y i = 0) → 0 ≤ F fun i => m i + y i) →\n    (∀ (y : ι → ℕ), (∀ i ∉ E, y i = 0) → 0 ≤ F fun i => (m i + if i = j then 1 else 0) + y i) →\n      ∀ (y : ι → ℕ), (∀ i ∉ E, y i = 0) → 0 ≤ F fun i => m i + y i"
+    },
+    "map_sha256": "97ac8360d60e61dcc38088f54be7379a5b0918586d70fb9c1030b866053e6671",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 58,
+      "edges": 140,
+      "external_refs": 362,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 129,
+      "build_s": 28
+    },
+    "external": {
+      "Mathlib.Algebra": 90,
+      "Init.Prelude": 71,
+      "Mathlib.Tactic": 55,
+      "Init.Data": 44,
+      "Init.Omega": 41,
+      "Mathlib.Data": 22,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 11,
+      "Mathlib.Order": 11,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798024417501,
+  "done_at": 1798024604868,
+  "title": "Exact row enumeration and four sum-side certificates in Letac's two-against-five problem",
+  "about": "Independent check of all 123 rows and the sum-side inequalities for the exceptional alphabet in Theorem 12. Includes interpolation, algebraic reductions and a conditional exclusion lemma. The infinite lattice and the full theorem are outside this Lean claim.",
+  "progress": "{\"files\":7615,\"at\":1798024563462,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

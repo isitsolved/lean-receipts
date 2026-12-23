@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PrimeRows",
+  "theorem_names": [
+    "Rows.main_bijection",
+    "Rows.iff_unique_preimage",
+    "Rows.inverse_forward",
+    "Rows.forward_inverse",
+    "Rows.decode_cyclic",
+    "Rows.recursive_step",
+    "Rows.peel_step",
+    "Rows.inverse_step",
+    "Rows.local_unique",
+    "Rows.prep_read",
+    "Rows.distinct_read",
+    "Rows.same_read",
+    "Rows.same_ann",
+    "Rows.bridge_read",
+    "Wheel.uniqueRotation",
+    "Rows.budget_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

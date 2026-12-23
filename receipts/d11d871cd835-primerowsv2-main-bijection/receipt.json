@@ -1,0 +1,112 @@
+{
+  "id": "d11d871cd835",
+  "repo": "zip:PrimeRowsV2.zip",
+  "commit_sha": "f907ed3b31ed0dc61ef8358805e9ae5c04601540d5e3d34b31d6a31008238c49",
+  "subdir": ".",
+  "modules": [
+    "PrimeRows"
+  ],
+  "theorems": [
+    "Rows.main_bijection",
+    "Rows.iff_unique_preimage",
+    "Rows.inverse_forward",
+    "Rows.forward_inverse",
+    "Rows.decode_cyclic",
+    "Rows.recursive_step",
+    "Rows.peel_step",
+    "Rows.inverse_step",
+    "Rows.local_unique",
+    "Rows.prep_read",
+    "Rows.distinct_read",
+    "Rows.same_read",
+    "Rows.same_ann",
+    "Rows.bridge_read",
+    "Wheel.uniqueRotation",
+    "Rows.budget_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 8,
+      "n_without_module": 8,
+      "without_module": [
+        "Delta.lean",
+        "Digits.lean",
+        "Equal.lean",
+        "Frames.lean",
+        "Origin.lean",
+        "PrimeRows.lean",
+        "Recursion.lean",
+        "Split.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Rows.main_bijection": "∀ (n k r : ℕ) [inst : NeZero n],\n  Function.Bijective fun a => ⟨Rows.orbit ((Rows.recursive n).send (Rows.Mask ↑a)), ⋯⟩",
+      "Rows.iff_unique_preimage": "∀ {n : ℕ} [inst : NeZero n] (x : Rows.BW n) (k r : ℕ),\n  Rows.wt x = k ∧ r ≡ k.choose 2 [MOD n / Function.minimalPeriod (Rows.turn 1) x] ↔\n    ∃! a, ∃ t, Rows.turn t ((Rows.recursive n).send (Rows.Mask ↑a)) = x",
+      "Rows.inverse_forward": "∀ {n : ℕ} [inst : NeZero n] {k r : ℕ} (a : Rows.Subsets n k r),\n  (Rows.direct n k r).symm ((Rows.direct n k r) a) = a",
+      "Rows.forward_inverse": "∀ {n : ℕ} [inst : NeZero n] {k r : ℕ} (b : Rows.Necklaces n k r),\n  (Rows.direct n k r) ((Rows.direct n k r).symm b) = b",
+      "Rows.decode_cyclic": "∀ {n : ℕ} [inst : NeZero n] (c : Rows.Codec n) {x y : Rows.BW n} (q : ZMod n),\n  Rows.Cyc x y → Rows.decodeRow c x q = Rows.decodeRow c y q",
+      "Rows.recursive_step": "∀ (n : ℕ) [inst : NeZero n] (h : n ≠ 1),\n  have x := ⋯;\n  have x_1 := ⋯;\n  Rows.recursive n = Rows.transfer ⋯ (Rows.stepCodec n.minFac (Rows.recursive (n / n.minFac)))",
+      "Rows.peel_step": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {m : ℕ} [inst_1 : NeZero m] (c : Rows.Codec m)\n  (r : ZMod (p * m)) (y : Rows.BW (p * m)),\n  ↑(Rows.period y) * (r - ↑(Rows.T (Rows.wt y))) = 0 → ∃ C v, Rows.LocalData c r y C v",
+      "Rows.inverse_step": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {m : ℕ} [inst_1 : NeZero m] {c : Rows.Codec m}\n  {r : ZMod (p * m)} {y : Rows.BW (p * m)} {C : Rows.Table p m} {v : Rows.W p m},\n  Rows.LocalData c r y C v → Rows.decodeRow (Rows.stepCodec p c) y (r - ↑(Rows.T (Rows.wt y))) = Rows.rebuild c r C v",
+      "Rows.local_unique": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {m : ℕ} [inst_1 : NeZero m] {c : Rows.Codec m}\n  {r : ZMod (p * m)} {y : Rows.BW (p * m)} {C C' : Rows.Table p m} {v v' : Rows.W p m},\n  Rows.LocalData c r y C v → Rows.LocalData c r y C' v' → C = C' ∧ Rows.Cyc v v'",
+      "Rows.prep_read": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {m : ℕ} [inst_1 : NeZero m] {x y : Rows.BW (p * m)},\n  Rows.res x = Rows.res y → Rows.Cyc (Rows.prep (Rows.initRows x)) (Rows.prep (Rows.initRows y)) → x = y",
+      "Rows.distinct_read": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {m : ℕ} [inst_1 : NeZero m] {w w' : Rows.BW (p * m)}\n  {C X X' : Rows.Table p m} {c : Rows.Codec m},\n  Rows.Frame c w C X →\n    Rows.Frame c w' C X' →\n      ¬Rows.Flat C →\n        Rows.res w = Rows.res w' →\n          Rows.Cyc (Rows.weave (Rows.distinctRows C X)) (Rows.weave (Rows.distinctRows C X')) → w = w'",
+      "Rows.same_read": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {m : ℕ} [inst_1 : NeZero m] {c : Rows.Codec m}\n  {w w' : Rows.BW (p * m)} {C X X' : Rows.Table p m},\n  Rows.Frame c w C X →\n    Rows.Frame c w' C X' →\n      Rows.Flat C →\n        Rows.res w = Rows.res w' →\n          Rows.Cyc (Rows.weave (Rows.sameRows w C X)) (Rows.weave (Rows.sameRows w' C X')) → w = w'",
+      "Rows.same_ann": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {m : ℕ} [inst_1 : NeZero m] {c : Rows.Codec m}\n  {w : Rows.BW (p * m)} {C X : Rows.Table p m},\n  Rows.Frame c w C X →\n    Rows.Flat C →\n      ∀ (s : ZMod (p * m)),\n        Rows.turn s (Rows.weave (Rows.sameRows w C X)) = Rows.weave (Rows.sameRows w C X) → s * Rows.charge w = 0",
+      "Rows.bridge_read": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] {d m : ℕ} [inst_1 : NeZero d] [NeZero m]\n  {f : ZMod d →+ ZMod m},\n  Function.Injective ⇑f →\n    ∀ {σ : ZMod (p * m)} {v w z z' : Rows.W p d},\n      Rows.Bridge f σ v z → Rows.Bridge f σ w z' → Rows.Cyc z z' → Rows.Cyc v w",
+      "Wheel.uniqueRotation": "∀ {p : ℕ} [inst : Fact (Nat.Prime p)] (w : Wheel.Seq p),\n  (∀ (i : ℕ), w (i + p) = w i) →\n    (∃ t, w t ≠ w 0) →\n      ∃ j,\n        j + 1 < p ∧\n          (∀ (t : ℕ), Wheel.level w (j + 1) t = Wheel.jet w (j + 1)) ∧\n            Wheel.jet w (j + 1) ≠ 0 ∧ ∃! t, Wheel.jet (fun i => w (t.val + i)) j = 0",
+      "Rows.budget_bound": "∀ (f B : ℕ → ℕ),\n  Monotone B → (∀ (n : ℕ), 0 < n → f n ≤ n ^ 2 * B n) → ∀ (n : ℕ), 0 < n → Rows.budget f n ≤ 2 * n ^ 2 * B n"
+    },
+    "map_sha256": "c8e60800f1bfd20591098fb47e87ca3a80e677676348a2c6a8a2f690156e251a",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 358,
+      "edges": 2435,
+      "external_refs": 801,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 145,
+      "build_s": 39
+    },
+    "external": {
+      "Mathlib.Algebra": 297,
+      "Init.Prelude": 120,
+      "Mathlib.Data": 116,
+      "Init.Data": 88,
+      "Mathlib.Tactic": 49,
+      "Init.Omega": 35,
+      "Init.Core": 29,
+      "Mathlib.Logic": 23,
+      "Mathlib.Order": 17,
+      "Init.SimpLemmas": 13,
+      "Init.Classical": 8,
+      "Mathlib.Dynamics": 2,
+      "Batteries.Data": 1,
+      "Init.Ext": 1,
+      "Init.WF": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798021281481,
+  "done_at": 1798021503279,
+  "title": "A direct polynomial-time bijection between fixed-weight subset sums and binary necklaces (version 2)",
+  "about": "iis:2612.01810 v2. Theorem 1 for all positive lengths. Recursive prime-row map on finite subsets to weight- and co-period-constrained orbits, both compositions, local reconstruction, unique preimage and conditional recursion-tree bound. The executable and primitive costs are outside the formal claim.",
+  "progress": "{\"files\":1020,\"at\":1798021434576,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

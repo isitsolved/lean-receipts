@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LetacAudit",
+  "theorem_names": [
+    "DiceAudit.rowFromField",
+    "DiceAudit.rowComplete",
+    "DiceAudit.rowSound",
+    "DiceAudit.rowCount",
+    "DiceAudit.interval0",
+    "DiceAudit.interval1",
+    "DiceAudit.interval2",
+    "DiceAudit.interval3",
+    "DiceAudit.testSound",
+    "DiceAudit.scoreExclusion",
+    "DiceAudit.formalInverse",
+    "DiceAudit.crossing",
+    "DiceAudit.cubicTrace",
+    "DiceAudit.interpolation",
+    "DiceAudit.energyContradiction",
+    "DiceAudit.latticeSplit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
