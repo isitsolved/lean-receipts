@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Palette",
+  "theorem_names": [
+    "Letac.Palette.splitRow",
+    "Letac.Palette.otherSplit",
+    "Letac.Palette.mass",
+    "Letac.Palette.conjugateBound",
+    "Letac.Palette.largeParameter",
+    "Letac.Palette.traceBox",
+    "Letac.Palette.determinant",
+    "Letac.Palette.solveSlope",
+    "Letac.Palette.solveOffset",
+    "Letac.Palette.earlyDigits",
+    "Letac.Palette.responseDigits",
+    "Letac.Palette.height",
+    "Letac.Palette.eliminatePartner",
+    "Letac.Palette.combine",
+    "Letac.Palette.thirdRow"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

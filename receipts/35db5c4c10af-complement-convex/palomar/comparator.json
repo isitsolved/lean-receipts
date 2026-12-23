@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Complement",
+  "theorem_names": [
+    "Letac.Complement.convex",
+    "Letac.Complement.traceReduction",
+    "Letac.Complement.interval",
+    "Letac.Complement.offset",
+    "Letac.Complement.noEarlyChange",
+    "Letac.Complement.earlyProjection",
+    "Letac.Complement.residual1",
+    "Letac.Complement.narrowResidual",
+    "Letac.Complement.combine",
+    "Letac.Complement.obstruction",
+    "Letac.First.cancel",
+    "Letac.First.nonzero",
+    "Letac.First.twice",
+    "Letac.First.early",
+    "Letac.First.doubleDifference",
+    "Letac.First.boundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

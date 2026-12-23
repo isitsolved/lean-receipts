@@ -1,0 +1,97 @@
+{
+  "id": "26f8ac806327",
+  "repo": "zip:Palette.zip",
+  "commit_sha": "1a689702e78d14c0e88c35e8ce1d1c295a0508a2bdc0b7fe7ea834f834bec38b",
+  "subdir": ".",
+  "modules": [
+    "Palette"
+  ],
+  "theorems": [
+    "Letac.Palette.splitRow",
+    "Letac.Palette.otherSplit",
+    "Letac.Palette.mass",
+    "Letac.Palette.conjugateBound",
+    "Letac.Palette.largeParameter",
+    "Letac.Palette.traceBox",
+    "Letac.Palette.determinant",
+    "Letac.Palette.solveSlope",
+    "Letac.Palette.solveOffset",
+    "Letac.Palette.earlyDigits",
+    "Letac.Palette.responseDigits",
+    "Letac.Palette.height",
+    "Letac.Palette.eliminatePartner",
+    "Letac.Palette.combine",
+    "Letac.Palette.thirdRow"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Palette.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.Palette.splitRow": "∀ (a w z x k m n t r : ℝ),\n  (1 - a) * x + a * (w - x) + m * x + n * (w - x) + t * (z - k * x) = r →\n    (1 + m - n - t * k - 2 * a) * x = r - a * w - n * w - t * z",
+      "Letac.Palette.otherSplit": "∀ (a w z x k m n t r : ℝ),\n  (1 - a) * (w - x) + a * x + m * x + n * (w - x) + t * (z - k * x) = r →\n    (1 + m - n - t * k - 2 * (1 - a)) * x = r - (1 - a) * w - n * w - t * z",
+      "Letac.Palette.mass": "∀ (M x r n w t z eps : ℝ),\n  |x| ≤ 1 → |r| ≤ 1 → 0 ≤ n → 0 ≤ t → eps ≤ w → eps ≤ z → M * x = r - n * w - t * z → eps * (n + t) ≤ 1 + |M|",
+      "Letac.Palette.conjugateBound": "∀ (d h s B c eps n t : ℝ),\n  0 < s →\n    0 < c →\n      0 < eps →\n        0 ≤ B →\n          0 ≤ h → c * s ≤ d → eps * (n + t) ≤ 3 * s → d * h ≤ B * (1 + n + t) → 1 ≤ s → c * eps * h ≤ B * (eps + 3)",
+      "Letac.Palette.largeParameter": "∀ (D M A : ℝ), 0 ≤ A → 4 * A + 1 ≤ M → M ≤ D + 2 * A → 1 + M ≤ 2 * D",
+      "Letac.Palette.traceBox": "∀ (U V W t i j d k : ℝ),\n  0 ≤ t → t ≤ d → 0 ≤ i → 0 ≤ j → U + i * t + k ≤ d → V + j * (d - t) + k ≤ d → U + V = W → W - d + k ≤ U ∧ U ≤ d - k",
+      "Letac.Palette.determinant": "∀ (a : ℝ) (H I j d : ℚ), d ≠ 0 → (∀ (q : ℚ), a ≠ ↑q) → 2 * I - j * H = d → ↑I - a * ↑H ≠ 0",
+      "Letac.Palette.solveSlope": "∀ (H I a x y realRow traceRow : ℝ),\n  x + a * y = realRow → H * x + I * y = traceRow → I - a * H ≠ 0 → y = (traceRow - H * realRow) / (I - a * H)",
+      "Letac.Palette.solveOffset": "∀ (H I a x y realRow traceRow : ℝ),\n  x + a * y = realRow → H * x + I * y = traceRow → I - a * H ≠ 0 → x = (I * realRow - a * traceRow) / (I - a * H)",
+      "Letac.Palette.earlyDigits": "∀ (i j k : ℤ), i ≠ 0 ∨ j ≠ 0 ∨ k ≠ 0 → k = 0 → i = j → j ≠ 0",
+      "Letac.Palette.responseDigits": "∀ (i j k : ℤ), j = 0 ∨ j = 1 → k ≠ 0 ∨ i ≠ j ∨ j ≠ 2",
+      "Letac.Palette.height": "∀ (m beta x r n w t z eps d h B c : ℝ),\n  |x| ≤ 1 →\n    |r| ≤ 1 →\n      0 ≤ n →\n        0 ≤ t →\n          eps ≤ w →\n            eps ≤ z →\n              |2 * beta| ≤ 2 →\n                (m - 2 * beta) * x = r - n * w - t * z →\n                  0 < c →\n                    0 < eps → 0 ≤ B → 0 ≤ h → c * (1 + |m|) ≤ d → d * h ≤ B * (1 + n + t) → c * eps * h ≤ B * (eps + 3)",
+      "Letac.Palette.eliminatePartner": "∀ (u v w d i j k X Y Z a : ℝ),\n  u + v = w → i * u + j * v + k * d = X + Y * a + Z * a ^ 2 → (i - j) * u + k * d = X + Y * a + Z * a ^ 2 - j * w",
+      "Letac.Palette.combine": "∀ (a u w d R l i j k X Y Z : ℝ),\n  d = R + (2 * a - l) * u →\n    i * u + j * (w - u) + k * d = X + Y * a + Z * a ^ 2 →\n      (2 * k * a + (i - j - k * l)) * u = X + Y * a + Z * a ^ 2 - j * w - k * R",
+      "Letac.Palette.thirdRow": "∀ (a u w d r m n : ℝ),\n  u * (1 - a) + a * (w - u) + m * u + n * (w - u) + d = r → d = r - (a + n) * w + (2 * a - (1 + m - n)) * u"
+    },
+    "map_sha256": "816c27f676aa6d1aa391f4235115cf247153b4822d94e50a0fadc7f70e8100cd",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 16,
+      "edges": 17,
+      "external_refs": 309,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 133,
+      "build_s": 12
+    },
+    "external": {
+      "Mathlib.Algebra": 82,
+      "Mathlib.Tactic": 61,
+      "Init.Prelude": 48,
+      "Mathlib.Data": 47,
+      "Init.Data": 26,
+      "Init.Omega": 22,
+      "Mathlib.Order": 12,
+      "Init.Core": 9,
+      "Batteries.Classes": 1,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798034448916,
+  "done_at": 1798034607538,
+  "title": "Finite weight lists for a fixed first fractional weight in Letac's dice problem",
+  "about": "Split equations, conjugate bound, trace box, determinant and elimination. The hypotheses and global finiteness argument are established separately in the paper.",
+  "progress": "{\"files\":5249,\"at\":1798034577603,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

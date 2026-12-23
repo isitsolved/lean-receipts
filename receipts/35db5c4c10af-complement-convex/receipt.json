@@ -1,0 +1,100 @@
+{
+  "id": "35db5c4c10af",
+  "repo": "zip:Complement.zip",
+  "commit_sha": "002915a158e705eb10ecdd384a7d8798f04fb8c5916df60f0bdfa2f487bd5030",
+  "subdir": ".",
+  "modules": [
+    "Complement"
+  ],
+  "theorems": [
+    "Letac.Complement.convex",
+    "Letac.Complement.traceReduction",
+    "Letac.Complement.interval",
+    "Letac.Complement.offset",
+    "Letac.Complement.noEarlyChange",
+    "Letac.Complement.earlyProjection",
+    "Letac.Complement.residual1",
+    "Letac.Complement.narrowResidual",
+    "Letac.Complement.combine",
+    "Letac.Complement.obstruction",
+    "Letac.First.cancel",
+    "Letac.First.nonzero",
+    "Letac.First.twice",
+    "Letac.First.early",
+    "Letac.First.doubleDifference",
+    "Letac.First.boundary"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Complement.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.Complement.convex": "∀ (a : ℝ) (u v : ℤ),\n  Letac.Complement.bit u →\n    Letac.Complement.bit v →\n      (1 - a) * ↑u + a * ↑v = 0 ∨ (1 - a) * ↑u + a * ↑v = a ∨ (1 - a) * ↑u + a * ↑v = 1 - a ∨ (1 - a) * ↑u + a * ↑v = 1",
+      "Letac.Complement.traceReduction": "∀ (T L N i j : ℤ),\n  Letac.Complement.bit (1 - T) →\n    1 ≤ N →\n      N ≤ L - T →\n        0 ≤ i →\n          0 ≤ j →\n            2 ≤ 3 - 2 * L - i * T - j * (3 - T) + L ∧ 3 - 2 * L - i * T - j * (3 - T) + L ≤ 3 →\n              T = 0 ∧ L = 1 ∧ N = 1 ∧ j = 0",
+      "Letac.Complement.interval": "∀ (a : ℝ), 0 < a → a ^ 3 + a = 1 → 2 < 3 * a ∧ 10 * a < 7",
+      "Letac.Complement.offset": "∀ (h delta : ℤ),\n  Letac.Complement.bit h →\n    Letac.Complement.bit (h + delta) →\n      delta = 0 ∧ Letac.Complement.bit (h + 2 * delta) ∨\n        delta = 1 ∧ h = 0 ∧ h + 2 * delta = 2 ∨ delta = -1 ∧ h = 1 ∧ h + 2 * delta = -1",
+      "Letac.Complement.noEarlyChange": "∀ (h delta : ℤ),\n  Letac.Complement.bit h → Letac.Complement.bit (h + 2 * delta) → delta = 0",
+      "Letac.Complement.earlyProjection": "∀ (i E r : ℤ),\n  Letac.Complement.bit i → r * (1 - E) = 0 → Letac.Complement.bit (1 - i - r * (1 - E))",
+      "Letac.Complement.residual1": "∀ (a : ℝ), a ^ 3 + a = 1 → 1 - a * (1 - a) - a * (1 - a) ^ 2 = 3 * a ^ 2 - a",
+      "Letac.Complement.narrowResidual": "∀ (a : ℝ), 0 < a → a ^ 3 + a = 1 → 3 * a ^ 2 - a < 3 * (1 - a)",
+      "Letac.Complement.combine": "∀ (a j s : ℝ),\n  a ^ 3 + a = 1 →\n    (j - s) * a * (1 - a) + s * (1 - a) ^ 2 + a * (1 - a) ^ 2 + a * (3 * a ^ 2 - a - j * (1 - a)) =\n      4 - 3 * a - 3 * a ^ 2 + s * (1 - 3 * a + 2 * a ^ 2)",
+      "Letac.Complement.obstruction": "∀ (j s j' r' y' : ℤ),\n  j ≤ 2 → 0 ≤ s → 0 ≤ j' → 0 ≤ r' → 0 ≤ y' → j' + r' - j * y' = -3 - s → r' + 3 * y' = 3 - 2 * s → False",
+      "Letac.First.cancel": "∀ (a u c d : ℝ) (m n m' n' r s t w k l : ℤ),\n  a ^ 2 = ↑m + ↑n * a + ↑k * u + ↑r * c + ↑s * d →\n    2 * a ^ 2 = ↑m' + ↑n' * a + ↑l * u + ↑t * c + ↑w * d →\n      ↑(2 * k - l) * u = ↑(m' - 2 * m) + ↑(n' - 2 * n) * a + ↑(t - 2 * r) * c + ↑(w - 2 * s) * d",
+      "Letac.First.nonzero": "∀ (k l r s t w : ℤ),\n  l = 0 ∨ l = 1 →\n    Letac.First.digit r s →\n      Letac.First.digit t w →\n        (k = 0 → r = 0 → s = 0 → False) → (2 * k - l = 0 → t - 2 * r = 0 ∧ w - 2 * s = 0) → 2 * k - l ≠ 0",
+      "Letac.First.twice": "∀ (x y : ℚ) (m r s t w : ℤ),\n  Letac.First.digit r s →\n    Letac.First.digit t w →\n      m = 1 ∨ m = -1 ∨ m = 2 →\n        ↑m * x = ↑t - 2 * ↑r →\n          ↑m * y = ↑w - 2 * ↑s → x ≠ 0 ∨ y ≠ 0 → ∃ i j, 2 * x = ↑i ∧ 2 * y = ↑j ∧ Letac.First.listed i j",
+      "Letac.First.early": "∀ (r s t w : ℤ),\n  Letac.First.digit r s → Letac.First.digit t w → r ≠ t ∨ s ≠ w → Letac.First.listed (2 * (r - t)) (2 * (s - w))",
+      "Letac.First.doubleDifference": "∀ (x b c : ℤ), b = 0 ∨ b = 1 → c = 0 ∨ c = 1 → b - c = 2 * x → x = 0",
+      "Letac.First.boundary": "∀ (x y : ℕ → ℝ) (f e n : ℕ),\n  0 < f →\n    f < e →\n      (∀ i < f, x i = 0) →\n        (∀ i < f, y i = 0) →\n          (∀ i < e, ¬f ∣ i → x i = 0) →\n            (∀ i < e, ¬f ∣ i → y i = 0) →\n              ¬f ∣ n → n ≤ e + f → Letac.First.cross x y n = if n = e + f then x e * y f + x f * y e else 0"
+    },
+    "map_sha256": "575274f7ee17a87cce5fd51be588edaf64672be863298aa15efc7e68e6063cf1",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 21,
+      "edges": 28,
+      "external_refs": 434,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 127,
+      "build_s": 15
+    },
+    "external": {
+      "Mathlib.Algebra": 112,
+      "Mathlib.Tactic": 79,
+      "Init.Prelude": 71,
+      "Mathlib.Data": 56,
+      "Init.Data": 36,
+      "Init.Omega": 36,
+      "Init.Core": 16,
+      "Mathlib.Order": 14,
+      "Init.SimpLemmas": 12,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798033019955,
+  "done_at": 1798033192075,
+  "title": "Complementary weights and first departures in Letac's dice problem",
+  "about": "Trace arithmetic, complementary digit tests, final sum obstruction, convolution boundary and coordinate alternatives. The written field and reversal reductions are outside the Lean claim.",
+  "progress": "{\"files\":8500,\"at\":1798033165493,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
