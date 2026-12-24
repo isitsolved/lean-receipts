@@ -1,0 +1,6 @@
+name = "letacchain"
+defaultTargets = ["Chain"]
+
+[[lean_lib]]
+name = "Chain"
+

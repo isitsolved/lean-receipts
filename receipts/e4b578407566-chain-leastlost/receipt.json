@@ -1,0 +1,96 @@
+{
+  "id": "e4b578407566",
+  "repo": "zip:Chain.zip",
+  "commit_sha": "9d79c12c0320c078f527ae8cf0d7c37ffe3cfead21168ff66867713e0f9e49a5",
+  "subdir": ".",
+  "modules": [
+    "Chain"
+  ],
+  "theorems": [
+    "Letac.Chain.leastLost",
+    "Letac.Chain.displaced",
+    "Letac.Chain.origin",
+    "Letac.Chain.chain",
+    "Letac.Chain.spacing",
+    "Letac.Chain.twoShifts",
+    "Letac.Chain.shiftFromPair",
+    "Letac.Chain.additiveGap",
+    "Letac.Chain.notClosed",
+    "Letac.Chain.twoLowerBounds",
+    "Letac.Chain.squareSign",
+    "Letac.Chain.firstNegative",
+    "Letac.Chain.ratioSpacing",
+    "Letac.Chain.occupied",
+    "Letac.Chain.shiftWitness",
+    "Letac.Chain.strictSpacing"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Chain.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.Chain.leastLost": "∀ (d : Letac.Chain.Data) (m : Nat),\n  Letac.Chain.Lost d.L d.H m →\n    ∃ n, n ≤ m ∧ Letac.Chain.Lost d.L d.H n ∧ ∀ (t : Nat), t < n → ¬Letac.Chain.Lost d.L d.H t",
+      "Letac.Chain.displaced": "∀ (d : Letac.Chain.Data) (n : Nat),\n  n < d.s → Letac.Chain.Lost d.L d.H n → ∃ x r, 0 < x ∧ d.A x ∧ x + r = n ∧ Letac.Chain.Extra d.L d.H r ∧ ¬d.W r",
+      "Letac.Chain.origin": "∀ (d : Letac.Chain.Data) (n r : Nat),\n  n < d.s →\n    r < n →\n      (∀ (t : Nat), t < n → ¬Letac.Chain.Lost d.L d.H t) →\n        Letac.Chain.Extra d.L d.H r → ¬d.W r → ∃ y t, 0 < y ∧ d.A y ∧ d.W t ∧ y + t = r",
+      "Letac.Chain.chain": "∀ (d : Letac.Chain.Data),\n  ∃ u x y t n,\n    0 < u ∧\n      0 < x ∧\n        0 < y ∧\n          d.A u ∧\n            d.A x ∧\n              d.A y ∧\n                d.W t ∧\n                  x + y + t = n ∧\n                    Letac.Chain.Lost d.L d.H n ∧ u + n ≤ d.s ∧ ∀ (j : Nat), j < n → ¬Letac.Chain.Lost d.L d.H j",
+      "Letac.Chain.spacing": "∀ (d : Letac.Chain.Data) (g : Nat),\n  (∀ (j : Nat), 0 < j → d.A j → g ≤ j) → 3 * g ≤ d.s ∧ 3 * g ≤ d.f",
+      "Letac.Chain.twoShifts": "∀ (d : Letac.Chain.Data), ∃ u v, 0 < u ∧ 0 < v ∧ u ≠ v ∧ d.A u ∧ d.A v ∧ u < d.f ∧ v < d.f",
+      "Letac.Chain.shiftFromPair": "∀ (A B C D : Letac.Chain.Mask) (f i j : Nat),\n  B j →\n    C i →\n      i + j = f →\n        0 < i →\n          ¬Letac.Chain.Hit C D f →\n            (∀ (v : Nat), v < f → Letac.Chain.Hit C B v → Letac.Chain.Hit A D v) →\n              C 0 → ∃ k, 0 < k ∧ k < f ∧ A k ∧ Letac.Chain.Hit C D (f - k)",
+      "Letac.Chain.additiveGap": "∀ (d : Letac.Chain.Data),\n  ∃ u x y t n,\n    0 < u ∧\n      0 < x ∧\n        0 < y ∧\n          d.A u ∧\n            d.A x ∧\n              d.A y ∧\n                d.W t ∧\n                  x + y + t = n ∧\n                    ¬d.A (x + y) ∧\n                      Letac.Chain.Lost d.L d.H n ∧ u + n ≤ d.s ∧ ∀ (j : Nat), j < n → ¬Letac.Chain.Lost d.L d.H j",
+      "Letac.Chain.notClosed": "∀ (d : Letac.Chain.Data), (∀ (x y : Nat), d.A x → d.A y → x + y < d.f → d.A (x + y)) → False",
+      "Letac.Chain.twoLowerBounds": "∀ (d : Letac.Chain.Data) (g m : Nat),\n  (∀ (j : Nat), 0 < j → d.A j → g ≤ j) →\n    (∀ (n : Nat), n < d.s → Letac.Chain.Lost d.L d.H n → (∀ (j : Nat), j < n → ¬Letac.Chain.Lost d.L d.H j) → m ≤ n) →\n      m + g ≤ d.s ∧ 3 * g ≤ d.s ∧ d.s ≤ d.f",
+      "Letac.Chain.squareSign": "∀ (b v ab bq abq : Int), ab ≤ 1 → b ≤ v → bq = -1 + b → abq = ab - 2 * v → bq < 0 ∨ abq < 0",
+      "Letac.Chain.firstNegative": "∀ (m atA atB left right common : Int),\n  0 < m →\n    atA = left - m →\n      atB = right - m →\n        0 ≤ atA →\n          0 ≤ atB →\n            common ≤ 1 → left + right - m ≤ common → m = 1 ∧ left = 1 ∧ right = 1 ∧ common = 1 ∧ atA = 0 ∧ atB = 0",
+      "Letac.Chain.ratioSpacing": "∀ (dlt m g g' u n s f i k : Nat),\n  min g g' + dlt ≤ m → m ≤ i → dlt ≤ k → i + k ≤ n → g ≤ u → u + n ≤ s → s ≤ f → g + min g g' + 2 * dlt ≤ f",
+      "Letac.Chain.occupied": "∀ (v w d : Nat) (p : Prop),\n  v ≠ w → v = 0 ∨ d ≤ v → w = 0 ∨ d ≤ w → (v = 0 → p) → (w = 0 → p) → (d < v → p) → (d < w → p) → p",
+      "Letac.Chain.shiftWitness": "∀ (x m v d : Nat) (a c b : Letac.Chain.Mask),\n  x + v = m → d < v → a x → (∀ (i : Nat), a i → i + d < m → c (i + d)) → b v → Letac.Chain.Hit c b (m + d)",
+      "Letac.Chain.strictSpacing": "∀ (dlt m g g' u n s f i k : Nat) (p : Letac.Chain.Mask),\n  min g g' + dlt ≤ m →\n    m ≤ i →\n      dlt ≤ k →\n        i + k ≤ n →\n          g ≤ u →\n            u + n ≤ s →\n              s ≤ f → p (m + dlt) → ¬p n → m + dlt < n ∧ g + min g g' + 2 * dlt < s ∧ g + min g g' + 2 * dlt < f"
+    },
+    "map_sha256": "2e40585dbadf5c87b08d4868389b0284e6091aa95f377a18edeccace54127442",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 22,
+      "edges": 66,
+      "external_refs": 131,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 5
+    },
+    "external": {
+      "Init.Prelude": 55,
+      "Init.Omega": 41,
+      "Init.Data": 26,
+      "Init.Core": 6,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798120858308,
+  "done_at": 1798120914996,
+  "title": "Distinguished early unit labels in a cubic case of Letac’s problem",
+  "about": "Witness arguments and arithmetic from explicit assumptions. The norm, mask identities, signed series, and finite search are outside Lean.",
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

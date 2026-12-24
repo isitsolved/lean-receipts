@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Chain",
+  "theorem_names": [
+    "Letac.Chain.leastLost",
+    "Letac.Chain.displaced",
+    "Letac.Chain.origin",
+    "Letac.Chain.chain",
+    "Letac.Chain.spacing",
+    "Letac.Chain.twoShifts",
+    "Letac.Chain.shiftFromPair",
+    "Letac.Chain.additiveGap",
+    "Letac.Chain.notClosed",
+    "Letac.Chain.twoLowerBounds",
+    "Letac.Chain.squareSign",
+    "Letac.Chain.firstNegative",
+    "Letac.Chain.ratioSpacing",
+    "Letac.Chain.occupied",
+    "Letac.Chain.shiftWitness",
+    "Letac.Chain.strictSpacing"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

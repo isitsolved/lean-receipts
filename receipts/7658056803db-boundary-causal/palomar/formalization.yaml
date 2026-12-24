@@ -7,7 +7,7 @@ project:
   license: ""  # [required]
 sources:
   - title: "Forced rows at twice and three times the first distance in a cubic case of Letac’s dice problem"
-    id: "https://isitsolved.com/journal/7ff3728eee0f"
+    id: "https://isitsolved.com/journal/e17be4288676"
     type: "original-proof"
     relationship: "formalizes"
 classification:
