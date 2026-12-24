@@ -12,7 +12,7 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-99 receipts, newest first.
+98 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
@@ -114,6 +114,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [3ab8ed5d628a](receipts/3ab8ed5d628a-kuprel-kitaev-bound-positive) | ✅ accepted | Kuprel/kitaev-bound | positive, first_zero_gt_457, first_zero_ring … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
 | [038e93ef7aaa](receipts/038e93ef7aaa-vzhu08-math-results-loss-bound) | ✅ accepted | vzhu08/math-results | loss_bound, trimmed_score, bias_bound … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-19 |
 | [402376a65b74](receipts/402376a65b74-kuprel-oqm-60-uniform-average-mixing-iff-parity) | ✅ accepted | Kuprel/oqm-60 | uniform_average_mixing_iff_parity, classification, finite_realization … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [0707a71b9184](receipts/0707a71b9184-kuprel-oqm-a52-catalogue) | ✅ accepted | Kuprel/oqm-a52 | catalogue, paper_local, paper_fixed_minimum | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
 
 <!-- index:end -->
