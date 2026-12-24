@@ -1,0 +1,85 @@
+{
+  "id": "7658056803db",
+  "repo": "zip:Boundary.zip",
+  "commit_sha": "e428711985dde65a345ba7a8a2dcab9c7ae2fb17c154a393858382cc5a0a6e87",
+  "subdir": ".",
+  "modules": [
+    "Boundary"
+  ],
+  "theorems": [
+    "Letac.Edge.causal",
+    "Letac.Edge.addTail",
+    "Letac.Edge.jump",
+    "Letac.Edge.early",
+    "Letac.Edge.transfer",
+    "Letac.Edge.second",
+    "Letac.Edge.third",
+    "Letac.Edge.gap",
+    "Letac.Edge.emptySide",
+    "Letac.Edge.thirdCorrection",
+    "Letac.Edge.thirdIfS"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Boundary.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.Edge.causal": "∀ (A B D : Letac.Edge.Seq) (n k : Nat),\n  k ≤ n → (∀ (i : Nat), i < n → B i = D i) → Letac.Edge.tailSum A B n k = Letac.Edge.tailSum A D n k",
+      "Letac.Edge.addTail": "∀ (A B D : Letac.Edge.Seq) (n k : Nat),\n  Letac.Edge.tailSum A (fun i => B i + D i) n k = Letac.Edge.tailSum A B n k + Letac.Edge.tailSum A D n k",
+      "Letac.Edge.jump": "∀ (A B D H : Letac.Edge.Seq) (n : Nat),\n  A 0 = 1 →\n    (∀ (i : Nat), i < n → H i = B i + D i) →\n      Letac.Edge.conv A H n = Letac.Edge.conv A B n + Letac.Edge.conv A D n + H n - B n - D n",
+      "Letac.Edge.early": "∀ (c cp t j k : Int),\n  Letac.Edge.Bit c →\n    Letac.Edge.Bit cp →\n      Letac.Edge.Bit j → Letac.Edge.Bit k → 3 * t = j + 2 * k → cp = j + k - c → t = cp ∧ t = c ∧ j = c ∧ k = c",
+      "Letac.Edge.transfer": "∀ (A B D H P C Cp J K : Letac.Edge.Seq) (N : Nat),\n  A 0 = 1 →\n    (∀ (n : Nat), n < N → Letac.Edge.Bit (C n) ∧ Letac.Edge.Bit (Cp n) ∧ Letac.Edge.Bit (J n) ∧ Letac.Edge.Bit (K n)) →\n      (∀ (n : Nat), n < N → 3 * (Letac.Edge.conv A B n + Letac.Edge.conv A D n) = J n + 2 * K n) →\n        (∀ (n : Nat), n < N → Cp n = J n + K n - C n) →\n          (∀ (n : Nat), n < N → P n ≠ 0 → Letac.Edge.conv A B n + Letac.Edge.conv A D n = 0) →\n            (∀ (n : Nat), n < N → (∀ (i : Nat), i < n → P i = 0) → Cp n = Letac.Edge.conv A H n + P n) →\n              (∀ (n : Nat), n < N → 0 ≤ P n ∧ 0 ≤ Letac.Edge.conv A H n) →\n                ∀ (n : Nat), n < N → P n = 0 ∧ H n = B n + D n ∧ J n = C n ∧ K n = C n",
+      "Letac.Edge.second": "∀ (A B D H : Letac.Edge.Seq) (N : Nat),\n  A 0 = 1 →\n    (∀ (i : Nat), i < N → H i = B i + D i) →\n      Letac.Edge.Bit (D N) →\n        0 ≤ H N →\n          Letac.Edge.conv A B N = 0 →\n            ∀ (j s w p r l k : Int),\n              j = Letac.Edge.conv A D N →\n                0 ≤ j ∧ 0 ≤ s ∧ 0 ≤ w ∧ 0 ≤ p ∧ 0 ≤ r →\n                  j - 2 * s + w = 1 →\n                    -j + 2 * s - 2 * w + p + 1 = 0 →\n                      s + w + r = 1 →\n                        Letac.Edge.Bit l ∧ Letac.Edge.Bit k ∧ Letac.Edge.Bit (Letac.Edge.conv A H N) →\n                          3 * j - 10 * s - w + 2 = l + 2 * k →\n                            Letac.Edge.conv A H N = l + k - 1 →\n                              B N = 0 → j = 0 ∧ s = 0 ∧ w = 1 ∧ p = 1 ∧ r = 0 ∧ l = 1 ∧ k = 0",
+      "Letac.Edge.third": "∀ (j s w p r t l k : Int),\n  0 ≤ j ∧ 0 ≤ s ∧ 0 ≤ w ∧ 0 ≤ p ∧ 0 ≤ r ∧ 0 ≤ t →\n    j - 2 * s + w + 2 = 1 →\n      -j + 2 * s - 2 * w + p + t - 1 = 0 →\n        s + w + r - t - 2 = 0 →\n          Letac.Edge.Bit l ∧ Letac.Edge.Bit k →\n            3 * j - 10 * s - w + 2 * t + 10 - 2 = l + 2 * k →\n              j = 1 ∧ s = 1 ∧ w = 0 ∧ p = 0 ∧ r = 1 ∧ t = 0 ∧ l = 1 ∧ k = 0",
+      "Letac.Edge.gap": "∀ (o j s w p r x q : Int),\n  0 ≤ o ∧ 0 ≤ j ∧ 0 ≤ s ∧ 0 ≤ w ∧ 0 ≤ p ∧ 0 ≤ r ∧ 0 ≤ x →\n    o + j - 2 * s + w = 1 →\n      -j + 2 * s - 2 * w + p + x = 0 →\n        s + w + r - x = 0 →\n          o = 0 →\n            3 * j - 10 * s - w + 2 * x = q →\n              0 ≤ q ∧ q ≤ 3 →\n                x = 0 ∧ j = 1 ∧ p = 1 ∧ q = 3 ∨\n                  x = 1 ∧ j = 3 ∧ s = 1 ∧ q = 1 ∨ x = 1 ∧ w = 1 ∧ p = 1 ∧ q = 1 ∨ x = 2 ∧ w = 1 ∧ r = 1 ∧ q = 3",
+      "Letac.Edge.emptySide": "∀ (c o p r x : Int),\n  0 ≤ p ∧ 0 ≤ r ∧ 0 ≤ x → o = c → p + x = 0 → r - x = 0 → o = c ∧ p = 0 ∧ r = 0 ∧ x = 0",
+      "Letac.Edge.thirdCorrection": "∀ (pq square trace q : Int),\n  square = pq - -1 - 1 → q = trace + 2 * square - -10 - 2 → q = trace + 2 * pq + 8",
+      "Letac.Edge.thirdIfS": "∀ (j s w p r t q : Int),\n  0 ≤ j ∧ 0 ≤ s ∧ 0 ≤ w ∧ 0 ≤ p ∧ 0 ≤ r ∧ 0 ≤ t →\n    j - 2 * s + w + 2 = 1 →\n      -j + 2 * s - 2 * w + p + t - 4 = 0 →\n        s + w + r - t + 2 = 0 → q = 3 * j - 10 * s - w + 2 * (t - 3 - 1) + 10 - 2 → q < 0"
+    },
+    "map_sha256": "b8826b1b23b842a1f8889fea4dc2001975117490ec6cd01296e6ea543eac65a3",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 16,
+      "edges": 34,
+      "external_refs": 128,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 17
+    },
+    "external": {
+      "Init.Prelude": 54,
+      "Init.Omega": 44,
+      "Init.Data": 23,
+      "Init.Core": 4,
+      "Init.Classical": 2,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798119658723,
+  "done_at": 1798119703463,
+  "title": "A positional obstruction in Letac’s three-against-four problem",
+  "about": "Prefix transfer and arithmetic implications at twice and three times the first distance. The norm, reversal, and series reduction are outside Lean.",
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,87 @@
+{
+  "id": "9d477a3f73bd",
+  "repo": "zip:Limit.zip",
+  "commit_sha": "2fd39ac7d931c3f799749130000bfeb2b28167c2d1b15d94787b5cb8d018cb5e",
+  "subdir": ".",
+  "modules": [
+    "Limit"
+  ],
+  "theorems": [
+    "Letac.Barrier.balance",
+    "Letac.Barrier.barrier",
+    "Letac.Barrier.onLargeRow",
+    "Letac.Barrier.digits",
+    "Letac.Packed.legalX",
+    "Letac.Packed.legalY",
+    "Letac.Packed.widthX",
+    "Letac.Packed.widthY",
+    "Letac.Packed.totalX",
+    "Letac.Packed.totalY",
+    "Letac.Packed.exchange"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Limit.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.Barrier.balance": "∀ {S D K : Type} [inst : Fintype S] [inst_1 : Fintype D] [inst_2 : Fintype K] (p : S → ℝ)\n  (q : D → ℝ) (X : S → K → ℝ) (Y : D → K → ℝ),\n  (∀ (i : K), ∑ s, p s * X s i = ∑ d, q d * Y d i) →\n    ∀ (h : K → ℝ), ∑ s, p s * ∑ i, h i * X s i = ∑ d, q d * ∑ i, h i * Y d i",
+      "Letac.Barrier.barrier": "∀ {S D : Type} [inst : Fintype S] [inst_1 : Fintype D] (p : S → ℝ) (q : D → ℝ)\n  (sco bonus : S → ℝ) (cost : D → ℝ),\n  (∀ (s : S), 0 < p s) →\n    (∀ (d : D), 0 < q d) →\n      0 ≤ ∑ s, p s * bonus s →\n        ∑ s, p s * sco s = ∑ d, q d * cost d →\n          (∀ (s : S), sco s + bonus s ≤ 0) →\n            (∀ (d : D), 0 ≤ cost d) →\n              (∀ (s : S), sco s + bonus s = 0) ∧ (∀ (d : D), cost d = 0) ∧ ∑ s, p s * bonus s = 0",
+      "Letac.Barrier.onLargeRow": "∀ {K : Type} (t : Finset K) (g : K → ℝ) (a : K → K → ℝ),\n  (∀ i ∈ t, g i + a i i = 0) →\n    (∀ i ∈ t, ∀ j ∈ t, i ≠ j → g i + g j + a i i + a j j + 2 * a i j = 0) → ∑ i ∈ t, g i + ∑ i ∈ t, ∑ j ∈ t, a i j = 0",
+      "Letac.Barrier.digits": "∀ {b : ℕ},\n  0 < b →\n    ∀ (xs ys : List ℕ),\n      xs.length = ys.length →\n        (∀ t ∈ xs, t < b) → (∀ t ∈ ys, t < b) → Letac.Barrier.encode b xs = Letac.Barrier.encode b ys → xs = ys",
+      "Letac.Packed.legalX": "Letac.Packed.test Letac.Packed.X = true",
+      "Letac.Packed.legalY": "Letac.Packed.test Letac.Packed.Y = true",
+      "Letac.Packed.widthX": "Letac.Packed.total Letac.Packed.Entry.weight Letac.Packed.X < 2 ^ 200",
+      "Letac.Packed.widthY": "Letac.Packed.total Letac.Packed.Entry.weight Letac.Packed.Y < 2 ^ 200",
+      "Letac.Packed.totalX": "Letac.Packed.total Letac.Packed.Entry.first Letac.Packed.X = Letac.Packed.target",
+      "Letac.Packed.totalY": "Letac.Packed.total Letac.Packed.Entry.first Letac.Packed.Y = Letac.Packed.target",
+      "Letac.Packed.exchange": "Letac.Packed.total Letac.Packed.Entry.second Letac.Packed.X =\n  Letac.Packed.total Letac.Packed.Entry.second Letac.Packed.Y"
+    },
+    "map_sha256": "91ce198853c7188615218a35ac7b653f8b04c77c371e6583347439a9fe6e8602",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 22,
+      "edges": 44,
+      "external_refs": 254,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 120,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 76,
+      "Init.Prelude": 64,
+      "Mathlib.Data": 37,
+      "Mathlib.Tactic": 32,
+      "Init.Data": 14,
+      "Mathlib.Order": 13,
+      "Init.Core": 10,
+      "Init.SimpLemmas": 8
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798116738768,
+  "done_at": 1798116924981,
+  "title": "A limitation of quadratic exchange tests in Letac’s problem",
+  "about": "The packed table, basic admissibility tests, identities and abstract obstruction. Coverage, interpretation of digits, and perturbation are outside Lean.",
+  "progress": "{\"files\":8713,\"at\":1798116903892,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

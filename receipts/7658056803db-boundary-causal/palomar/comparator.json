@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Boundary",
+  "theorem_names": [
+    "Letac.Edge.causal",
+    "Letac.Edge.addTail",
+    "Letac.Edge.jump",
+    "Letac.Edge.early",
+    "Letac.Edge.transfer",
+    "Letac.Edge.second",
+    "Letac.Edge.third",
+    "Letac.Edge.gap",
+    "Letac.Edge.emptySide",
+    "Letac.Edge.thirdCorrection",
+    "Letac.Edge.thirdIfS"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

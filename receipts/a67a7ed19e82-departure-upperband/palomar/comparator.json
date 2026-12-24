@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Departure",
+  "theorem_names": [
+    "Letac.Departure.upperBand",
+    "Letac.Departure.thirdTrace",
+    "Letac.Departure.noEarlyChange",
+    "Letac.Departure.removeReverse",
+    "Letac.Departure.changeDigit",
+    "Letac.Departure.noNegativeTrace",
+    "Letac.Departure.firstReverseError",
+    "Letac.Departure.forceUnit",
+    "Letac.Departure.separated",
+    "Letac.Departure.contact",
+    "Letac.Departure.belowContact",
+    "Letac.Departure.shiftCut",
+    "Letac.Departure.secondSymmetric",
+    "Letac.Departure.firstCompletion",
+    "Letac.Departure.thirdSigns"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

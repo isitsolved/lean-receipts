@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Quartic",
+  "theorem_names": [
+    "Letac.Quartic.threeLines",
+    "Letac.Quartic.collinear",
+    "Letac.Quartic.squareCoord",
+    "Letac.Quartic.mixedCoord",
+    "Letac.Quartic.orderCut",
+    "Letac.Quartic.earlyParity",
+    "Letac.Quartic.collision",
+    "Letac.Quartic.earlyIndex",
+    "Letac.Quartic.fourth",
+    "Letac.Quartic.noHalf",
+    "Letac.Quartic.earlyChange",
+    "Letac.Quartic.equalCubic",
+    "Letac.Quartic.simpleDigits",
+    "Letac.Quartic.missingSecond",
+    "Letac.Quartic.halfDigits",
+    "Letac.Quartic.boundary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

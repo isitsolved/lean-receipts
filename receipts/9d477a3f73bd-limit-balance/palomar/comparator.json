@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Limit",
+  "theorem_names": [
+    "Letac.Barrier.balance",
+    "Letac.Barrier.barrier",
+    "Letac.Barrier.onLargeRow",
+    "Letac.Barrier.digits",
+    "Letac.Packed.legalX",
+    "Letac.Packed.legalY",
+    "Letac.Packed.widthX",
+    "Letac.Packed.widthY",
+    "Letac.Packed.totalX",
+    "Letac.Packed.totalY",
+    "Letac.Packed.exchange"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

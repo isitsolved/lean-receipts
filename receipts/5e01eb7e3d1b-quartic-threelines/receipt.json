@@ -1,0 +1,99 @@
+{
+  "id": "5e01eb7e3d1b",
+  "repo": "zip:Quartic.zip",
+  "commit_sha": "d2dfb711047723ee1334b2fe2423fa17c24a1cc09d21c1b4aebdcca66eddc415",
+  "subdir": ".",
+  "modules": [
+    "Quartic"
+  ],
+  "theorems": [
+    "Letac.Quartic.threeLines",
+    "Letac.Quartic.collinear",
+    "Letac.Quartic.squareCoord",
+    "Letac.Quartic.mixedCoord",
+    "Letac.Quartic.orderCut",
+    "Letac.Quartic.earlyParity",
+    "Letac.Quartic.collision",
+    "Letac.Quartic.earlyIndex",
+    "Letac.Quartic.fourth",
+    "Letac.Quartic.noHalf",
+    "Letac.Quartic.earlyChange",
+    "Letac.Quartic.equalCubic",
+    "Letac.Quartic.simpleDigits",
+    "Letac.Quartic.missingSecond",
+    "Letac.Quartic.halfDigits",
+    "Letac.Quartic.boundary"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Quartic.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.Quartic.threeLines": "∀ {K : Type u_1} [inst : Field K] (a b c u v w F X Z : K),\n  (b - a) * (w - u) - (c - a) * (v - u) ≠ 0 →\n    F + a * X + u * Z = 0 → F + b * X + v * Z = 0 → F + c * X + w * Z = 0 → F = 0 ∧ X = 0 ∧ Z = 0",
+      "Letac.Quartic.collinear": "∀ {K : Type u_1} [inst : CommRing K] (a b c r s t u : K),\n  have P := fun x => r + s * x + t * x ^ 2 + u * x ^ 3;\n  (b - a) * (P c - P a) - (c - a) * (P b - P a) = (b - a) * (c - a) * (c - b) * (t + u * (a + b + c))",
+      "Letac.Quartic.squareCoord": "∀ (a A B T L M N : ℝ),\n  a ^ 4 = T * a ^ 3 + L * a ^ 2 + M * a + N →\n    (a ^ 2 + A * a + B) ^ 2 = (T + 2 * A) * a ^ 3 + (L + A ^ 2 + 2 * B) * a ^ 2 + (M + 2 * A * B) * a + N + B ^ 2",
+      "Letac.Quartic.mixedCoord": "∀ (a A B T L M N : ℝ),\n  a ^ 4 = T * a ^ 3 + L * a ^ 2 + M * a + N →\n    a ^ 2 * (a ^ 2 + A * a + B) = (T + A) * a ^ 3 + (L + B) * a ^ 2 + M * a + N",
+      "Letac.Quartic.orderCut": "∀ (p f : ℕ),\n  f < p →\n    p < 2 * f → 2 * p < 2 * f + p ∧ 3 * f < 2 * f + p ∧ 2 * f + p < 3 * p ∧ 2 * f + p < f + 2 * p ∧ 2 * f + p < 4 * f",
+      "Letac.Quartic.earlyParity": "∀ (T m A k r j : ℤ),\n  1 ≤ T ∧ T ≤ 3 → m = 2 * r → T + 2 * A = 2 * m * k → 3 * (T + A) = 2 * j → False",
+      "Letac.Quartic.collision": "∀ (T m A k : ℤ), T + 2 * A - m ^ 2 = 2 * m * k → m % 2 = 1 → T % 2 = 1",
+      "Letac.Quartic.earlyIndex": "∀ (T m A k j : ℤ) (p f : ℕ),\n  1 ≤ T ∧ T ≤ 3 →\n    (2 * p ≠ 3 * f ∨ m % 2 = 0 → m % 2 = 0 ∧ T + 2 * A = 2 * m * k ∧ 3 * (T + A) = 2 * j) → 2 * p = 3 * f ∧ m % 2 = 1",
+      "Letac.Quartic.fourth": "∀ (T A : ℚ), (T + 2 * A) / 4 - 3 * (T + A) / 2 + T = -T / 4 - A",
+      "Letac.Quartic.noHalf": "∀ (T A r : ℤ), 1 ≤ T ∧ T ≤ 3 → T + 2 * A - 6 * (T + A) + 4 * T = 4 * r → False",
+      "Letac.Quartic.earlyChange": "∀ (s k i r d : ℚ),\n  s ≠ 0 →\n    Letac.Quartic.bit k →\n      i = 1 ∨ i = -1 →\n        Letac.Quartic.change r →\n          Letac.Quartic.change d → s * i + (1 - k * s) * r = 0 → 2 * s * i = (2 * k * s - 1) * d → False",
+      "Letac.Quartic.equalCubic": "∀ (s i d : ℚ), s = 1 → i = 1 ∨ i = -1 → Letac.Quartic.change d → 2 * s * i = d → False",
+      "Letac.Quartic.simpleDigits": "∀ (s k l j d : ℚ),\n  Letac.Quartic.bit k →\n    Letac.Quartic.bit l →\n      Letac.Quartic.bit j →\n        Letac.Quartic.bit d →\n          2 = l * s + j * (1 - k * s) →\n            2 * s * (k + l) - 3 = (2 * k * s - 1) * d → k = 0 ∧ s = 1 ∧ l = 1 ∧ j = 1 ∧ d = 1",
+      "Letac.Quartic.missingSecond": "∀ (l d q : ℚ),\n  Letac.Quartic.bit l → Letac.Quartic.bit d → 2 = l + q → 2 * (1 + l) - 3 = d → l = 1 ∧ d = 1 ∧ q = 1",
+      "Letac.Quartic.halfDigits": "∀ (l j : ℚ), Letac.Quartic.bit l → Letac.Quartic.bit j → 2 = l / 2 + j / 2 → False",
+      "Letac.Quartic.boundary": "∀ (x y : ℕ → ℚ) (f r s u v n : ℕ),\n  f ∣ r →\n    ¬f ∣ u →\n      (∀ i < r, x i = 0) →\n        (∀ i < s, y i = 0) →\n          (∀ i < u, ¬f ∣ i → x i = 0) →\n            (∀ i < v, ¬f ∣ i → y i = 0) →\n              ¬f ∣ n →\n                n ≤ u + s →\n                  n ≤ r + v →\n                    Letac.Quartic.conv x y n = (if n = u + s then x u * y s else 0) + if n = r + v then x r * y v else 0"
+    },
+    "map_sha256": "d9c071e07f7f03727d4296b1f483d3f63cc06e1e845be637d74589d19764341e",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 20,
+      "edges": 24,
+      "external_refs": 458,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 147,
+      "build_s": 16
+    },
+    "external": {
+      "Mathlib.Algebra": 120,
+      "Mathlib.Tactic": 104,
+      "Init.Prelude": 74,
+      "Init.Data": 48,
+      "Init.Omega": 43,
+      "Mathlib.Data": 41,
+      "Init.Core": 12,
+      "Init.SimpLemmas": 8,
+      "Mathlib.Order": 7,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798118459314,
+  "done_at": 1798118659857,
+  "title": "Quartic restrictions in Letac's three-against-four dice problem",
+  "about": "Conjugate lines, inverse coefficients, parity, digit arithmetic and convolution. Field, mask and global arguments are written separately.",
+  "progress": "{\"files\":13,\"at\":1798118613011,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

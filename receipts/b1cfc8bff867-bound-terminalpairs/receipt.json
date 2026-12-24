@@ -1,0 +1,82 @@
+{
+  "id": "b1cfc8bff867",
+  "repo": "zip:Bound.zip",
+  "commit_sha": "c2f73102d2b5e89c9cb00723f10552ff002877d70b87edbe90b5123e0a1b7250",
+  "subdir": ".",
+  "modules": [
+    "Bound"
+  ],
+  "theorems": [
+    "Letac.Third.terminalPairs",
+    "Letac.Price.negative0",
+    "Letac.Price.allRows0",
+    "Letac.Price.negative1",
+    "Letac.Price.allRows1",
+    "Letac.Position.thirdBit",
+    "Letac.Position.forceNegative",
+    "Letac.Position.exceptionalDigit",
+    "Letac.Position.noNegative"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Bound.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.Third.terminalPairs": "∀ (d : Letac.Third.Record), d ∈ Letac.Third.records → Letac.Third.restrictPair d",
+      "Letac.Price.negative0": "Letac.Price.cost0 Letac.Price.first < 0",
+      "Letac.Price.allRows0": "∀ (r : Letac.Price.Row), r ∈ Letac.Price.rows0 → Letac.Price.cost0 r ≤ 0",
+      "Letac.Price.negative1": "Letac.Price.cost1 Letac.Price.first < 0",
+      "Letac.Price.allRows1": "∀ (r : Letac.Price.Row), r ∈ Letac.Price.rows1 → Letac.Price.cost1 r ≤ 0",
+      "Letac.Position.thirdBit": "∀ (T t s : ℤ),\n  0 ≤ T ∧ T ≤ 2 → 0 ≤ s ∧ s ≤ 1 → s = 1 - T + 2 * t → (T = 2 → t = 0) → (T = 0 → t ≠ 0) → T = 1 ∧ t = 0 ∧ s = 0",
+      "Letac.Position.forceNegative": "∀ (z r s : ℤ), 0 ≤ s → 0 ≤ r → s + r * z + 2 = 0 → z < 0",
+      "Letac.Position.exceptionalDigit": "∀ (z p q : ℤ), z < 0 → 0 ≤ p → q ≤ 1 → z + q = p → z = -1 ∧ q = 1 ∧ p = 0",
+      "Letac.Position.noNegative": "∀ (z r s : ℤ), z < 0 → 0 ≤ r → s = 0 → r * z + s = 2 → False"
+    },
+    "map_sha256": "5cb3c66e43eb123db3aaa9dc29893944ac252471ed6622dc19f8f5980b20f586",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 179,
+      "edges": 512,
+      "external_refs": 121,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 131,
+      "build_s": 177
+    },
+    "external": {
+      "Init.Prelude": 46,
+      "Init.Omega": 41,
+      "Init.Data": 23,
+      "Init.Core": 7,
+      "Init.SimpLemmas": 2,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798108208147,
+  "done_at": 1798108570951,
+  "title": "A third-multiple bound for Letac's dice problem",
+  "about": "Row reductions, integer inequalities and cost checks for two remaining pairs. The enumeration and global theorems are outside the Lean claim.",
+  "progress": "{\"files\":8713,\"at\":1798108499138,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

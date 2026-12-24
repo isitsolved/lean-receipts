@@ -1,0 +1,74 @@
+{
+  "id": "0cea66c6cfee",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "1c4944c4adedae6f6080b35f9be993b4d79777c6",
+  "subdir": "results/word-separation",
+  "modules": [
+    "Gap"
+  ],
+  "theorems": [
+    "Gap.exponential"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 7,
+      "n_without_module": 1,
+      "without_module": [
+        "Gap.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Gap.exponential": "∀ {k n : ℕ},\n  n * n < 2 ^ k →\n    ∃ u v V inst M,\n      List.length u = List.length v ∧\n        u ≠ v ∧\n          Fintype.card V = k + 4 ∧\n            Gap.Separates M u v ∧\n              ∀ (W : Type) [inst : Fintype W], Fintype.card W ≤ n → ∀ (N : Gap.Machine W), ¬Gap.Separates N v u"
+    },
+    "map_sha256": "8ffa1f9befccb0fecea3083b52172258397c746256bfbc57dae7f97d78a7cc89",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 84,
+      "edges": 509,
+      "external_refs": 454,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 86,
+      "build_s": 20
+    },
+    "external": {
+      "Init.Prelude": 119,
+      "Mathlib.Algebra": 78,
+      "Mathlib.Data": 52,
+      "Init.Data": 44,
+      "Init.Omega": 30,
+      "Init.Core": 28,
+      "Init.SimpLemmas": 27,
+      "Mathlib.Tactic": 17,
+      "Mathlib.Order": 13,
+      "Mathlib.Basic": 12,
+      "Mathlib.Logic": 11,
+      "Init.PropLemmas": 10,
+      "Init.GetElem": 8,
+      "Init.Classical": 4,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798110059344,
+  "done_at": 1798110186184,
+  "title": "Exponential lower bound for reversing nondeterministic separation of equal-length binary words",
+  "about": "For n squared below 2^k, a k+4 state separator exists for a pair with no reverse separator on at most n states. Borisov previously proved exponential order. AI assisted the argument and formalization. Vincent Zhu directed the research.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

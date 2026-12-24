@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Bound",
+  "theorem_names": [
+    "Letac.Third.terminalPairs",
+    "Letac.Price.negative0",
+    "Letac.Price.allRows0",
+    "Letac.Price.negative1",
+    "Letac.Price.allRows1",
+    "Letac.Position.thirdBit",
+    "Letac.Position.forceNegative",
+    "Letac.Position.exceptionalDigit",
+    "Letac.Position.noNegative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

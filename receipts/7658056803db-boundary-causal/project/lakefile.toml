@@ -1,0 +1,5 @@
+name = "letacedge"
+defaultTargets = ["Boundary"]
+
+[[lean_lib]]
+name = "Boundary"
