@@ -1,0 +1,72 @@
+{
+  "id": "bf99c2f26bc9",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "1c4944c4adedae6f6080b35f9be993b4d79777c6",
+  "subdir": "results/higher-fkg",
+  "modules": [
+    "Higher"
+  ],
+  "theorems": [
+    "HigherFKG.shared_switch",
+    "KahnBound.curvature",
+    "CubeCertificate.covariance"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Higher.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HigherFKG.shared_switch": "∀ {R : Type u_1} [inst : CommRing R] [inst_1 : PartialOrder R] [IsOrderedRing R] (D : R → R),\n  (∀ (x y : R), D (x * y) = D x * y + x * D y) →\n    ∀ (φ H A B C V W p q : R),\n      D φ = φ * (1 - H) →\n        D H = W - H →\n          D C = V - C →\n            0 ≤ φ * (V - A * B) →\n              0 ≤ D (φ * H) →\n                0 ≤ D (φ * C) →\n                  0 ≤ φ * H →\n                    0 ≤ H - A - B + C →\n                      0 ≤ p → 0 ≤ q → 0 ≤ φ * ((p + q) * (q * V + p * W) - (q * A + p * H) * (q * B + p * H))",
+      "KahnBound.curvature": "∀ (x y X Y h l δ R E M I J H : ℝ),\n  0 ≤ x →\n    0 ≤ y →\n      x ≤ X →\n        y ≤ Y →\n          0 ≤ h →\n            0 ≤ l →\n              0 ≤ δ →\n                0 ≤ R →\n                  0 ≤ E →\n                    R ^ 2 ≤ δ * E →\n                      M ≤ l + I * y + δ * X + R →\n                        M ≤ h + J * x →\n                          (I + J) * y ≤ 2 * (h + l + R) →\n                            (I + J) * x ≤ 2 * (h + l + R + δ * X) →\n                              2 * (x * l + y * h) + (E + δ * (X ^ 2 + Y ^ 2)) / 12 ≤ H →\n                                6 * (h * y + M * (x + y)) ≤ 288 * H",
+      "CubeCertificate.covariance": "∀ {R : Type u_1} [inst : CommRing R] (x0 x1 x2 x3 x4 x5 x6 x7 : R),\n  6 *\n      (100 * (15 * x0 ^ 2 + 11 * (x1 ^ 2 + x2 ^ 2 + x4 ^ 2) + 13 * (x3 ^ 2 + x5 ^ 2 + x6 ^ 2 + x7 ^ 2)) -\n        (15 * x0 + 11 * (x1 + x2 + x4) + 13 * (x3 + x5 + x6 + x7)) ^ 2) =\n    312 * ((x7 - x3) ^ 2 + (x7 - x3) ^ 2 + (x7 - x6) ^ 2 + (x7 - x5) ^ 2 + (x7 - x6) ^ 2 + (x7 - x5) ^ 2) +\n                  75 *\n                    ((x1 - x0 + x2 - x0) ^ 2 + (x2 - x0 + x1 - x0) ^ 2 + (x4 - x0 + x2 - x0) ^ 2 +\n                          (x1 - x0 + x4 - x0) ^ 2 +\n                        (x2 - x0 + x4 - x0) ^ 2 +\n                      (x4 - x0 + x1 - x0) ^ 2) +\n                69 *\n                  ((x1 - x0 + x3 - x1) ^ 2 + (x2 - x0 + x3 - x2) ^ 2 + (x4 - x0 + x6 - x4) ^ 2 +\n                        (x1 - x0 + x5 - x1) ^ 2 +\n                      (x2 - x0 + x6 - x2) ^ 2 +\n                    (x4 - x0 + x5 - x4) ^ 2) +\n              711 *\n                ((x1 - x0 + x3 - x2) ^ 2 + (x2 - x0 + x3 - x1) ^ 2 + (x4 - x0 + x6 - x2) ^ 2 + (x1 - x0 + x5 - x4) ^ 2 +\n                    (x2 - x0 + x6 - x4) ^ 2 +\n                  (x4 - x0 + x5 - x1) ^ 2) +\n            195 *\n              ((x1 - x0 + x7 - x6) ^ 2 + (x2 - x0 + x7 - x5) ^ 2 + (x4 - x0 + x7 - x3) ^ 2 + (x1 - x0 + x7 - x6) ^ 2 +\n                  (x2 - x0 + x7 - x5) ^ 2 +\n                (x4 - x0 + x7 - x3) ^ 2) +\n          156 *\n            ((x3 - x1 + x3 - x2) ^ 2 + (x3 - x2 + x3 - x1) ^ 2 + (x6 - x4 + x6 - x2) ^ 2 + (x5 - x1 + x5 - x4) ^ 2 +\n                (x6 - x2 + x6 - x4) ^ 2 +\n              (x5 - x4 + x5 - x1) ^ 2) +\n        117 *\n          ((x3 - x1 + x6 - x4) ^ 2 + (x3 - x2 + x5 - x4) ^ 2 + (x6 - x4 + x3 - x1) ^ 2 + (x5 - x1 + x6 - x2) ^ 2 +\n              (x6 - x2 + x5 - x1) ^ 2 +\n            (x5 - x4 + x3 - x2) ^ 2) +\n      624 *\n        ((x3 - x1 + x7 - x5) ^ 2 + (x3 - x2 + x7 - x6) ^ 2 + (x6 - x4 + x7 - x5) ^ 2 + (x5 - x1 + x7 - x3) ^ 2 +\n            (x6 - x2 + x7 - x3) ^ 2 +\n          (x5 - x4 + x7 - x6) ^ 2)"
+    },
+    "map_sha256": "5e74f9b8f438b52a1e2882b2f8e9e033825fc909afe1de68663dea249d65d347",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 4,
+      "edges": 3,
+      "external_refs": 245,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 88,
+      "build_s": 14
+    },
+    "external": {
+      "Mathlib.Tactic": 79,
+      "Mathlib.Algebra": 75,
+      "Init.Prelude": 31,
+      "Mathlib.Basic": 25,
+      "Mathlib.Order": 13,
+      "Mathlib.Data": 11,
+      "Init.Data": 7,
+      "Init.Core": 3,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798080502117,
+  "done_at": 1798086155786,
+  "title": "Shared switches, curvature and a cube covariance identity",
+  "about": "Checks a switch comparison, scalar curvature estimate and covariance identity only. GPT-6.3 Astra assisted with formalization. Vincent Zhu directed the research.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

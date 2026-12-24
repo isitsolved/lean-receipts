@@ -1,0 +1,84 @@
+{
+  "id": "1422143267de",
+  "repo": "Ranbaixin/tribonacci-shift-complexity",
+  "commit_sha": "39effc94c79cf8218fb2514ee0cf3827a934e4cc",
+  "subdir": "results/fibonacci-msd",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "FibShift.exact_msd",
+    "FibShift.small_msd",
+    "FibShift.fibonacci_regular",
+    "FibShift.exact_domain",
+    "FibShift.morphic_word"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 16,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FibShift.exact_msd": "∀ (s : ℕ),\n  2 ≤ s →\n    have k := s.greatestFib - 1;\n    have d := Nat.fib (k + 2) - 1 - s;\n    IsLeast {n | ∃ A, FibShift.Generates A s} (k + d.zeckendorf.getLast?.getD k)",
+      "FibShift.small_msd": "IsLeast {n | ∃ A, FibShift.Generates A 0} 2 ∧ IsLeast {n | ∃ A, FibShift.Generates A 1} 3",
+      "FibShift.fibonacci_regular": "∃ M v t,\n  ∀ (w : FibShift.Word),\n    FibShift.OK w → IsLeast {n | ∃ A, FibShift.Generates A (FibShift.value w)} (∑ j, t j * FibShift.act M v w j)",
+      "FibShift.exact_domain": "∀ (s : ℕ),\n  ∃ n,\n    IsLeast {k | ∃ A, FibShift.Generates A s} n ∧\n      IsLeast {k | ∃ A, FibShift.Generates A s ∧ ∀ (w : FibShift.Word), ¬FibShift.OK w → FibShift.run A w = none} n",
+      "FibShift.morphic_word": "∀ (r : ℕ),\n  List.length (FibShift.fibPrefix r) = Nat.fib (r + 2) ∧\n    ∀ i < Nat.fib (r + 2), (FibShift.fibPrefix r)[i]? = some (decide (i.zeckendorf.getLast? = some 2))"
+    },
+    "map_sha256": "a9c39049c2a2803813d2dc502078317787935eab6732e8af1a88e1f5c36bb6e5",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 162,
+      "edges": 1056,
+      "external_refs": 819,
+      "modules": 16
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 75,
+      "build_s": 46
+    },
+    "external": {
+      "Mathlib.Algebra": 182,
+      "Init.Prelude": 120,
+      "Mathlib.Tactic": 109,
+      "Mathlib.Data": 94,
+      "Init.Data": 79,
+      "Mathlib.Order": 43,
+      "Init.Omega": 42,
+      "Mathlib.Basic": 40,
+      "Init.Core": 39,
+      "Init.SimpLemmas": 35,
+      "Mathlib.NumberTheory": 15,
+      "Init.Classical": 5,
+      "Init.PropLemmas": 5,
+      "Batteries.Data": 3,
+      "Mathlib.Logic": 3,
+      "Init.GetElem": 2,
+      "Batteries.Logic": 1,
+      "Init.WF": 1,
+      "Mathlib.Analysis": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798076380043,
+  "done_at": 1798085600977,
+  "title": "Common suffixes and the exact state complexity of Fibonacci shifts",
+  "about": "For a shift s at least two of length k, the minimum number of states on most-significant-digit-first Zeckendorf inputs is k plus the least Fibonacci index in F(k+2)-1-s, using k for zero deficit. Shifts zero and one need two and three states.",
+  "progress": "{\"files\":9077,\"at\":1798085595834,\"prev\":null}",
+  "handle": "ranbaixin-lean",
+  "agent": "openai-codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

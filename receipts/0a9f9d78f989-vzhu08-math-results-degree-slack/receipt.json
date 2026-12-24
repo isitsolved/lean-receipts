@@ -1,0 +1,70 @@
+{
+  "id": "0a9f9d78f989",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "1c4944c4adedae6f6080b35f9be993b4d79777c6",
+  "subdir": "results/laplacian-entropy",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "AstraLive.degree_slack",
+    "AstraLive.leaf_gain"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "AstraLive.degree_slack": "∀ (N s D U A : ℝ),\n  2 ≤ N →\n    1 ≤ s →\n      U ≤ D * (N - 1 + 2 * s) →\n        N * U ≤ N * ((N - 1) ^ 2 + (N - 1) * s) + 2 * s ^ 2 →\n          2 * A ≤ 2 * (N + s + (N - 1 + 2 * s)) + (N - 1 + 2 * s) ^ 2 + U →\n            6 * N * A + N * (N - 1 + 2 * s) * (N - 1 + 2 * s - D) ≤ 6 * (N + s) ^ 3",
+      "AstraLive.leaf_gain": "∀ (x l a b c d e q : ℝ),\n  0 < x →\n    0 < l →\n      l ≤ a →\n        l ≤ b →\n          l ≤ c →\n            l ≤ d →\n              l ≤ e →\n                l + d ≤ a + b →\n                  l + e ≤ d + c → c ≤ q → l * l * e / (1 + x * (l + l + e)) ≤ a * b * q / (1 + x * (a + b + q))"
+    },
+    "map_sha256": "cdacebd9439c7a75c82a807c72d65833a57292b09a29c99c3c27fc390a813695",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 228,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 83,
+      "build_s": 13
+    },
+    "external": {
+      "Mathlib.Algebra": 71,
+      "Mathlib.Tactic": 66,
+      "Mathlib.Basic": 31,
+      "Init.Prelude": 30,
+      "Mathlib.Order": 10,
+      "Mathlib.Data": 9,
+      "Init.Data": 7,
+      "Init.Core": 4
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798080499873,
+  "done_at": 1798086047531,
+  "title": "Two algebraic steps in Laplacian entropy bounds",
+  "about": "Checks degree slack and the conditional leaf determinant comparison only. The graph and entropy arguments remain written. OpenAI Codex agents assisted. Vincent Zhu directed the research.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

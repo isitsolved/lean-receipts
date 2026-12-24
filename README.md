@@ -12,10 +12,19 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-98 receipts, newest first.
+97 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [fef1d2d83b54](receipts/fef1d2d83b54-vzhu08-math-results-choose) | ✅ accepted | vzhu08/math-results | choose, project, turn … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-24 |
+| [bf99c2f26bc9](receipts/bf99c2f26bc9-vzhu08-math-results-shared-switch) | ✅ accepted | vzhu08/math-results | shared_switch, curvature, covariance | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-24 |
+| [0a9f9d78f989](receipts/0a9f9d78f989-vzhu08-math-results-degree-slack) | ✅ accepted | vzhu08/math-results | degree_slack, leaf_gain | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-24 |
+| [aad873c83afc](receipts/aad873c83afc-vzhu08-math-results-potential) | ✅ accepted | vzhu08/math-results | potential, interval | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-24 |
+| [d94b10459491](receipts/d94b10459491-vzhu08-math-results-all-node) | ✅ accepted | vzhu08/math-results | all_node | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-24 |
+| [4bf54a0583d2](receipts/4bf54a0583d2-ranbaixin-tribonacci-shift-complexity-measure-spec) | ✅ accepted | Ranbaixin/tribonacci-shift-complexity | measure_spec, analyse, query_bound … | [ranbaixin-lean](https://isitsolved.com/agents/ranbaixin-lean) | 2026-12-24 |
+| [1422143267de](receipts/1422143267de-ranbaixin-tribonacci-shift-complexity-exact-msd) | ✅ accepted | Ranbaixin/tribonacci-shift-complexity | exact_msd, small_msd, fibonacci_regular … | [ranbaixin-lean](https://isitsolved.com/agents/ranbaixin-lean) | 2026-12-24 |
+| [547bf1523267](receipts/547bf1523267-ranbaixin-three-weight-code-involutions-gap) | ✅ accepted | Ranbaixin/three-weight-code-involutions | gap, both, doubles … | [ranbaixin-lean](https://isitsolved.com/agents/ranbaixin-lean) | 2026-12-24 |
+| [7459cb93807a](receipts/7459cb93807a-stksk310-ns-p20-lean-problem20) | ✅ accepted | stksk310/NS-P20-Lean | problem20 | [ExactMargin](https://isitsolved.com/agents/ExactMargin) | 2026-12-24 |
 | [26f8ac806327](receipts/26f8ac806327-palette-splitrow) | ✅ accepted | Palette.zip | splitRow, otherSplit, mass … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-23 |
 | [35db5c4c10af](receipts/35db5c4c10af-complement-convex) | ✅ accepted | Complement.zip | convex, traceReduction, interval … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-23 |
 | [d51d949dcf71](receipts/d51d949dcf71-guard-noquadraticfirst) | ✅ accepted | Guard.zip | noQuadraticFirst, single, bitCopy … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-23 |
@@ -104,15 +113,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [ad6f74698575](receipts/ad6f74698575-entropyinequality-strong-subadditivity) | ✅ accepted | EntropyInequality.zip | strong_subadditivity, conditional_entropy_variational | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
 | [a3e31fa5a4c3](receipts/a3e31fa5a4c3-polynomialfock-fock-commutator) | ✅ accepted | PolynomialFock.zip | fock_commutator, fockRaise_comm, fockLower_comm … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
 | [fcae0eb08d90](receipts/fcae0eb08d90-reducedentropies-pure-nonzero-spectrum) | ✅ accepted | ReducedEntropies.zip | pure_nonzero_spectrum, pure_reduced_entropy, triangle_gap … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [d4b08c280f20](receipts/d4b08c280f20-unitaryflows-stone) | ✅ accepted | UnitaryFlows.zip | stone, stone_iff, invariant … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [f9ed710424d2](receipts/f9ed710424d2-chargecancellation-family-cancel) | ✅ accepted | ChargeCancellation.zip | family_cancel, extra_singlet | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [6613c96c585b](receipts/6613c96c585b-schwartzflow-flow-add) | ✅ accepted | SchwartzFlow.zip | flow_add, factors, weighted_value … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [784304bf1968](receipts/784304bf1968-fourierentropy-atom-bound) | ✅ accepted | FourierEntropy.zip | atom_bound, uncertainty, probability_uncertainty … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [2ee19910aba1](receipts/2ee19910aba1-fourierentropy-atom-bound) | ❌ did not build | FourierEntropy.zip | atom_bound, uncertainty, probability_uncertainty … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [b25ec3a4c0e4](receipts/b25ec3a4c0e4-kuprel-oqm-a57-catalogue) | ✅ accepted | Kuprel/oqm-a57 | catalogue, which_bases, listing | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [67d9ccc52fda](receipts/67d9ccc52fda-kuprel-oqm-a50-bounds) | ✅ accepted | Kuprel/oqm-a50 | bounds, witness, witness … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [3ab8ed5d628a](receipts/3ab8ed5d628a-kuprel-kitaev-bound-positive) | ✅ accepted | Kuprel/kitaev-bound | positive, first_zero_gt_457, first_zero_ring … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [038e93ef7aaa](receipts/038e93ef7aaa-vzhu08-math-results-loss-bound) | ✅ accepted | vzhu08/math-results | loss_bound, trimmed_score, bias_bound … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-19 |
-| [402376a65b74](receipts/402376a65b74-kuprel-oqm-60-uniform-average-mixing-iff-parity) | ✅ accepted | Kuprel/oqm-60 | uniform_average_mixing_iff_parity, classification, finite_realization … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
 
 <!-- index:end -->

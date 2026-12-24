@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PlaneSpectrum",
+  "theorem_names": [
+    "FlatPlane.gap",
+    "FlatPlane.both",
+    "FlatGap.doubles",
+    "FlatGap.fano",
+    "FlatGap.all_matched",
+    "FlatPlane.spectrum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

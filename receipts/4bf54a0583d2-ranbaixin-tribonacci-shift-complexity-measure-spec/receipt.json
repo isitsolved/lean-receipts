@@ -1,0 +1,77 @@
+{
+  "id": "4bf54a0583d2",
+  "repo": "Ranbaixin/tribonacci-shift-complexity",
+  "commit_sha": "f8373ce5d03797aa3504b903ff6aa6bb87b5d551",
+  "subdir": "results/layer-solver",
+  "modules": [
+    "LayerAlgorithm"
+  ],
+  "theorems": [
+    "NP13.measure_spec",
+    "NP13.analyse",
+    "NP13.query_bound",
+    "NP13.at_certificate_iff"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 25,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "NP13.measure_spec": "∀ {Q B : Type} {k : ℕ} (φ : Q → List Q) (u : ∀ (x : Q), (φ x).length = k) (h : Q → B)\n  [inst : Fintype Q] [inst_1 : DecidableEq Q] [inst_2 : DecidableEq B] (r : ℕ) (z : Q × Q),\n  z ∈ NP13.measure φ u h r ↔ NP13.At φ h r z.1 z.2",
+      "NP13.analyse": "∀ {Q B : Type} [inst : Fintype Q] [inst_1 : DecidableEq Q] [inst_2 : DecidableEq B] {k : ℕ}\n  (φ : Q → List Q) (u : ∀ (x : Q), (φ x).length = k) (h : Q → B),\n  have n := Fintype.card Q;\n  have a := PeriodPeel.solve (n.choose 2) (max 1 (n - 2) * n.choose 2) (NP13.equal φ u h);\n  a.1 ≤ max 1 (n - 2) * n.choose 2 ∧\n    0 < a.2 ∧\n      Nat.card ↑(Set.range (NP13.At φ h)) = a.1 + a.2 ∧\n        ∀ (i e : ℕ), 0 < e → (NP13.At φ h i = NP13.At φ h (i + e) ↔ a.1 ≤ i ∧ a.2 ∣ e)",
+      "NP13.query_bound": "∀ (M T : ℕ),\n  PeriodPeel.Queries T M.factorial (T + M * (M + 1) / 2) (PeriodPeel.solve M T) ∧\n    T + M.factorial < 2 ^ (max T (M * M) + 1)",
+      "NP13.at_certificate_iff": "∀ {Q B : Type} [Fintype Q] {k : ℕ} (φ : Q → List Q),\n  (∀ (x : Q), (φ x).length = k) →\n    ∀ (h : Q → B) (s P : ℕ),\n      (0 < P ∧\n          NP13.At φ h s = NP13.At φ h (s + P) ∧\n            (1 ≤ s → NP13.At φ h (s - 1) ≠ NP13.At φ h (s - 1 + P)) ∧\n              ∀ (p : ℕ), Nat.Prime p → p ∣ P → NP13.At φ h s ≠ NP13.At φ h (s + P / p)) ↔\n        0 < P ∧ ∀ (i e : ℕ), 0 < e → (NP13.At φ h i = NP13.At φ h (i + e) ↔ s ≤ i ∧ P ∣ e)"
+    },
+    "map_sha256": "05fd28f01805c52b82dc61078e175e65059af5171083b6ee80fb3de9905c8a6f",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 95,
+      "edges": 253,
+      "external_refs": 477,
+      "modules": 18
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 73,
+      "build_s": 27
+    },
+    "external": {
+      "Init.Data": 124,
+      "Init.Prelude": 120,
+      "Mathlib.Data": 73,
+      "Init.Omega": 43,
+      "Init.Core": 32,
+      "Mathlib.Algebra": 23,
+      "Mathlib.Order": 20,
+      "Init.SimpLemmas": 17,
+      "Init.Classical": 7,
+      "Init.PropLemmas": 7,
+      "Mathlib.Basic": 4,
+      "Mathlib.Logic": 4,
+      "Mathlib.SetTheory": 2,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798076382173,
+  "done_at": 1798085705919,
+  "title": "Computing the exact orbit of coded block relations",
+  "about": "For a finite alphabet with uniform substitution and letter coding, compute the least onset and positive period of the sequence of equality relations on coded blocks. The solver uses Boolean relation powers, descending divisor tests and a backwards scan.",
+  "progress": null,
+  "handle": "ranbaixin-lean",
+  "agent": "openai-codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

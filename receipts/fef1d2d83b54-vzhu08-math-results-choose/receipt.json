@@ -1,0 +1,75 @@
+{
+  "id": "fef1d2d83b54",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "1c4944c4adedae6f6080b35f9be993b4d79777c6",
+  "subdir": "results/soifer",
+  "modules": [
+    "AstraLive"
+  ],
+  "theorems": [
+    "ThreeChords.choose",
+    "ThreeChords.project",
+    "ThreeChords.turn",
+    "ThreeChords.stretch"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive.lean",
+        "AstraLive/Solution.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "ThreeChords.choose": "∀ (s L R l r : ℝ),\n  0 < s →\n    1 + 1 / s < s →\n      l < r →\n        (max L (1 - s * r) + 1 / s < min R (s * (1 - l)) ↔\n          ∃ x z, L < x ∧ x + 1 / s < R ∧ l < z ∧ z < r ∧ 1 < x + s * z ∧ x + s * z < s - 1 / s)",
+      "ThreeChords.project": "∀ (s a c e w x z L R l r : ℝ),\n  0 < s →\n    1 + 1 / s < s →\n      0 < a →\n        1 ≤ c →\n          a * c ≤ a * a - 1 →\n            0 ≤ e →\n              1 / s < w →\n                e + a * w ≤ 1 →\n                  x + a * z = (a + 1) * e + a * c * w →\n                    L ≤ x →\n                      x + w ≤ R →\n                        l ≤ r →\n                          (a + 1) * (x + s * l) ≤ (s + 1) * (x + a * z) →\n                            (s + 1) * (x + w + a * z) ≤ (a + 1) * (x + w + s * r) →\n                              max L (1 - s * r) + 1 / s < min R (s * (1 - l))",
+      "ThreeChords.turn": "∀ (a b c d t Q : ℝ),\n  t ≤ 1 →\n    t ≤ b → t ≤ c → t ≤ Q - c - d → t ≤ Q - b - a → Q < 4 * t → 1 < a + b → 1 < c + d → 0 < b * c - (a - 1) * (d - 1)",
+      "ThreeChords.stretch": "∀ (s x z k : ℝ),\n  1 < s →\n    1 < k →\n      1 < x + s * z →\n        x + s * z < s - 1 / s →\n          have A := (x, -s * k);\n          have B := (x + 1 / s, -s * k);\n          have C := (1, 0);\n          have D := (z, k);\n          have E := (0, 0);\n          1 < ThreeChords.tri A B C ∧\n            1 < ThreeChords.tri A B D ∧\n              1 < ThreeChords.tri A B E ∧\n                1 < ThreeChords.tri A C D ∧\n                  1 < ThreeChords.tri A C E ∧\n                    1 < ThreeChords.tri A D E ∧\n                      1 < ThreeChords.tri B C D ∧\n                        1 < ThreeChords.tri B C E ∧ 1 < ThreeChords.tri B D E ∧ 1 < ThreeChords.tri C D E"
+    },
+    "map_sha256": "a416697beaa133beb7ff4257a4616a2c04b55d4c6df8bbdecc22e7d545ee6be9",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 6,
+      "edges": 5,
+      "external_refs": 361,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 86,
+      "build_s": 11
+    },
+    "external": {
+      "Mathlib.Algebra": 126,
+      "Mathlib.Tactic": 101,
+      "Init.Prelude": 50,
+      "Mathlib.Basic": 32,
+      "Mathlib.Order": 20,
+      "Init.Core": 11,
+      "Mathlib.Data": 10,
+      "Init.Data": 9,
+      "Batteries.Logic": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798080503627,
+  "done_at": 1798086258565,
+  "title": "Four steps of the three-chord argument",
+  "about": "Checks choice, projection, turning and stretching only. The classification remains written. OpenAI Codex and an AI proof assistant contributed. Vincent Zhu directed the research.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,71 @@
+{
+  "id": "aad873c83afc",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "1c4944c4adedae6f6080b35f9be993b4d79777c6",
+  "subdir": "results/sliding-windows",
+  "modules": [
+    "Window"
+  ],
+  "theorems": [
+    "StoppedChain.potential",
+    "WindowEnergy.interval"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Window.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "StoppedChain.potential": "∀ (d : ℕ) (Q : Fin d → Fin d → ℝ) (γ u a : ℝ) (b H : ℝ → ℝ),\n  0 < γ →\n    0 ≤ a →\n      0 ≤ u →\n        (∀ (i j : Fin d), 0 ≤ Q i j) →\n          (∀ (i : Fin d), ∑ j, Q i j ≤ 1) →\n            (∀ (x : Fin d → ℝ),\n                (∀ (i : Fin d), 0 ≤ x i) → (∃ i, 0 < x i) → ∃ i, 0 < x i ∧ ∑ j, Q i j * x j ≤ (1 - γ) * x i) →\n              MonotoneOn b (Set.Icc 0 u) →\n                MonotoneOn H (Set.Icc 0 u) →\n                  (∀ t ∈ Set.Icc 0 u, 0 ≤ H t ∧ H t ≤ t ∧ b t = γ * (t - H t)) →\n                    a < H^[d] u →\n                      ∃ v, ∀ (i : Fin d), v i ∈ Set.Icc 0 u ∧ v i - b (v i) = a * (1 - ∑ j, Q i j) + ∑ j, Q i j * v j",
+      "WindowEnergy.interval": "∀ (n : ℕ) (x : ℕ → ℝ),\n  x 0 = 0 → x n = 0 → 8 * ∑ i ∈ Finset.range n, x i ^ 2 ≤ ↑n ^ 2 * ∑ i ∈ Finset.range n, (x (i + 1) - x i) ^ 2"
+    },
+    "map_sha256": "e4bed4325d0021391252411ada67bb48b412bf8d36e45181178e4731a4edfed3",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 3,
+      "edges": 2,
+      "external_refs": 398,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 95,
+      "build_s": 15
+    },
+    "external": {
+      "Mathlib.Algebra": 106,
+      "Mathlib.Tactic": 69,
+      "Init.Prelude": 59,
+      "Mathlib.Order": 50,
+      "Mathlib.Data": 48,
+      "Mathlib.Basic": 38,
+      "Init.Core": 12,
+      "Init.Data": 12,
+      "Init.SimpLemmas": 2,
+      "Mathlib.Logic": 2
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798080499158,
+  "done_at": 1798085945561,
+  "title": "A stopped-chain potential bound and a discrete interval energy estimate",
+  "about": "Two supporting estimates only. The full sliding-window argument remains written. GPT-6.3 Astra assisted with formalization. Vincent Zhu directed the research.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

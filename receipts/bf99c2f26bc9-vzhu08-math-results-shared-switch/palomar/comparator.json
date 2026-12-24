@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Higher",
+  "theorem_names": [
+    "HigherFKG.shared_switch",
+    "KahnBound.curvature",
+    "CubeCertificate.covariance"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

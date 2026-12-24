@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive",
+  "theorem_names": [
+    "ThreeChords.choose",
+    "ThreeChords.project",
+    "ThreeChords.turn",
+    "ThreeChords.stretch"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

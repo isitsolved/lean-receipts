@@ -1,0 +1,71 @@
+{
+  "id": "d94b10459491",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "1c4944c4adedae6f6080b35f9be993b4d79777c6",
+  "subdir": "results/legendre-bounds/deficit",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "LegendreDeficit.all_node"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "LegendreDeficit.all_node": "∀ {Ω : Type u_1} [inst : MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure μ] (R : Ω → ℝ),\n  (∀ᵐ (ω : Ω) ∂μ, 0 < R ω) →\n    ∀ (B : ℝ → ℝ) (K : ℝ),\n      (∀ (v : ℝ), 0 < v → v ≤ 1 → B v = ∫ (ω : Ω), v * R ω / (v + R ω) ∂μ) →\n        (∀ (v : ℝ), 0 < v → v ≤ 1 → MeasureTheory.Integrable (fun ω => v * R ω / (v + R ω)) μ) →\n          B 1 < K → ∀ (v : ℝ), 0 < v → v ≤ 1 → 0 < B v ∧ B v ≤ B 1 ∧ B v < K"
+    },
+    "map_sha256": "c276620d9ca9d0545bea1084d6a9b0d28769d5e2d542fcc6fa77ee80ae8a5b9c",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 245,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 94,
+      "build_s": 25
+    },
+    "external": {
+      "Mathlib.Algebra": 64,
+      "Mathlib.Tactic": 49,
+      "Mathlib.Basic": 34,
+      "Init.Prelude": 28,
+      "Mathlib.Order": 18,
+      "Mathlib.Analysis": 16,
+      "Mathlib.MeasureTheory": 12,
+      "Mathlib.Data": 10,
+      "Init.Core": 5,
+      "Init.Data": 5,
+      "Mathlib.Topology": 4
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798080498198,
+  "done_at": 1798085830022,
+  "title": "Gauss-Legendre deficit under a positive integral representation",
+  "about": "Given the integrable representation with positive R and B(1)<K, proves 0<B(v)<=B(1)<K for 0<v<=1. Codex prepared the statement and GPT-6.3 drafted the proof. Vincent Zhu directed the research.",
+  "progress": "{\"files\":8381,\"at\":1798085826754,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

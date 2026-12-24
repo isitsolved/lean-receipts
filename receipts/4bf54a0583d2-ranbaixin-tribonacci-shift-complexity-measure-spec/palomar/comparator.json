@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LayerAlgorithm",
+  "theorem_names": [
+    "NP13.measure_spec",
+    "NP13.analyse",
+    "NP13.query_bound",
+    "NP13.at_certificate_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

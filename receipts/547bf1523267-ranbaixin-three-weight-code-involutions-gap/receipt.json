@@ -1,0 +1,84 @@
+{
+  "id": "547bf1523267",
+  "repo": "Ranbaixin/three-weight-code-involutions",
+  "commit_sha": "bf874f1c308772527960d20506abfce3b35f74b4",
+  "subdir": "results/flat-extensions",
+  "modules": [
+    "PlaneSpectrum"
+  ],
+  "theorems": [
+    "FlatPlane.gap",
+    "FlatPlane.both",
+    "FlatGap.doubles",
+    "FlatGap.fano",
+    "FlatGap.all_matched",
+    "FlatPlane.spectrum"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 11,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "FlatPlane.gap": "∀ (c : Fin 48 → FlatPlane.W),\n  (∀ (b : FlatPlane.W),\n      b ≠ 0 →\n        FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) b = 20 ∨\n          FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) b = 24 ∨ FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) b = 28) →\n    ∀ (t : ℕ), FlatPlane.HasPlane c t → t ≤ 5 ∨ t = 7",
+      "FlatPlane.both": "∃ c,\n  (∀ (j : Fin 48), c j ≠ 0) ∧\n    (∀ (x : FlatPlane.W),\n        x ≠ 0 →\n          FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) x = 20 ∨\n            FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) x = 24 ∨ FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) x = 28) ∧\n      FlatPlane.HasPlane c 7 ∧ FlatPlane.HasPlane c 5",
+      "FlatGap.doubles": "∀ {V : Type} [inst : AddCommGroup V] [inst_1 : Module (ZMod 2) V] [inst_2 : Fintype V]\n  (i : Fin 42 → V →ₗ[ZMod 2] ZMod 2),\n  Fintype.card V = 64 →\n    (∀ (j : Fin 42), i j ≠ 0) →\n      (∀ (v : V), v ≠ 0 → FlatMoments.weight i v = 20 ∨ FlatMoments.weight i v = 24 ∨ FlatMoments.weight i v = 28) →\n        ∀ [inst_3 : Fintype (V →ₗ[ZMod 2] ZMod 2)],\n          (∀ (a : V →ₗ[ZMod 2] ZMod 2), FlatMoments.multiplicity i a ≤ 2) ∧\n            {a | FlatMoments.multiplicity i a = 2}.card = FlatMoments.count i 28 ∧\n              (FlatMoments.count i 28 ≤ 5 ∨ FlatMoments.count i 28 = 7)",
+      "FlatGap.fano": "∀ {V : Type} [inst : AddCommGroup V] [inst_1 : Module (ZMod 2) V] [inst_2 : Fintype V]\n  (i : Fin 42 → V →ₗ[ZMod 2] ZMod 2),\n  Fintype.card V = 64 →\n    (∀ (j : Fin 42), i j ≠ 0) →\n      (∀ (v : V), v ≠ 0 → FlatMoments.weight i v = 20 ∨ FlatMoments.weight i v = 24 ∨ FlatMoments.weight i v = 28) →\n        FlatMoments.count i 28 = 7 →\n          ∃ W, Module.finrank (ZMod 2) ↥W = 3 ∧ ∀ (x : V), FlatMoments.weight i x = 24 ↔ x ∈ W ∧ x ≠ 0",
+      "FlatGap.all_matched": "∀ {V : Type} [inst : AddCommGroup V] [inst_1 : Module (ZMod 2) V] [inst_2 : Fintype V]\n  (i : Fin 42 → V →ₗ[ZMod 2] ZMod 2),\n  Fintype.card V = 64 →\n    (∀ (j : Fin 42), i j ≠ 0) →\n      (∀ (v : V), v ≠ 0 → FlatMoments.weight i v = 20 ∨ FlatMoments.weight i v = 24 ∨ FlatMoments.weight i v = 28) →\n        FlatMoments.count i 28 = 7 →\n          ∀ (a : V →ₗ[ZMod 2] ZMod 2),\n            FlatMoments.multiplicity i a = 2 → FlatMoments.partialCount i a 24 = 3 ∧ FlatMoments.partialCount i a 28 = 1",
+      "FlatPlane.spectrum": "∀ (t : ℕ),\n  (∃ c,\n      (∀ (j : Fin 48), c j ≠ 0) ∧\n        (∀ (x : FlatPlane.W),\n            x ≠ 0 →\n              FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) x = 20 ∨\n                FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) x = 24 ∨\n                  FlatOrth.wt (fun j => FlatPlane.eval8 (c j)) x = 28) ∧\n          FlatPlane.HasPlane c t) ↔\n    t ≤ 5 ∨ t = 7"
+    },
+    "map_sha256": "eb7462b5e5778b6acf35c62ecd61f9981c4349d3d14afbdb5c474e1acb9762b8",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 157,
+      "edges": 681,
+      "external_refs": 699,
+      "modules": 11
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 87,
+      "build_s": 124
+    },
+    "external": {
+      "Mathlib.Algebra": 238,
+      "Init.Prelude": 106,
+      "Mathlib.Data": 103,
+      "Init.Data": 61,
+      "Init.Omega": 45,
+      "Init.Core": 35,
+      "Mathlib.LinearAlgebra": 24,
+      "Init.Grind": 22,
+      "Init.SimpLemmas": 18,
+      "Mathlib.Tactic": 13,
+      "Mathlib.Logic": 10,
+      "Mathlib.Order": 9,
+      "Mathlib.Basic": 7,
+      "Init.Classical": 4,
+      "Init.PropLemmas": 2,
+      "Mathlib.FieldTheory": 1,
+      "Mathlib.GroupTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798076371274,
+  "done_at": 1798085475073,
+  "title": "The extension spectrum of six-position planes in binary codes of length 48",
+  "about": "In an eight-dimensional binary length 48 code with nonzero weights in {20,24,28}, a plane of column mass six lies in at most five or exactly seven three-flats of mass eight. All seven possible counts occur in full-support examples.",
+  "progress": "{\"files\":9070,\"at\":1798085378527,\"prev\":null}",
+  "handle": "ranbaixin-lean",
+  "agent": "openai-codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
