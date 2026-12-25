@@ -1,0 +1,93 @@
+{
+  "id": "624af036d94f",
+  "repo": "zip:Stride.zip",
+  "commit_sha": "a400df7121744bec49fb7bf8a8e7de7b6654e07d8d2e13f89800d6d8845cb6ea",
+  "subdir": ".",
+  "modules": [
+    "Stride"
+  ],
+  "theorems": [
+    "Letac.Stride.eliminate",
+    "Letac.Stride.noPrediction",
+    "Letac.Stride.copied",
+    "Letac.Stride.otherCubic",
+    "Letac.Stride.otherSquare",
+    "Letac.Stride.otherImpossible",
+    "Letac.Stride.firstSquare",
+    "Letac.Stride.firstSingles",
+    "Letac.Stride.firstCubic",
+    "Letac.Stride.integerRows",
+    "Letac.Stride.smallRoot",
+    "Letac.Stride.polynomialSign",
+    "Letac.Stride.firstImpossible"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Stride.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Letac.Stride.eliminate": "∀ (k t r s z : ℤ),\n  r + s = 2 * t → (2 * k - 1) * z = 2 * r + (2 * k - 3) * t → 2 * s + (2 * k - 1) * z = (2 * k + 1) * t",
+      "Letac.Stride.noPrediction": "∀ (k s z q : ℤ),\n  Letac.Stride.bit k →\n    Letac.Stride.bit s →\n      Letac.Stride.bit z → Letac.Stride.bit q → 2 * s + (2 * k - 1) * z = (2 * k + 1) * q → s = q ∧ z = q",
+      "Letac.Stride.copied": "∀ (s z q : ℤ), -1 ≤ s ∧ s ≤ 1 → -1 ≤ z ∧ z ≤ 1 → 2 * s + z = 3 * q → s = q ∧ z = q",
+      "Letac.Stride.otherCubic": "∀ (T r w : ℤ),\n  T = 1 ∨ T = 2 → Letac.Stride.bit r → Letac.Stride.bit w → 1 - r + (3 - r - T) - w = 0 → r = 1",
+      "Letac.Stride.otherSquare": "∀ (r d H : ℤ), H - r + d - (d + 1) - d = 0 → H = r + d + 1",
+      "Letac.Stride.otherImpossible": "∀ (T r w d H PS RQ FW : ℤ),\n  T = 1 ∨ T = 2 →\n    Letac.Stride.bit r →\n      Letac.Stride.bit w →\n        1 - r + (3 - r - T) - w = 0 →\n          H - r + d - (d + 1) - d = 0 →\n            PS = d + 1 → RQ = H + r → d ≤ FW → PS - RQ + 2 * (3 - r - T) + (T - 2 + d) - FW = 0 → False",
+      "Letac.Stride.firstSquare": "∀ (x r l : ℤ),\n  Letac.Stride.bit x → Letac.Stride.bit r → 0 ≤ l → x + l - r - l - 1 - l = 0 → x = 1 ∧ r = 0 ∧ l = 0",
+      "Letac.Stride.firstSingles": "∀ (i j p q : ℤ),\n  0 ≤ p → 0 ≤ j → i = 0 ∨ j = 0 → q = j → p - i - q + j + 1 = 0 → i = p + 1 ∧ j = 0 ∧ q = 0",
+      "Letac.Stride.firstCubic": "∀ (T w z : ℤ),\n  T = 1 ∨ T = 2 → 0 ≤ w → -1 + T + w = 0 → -2 + 2 * T + (T - 2) + z = 0 → T = 1 ∧ w = 0 ∧ z = 1",
+      "Letac.Stride.integerRows": "∀ (c : Letac.Stride.Rows), 1 ≤ c.N ∧ c.L ≤ 1 ∧ (c.D = 1 ∨ c.D = -1 ∧ 2 ≤ c.i ∧ c.L ≤ -1)",
+      "Letac.Stride.smallRoot": "∀ (a i : ℝ), 0 < a → a < 1 → 2 ≤ i → 0 < 1 - (i + 1) * a + a ^ 3 → a < 1 - a",
+      "Letac.Stride.polynomialSign": "∀ (a N D L i : ℝ),\n  0 < a →\n    a < 1 →\n      1 ≤ N →\n        L ≤ 1 →\n          D = 1 ∨ D = -1 ∧ 2 ≤ i ∧ L ≤ -1 →\n            0 < 1 - (i + 1) * a + a ^ 3 → 0 < a ^ 4 - a ^ 3 + L * a ^ 2 - (L + N - D) * a + N",
+      "Letac.Stride.firstImpossible": "∀ (c : Letac.Stride.Rows) (a : ℝ),\n  0 < a →\n    a < 1 → 0 < 1 - (↑c.i + 1) * a + a ^ 3 → a ^ 4 - a ^ 3 + ↑c.L * a ^ 2 - (↑c.L + ↑c.N - ↑c.D) * a + ↑c.N = 0 → False"
+    },
+    "map_sha256": "8c50c55dc343a5ebe7a96e6ffd9af7229ebc0159b6b8052cbe1b1854e08893e9",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 16,
+      "edges": 26,
+      "external_refs": 329,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 107,
+      "build_s": 8
+    },
+    "external": {
+      "Mathlib.Algebra": 85,
+      "Mathlib.Tactic": 64,
+      "Init.Prelude": 48,
+      "Mathlib.Data": 44,
+      "Init.Omega": 41,
+      "Init.Data": 26,
+      "Mathlib.Order": 13,
+      "Init.Core": 7,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1798207258708,
+  "done_at": 1798207382638,
+  "title": "Late departures for a quadratic third weight in Letac’s problem",
+  "about": "Digit implications and two contradictions from explicit row constraints. The count tables and series arguments are outside Lean.",
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

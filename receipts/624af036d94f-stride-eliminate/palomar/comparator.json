@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Stride",
+  "theorem_names": [
+    "Letac.Stride.eliminate",
+    "Letac.Stride.noPrediction",
+    "Letac.Stride.copied",
+    "Letac.Stride.otherCubic",
+    "Letac.Stride.otherSquare",
+    "Letac.Stride.otherImpossible",
+    "Letac.Stride.firstSquare",
+    "Letac.Stride.firstSingles",
+    "Letac.Stride.firstCubic",
+    "Letac.Stride.integerRows",
+    "Letac.Stride.smallRoot",
+    "Letac.Stride.polynomialSign",
+    "Letac.Stride.firstImpossible"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

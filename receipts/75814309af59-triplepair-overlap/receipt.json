@@ -1,0 +1,100 @@
+{
+  "id": "75814309af59",
+  "repo": "zip:TriplePair.zip",
+  "commit_sha": "d3a846c510e1dd1476ab6eabd1e91de86939808a6741c8bb8cbb64a30cd69daa",
+  "subdir": ".",
+  "modules": [
+    "TriplePair"
+  ],
+  "theorems": [
+    "Letac.TriplePair.overlap",
+    "Letac.TriplePair.negDigit",
+    "Letac.TriplePair.posDigit",
+    "Letac.TriplePair.order",
+    "Letac.TriplePair.countBound",
+    "Letac.TriplePair.endDifference",
+    "Letac.TriplePair.lowerK",
+    "Letac.TriplePair.largeDelta",
+    "Letac.TriplePair.largeZ",
+    "Letac.TriplePair.nonnegative",
+    "Letac.TriplePair.shift",
+    "Letac.TriplePair.errorBound",
+    "Letac.TriplePair.positiveB",
+    "Letac.TriplePair.growth",
+    "Letac.TriplePair.factor",
+    "Letac.TriplePair.negative"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "TriplePair.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Letac.TriplePair.overlap": "∀ (f g r : ℤ), f = 0 → g ≤ 1 → 0 ≤ r → r = f + g - 2 → False",
+      "Letac.TriplePair.negDigit": "∀ (q j s w : ℤ), q = 0 → 0 ≤ j → 0 ≤ s → 0 ≤ w → s + 2 * w = 2 * q - j + 1 - 2 → False",
+      "Letac.TriplePair.posDigit": "∀ (u t v z : ℤ),\n  0 ≤ u → u ≤ t → 0 ≤ v → 0 ≤ z → v + z ≤ 1 → v + 2 * z = 2 * t - u + 2 → u = 0 ∧ t = 0 ∧ v = 0 ∧ z = 1",
+      "Letac.TriplePair.order": "∀ (m a b : ℤ), 0 ≤ m → m = 1 + 3 * (b - a) → a ≤ b",
+      "Letac.TriplePair.countBound": "∀ (i j r R s S D p T q : ℤ),\n  0 ≤ i →\n    j ≤ 1 →\n      0 ≤ r →\n        r ≤ 1 →\n          0 ≤ R →\n            R ≤ 1 →\n              0 ≤ s →\n                0 ≤ S →\n                  0 ≤ p →\n                    1 ≤ T →\n                      q ≤ 1 →\n                        i + r ≤ j + R + D →\n                          2 * q = 2 * p + 4 * T - 6 + s + S + R - 3 * r + 4 * D → -2 ≤ D ∧ D ≤ 1 ∧ 2 * p + s + S ≤ 11",
+      "Letac.TriplePair.endDifference": "∀ (a T l M N : ℝ),\n  a ^ 4 - T * a ^ 3 + (l + T - 1) * a ^ 2 - M * a + N = 0 →\n    l - M + N = (1 - a) * ((1 + a) * l + a ^ 2 * (a + 1 - T) - M)",
+      "Letac.TriplePair.lowerK": "∀ (H d T P p j k D : ℝ),\n  7 ≤ H →\n    1 ≤ d →\n      1 ≤ T →\n        -1 ≤ P →\n          0 ≤ p →\n            j ≤ 1 →\n              0 ≤ k →\n                0 ≤ D →\n                  4 * (H + d - 1) - 2 * D ≤\n                    (H + d + 2 * T - 3 + P + 1) * (H + P - 2) + 2 + 2 * d * p - 2 * (j - k) + 2 * P * D",
+      "Letac.TriplePair.largeDelta": "∀ (H d D B l b : ℝ),\n  7 ≤ H →\n    1 ≤ d →\n      0 ≤ D →\n        0 ≤ l →\n          0 < b →\n            b ≤ 1 / 10 →\n              4 * (H + d - 1) - 2 * D ≤ 8 * B - 4 * l → 3 * B ≤ b * (5 + 2 * d - (H - 2) * D) → 2 * (H + d - 1) < D",
+      "Letac.TriplePair.largeZ": "∀ (r d D z : ℝ), 2 * d + 2 ≤ r → 1 ≤ d → 0 ≤ D → (r - 2) * D ≤ 2 * d * z → D ≤ z",
+      "Letac.TriplePair.nonnegative": "∀ (r z D l V T : ℝ),\n  r ≤ 3 * D - 1 →\n    15 ≤ D → 0 ≤ l → 14 ≤ V → 1 ≤ T → D ≤ z → 3 * z * (4 * l + V - 4) ≤ (4 * r + 4 - 2 * T) * l + V * D / 2 + 33 → False",
+      "Letac.TriplePair.shift": "∀ (L A l d H p p' T M : ℝ),\n  have L' := L + 2 * d * (A - l) + l * (p' - H - p + 2 - 2 * T) + 2 * M;\n  L' - 2 * l - L = 2 * d * A - (H + p - p' + 2 * d + 2 * T) * l + 2 * M",
+      "Letac.TriplePair.errorBound": "∀ (A T L s a E : ℤ),\n  1 ≤ A ∧ A ≤ 2 →\n    1 ≤ T ∧ T ≤ 2 →\n      1 ≤ L ∧ L ≤ 5 → -1 ≤ s ∧ s ≤ 1 → a = 0 ∨ a = 4 - T → E = a + s - L ∨ E = -A + s → -6 ≤ E ∧ E ≤ 3 ∧ (a = 0 → E ≤ 0)",
+      "Letac.TriplePair.positiveB": "∀ (Q d T n b A E g B : ℝ),\n  6 ≤ Q →\n    1 ≤ d →\n      1 ≤ T →\n        1 ≤ n →\n          0 < b →\n            1 ≤ A → E ≤ 3 → -1 ≤ g → 2 * B = b * ((Q + 2 * d + 2 * T - 4 + 2 * b) * n + 2 * d * A - E + 2 * g) → 0 < B",
+      "Letac.TriplePair.growth": "∀ (D d Q n V C : ℝ),\n  0 ≤ D →\n    1 ≤ d →\n      6 ≤ Q →\n        1 ≤ n → 10 ≤ V → -9 ≤ C → (0 < D → 0 ≤ C) → (4 * D - 4 * d - Q - 4) * n = V * D + C → 4 * d + Q + 4 < 4 * D",
+      "Letac.TriplePair.factor": "∀ (r d Q n A : ℝ),\n  (r - 1) * ((4 * d + Q + 4) * n + 4 * d * A - 4) - d * ((2 * r + 2 + Q + 2 * d) * n + 2 * A * (r + 1 + d) + 8) =\n    (r - 1 - d) * (2 * d + Q + 4) * n + 2 * d * A * (r - 3 - d) - 4 * (r - 1) - 8 * d",
+      "Letac.TriplePair.negative": "∀ (r d Q n A D z W : ℝ),\n  3 * d + 11 ≤ r →\n    1 ≤ d →\n      6 ≤ Q →\n        1 ≤ n →\n          1 ≤ A →\n            0 < D →\n              0 < 2 * d * z - (r - 1) * (1 + D) →\n                (4 * d + Q + 4) * n + 4 * d * A - 4 ≤ D * W →\n                  2 * z * W ≤ (2 * r + 2 + Q + 2 * d) * n + 2 * A * (r + 1 + d) + 8 → False"
+    },
+    "map_sha256": "bded25b856cda0e5ae92e1358b4641e158f7b3f33fb635f572470ef7836f2f8d",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 17,
+      "edges": 17,
+      "external_refs": 321,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 93,
+      "build_s": 7
+    },
+    "external": {
+      "Mathlib.Tactic": 79,
+      "Mathlib.Algebra": 71,
+      "Init.Prelude": 53,
+      "Mathlib.Data": 40,
+      "Init.Omega": 39,
+      "Init.Data": 21,
+      "Mathlib.Order": 11,
+      "Init.Core": 5,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798206671162,
+  "done_at": 1798206811190,
+  "title": "Three forced pairs and a shifted trace in Letac’s three-against-four dice problem",
+  "about": "Initial digits, count bounds, the trace difference, endpoint inequalities and both signs in the large-count argument. Mask, norm, series and field reductions, enumeration, interval verification and assembly are outside Lean.",
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

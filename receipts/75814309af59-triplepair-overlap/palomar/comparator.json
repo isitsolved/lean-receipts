@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "TriplePair",
+  "theorem_names": [
+    "Letac.TriplePair.overlap",
+    "Letac.TriplePair.negDigit",
+    "Letac.TriplePair.posDigit",
+    "Letac.TriplePair.order",
+    "Letac.TriplePair.countBound",
+    "Letac.TriplePair.endDifference",
+    "Letac.TriplePair.lowerK",
+    "Letac.TriplePair.largeDelta",
+    "Letac.TriplePair.largeZ",
+    "Letac.TriplePair.nonnegative",
+    "Letac.TriplePair.shift",
+    "Letac.TriplePair.errorBound",
+    "Letac.TriplePair.positiveB",
+    "Letac.TriplePair.growth",
+    "Letac.TriplePair.factor",
+    "Letac.TriplePair.negative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
