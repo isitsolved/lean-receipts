@@ -12,7 +12,7 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-98 receipts, newest first.
+96 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
@@ -112,7 +112,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [cdb096f01e14](receipts/cdb096f01e14-spindoublecover-onto) | ✅ accepted | SpinDoubleCover.zip | onto, two_lifts, covering | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
 | [9510d5965c86](receipts/9510d5965c86-maxwellfield-free-maxwell) | ✅ accepted | MaxwellField.zip | free_maxwell, spacelike_commutation, free_vacuum … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
 | [0dd4e67fe152](receipts/0dd4e67fe152-quarticscalar-field-construction) | ✅ accepted | QuarticScalar.zip | field_construction, converges, schwinger_construction … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [5ed6d544306d](receipts/5ed6d544306d-onebitsimulation-fifty-nine-hundredths) | ✅ accepted | OneBitSimulation.zip | fifty_nine_hundredths, fifty_nine_hundredths_projective, question_iff_below_fifty_nine_hundredths … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
-| [06d02f2bfbc4](receipts/06d02f2bfbc4-signobstruction-nonlinear-alice-mass) | ✅ accepted | SignObstruction.zip | nonlinear_alice_mass, no_alice_sign | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-19 |
 
 <!-- index:end -->
