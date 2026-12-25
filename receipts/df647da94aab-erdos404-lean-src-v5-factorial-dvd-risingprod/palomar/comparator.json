@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404",
+  "theorem_names": [
+    "Erdos404.Foundations.factorial_dvd_risingProd",
+    "Erdos404.Foundations.pow_dvd_factorial_mul",
+    "Erdos404.Foundations.finite_witness_truncation",
+    "Erdos404.Foundations.factorial_sum_div_iff",
+    "Erdos404.Foundations.erdos404_compactness_equiv",
+    "Erdos404.Foundations.unboundedVal_iff_inKp",
+    "Erdos404.Foundations.finite_ap_in_every_padic_ball",
+    "Erdos404.Foundations.neg_congr_one_mod_q_not_in_Kp",
+    "Erdos404.Foundations.exact_freeze_mod_p_neg1",
+    "Erdos404.Foundations.exact_freeze_mod_p_neg3",
+    "Erdos404.Foundations.exact_freeze_mod9_p3",
+    "Erdos404.Foundations.exact_freeze_mod16_p2",
+    "Erdos404.MultiRowLifting.base_row_hits_zero_wilson",
+    "Erdos404.MultiRowLifting.tao_iterative_lifting_step",
+    "Erdos404.MultiRowLifting.multirow_jump_induction_with_bonus",
+    "Erdos404.MultiRowLifting.fourier_L1_implies_full_cover"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
