@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404",
+  "theorem_names": [
+    "Erdos404.Question2Synthesis.erdos404_question2_master_synthesis",
+    "Erdos404.Question2Synthesis.polylog_frozen_average_upper_sharp",
+    "Erdos404.Question2Synthesis.simultaneous_joint_phase_prescribing_sharp",
+    "Erdos404.Question2Synthesis.prime_power_asymmetric_cliff_superpoly_sharp",
+    "Erdos404.SharpHankelGram.det_hankelMat_eq_det_risingGramMat",
+    "Erdos404.SharpHankelGram.shortProdLenSharp_subpoly_bound",
+    "Erdos404.PolylogFrozenUpper.polylog_frozen_density_one_two_sided",
+    "Erdos404.SharpSuperpolyRegime.erdos404_q2_bimodal_phase_separation_sharp",
+    "Erdos404.OddPrimeSpectralGaps.unique_odd_prime_spectral_gap_small",
+    "Erdos404.PrimeTwoSpectrum.p2_exact_level_densities_0_to_12",
+    "Erdos404.PrimeTwoSpectrum.p2_threshold_period_halving",
+    "Erdos404.PolynomialShadowObstructions.linear_power_obstruction_int",
+    "Erdos404.PolynomialShadowObstructions.quadratic_irrational_padic_shadows",
+    "Erdos404.RecordGrowthFamilies.finite_record_growth_exact_log_subseq",
+    "Erdos404.PadicContinuity.padicGain_continuous",
+    "Erdos404.ValueDistributionMoments.multiprime_truncGain_zero_covariance"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

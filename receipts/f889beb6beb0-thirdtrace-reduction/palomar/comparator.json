@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ThirdTrace",
+  "theorem_names": [
+    "Letac.ThirdTrace.reduction",
+    "Letac.ThirdTrace.trace",
+    "Letac.ThirdTrace.reverseDigit",
+    "Letac.ThirdTrace.counts",
+    "Letac.ThirdTrace.secondCount",
+    "Letac.ThirdTrace.quadratic",
+    "Letac.ThirdTrace.negativeWeight",
+    "Letac.ThirdTrace.vanish",
+    "Letac.ThirdTrace.smallLast",
+    "Letac.ThirdTrace.fourLow",
+    "Letac.ThirdTrace.fourHigh",
+    "Letac.ThirdTrace.positiveD",
+    "Letac.ThirdTrace.positiveImpossible",
+    "Letac.ThirdTrace.largeNegative",
+    "Letac.ThirdTrace.smallNegative",
+    "Letac.ThirdTrace.finalCut"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

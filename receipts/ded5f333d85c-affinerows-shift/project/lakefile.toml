@@ -1,0 +1,12 @@
+name = "letacrows"
+defaultTargets = ["AffineRows"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "AffineRows"
+
+

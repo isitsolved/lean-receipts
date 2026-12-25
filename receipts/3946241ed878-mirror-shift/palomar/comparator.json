@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Mirror",
+  "theorem_names": [
+    "Letac.Mirror.shift",
+    "Letac.Mirror.firstCut",
+    "Letac.Mirror.nextCut",
+    "Letac.Mirror.moderate",
+    "Letac.Mirror.small",
+    "Letac.Mirror.deltaUpper",
+    "Letac.Mirror.deltaLower",
+    "Letac.Mirror.determinantCases",
+    "Letac.Mirror.eliminateI",
+    "Letac.Mirror.negRoot",
+    "Letac.Mirror.opposite",
+    "Letac.Mirror.digit",
+    "Letac.Mirror.sharedIndex",
+    "Letac.Mirror.pureRow",
+    "Letac.Mirror.nextZero",
+    "Letac.Mirror.boundLast"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

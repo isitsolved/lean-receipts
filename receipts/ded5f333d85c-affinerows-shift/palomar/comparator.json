@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AffineRows",
+  "theorem_names": [
+    "Letac.AffineRows.shift",
+    "Letac.AffineRows.singles",
+    "Letac.AffineRows.third",
+    "Letac.AffineRows.digits",
+    "Letac.AffineRows.recover",
+    "Letac.AffineRows.eliminateZ",
+    "Letac.AffineRows.line",
+    "Letac.AffineRows.freeTrace",
+    "Letac.AffineRows.clearDen",
+    "Letac.AffineRows.signBound",
+    "Letac.AffineRows.lambdaBound",
+    "Letac.AffineRows.resultant",
+    "Letac.AffineRows.quadraticIdentity",
+    "Letac.AffineRows.tail",
+    "Letac.AffineRows.endpointGap",
+    "Letac.AffineRows.rootTest"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

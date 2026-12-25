@@ -1,0 +1,100 @@
+{
+  "id": "f889beb6beb0",
+  "repo": "zip:ThirdTrace.zip",
+  "commit_sha": "8bde52bc71f84cfe7989b4614c6e0cae355835aaab953fce32bd374493e9d684",
+  "subdir": ".",
+  "modules": [
+    "ThirdTrace"
+  ],
+  "theorems": [
+    "Letac.ThirdTrace.reduction",
+    "Letac.ThirdTrace.trace",
+    "Letac.ThirdTrace.reverseDigit",
+    "Letac.ThirdTrace.counts",
+    "Letac.ThirdTrace.secondCount",
+    "Letac.ThirdTrace.quadratic",
+    "Letac.ThirdTrace.negativeWeight",
+    "Letac.ThirdTrace.vanish",
+    "Letac.ThirdTrace.smallLast",
+    "Letac.ThirdTrace.fourLow",
+    "Letac.ThirdTrace.fourHigh",
+    "Letac.ThirdTrace.positiveD",
+    "Letac.ThirdTrace.positiveImpossible",
+    "Letac.ThirdTrace.largeNegative",
+    "Letac.ThirdTrace.smallNegative",
+    "Letac.ThirdTrace.finalCut"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "ThirdTrace.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Letac.ThirdTrace.reduction": "∀ (a u : ℝ),\n  have b := 1 - a;\n  have g := a * b;\n  have v := 1 - g - u;\n  have w := 1 - 2 * g;\n  have D := a * v + b * u;\n  have E := D + a * w;\n  D = a * (1 - g) + (1 - 2 * a) * u ∧\n    E = a * (2 - 3 * g) + (1 - 2 * a) * u ∧\n      D = 1 - a * (1 + b ^ 2) + (2 * a - 1) * v ∧ E = 1 - (1 + a) * g + (2 * a - 1) * v ∧ D + a - E = 2 * a * g",
+      "Letac.ThirdTrace.trace": "∀ (T A lam M i j r s z p U G D B L : ℤ),\n  U = A - lam →\n    G = (3 * T - 2) * lam - 3 * M →\n      D = 4 - T * i - (4 - T) * j - U * r - (4 - 2 * lam - U) * s - (4 - 4 * lam) * z - 2 * lam * p →\n        2 * B = T + U - G - D →\n          L = T * i + U * (r + 1) + lam * (p + 1 - T) + M - B →\n            2 * L = T * i - (4 - T) * j + A * (r + s + 1) - 4 * (s + z) + 4 - T + (T - 1 + s - r + 4 * z) * lam - M",
+      "Letac.ThirdTrace.reverseDigit": "∀ (T L a j : ℤ),\n  T = 1 ∨ T = 2 →\n    a = 0 ∨ a = 1 →\n      j = 0 ∨ j = 1 →\n        (3 - 2 * T) * (j - 1) = T - L + (4 - T) * a →\n          (L = 1 ∨ L = 2 ∨ L = 4 ∨ L = 4 + (3 - 2 * T)) ∧ (a = 0 → L = 1 ∨ L = 2)",
+      "Letac.ThirdTrace.counts": "∀ (T p P s r z Z R S d : ℤ),\n  2 * d = s - r + R - S →\n    P = p + 2 * T - 3 - r - 2 * z + d + S + 2 * Z → 2 * p + s + R + S = 2 * P - 4 * T + 6 + 3 * r + 4 * z - 4 * Z",
+      "Letac.ThirdTrace.secondCount": "∀ (d t i j J x K : ℤ),\n  6 * d * (i - j) = -(1 + t) * (1 - J - i + j) + 2 * x + K →\n    (6 * d - 1 - t) * j = 6 * d * i + (1 + t) * (1 - J - i) - 2 * x - K",
+      "Letac.ThirdTrace.quadratic": "∀ (A T h v m x y r i : ℤ),\n  (1 + r) * x + 2 * y + (2 - r - T) * (m * r + v) + (r + h) * (2 * (2 * A - 3) - 6 * i) =\n    -m * r ^ 2 + (x + (2 - T) * m - v + 2 * (2 * A - 3) - 6 * i) * r + x + 2 * y + (2 - T) * v +\n      h * (2 * (2 * A - 3) - 6 * i)",
+      "Letac.ThirdTrace.negativeWeight": "∀ (a b u c d x y : ℝ),\n  0 < a →\n    0 < b →\n      a + b = 1 →\n        0 < u →\n          0 < d → 0 ≤ c → 0 ≤ x → 0 ≤ y → 1 ≤ x ∨ 1 ≤ y → d * u = a * (a * b) - x * a - y * b - c * (a * b) → False",
+      "Letac.ThirdTrace.vanish": "∀ (s S r d y N : ℤ),\n  2 * d = s - r - S → y = S - s → 4 * N = 2 * d * (s - 1) - (1 - s + r) * y → r = 0 ∨ s = 0 ∧ S = 1 → N = 0",
+      "Letac.ThirdTrace.smallLast": "∀ (T r d p c th N : ℤ),\n  0 = p + 2 * T - 3 - r + d + 2 →\n    c = 2 * T - 3 - r + d → 4 * N = -2 * d - (1 + r) → th = (1 + r) * c - 2 * d * p → th = -2 * (1 + r) + 4 * N * p",
+      "Letac.ThirdTrace.fourLow": "∀ (d A X L : ℤ),\n  6 ≤ d →\n    A = 1 ∨ A = 2 →\n      2 ≤ L →\n        2 * X = 4 * (2 * d - 4) + 1 - d * (2 * A - 3) → 6 * L = 24 * A - 6 - X - 4 * (2 * d - 4) - 4 + 2 * d * A → False",
+      "Letac.ThirdTrace.fourHigh": "∀ (d A X L : ℤ),\n  4 ≤ d →\n    A = 1 ∨ A = 2 →\n      L ≤ 4 → 2 * X = 6 * (2 * d - 2) + 1 - d * (2 * A - 3) → 6 * L = 24 * A - 12 + 2 * X - 4 + 2 * d * A → False",
+      "Letac.ThirdTrace.positiveD": "∀ (l d M lam T A th a : ℝ),\n  1 ≤ l →\n    2 ≤ d →\n      a < 1 / 10 → 1 ≤ T → A ≤ 2 → 3 * M = l * lam + T * th - d * A → M < -5 * d + a * lam + 1 / 10 → 1 ≤ lam → th < 0",
+      "Letac.ThirdTrace.positiveImpossible": "∀ (l c p d th X lam : ℝ),\n  0 ≤ p →\n    0 ≤ d → 2 * th = l * c - d * p → X < 1 / 10 + max 0 (-c) → th < 0 → lam = X + th → 1 ≤ lam → 2 ≤ l ∨ 0 ≤ c → False",
+      "Letac.ThirdTrace.largeNegative": "∀ (l lam M : ℝ),\n  9 ≤ l → 9 * l < 20 * lam → 2 ≤ M + 2 * l + 3 + (2 - l) * lam - M → False",
+      "Letac.ThirdTrace.smallNegative": "∀ (l lam M : ℝ),\n  5 ≤ l → 9 * l < 20 * lam → 3 * M ≤ (l + 2) * lam + 4 → 2 ≤ M + l / 5 + 5 + (2 - l) * lam → l < 7 ∧ lam < 9",
+      "Letac.ThirdTrace.finalCut": "∀ (l lam M i I p a b : ℝ),\n  0 ≤ l →\n    l ≤ 6 →\n      lam ≤ 8 →\n        3 * M ≤ (l + 2) * lam + 4 →\n          0 < a → 9 / 10 < b → i * a < 1 → I * a < 1 → p * (a * b) < 1 → 1 < a * M → i < 23 ∧ I < 23 ∧ p < 26"
+    },
+    "map_sha256": "4918cbac0f9e975be1dd9de1c1c10925e1b1b573cf9b13a336fd932a419df0e0",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 17,
+      "edges": 16,
+      "external_refs": 357,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 93,
+      "build_s": 7
+    },
+    "external": {
+      "Mathlib.Tactic": 89,
+      "Mathlib.Algebra": 85,
+      "Init.Prelude": 56,
+      "Mathlib.Data": 42,
+      "Init.Omega": 40,
+      "Init.Data": 20,
+      "Mathlib.Order": 18,
+      "Init.Core": 5,
+      "Init.Classical": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798203412396,
+  "done_at": 1798203519166,
+  "title": "A third-order trace forces a primary single in Letac’s simultaneous quartic case",
+  "about": "Third trace arithmetic, digit test, count reductions and endpoint inequalities. Mask, norm, series and field reductions, enumeration, interval verification and assembly are outside Lean.",
+  "progress": null,
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

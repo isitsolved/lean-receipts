@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Rows",
+  "theorem_names": [
+    "Letac.Last.eliminate",
+    "Letac.Last.big",
+    "Letac.Last.boundLarge",
+    "Letac.Last.withSecondary",
+    "Letac.Last.smallRoot",
+    "Letac.Last.sharedEndpoint",
+    "Letac.Last.largeSlope",
+    "Letac.Last.largeContradiction",
+    "Letac.Last.finiteSecondary",
+    "Letac.Last.countGap",
+    "Letac.Rows.shift",
+    "Letac.Rows.project",
+    "Letac.Rows.determinant",
+    "Letac.Rows.coefficients",
+    "Letac.Rows.endpoint",
+    "Letac.Rows.difference"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
