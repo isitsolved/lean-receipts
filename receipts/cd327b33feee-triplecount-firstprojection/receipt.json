@@ -1,0 +1,102 @@
+{
+  "id": "cd327b33feee",
+  "repo": "zip:TripleCount.zip",
+  "commit_sha": "d62dd7b3064d6640018b35570d7ec62d25e2ef9c453bbdd4d5a5171f003741e4",
+  "subdir": ".",
+  "modules": [
+    "TripleCount"
+  ],
+  "theorems": [
+    "Letac.TripleCount.firstProjection",
+    "Letac.TripleCount.scalar",
+    "Letac.TripleCount.secondCounts",
+    "Letac.TripleCount.shifts",
+    "Letac.TripleCount.negativeCongruence",
+    "Letac.TripleCount.positiveNorm",
+    "Letac.TripleCount.negativeNorm",
+    "Letac.TripleCount.zeroSlopePositive",
+    "Letac.TripleCount.zeroSlopeNegative",
+    "Letac.TripleCount.affine",
+    "Letac.TripleCount.fourRoots",
+    "Letac.TripleCount.positiveProjection",
+    "Letac.TripleCount.cubicObstruction",
+    "Letac.TripleCount.smallNorm",
+    "Letac.TripleCount.negativeTwo",
+    "Letac.TripleCount.adjacentCounts"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "TripleCount.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.TripleCount.firstProjection": "∀ (a u V i j r s z p U L y b₀ e q : ℝ),\n  j + z = q + 1 →\n    L = s + e * z - r - 1 →\n      y = p - s - 2 * z →\n        b₀ = i + p - U * z - j →\n          u = V * a ^ 2 →\n            i * a + j * (1 - a) + r * u + s * (a ^ 2 - u) + z * (1 - U * a + 2 * a ^ 2 - e * u) + p * a * (1 - a) +\n                    a * (a ^ 2 - u) +\n                  (1 - a) * u =\n                1 →\n              a * b₀ = -q + a ^ 2 * (y - a + (L + 2 * a) * V)",
+      "Letac.TripleCount.scalar": "∀ (L d b W T A M S a V g kap eta m N q : ℝ),\n  b = 1 - a →\n    m = -eta * S + g + a * ((L + d) / 2 + T - 1 - d * V) →\n      3 * M = (L - T) * W + T * ((L + d) / 2 + T - 1 - m) - 4 * eta - A * d →\n        M = N * S + kap →\n          2 * N = L * eta + q * d →\n            (2 * W + T * b) * L =\n                6 * N * S + d * (2 * A - T + T * a * (1 - 2 * V)) + 2 * T * W - 2 * T * (T - 1) * b + 2 * T * g +\n                      6 * kap +\n                    8 * eta -\n                  2 * T * eta * S ∧\n              (2 * W + T * b - 3 * eta * S) * L =\n                d * (2 * A - T + T * a * (1 - 2 * V) + 3 * q * S) + 2 * T * W - 2 * T * (T - 1) * b + 2 * T * g +\n                      6 * kap +\n                    8 * eta -\n                  2 * T * eta * S",
+      "Letac.TripleCount.secondCounts": "∀ (t y t₁ y₁ r p s r₁ p₁ s₁ h e k z z₁ c d I : ℤ),\n  t = s + e * z - r →\n    y = p - s - 2 * z →\n      t₁ = s₁ + e * z₁ - r₁ →\n        y₁ = p₁ - s₁ - 2 * z₁ →\n          t₁ = k * t - h * d →\n            y₁ = k * y - e + h * c - I →\n              h = 2 - e →\n                s₁ = p₁ - k * p + k * (s + 2 * z) - 2 * z₁ + e - h * c + I ∧\n                  r₁ = p₁ - k * p + k * (r + h * z) - h * z₁ + e + h * (d - c) + I",
+      "Letac.TripleCount.shifts": "∀ (L d b m eta M S kap N q : ℝ),\n  d * b = -L * m - 2 * (eta + M) →\n    M = N * S + kap →\n      2 * N = L * eta + q * d →\n        d * (b + q * S) = -L * (m + eta * S) - 2 * (eta + kap) ∧\n          2 * (N * b + q * M) = -L * (q * m - eta * b) - 2 * q * eta ∧\n            d * (q * m - eta * b) = 2 * (N * (m + eta * S) + eta * (eta + kap))",
+      "Letac.TripleCount.negativeCongruence": "∀ (l H Y D Delta b : ℤ),\n  H = 4 * l + 3 →\n    D = 4 * l ^ 2 + 5 * l →\n      6 * (l * b - 3) = -2 * (l + 1) * (b - Delta) - l - 2 * (8 - H * b) - 3 * D - 8 * H →\n        D * Y = (16 * l + 8) * b + 4 * Delta - 32 + l * (l - 2) → l ∣ 12",
+      "Letac.TripleCount.positiveNorm": "∀ (L S M C : ℝ),\n  64 ≤ L → 1 ≤ C → S ≤ 6 * C → 0 < M → M + L * C ≤ 3 * (S + 2) + 8 → False",
+      "Letac.TripleCount.negativeNorm": "∀ (L S m n M C T W K : ℝ),\n  64 ≤ L →\n    1 ≤ C →\n      2 ≤ S →\n        S ≤ 6 * C →\n          W ≤ C + 1 →\n            T = 1 ∨ T = 2 →\n              0 ≤ K →\n                1 ≤ n →\n                  M ≤ -n * S + 1 →\n                    m ≤ 2 * S + 2 + n / 2 → 3 * M = L * C - T * W + T * (T - 1) - T * m + K * n + 4 → False",
+      "Letac.TripleCount.zeroSlopePositive": "∀ (S N K M m W : ℝ),\n  2 ≤ S → 1 ≤ N → 1 ≤ K → 0 ≤ W → N * S - 1 ≤ M → S - N / 2 ≤ m → 3 * M = -W - m - K * N + 4 → False",
+      "Letac.TripleCount.zeroSlopeNegative": "∀ (S n K M m W : ℝ),\n  2 ≤ S → 1 ≤ n → 1 ≤ K → W ≤ 1 → M ≤ -n * S → m ≤ 2 * S + 2 + n / 2 → 3 * M = -W - m + K * n + 4 → False",
+      "Letac.TripleCount.affine": "∀ (L W m M N T d A H h b X J : ℤ),\n  6 * h * M = 2 * (L - T) * h * W + T * (h * (L + 2 * (T - 1) + d) - 2 * m) - 8 * H - 2 * h * A * d →\n    J = N * b - M →\n      X = m + H * b →\n        (6 * h * N - 2 * T * H) * b =\n          2 * (L - T) * h * W + T * (h * (L + 2 * (T - 1)) - 2 * X) - (2 * A - T) * h * d - 8 * H + 6 * h * J",
+      "Letac.TripleCount.fourRoots": "∀ (W M N T S : ℝ),\n  32 * S ≤ 100 * W →\n    1 ≤ T →\n      T ≤ 2 →\n        1 ≤ N →\n          S - 2 ≤ M →\n            65000 ≤ S ∧ N ≤ 10 ∧ M ≤ 10 * S + 1 ∨ 4000000 ≤ S ∧ N ≤ 30 ∧ M ≤ 30 * S + 1 →\n              ∃ a b c d,\n                a < b ∧\n                  b < 0 ∧\n                    0 < c ∧\n                      c < 1 ∧\n                        1 < d ∧\n                          Letac.TripleCount.poly W M N T a = 0 ∧\n                            Letac.TripleCount.poly W M N T b = 0 ∧\n                              Letac.TripleCount.poly W M N T c = 0 ∧ Letac.TripleCount.poly W M N T d = 0",
+      "Letac.TripleCount.positiveProjection": "∀ (L d r p W m eta T a V S : ℝ),\n  L ≠ 0 →\n    d ≠ 0 →\n      a * S = 1 →\n        2 * (m + eta * S) = a * (L + 2 * T - 2 * a + d * (1 - 2 * V)) →\n          (L + 2) * (L + 2 * (T - 1) - d) = 2 * d * (r - p) + 4 * (W + m) →\n            have x := 1 / L;\n            have u := d / L;\n            a * x * (r - p) =\n              a * ((1 + 2 * x) * (1 + 2 * (T - 1) * x) / u - (1 + 2 * x)) / 2 - 2 * x ^ 2 * (W * a - eta) / u -\n                a ^ 2 * x * ((1 + (2 * T - 2 * a) * x) / u + 1 - 2 * V)",
+      "Letac.TripleCount.cubicObstruction": "∀ (a : ℝ),\n  0 < a →\n    a ^ 4 - 2 * a ^ 3 - 3 * a ^ 2 + 9 * a - 2 = 0 →\n      (∀ (p q r s : ℚ), ↑p + ↑q * a + ↑r * a ^ 2 + ↑s * a ^ 3 = 0 → p = 0 ∧ q = 0 ∧ r = 0 ∧ s = 0) → False",
+      "Letac.TripleCount.smallNorm": "∀ (W M S : ℝ), 4000000 ≤ S → 3 * W ≥ 4 * S - 15 → M ≥ -S - 2 → M ≤ -W - 2 → False",
+      "Letac.TripleCount.negativeTwo": "∀ (W M b S : ℝ),\n  4000000 ≤ S →\n    M ≤ -2 * S + 1 →\n      M = -2 * b + 2 ∧ 5 * W = 8 * b - 15 ∧ M ≥ -10 - W ∨ M = -2 * b ∧ W = 2 * b - 1 ∧ W < 2 * S - 1 ∧ M < -2 * S →\n        False",
+      "Letac.TripleCount.adjacentCounts": "∀ (q q₁ e K m : ℤ),\n  2 ≤ q →\n    -1 ≤ q₁ →\n      e = 0 ∨ e = 1 →\n        K = 2 ∧ m = 0 ∨ K = 3 ∧ 0 ≤ m ∧ m ≤ 2 →\n          0 ≤ 1 + m * q + K * (q₁ - q) →\n            q₁ ≠ (1 + e) * q → q₁ < 2 ∨ q < 3 ∧ q₁ < 3 → q₁ = 1 ∧ 2 ≤ q ∧ q ≤ 4 ∨ e = 1 ∧ q = 2 ∧ q₁ = 2"
+    },
+    "map_sha256": "d630e44167d6b8bf369900b1863f751e8be507a51efed4dff05907a7a322f873",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 18,
+      "edges": 17,
+      "external_refs": 517,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 127,
+      "build_s": 20
+    },
+    "external": {
+      "Mathlib.Tactic": 146,
+      "Mathlib.Algebra": 141,
+      "Init.Prelude": 66,
+      "Mathlib.Data": 48,
+      "Mathlib.Topology": 28,
+      "Init.Omega": 27,
+      "Init.Data": 26,
+      "Mathlib.Order": 17,
+      "Init.Core": 12,
+      "Batteries.Logic": 2,
+      "Init.SimpLemmas": 2,
+      "Batteries.Classes": 1,
+      "Init.Classical": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798284058897,
+  "done_at": 1798284251136,
+  "title": "A third representation at three times the first distance in a quartic case of Letac’s dice problem",
+  "about": "General shifts, mass and count identities, exceptional slope and norm bounds, signed projections, affine and modular elimination, real roots and the cubic obstruction. Other bounds, field and trace inputs, interval checks and assembly remain outside Lean.",
+  "progress": "{\"files\":8006,\"at\":1798284219190,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "TripleCount",
+  "theorem_names": [
+    "Letac.TripleCount.firstProjection",
+    "Letac.TripleCount.scalar",
+    "Letac.TripleCount.secondCounts",
+    "Letac.TripleCount.shifts",
+    "Letac.TripleCount.negativeCongruence",
+    "Letac.TripleCount.positiveNorm",
+    "Letac.TripleCount.negativeNorm",
+    "Letac.TripleCount.zeroSlopePositive",
+    "Letac.TripleCount.zeroSlopeNegative",
+    "Letac.TripleCount.affine",
+    "Letac.TripleCount.fourRoots",
+    "Letac.TripleCount.positiveProjection",
+    "Letac.TripleCount.cubicObstruction",
+    "Letac.TripleCount.smallNorm",
+    "Letac.TripleCount.negativeTwo",
+    "Letac.TripleCount.adjacentCounts"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

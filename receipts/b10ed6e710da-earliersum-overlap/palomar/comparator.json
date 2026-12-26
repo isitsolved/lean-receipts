@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EarlierSum",
+  "theorem_names": [
+    "Letac.EarlierSum.overlap",
+    "Letac.EarlierSum.pairOrder",
+    "Letac.EarlierSum.endpoint",
+    "Letac.EarlierSum.eliminate",
+    "Letac.EarlierSum.divisor",
+    "Letac.EarlierSum.quadraticTail",
+    "Letac.EarlierSum.largeH",
+    "Letac.EarlierSum.traceOrder",
+    "Letac.EarlierSum.secondary",
+    "Letac.EarlierSum.boundedCounts",
+    "Letac.EarlierSum.nonnegative",
+    "Letac.EarlierSum.negativeBound",
+    "Letac.EarlierSum.largeZ",
+    "Letac.EarlierSum.lowerP",
+    "Letac.EarlierSum.roundP",
+    "Letac.EarlierSum.negative"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
