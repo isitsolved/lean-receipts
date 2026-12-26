@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404",
+  "theorem_names": [
+    "Erdos404.FullDepth.extended",
+    "Erdos404.PeriodicSelection.recurring",
+    "Erdos404.PeriodicSelection.sparse_extension",
+    "Erdos404.Question2Synthesis.erdos404_question2_master_synthesis"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

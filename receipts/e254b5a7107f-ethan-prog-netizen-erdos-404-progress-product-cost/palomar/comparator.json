@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404",
+  "theorem_names": [
+    "Erdos404.FourFamilies.product_cost",
+    "Erdos404.FourFamilies.recursive_step",
+    "Erdos404.FourFamilies.four_seed",
+    "Erdos404.FourFamilies.stabilize",
+    "Erdos404.FourFamilies.product_Q3",
+    "Erdos404.FourFamilies.retune_Q3",
+    "Erdos404.FullDepth.extended"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

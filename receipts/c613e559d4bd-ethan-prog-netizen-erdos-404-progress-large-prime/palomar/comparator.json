@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404",
+  "theorem_names": [
+    "Erdos404.JointPeaks.large_prime",
+    "Erdos404.WeightedPeaks.failure_witness",
+    "Erdos404.RowCancellation.obstruction_code",
+    "Erdos404.AdjacentRows.adjacent",
+    "Erdos404.AdjacentRows.terminal",
+    "Erdos404.AdjacentRows.obstruction_code"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
