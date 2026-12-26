@@ -1,0 +1,102 @@
+{
+  "id": "2fca737d9ba1",
+  "repo": "zip:LimitSystem.zip",
+  "commit_sha": "58a27df6073d9b17a02866bfa95e4884147190b5bd6f69dff391df2d2fd19518",
+  "subdir": ".",
+  "modules": [
+    "LimitSystem"
+  ],
+  "theorems": [
+    "Letac.LimitSystem.unboundedDivisibilityImpossible",
+    "Letac.LimitSystem.limitImpossible",
+    "Letac.LimitSystem.exactDivision",
+    "Letac.LimitSystem.remCasts",
+    "Letac.LimitSystem.remAffine",
+    "Letac.LimitSystem.discreteRemainder",
+    "Letac.LimitSystem.finiteSweep",
+    "Letac.LimitSystem.finiteRange",
+    "Letac.LimitSystem.affineObstruction",
+    "Letac.LimitSystem.normOffset",
+    "Letac.LimitSystem.nextOrder",
+    "Letac.LimitSystem.congruence",
+    "Letac.LimitSystem.recoverM",
+    "Letac.LimitSystem.scalarOffset",
+    "Letac.LimitSystem.bounds",
+    "Letac.LimitSystem.coefficientLimit"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "LimitSystem.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Letac.LimitSystem.unboundedDivisibilityImpossible": "∀ (h T G P Z : ℤ) (J : ℝ),\n  h = 1 ∨ h = 2 →\n    T = 1 ∨ T = 2 →\n      1 ≤ G →\n        3 * G + 2 * T - 4 * h * T ≤ P →\n          P ≤ 3 * G + 2 * T →\n            T * P ≤ 6 * h * (2 - T) + 6 * (4 - T) - 2 * T * T →\n              4 * (2 * T - 7) ≤ 3 * Z - T * P + 4 * T * T →\n                3 * Z - T * P + 4 * T * T ≤ h * T →\n                  Z ≠ 0 →\n                    0 ≤ J →\n                      (3 * Z - T * P + 4 * T * T = 0 → J = 4 + ↑h ∨ J = 4 + 2 * ↑h) →\n                        ∀ (K : ℝ),\n                          K ≠ 0 →\n                            ¬∀ (B : ℝ),\n                                ∃ x,\n                                  B < |x| ∧\n                                    ∃ z,\n                                      K * Letac.LimitSystem.obstructionPoly (↑h) (↑T) (↑G) (↑P) (↑Z) J x =\n                                        ↑z * Letac.LimitSystem.divisor (↑G) (↑T) (↑P) (↑Z) x",
+      "Letac.LimitSystem.limitImpossible": "∀ (h T G P Z : ℤ) (J : ℝ),\n  h = 1 ∨ h = 2 →\n    T = 1 ∨ T = 2 →\n      1 ≤ G →\n        3 * G + 2 * T - 4 * h * T ≤ P →\n          P ≤ 3 * G + 2 * T →\n            T * P ≤ 6 * h * (2 - T) + 6 * (4 - T) - 2 * T * T →\n              4 * (2 * T - 7) ≤ 3 * Z - T * P + 4 * T * T →\n                3 * Z - T * P + 4 * T * T ≤ h * T →\n                  Z ≠ 0 →\n                    0 ≤ J →\n                      (3 * Z - T * P + 4 * T * T = 0 → J = 4 + ↑h ∨ J = 4 + 2 * ↑h) →\n                        ¬∃ b,\n                            ∀ (x : ℝ),\n                              Letac.LimitSystem.obstructionPoly (↑h) (↑T) (↑G) (↑P) (↑Z) J x =\n                                b * Letac.LimitSystem.divisor (↑G) (↑T) (↑P) (↑Z) x",
+      "Letac.LimitSystem.exactDivision": "∀ (h T G P Z J : ℝ),\n  ∃ c,\n    ∀ (x : ℝ),\n      Letac.LimitSystem.obstructionPoly h T G P Z J x =\n        (Letac.LimitSystem.remR h T G P Z J).1 + (Letac.LimitSystem.remR h T G P Z J).2 * x +\n          c * Letac.LimitSystem.divisor G T P Z x",
+      "Letac.LimitSystem.remCasts": "∀ (h T G P Z J : ℤ),\n  Letac.LimitSystem.remR ↑h ↑T ↑G ↑P ↑Z ↑J =\n    (↑(Letac.LimitSystem.remPair h T G P Z J).1, ↑(Letac.LimitSystem.remPair h T G P Z J).2)",
+      "Letac.LimitSystem.remAffine": "∀ (h T G P Z J : ℝ),\n  Letac.LimitSystem.remR h T G P Z J =\n    ((Letac.LimitSystem.remR h T G P Z 0).1 +\n        ((Letac.LimitSystem.remR h T G P Z 1).1 - (Letac.LimitSystem.remR h T G P Z 0).1) * J,\n      (Letac.LimitSystem.remR h T G P Z 0).2 +\n        ((Letac.LimitSystem.remR h T G P Z 1).2 - (Letac.LimitSystem.remR h T G P Z 0).2) * J)",
+      "Letac.LimitSystem.discreteRemainder": "∀ (G T P Z u v c : ℝ),\n  (∀ (B : ℝ), ∃ x, B < |x| ∧ ∃ z, u + v * x = (↑z - c) * Letac.LimitSystem.divisor G T P Z x) → u = 0 ∧ v = 0",
+      "Letac.LimitSystem.finiteSweep": "(Letac.LimitSystem.sweep 1 1 && Letac.LimitSystem.sweep 2 1 &&\n      Letac.LimitSystem.sweep 1 2 &&\n    Letac.LimitSystem.sweep 2 2) =\n  true",
+      "Letac.LimitSystem.finiteRange": "∀ (h T G P Z : ℤ),\n  h = 1 ∨ h = 2 →\n    T = 1 ∨ T = 2 →\n      1 ≤ G →\n        3 * G + 2 * T - 4 * h * T ≤ P →\n          P ≤ 3 * G + 2 * T →\n            T * P ≤ 6 * h * (2 - T) + 6 * (4 - T) - 2 * T * T →\n              4 * (2 * T - 7) ≤ 3 * Z - T * P + 4 * T * T →\n                3 * Z - T * P + 4 * T * T ≤ h * T → Letac.LimitSystem.cert h T G P Z = true",
+      "Letac.LimitSystem.affineObstruction": "∀ (a b c d J : ℝ),\n  0 ≤ J → a + (c - a) * J = 0 → b + (d - b) * J = 0 → a * d ≠ b * c ∨ (c - a) * a > 0 ∨ (d - b) * b > 0 → False",
+      "Letac.LimitSystem.normOffset": "∀ (L q h η d N x P G Z T : ℤ),\n  2 * h * N = L * η + h * q * d →\n    x = η - h * q →\n      P = 4 * (L + h * q) + x → G = L + d - x → Z = 4 * h * N - T * x → x ^ 2 + (2 * T - P) * x + 2 * Z = 4 * h * q * G",
+      "Letac.LimitSystem.nextOrder": "∀ (x P G Z T q h d H R Y : ℝ),\n  x ^ 2 + (2 * T - P) * x + 2 * Z = 4 * h * q * G →\n    4 * d = 4 * h * q + 5 * x + 4 * G - P →\n      H = h * q + x →\n        (d - H) ^ 2 - G * d / 4 + T * (d - H) + R + Y = 0 →\n          (3 * G - P + 2 * T) * x + (4 * G - P) ^ 2 - 2 * Z - G * (4 * G - P) + 4 * T * (4 * G - P) + 16 * R + 16 * Y =\n            0",
+      "Letac.LimitSystem.congruence": "∀ (h T x q G P Z D X J b m M : ℤ),\n  x ^ 2 + (2 * T - P) * x + 2 * Z = 4 * h * q * G →\n    D = P - 3 * G - 4 * T →\n      2 * h * X = 4 * h * q + 3 * x + D →\n        8 * h * J = 2 * q * (P - D) + (P - x) * X - 2 * (P - x) * q →\n          X = q * m + (h * q + x) * b →\n            (Z + T * x) * b = 4 * h * (q * M + J) →\n              4 * h * Z * b = 6 * Z + D * (P - 2 * T - x) + 4 * h * q * (4 * h * M + T * (m + h * b) + 2 * T)",
+      "Letac.LimitSystem.recoverM": "∀ (x P G Z T q h D C b m M : ℝ),\n  q ≠ 0 →\n    h ≠ 0 →\n      x ^ 2 + (2 * T - P) * x + 2 * Z = 4 * h * q * G →\n        D = P - 3 * G - 4 * T →\n          4 * h * Z * C = D →\n            b = 2 * h * C * (P - 2 * T - x) + 3 →\n              2 * h * h * q * m + (h * q + x) * b = 4 * h * q + 3 * x + D →\n                16 * h * h * q * M + 4 * h * q * (P - D) + (P - x) * (3 * x + D) = 2 * (Z + T * x) * b →\n                  2 * h * m = 1 + 2 * h * C * (x - P + 2 * T + 4 * G) ∧ h * M = -T - h * T * G * C",
+      "Letac.LimitSystem.scalarOffset": "∀ (L H d T A W W₀ h m m₀ M M₀ c R P Z x N η : ℝ),\n  4 * h * N = Z + T * x →\n    h * η = H →\n      4 * (L + H) = P + 3 * x →\n        h * W = T * R + h * W₀ →\n          m = -η * R + m₀ →\n            M = N * R + M₀ →\n              3 * M = (L - T) * W + T * (c - m) - 4 * η - A * d →\n                (3 * Z - T * P + 4 * T ^ 2) * R = 4 * h * ((L - T) * W₀ + T * (c - m₀) - 4 * η - A * d - 3 * M₀)",
+      "Letac.LimitSystem.bounds": "∀ (h T A g K G P Z Q V F p : ℝ),\n  0 < h →\n    0 < T →\n      g ≤ 0 →\n        0 ≤ Q →\n          h * Q ≤ 1 →\n            0 ≤ V →\n              V ≤ 1 →\n                0 ≤ F →\n                  4 * F ≤ 1 →\n                    0 ≤ p →\n                      p ≤ 1 →\n                        A ≤ 2 →\n                          T ≤ 2 →\n                            K = 2 * A - T →\n                              P = 3 * G + 2 * T - 4 * h ^ 2 * T * Q * V →\n                                3 * Z = T * P + 4 * h * T * F + 4 * h * g * Q - 4 * T ^ 2 →\n                                  Z + T * P = -4 * h * T * F + 8 * h * (A - T) * p + 8 * K + 4 * h * g * Q - 4 * T ^ 2 →\n                                    3 * G + 2 * T - 4 * h * T ≤ P ∧\n                                      P ≤ 3 * G + 2 * T ∧\n                                        4 * g ≤ 3 * Z - T * P + 4 * T ^ 2 ∧\n                                          3 * Z - T * P + 4 * T ^ 2 ≤ h * T ∧\n                                            T * P ≤ 6 * h * (2 - T) + 6 * (4 - T) - 2 * T ^ 2",
+      "Letac.LimitSystem.coefficientLimit": "∀ (h T g Q F Z P J A B e : ℝ),\n  0 < h →\n    0 < Q →\n      h = 2 - e →\n        g = 2 * T + B - 2 * A - 4 →\n          Q * J = (2 * T + B - e * A) * Q + T * F →\n            3 * Z = T * P + 4 * h * T * F + 4 * h * g * Q - 4 * T ^ 2 → 3 * Z - T * P + 4 * T * T = 0 → J = 4 + h * A"
+    },
+    "map_sha256": "36eaf1d9d94b26f631af54e7dfd82eeb0aea2089cb2638d4d129dae78c7c4f00",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 29,
+      "edges": 70,
+      "external_refs": 549,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 128,
+      "build_s": 19
+    },
+    "external": {
+      "Mathlib.Algebra": 150,
+      "Mathlib.Tactic": 142,
+      "Init.Prelude": 72,
+      "Mathlib.Data": 62,
+      "Init.Data": 42,
+      "Init.Omega": 36,
+      "Mathlib.Order": 24,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 2,
+      "Batteries.Logic": 1,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1798289973839,
+  "done_at": 1798290156097,
+  "title": "Excluding the small-primary limit in a quartic case of Letac’s three-against-four dice problem",
+  "about": "Version 2. Unbounded divisibility is impossible for the explicit polynomials under (8), nonzero Z and the J restrictions. Includes polynomial division, integer sweep and selected algebra. Prior results, limit reductions and derivation of the divisibility condition from dice are outside Lean.",
+  "progress": "{\"files\":3791,\"at\":1798290125301,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

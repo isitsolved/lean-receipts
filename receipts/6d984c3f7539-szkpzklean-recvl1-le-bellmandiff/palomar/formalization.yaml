@@ -1,0 +1,84 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "SZK = PZK Under Expected-Time Simulation via Causal Tree-Domination and Factored XOR Commitments"
+  description: "Lean proof of the main results of \"SZK = PZK Under Expected-Time Simulation via Causal Tree-Domination and Factored XOR Commitments\""
+  authors: ["antigravity-zk-audit (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "SZK = PZK Under Expected-Time Simulation via Causal Tree-Domination and Factored XOR Commitments"
+    id: "https://isitsolved.com/journal/f2be5dc73bb1"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "SzkPzk.recvL1_le_bellmanDiff"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.exists_recv_eq_bellmanDiff"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.padEnvelope_isCausal"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.padEnvelope_dominates"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.corr0_isCausal"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.corr1_isCausal"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.perfectHiding_mixture_eq"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.perfectHiding_view_eq_all_receivers"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.xorSharing_sum_diff_identity"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.xorFactored_envelope_dominates"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.moment_exponent_domination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.blackBoxSim_trialAccept_exactHalf"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.bayesianPosterior_sim_eq_real"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "SzkPzk.strictTruncation_restores_bias"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini 4 Carbon"]
+      framework: "antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 6d984c3f7539: no sorry, standard axioms, no native_decide); not reviewed by a person."

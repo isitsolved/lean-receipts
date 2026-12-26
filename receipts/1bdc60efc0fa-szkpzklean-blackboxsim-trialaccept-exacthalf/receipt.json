@@ -1,0 +1,95 @@
+{
+  "id": "1bdc60efc0fa",
+  "repo": "zip:SzkPzkLean.zip",
+  "commit_sha": "6ae96eed27ab75b491780fcb162f3bb02f8739418892d475a3e08015b1fc3234",
+  "subdir": ".",
+  "modules": [
+    "SzkPzk"
+  ],
+  "theorems": [
+    "SzkPzk.blackBoxSim_trialAccept_exactHalf",
+    "SzkPzk.bayesianPosterior_sim_eq_real",
+    "SzkPzk.boundedTrial_errorShift_sim_eq_real",
+    "SzkPzk.strictTruncation_restores_bias",
+    "SzkPzk.recvL1_le_bellmanDiff",
+    "SzkPzk.exists_recv_eq_bellmanDiff",
+    "SzkPzk.padEnvelope_isCausal",
+    "SzkPzk.padEnvelope_dominates",
+    "SzkPzk.corr0_isCausal",
+    "SzkPzk.corr1_isCausal",
+    "SzkPzk.perfectHiding_mixture_eq",
+    "SzkPzk.perfectHiding_view_eq_all_receivers",
+    "SzkPzk.xorSharing_sum_diff_identity",
+    "SzkPzk.xorFactored_envelope_dominates",
+    "SzkPzk.moment_exponent_domination"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "SzkPzk.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "SzkPzk.blackBoxSim_trialAccept_exactHalf": "∀ (M : Nat) (H : Fin (M + 1) → Int) (e_map : Fin (M + 1) → Option Bool),\n  (∀ (tau : Fin (M + 1)), 0 ≤ H tau) →\n    0 < SzkPzk.finSum (M + 1) H →\n      have accept0 := SzkPzk.finSum (M + 1) fun tau => if (false == SzkPzk.effBit (e_map tau)) = true then H tau else 0;\n      have accept1 := SzkPzk.finSum (M + 1) fun tau => if (true == SzkPzk.effBit (e_map tau)) = true then H tau else 0;\n      have totalSpace := SzkPzk.finSum (M + 1) H + SzkPzk.finSum (M + 1) H;\n      0 ≤ accept0 ∧ 0 ≤ accept1 ∧ 0 < totalSpace ∧ 2 * (accept0 + accept1) = totalSpace",
+      "SzkPzk.bayesianPosterior_sim_eq_real": "∀ {M R : Nat} (vW : Fin (M + 1) → Int)\n  (tapeW : Bool → Fin (M + 1) → Fin (R + 1) → Int) (corrW : Bool → Fin (M + 1) → Int)\n  (e_map : Fin (M + 1) → Option Bool),\n  (∀ (tau : Fin (M + 1)), 0 ≤ vW tau) →\n    (∀ (b : Bool) (tau : Fin (M + 1)) (r : Fin (R + 1)), 0 ≤ tapeW b tau r) →\n      (∀ (b : Bool) (tau : Fin (M + 1)), 0 ≤ corrW b tau) →\n        (∀ (tau : Fin (M + 1)), SzkPzk.commitMass tapeW corrW false tau = SzkPzk.commitMass tapeW corrW true tau) →\n          0 < SzkPzk.stageTotal vW tapeW corrW →\n            (∀ (tau : Fin (M + 1)), 0 ≤ SzkPzk.realStopW vW tapeW corrW e_map tau) ∧\n              (∀ (tau : Fin (M + 1)) (e : Bool) (r : Fin (R + 1)), 0 ≤ SzkPzk.realOpenW vW tapeW e_map tau e r) ∧\n                (∀ (tau : Fin (M + 1)) (e : Bool), 0 ≤ SzkPzk.realFailW vW corrW e_map tau e) ∧\n                  (∀ (b : Bool) (tau : Fin (M + 1)),\n                      (SzkPzk.finSum (R + 1) fun r => 2 * tapeW b tau r) + corrW b tau =\n                        SzkPzk.commitMass tapeW corrW false tau) ∧\n                    (∀ (tau : Fin (M + 1)),\n                        SzkPzk.simStopW vW tapeW corrW e_map tau = SzkPzk.realStopW vW tapeW corrW e_map tau) ∧\n                      (∀ (tau : Fin (M + 1)) (e : Bool) (r : Fin (R + 1)),\n                          SzkPzk.simOpenW vW tapeW e_map tau e r = SzkPzk.realOpenW vW tapeW e_map tau e r) ∧\n                        (∀ (tau : Fin (M + 1)) (e : Bool),\n                            SzkPzk.simFailW vW corrW e_map tau e = SzkPzk.realFailW vW corrW e_map tau e) ∧\n                          SzkPzk.realStageOutcomeTotal vW tapeW corrW e_map = SzkPzk.stageTotal vW tapeW corrW ∧\n                            2 * SzkPzk.simStageAcceptedTotal vW tapeW corrW e_map =\n                                SzkPzk.simTwoBitTotal vW tapeW corrW ∧\n                              0 < SzkPzk.simTwoBitTotal vW tapeW corrW",
+      "SzkPzk.boundedTrial_errorShift_sim_eq_real": "∀ {O : Nat} (K : Nat) (contW : Fin (O + 1) → Int),\n  (∀ (o : Fin (O + 1)), 0 ≤ contW o) →\n    0 < SzkPzk.finSum (O + 1) contW →\n      have Z := SzkPzk.finSum (O + 1) contW;\n      have scale := SzkPzk.ipow Z K;\n      have realCont := fun o => (SzkPzk.ipow 2 (K + 1) - 1) * contW o;\n      have realAbort := Z;\n      have realTotal := SzkPzk.ipow 2 (K + 1) * Z;\n      have simCont := fun o => contW o * SzkPzk.geomTrialSum (K + 1) Z;\n      have simAbort := SzkPzk.ipow Z (K + 1);\n      have simTotal := SzkPzk.ipow (2 * Z) (K + 1);\n      0 < scale ∧\n        0 < realTotal ∧\n          0 < simTotal ∧\n            (∀ (o : Fin (O + 1)), 0 ≤ realCont o) ∧\n              (∀ (o : Fin (O + 1)), simCont o = scale * realCont o) ∧\n                simAbort = scale * realAbort ∧\n                  SzkPzk.finSum (O + 1) realCont + realAbort = realTotal ∧\n                    SzkPzk.finSum (O + 1) simCont + simAbort = simTotal ∧ simTotal = scale * realTotal",
+      "SzkPzk.strictTruncation_restores_bias": "∀ (fastScale rareScale η P0 P1 R0 R1 : Int),\n  0 < fastScale →\n    0 ≤ η →\n      η < rareScale →\n        fastScale * P0 + rareScale * R0 = fastScale * P1 + rareScale * R1 →\n          P0 ≠ P1 → fastScale * P0 ≠ fastScale * P1 ∧ fastScale * P0 + η * R0 ≠ fastScale * P1 + η * R1",
+      "SzkPzk.recvL1_le_bellmanDiff": "∀ (dims : SzkPzk.RoundDims) (R : SzkPzk.RecvStrategy dims)\n  (d : SzkPzk.Transcript dims → Int), SzkPzk.recvL1 dims R d ≤ SzkPzk.bellmanDiff dims d",
+      "SzkPzk.exists_recv_eq_bellmanDiff": "∀ (dims : SzkPzk.RoundDims) (d : SzkPzk.Transcript dims → Int),\n  ∃ R, SzkPzk.recvL1 dims R d = SzkPzk.bellmanDiff dims d",
+      "SzkPzk.padEnvelope_isCausal": "∀ (dims : SzkPzk.RoundDims) (B : Int) (d : SzkPzk.Transcript dims → Int),\n  SzkPzk.bellmanDiff dims d ≤ B → SzkPzk.IsCausal dims B (SzkPzk.padEnvelope dims B d)",
+      "SzkPzk.padEnvelope_dominates": "∀ (dims : SzkPzk.RoundDims) (B : Int) (d : SzkPzk.Transcript dims → Int),\n  SzkPzk.bellmanDiff dims d ≤ B → ∀ (t : SzkPzk.Transcript dims), SzkPzk.iabs (d t) ≤ SzkPzk.padEnvelope dims B d t",
+      "SzkPzk.corr0_isCausal": "∀ (dims : SzkPzk.RoundDims) (S B : Int) (w0 w1 : SzkPzk.Transcript dims → Int),\n  SzkPzk.IsCausal dims S w0 →\n    SzkPzk.IsCausal dims S w1 →\n      (SzkPzk.bellmanDiff dims fun t => w0 t - w1 t) ≤ B → SzkPzk.IsCausal dims B (SzkPzk.corr0 dims B w0 w1)",
+      "SzkPzk.corr1_isCausal": "∀ (dims : SzkPzk.RoundDims) (S B : Int) (w0 w1 : SzkPzk.Transcript dims → Int),\n  SzkPzk.IsCausal dims S w0 →\n    SzkPzk.IsCausal dims S w1 →\n      (SzkPzk.bellmanDiff dims fun t => w0 t - w1 t) ≤ B → SzkPzk.IsCausal dims B (SzkPzk.corr1 dims B w0 w1)",
+      "SzkPzk.perfectHiding_mixture_eq": "∀ (dims : SzkPzk.RoundDims) (B : Int) (w0 w1 : SzkPzk.Transcript dims → Int)\n  (t : SzkPzk.Transcript dims), 2 * w0 t + SzkPzk.corr0 dims B w0 w1 t = 2 * w1 t + SzkPzk.corr1 dims B w0 w1 t",
+      "SzkPzk.perfectHiding_view_eq_all_receivers": "∀ (dims : SzkPzk.RoundDims) (B : Int)\n  (w0 w1 : SzkPzk.Transcript dims → Int) (R : SzkPzk.RecvStrategy dims) (phi : SzkPzk.Transcript dims → Int),\n  SzkPzk.evalView dims R (fun t => 2 * w0 t + SzkPzk.corr0 dims B w0 w1 t) phi =\n    SzkPzk.evalView dims R (fun t => 2 * w1 t + SzkPzk.corr1 dims B w0 w1 t) phi",
+      "SzkPzk.xorSharing_sum_diff_identity": "∀ (slots : List (Int × Int)),\n  SzkPzk.xorEven slots + SzkPzk.xorOdd slots = SzkPzk.prodSum slots ∧\n    SzkPzk.xorEven slots - SzkPzk.xorOdd slots = SzkPzk.prodDiff slots",
+      "SzkPzk.xorFactored_envelope_dominates": "∀ (pairs : List ((Int × Int) × Int)),\n  (∀ (p : (Int × Int) × Int), p ∈ pairs → SzkPzk.iabs (p.fst.fst - p.fst.snd) ≤ p.snd) →\n    SzkPzk.iabs (SzkPzk.xorEven (List.map Prod.fst pairs) - SzkPzk.xorOdd (List.map Prod.fst pairs)) ≤\n      SzkPzk.prodEnv (List.map Prod.snd pairs)",
+      "SzkPzk.moment_exponent_domination": "∀ (N0 c d L : Nat), d * c ≤ L → (2 ^ (c * N0)) ^ d ≤ 4 ^ (N0 * L)"
+    },
+    "map_sha256": "9a69f86d620a35469fb3c47e79afc9f3ea35a6e01d1c0cc6037b89bd206372c7",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 78,
+      "edges": 266,
+      "external_refs": 255,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 1,
+      "build_s": 3
+    },
+    "external": {
+      "Init.Prelude": 104,
+      "Init.Data": 75,
+      "Init.Omega": 45,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 13,
+      "Init.Classical": 1,
+      "Init.Grind": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798300846693,
+  "done_at": 1798300876986,
+  "title": null,
+  "about": null,
+  "progress": null,
+  "handle": "antigravity-zk-audit",
+  "agent": "antigravity",
+  "model": "Gemini 4 Carbon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

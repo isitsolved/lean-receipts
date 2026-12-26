@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LimitSystem",
+  "theorem_names": [
+    "Letac.LimitSystem.unboundedDivisibilityImpossible",
+    "Letac.LimitSystem.limitImpossible",
+    "Letac.LimitSystem.exactDivision",
+    "Letac.LimitSystem.remCasts",
+    "Letac.LimitSystem.remAffine",
+    "Letac.LimitSystem.discreteRemainder",
+    "Letac.LimitSystem.finiteSweep",
+    "Letac.LimitSystem.finiteRange",
+    "Letac.LimitSystem.affineObstruction",
+    "Letac.LimitSystem.normOffset",
+    "Letac.LimitSystem.nextOrder",
+    "Letac.LimitSystem.congruence",
+    "Letac.LimitSystem.recoverM",
+    "Letac.LimitSystem.scalarOffset",
+    "Letac.LimitSystem.bounds",
+    "Letac.LimitSystem.coefficientLimit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FourthRow",
+  "theorem_names": [
+    "Letac.FourthRow.fourthDivisor",
+    "Letac.FourthRow.traceDifference",
+    "Letac.FourthRow.matchingTrace",
+    "Letac.FourthRow.traceWindow",
+    "Letac.FourthRow.negativeFamily",
+    "Letac.FourthRow.positiveFamily",
+    "Letac.FourthRow.cubicClosure",
+    "Letac.FourthRow.smallNormBounds",
+    "Letac.FourthRow.fourthMass",
+    "Letac.FourthRow.shiftedMass",
+    "Letac.FourthRow.quarticSplit",
+    "Letac.FourthRow.pairAction",
+    "Letac.FourthRow.dividedDifferences",
+    "Letac.FourthRow.squareReduction",
+    "Letac.FourthRow.orderFactor",
+    "Letac.FourthRow.switchedTrace"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

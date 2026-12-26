@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LinearBound",
+  "theorem_names": [
+    "Letac.LinearBound.traceDifference",
+    "Letac.LinearBound.firstTrace",
+    "Letac.LinearBound.secondProjection",
+    "Letac.LinearBound.largeRatio",
+    "Letac.LinearBound.secondPositive",
+    "Letac.LinearBound.impossibleFirst",
+    "Letac.LinearBound.boundedSmallS",
+    "Letac.LinearBound.positiveSmallS",
+    "Letac.LinearBound.smallSContradiction",
+    "Letac.LinearBound.boundedSmallR",
+    "Letac.LinearBound.exceptional",
+    "Letac.LinearBound.exceptionalFactor",
+    "Letac.LinearBound.largeSecond",
+    "Letac.LinearBound.fixedReduction",
+    "Letac.LinearBound.fixedOther",
+    "Letac.LinearBound.traceLimit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

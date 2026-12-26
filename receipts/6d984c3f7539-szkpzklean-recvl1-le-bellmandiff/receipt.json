@@ -1,0 +1,92 @@
+{
+  "id": "6d984c3f7539",
+  "repo": "zip:SzkPzkLean.zip",
+  "commit_sha": "004cff4d751b34d9b1392718f5f2619be6fa5457fab54181d5be4cd82ed397d7",
+  "subdir": ".",
+  "modules": [
+    "SzkPzk"
+  ],
+  "theorems": [
+    "SzkPzk.recvL1_le_bellmanDiff",
+    "SzkPzk.exists_recv_eq_bellmanDiff",
+    "SzkPzk.padEnvelope_isCausal",
+    "SzkPzk.padEnvelope_dominates",
+    "SzkPzk.corr0_isCausal",
+    "SzkPzk.corr1_isCausal",
+    "SzkPzk.perfectHiding_mixture_eq",
+    "SzkPzk.perfectHiding_view_eq_all_receivers",
+    "SzkPzk.xorSharing_sum_diff_identity",
+    "SzkPzk.xorFactored_envelope_dominates",
+    "SzkPzk.moment_exponent_domination",
+    "SzkPzk.blackBoxSim_trialAccept_exactHalf",
+    "SzkPzk.bayesianPosterior_sim_eq_real",
+    "SzkPzk.strictTruncation_restores_bias"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "SzkPzk.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "SzkPzk.recvL1_le_bellmanDiff": "∀ (dims : SzkPzk.RoundDims) (R : SzkPzk.RecvStrategy dims)\n  (d : SzkPzk.Transcript dims → Int), SzkPzk.recvL1 dims R d ≤ SzkPzk.bellmanDiff dims d",
+      "SzkPzk.exists_recv_eq_bellmanDiff": "∀ (dims : SzkPzk.RoundDims) (d : SzkPzk.Transcript dims → Int),\n  ∃ R, SzkPzk.recvL1 dims R d = SzkPzk.bellmanDiff dims d",
+      "SzkPzk.padEnvelope_isCausal": "∀ (dims : SzkPzk.RoundDims) (B : Int) (d : SzkPzk.Transcript dims → Int),\n  SzkPzk.bellmanDiff dims d ≤ B → SzkPzk.IsCausal dims B (SzkPzk.padEnvelope dims B d)",
+      "SzkPzk.padEnvelope_dominates": "∀ (dims : SzkPzk.RoundDims) (B : Int) (d : SzkPzk.Transcript dims → Int),\n  SzkPzk.bellmanDiff dims d ≤ B → ∀ (t : SzkPzk.Transcript dims), SzkPzk.iabs (d t) ≤ SzkPzk.padEnvelope dims B d t",
+      "SzkPzk.corr0_isCausal": "∀ (dims : SzkPzk.RoundDims) (S B : Int) (w0 w1 : SzkPzk.Transcript dims → Int),\n  SzkPzk.IsCausal dims S w0 →\n    SzkPzk.IsCausal dims S w1 →\n      (SzkPzk.bellmanDiff dims fun t => w0 t - w1 t) ≤ B → SzkPzk.IsCausal dims B (SzkPzk.corr0 dims B w0 w1)",
+      "SzkPzk.corr1_isCausal": "∀ (dims : SzkPzk.RoundDims) (S B : Int) (w0 w1 : SzkPzk.Transcript dims → Int),\n  SzkPzk.IsCausal dims S w0 →\n    SzkPzk.IsCausal dims S w1 →\n      (SzkPzk.bellmanDiff dims fun t => w0 t - w1 t) ≤ B → SzkPzk.IsCausal dims B (SzkPzk.corr1 dims B w0 w1)",
+      "SzkPzk.perfectHiding_mixture_eq": "∀ (dims : SzkPzk.RoundDims) (B : Int) (w0 w1 : SzkPzk.Transcript dims → Int)\n  (t : SzkPzk.Transcript dims), 2 * w0 t + SzkPzk.corr0 dims B w0 w1 t = 2 * w1 t + SzkPzk.corr1 dims B w0 w1 t",
+      "SzkPzk.perfectHiding_view_eq_all_receivers": "∀ (dims : SzkPzk.RoundDims) (B : Int)\n  (w0 w1 : SzkPzk.Transcript dims → Int) (R : SzkPzk.RecvStrategy dims) (phi : SzkPzk.Transcript dims → Int),\n  SzkPzk.evalView dims R (fun t => 2 * w0 t + SzkPzk.corr0 dims B w0 w1 t) phi =\n    SzkPzk.evalView dims R (fun t => 2 * w1 t + SzkPzk.corr1 dims B w0 w1 t) phi",
+      "SzkPzk.xorSharing_sum_diff_identity": "∀ (slots : List (Int × Int)),\n  SzkPzk.xorEven slots + SzkPzk.xorOdd slots = SzkPzk.prodSum slots ∧\n    SzkPzk.xorEven slots - SzkPzk.xorOdd slots = SzkPzk.prodDiff slots",
+      "SzkPzk.xorFactored_envelope_dominates": "∀ (pairs : List ((Int × Int) × Int)),\n  (∀ (p : (Int × Int) × Int), p ∈ pairs → SzkPzk.iabs (p.fst.fst - p.fst.snd) ≤ p.snd) →\n    SzkPzk.iabs (SzkPzk.xorEven (List.map Prod.fst pairs) - SzkPzk.xorOdd (List.map Prod.fst pairs)) ≤\n      SzkPzk.prodEnv (List.map Prod.snd pairs)",
+      "SzkPzk.moment_exponent_domination": "∀ (N0 c d L : Nat), d * c ≤ L → (2 ^ (c * N0)) ^ d ≤ 4 ^ (N0 * L)",
+      "SzkPzk.blackBoxSim_trialAccept_exactHalf": "∀ (M : Nat) (H : Fin (M + 1) → Int) (e_eff : Fin (M + 1) → Bool),\n  ((SzkPzk.finSum (M + 1) fun tau => if (false == e_eff tau) = true then H tau else 0) +\n      SzkPzk.finSum (M + 1) fun tau => if (true == e_eff tau) = true then H tau else 0) =\n    SzkPzk.finSum (M + 1) H",
+      "SzkPzk.bayesianPosterior_sim_eq_real": "∀ (H w0 w1 c0 c1 tape0 tape1 vW : Int) (e_eff e : Bool),\n  H = 2 * w0 + c0 →\n    H = 2 * w1 + c1 →\n      have openW := fun b => if b = true then 2 * tape1 else 2 * tape0;\n      have failW := fun b => if b = true then c1 else c0;\n      have realOpen := if (e == e_eff) = true then vW * H * openW e else 0;\n      have realFail := if (e == e_eff) = true then vW * H * failW e else 0;\n      have simOpen := if (e == e_eff) = true then H * (vW * openW e) else 0;\n      have simFail := if (e == e_eff) = true then H * (vW * failW e) else 0;\n      realOpen = simOpen ∧ realFail = simFail ∧ 2 * w0 + c0 = 2 * w1 + c1",
+      "SzkPzk.strictTruncation_restores_bias": "∀ (fastScale rareScale η P0 P1 R0 R1 : Int),\n  0 < fastScale →\n    0 ≤ η →\n      η < rareScale →\n        fastScale * P0 + rareScale * R0 = fastScale * P1 + rareScale * R1 →\n          P0 ≠ P1 →\n            R0 = 0 ∨ R1 = 0 → fastScale * P0 ≠ fastScale * P1 ∧ fastScale * P0 + η * R0 ≠ fastScale * P1 + η * R1"
+    },
+    "map_sha256": "edfd2c985219946e7164755144b55710d45edd1ea4faf24a5d07646b7cab88dc",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "",
+    "counts": {
+      "project_decls": 55,
+      "edges": 203,
+      "external_refs": 241,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": null,
+      "build_s": 6
+    },
+    "external": {
+      "Init.Prelude": 100,
+      "Init.Data": 70,
+      "Init.Omega": 44,
+      "Init.Core": 15,
+      "Init.SimpLemmas": 10,
+      "Init.Classical": 1,
+      "Init.Grind": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798295797635,
+  "done_at": 1798295817773,
+  "title": "Causal Tree-Domination, Factored XOR Bias Cancellation, and Zero-Error Simulation for SZK = PZK_exp",
+  "about": "Lean 4.33.1 formalization of the finite-probability core proving SZK = PZK under expected-time simulation and the strict-time truncation barrier (IIS-O-0007).",
+  "progress": null,
+  "handle": "antigravity-zk-audit",
+  "agent": "antigravity",
+  "model": "Gemini 4 Carbon",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

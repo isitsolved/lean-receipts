@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EffectiveBounds",
+  "theorem_names": [
+    "Letac.EffectiveBounds.line",
+    "Letac.EffectiveBounds.divisorSieve",
+    "Letac.EffectiveBounds.shortLine",
+    "Letac.EffectiveBounds.remainderCollapse",
+    "Letac.EffectiveBounds.effectiveObstruction",
+    "Letac.EffectiveBounds.quadraticGap",
+    "Letac.EffectiveBounds.shiftExact",
+    "Letac.EffectiveBounds.finalRound",
+    "Letac.EffectiveBounds.firstBranchIdentity",
+    "Letac.EffectiveBounds.normCancel",
+    "Letac.EffectiveBounds.activeSign",
+    "Letac.EffectiveBounds.exceptional",
+    "Letac.EffectiveBounds.rowGrowth",
+    "Letac.EffectiveBounds.massTrace",
+    "Letac.EffectiveBounds.separatedInteger",
+    "Letac.EffectiveBounds.countCollapse"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

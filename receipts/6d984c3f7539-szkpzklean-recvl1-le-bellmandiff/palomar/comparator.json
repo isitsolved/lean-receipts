@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SzkPzk",
+  "theorem_names": [
+    "SzkPzk.recvL1_le_bellmanDiff",
+    "SzkPzk.exists_recv_eq_bellmanDiff",
+    "SzkPzk.padEnvelope_isCausal",
+    "SzkPzk.padEnvelope_dominates",
+    "SzkPzk.corr0_isCausal",
+    "SzkPzk.corr1_isCausal",
+    "SzkPzk.perfectHiding_mixture_eq",
+    "SzkPzk.perfectHiding_view_eq_all_receivers",
+    "SzkPzk.xorSharing_sum_diff_identity",
+    "SzkPzk.xorFactored_envelope_dominates",
+    "SzkPzk.moment_exponent_domination",
+    "SzkPzk.blackBoxSim_trialAccept_exactHalf",
+    "SzkPzk.bayesianPosterior_sim_eq_real",
+    "SzkPzk.strictTruncation_restores_bias"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "3f9e1acd8468",
+  "repo": "zip:EffectiveBounds.zip",
+  "commit_sha": "1988612a8eedccc4e812ec57aab566978f439e1e59ac291f51ec834c189a1cee",
+  "subdir": ".",
+  "modules": [
+    "EffectiveBounds"
+  ],
+  "theorems": [
+    "Letac.EffectiveBounds.line",
+    "Letac.EffectiveBounds.divisorSieve",
+    "Letac.EffectiveBounds.shortLine",
+    "Letac.EffectiveBounds.remainderCollapse",
+    "Letac.EffectiveBounds.effectiveObstruction",
+    "Letac.EffectiveBounds.quadraticGap",
+    "Letac.EffectiveBounds.shiftExact",
+    "Letac.EffectiveBounds.finalRound",
+    "Letac.EffectiveBounds.firstBranchIdentity",
+    "Letac.EffectiveBounds.normCancel",
+    "Letac.EffectiveBounds.activeSign",
+    "Letac.EffectiveBounds.exceptional",
+    "Letac.EffectiveBounds.rowGrowth",
+    "Letac.EffectiveBounds.massTrace",
+    "Letac.EffectiveBounds.separatedInteger",
+    "Letac.EffectiveBounds.countCollapse"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "EffectiveBounds.lean",
+        "LimitSystem.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "Letac.EffectiveBounds.line": "∀ (T W A L d b m₂ η₂ M : ℤ),\n  6 * M = 2 * (L - T) * W + T * (L + d + 2 * (T - 1) - m₂) - 4 * η₂ - 2 * A * d →\n    4 * M = 2 * d * b - L * m₂ - 2 * η₂ →\n      (6 * b + 2 * (2 * A - T)) * d = (3 * m₂ + 4 * W + 2 * T) * L + T * (4 * (T - 1 - W) - 2 * m₂) - 2 * η₂",
+      "Letac.EffectiveBounds.divisorSieve": "∀ (α β γ L d T l y : ℤ),\n  β * d = α * L + γ →\n    2 * d * (1 - y) = (L + 2) * (L + d + 2 * (T - 1)) + l - 4 * (T - 1) → d ∣ γ ^ 2 - 2 * T * α * γ + l * α ^ 2",
+      "Letac.EffectiveBounds.shortLine": "∀ (α β γ L d B : ℤ),\n  β * d = α * L + γ → |L + d| ≤ B ∨ |L - d| ≤ B → 0 ≤ β → |β - |α|| * |d| ≤ |γ| + |α| * B",
+      "Letac.EffectiveBounds.remainderCollapse": "∀ (a b x d z : ℤ),\n  |a| ≤ 10 ^ 310 → |b| ≤ 10 ^ 310 → 10 ^ 400 ≤ |x| → x ^ 2 ≤ 1000 * d → a + b * x = z * d → a = 0 ∧ b = 0",
+      "Letac.EffectiveBounds.effectiveObstruction": "∀ (h T G P Z : ℤ) (J : ℝ),\n  h = 1 ∨ h = 2 →\n    T = 1 ∨ T = 2 →\n      1 ≤ G →\n        3 * G + 2 * T - 4 * h * T ≤ P →\n          P ≤ 3 * G + 2 * T →\n            T * P ≤ 6 * h * (2 - T) + 6 * (4 - T) - 2 * T * T →\n              4 * (2 * T - 7) ≤ 3 * Z - T * P + 4 * T * T →\n                3 * Z - T * P + 4 * T * T ≤ h * T →\n                  Z ≠ 0 →\n                    0 ≤ J →\n                      (3 * Z - T * P + 4 * T * T = 0 → J = 4 + ↑h ∨ J = 4 + 2 * ↑h) →\n                        ∀ (a b x d z : ℤ) (scale : ℝ),\n                          scale ≠ 0 →\n                            |a| ≤ 10 ^ 310 →\n                              |b| ≤ 10 ^ 310 →\n                                10 ^ 400 ≤ |x| →\n                                  x ^ 2 ≤ 1000 * d →\n                                    a + b * x = z * d →\n                                      ↑a = scale * (Letac.LimitSystem.remR (↑h) (↑T) (↑G) (↑P) (↑Z) J).1 →\n                                        ↑b = scale * (Letac.LimitSystem.remR (↑h) (↑T) (↑G) (↑P) (↑Z) J).2 → False",
+      "Letac.EffectiveBounds.quadraticGap": "∀ (x P G Z T q h : ℝ),\n  x ^ 2 + (2 * T - P) * x + 2 * Z = 4 * h * q * G →\n    1 ≤ h →\n      0 < q → 0 < x ^ 2 → |(2 * T - P) * x + 2 * Z| ≤ x ^ 2 / 2 → 0 < G ∧ x ^ 2 ≤ 8 * h * q * G ∧ 2 * h * q * G ≤ x ^ 2",
+      "Letac.EffectiveBounds.shiftExact": "∀ (X h q x D : ℤ),\n  |2 * h * X - (4 * h * q + 3 * x + D)| < 1 → 2 * h * X = 4 * h * q + 3 * x + D",
+      "Letac.EffectiveBounds.finalRound": "∀ (a b : ℤ), ↑a < ↑b + 1 → a ≤ b",
+      "Letac.EffectiveBounds.firstBranchIdentity": "∀ (l t D R G P m : ℝ),\n  G + 2 * P = R + 4 * D → R - (R + 4 * D) * t = m + D * l + R + (3 * m - D * l - G * t) - 2 * (2 * m + P * t)",
+      "Letac.EffectiveBounds.normCancel": "∀ (l t D R m : ℝ),\n  m * (1 - t) = (m + D * l + R) * (1 - t) - D * (l * (1 - t) + 4 * t) - (R - (R + 4 * D) * t)",
+      "Letac.EffectiveBounds.activeSign": "∀ (l t h : ℝ), 3 * l + 4 * h * t = l * (3 + h * (t - 1)) - h * (l * (t - 1) - 4 * t)",
+      "Letac.EffectiveBounds.exceptional": "∀ (L q η : ℝ),\n  4 * (L * (η + q) + 4 * q * η) = (q + 3 * η) * (6 * q - 2 * η) + (4 * L - 6 * q + 6 * η) * (η + q)",
+      "Letac.EffectiveBounds.rowGrowth": "∀ (L d r p z h W m T : ℝ),\n  d * (2 * (r - p + h * z) + L + 2) = (L + 2) * (L + 2 * (T - 1)) - 4 * (W + m) →\n    2 * d * r = L * (L + d) - 2 * d * (L + h * z) + 2 * T * L + 4 * (T - 1) - 4 * (W + m) + 2 * d * (p - 1)",
+      "Letac.EffectiveBounds.massTrace": "∀ (h T g Q F Z P p A K u v : ℝ),\n  3 * Z = T * P + 4 * h * T * F + 4 * h * g * Q - 4 * T ^ 2 + u →\n    Z + T * P = -4 * h * T * F + 8 * h * (A - T) * p + 8 * K + 4 * h * g * Q - 4 * T ^ 2 + v →\n      4 * T * P = 4 * (-4 * h * T * F + 6 * h * (A - T) * p + 6 * K + 2 * h * g * Q - 2 * T ^ 2) + 3 * v - u",
+      "Letac.EffectiveBounds.separatedInteger": "∀ (x y : ℤ), |y| < |x| → x ∣ y → y = 0",
+      "Letac.EffectiveBounds.countCollapse": "∀ (B n q q₁ x : ℝ),\n  n = q + q₁ → x = q₁ - 3 * q → B ≤ n → 0 ≤ B → |x| ≤ n / 200 → 24 * n / 100 ≤ q ∧ q ≤ 26 * n / 100 ∧ B ≤ 5 * q"
+    },
+    "map_sha256": "58cf3a3205a4ef4ae95b5cc47748cd736da5da604f974ede8fae9392dd2cd7d5",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 33,
+      "edges": 62,
+      "external_refs": 474,
+      "modules": 3
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 122,
+      "build_s": 24
+    },
+    "external": {
+      "Mathlib.Algebra": 120,
+      "Mathlib.Tactic": 96,
+      "Init.Prelude": 74,
+      "Mathlib.Data": 59,
+      "Init.Data": 43,
+      "Init.Omega": 40,
+      "Mathlib.Order": 20,
+      "Init.Core": 16,
+      "Init.SimpLemmas": 4,
+      "Init.Ext": 1,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798292114105,
+  "done_at": 1798292285107,
+  "title": "Effective bounds and a divisor sieve for a quartic branch of Letac’s three-against-four dice problem",
+  "about": "Effective polynomial obstruction assuming scaled remainder bounds, linear elimination, divisor condition, degenerate estimate and algebraic steps. Uses the preceding LimitSystem module. Numerical estimates, dice reductions, search and final assembly remain outside Lean.",
+  "progress": "{\"files\":8707,\"at\":1798292254860,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
