@@ -1,0 +1,75 @@
+{
+  "id": "3145bac605af",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/weird-numbers",
+  "modules": [
+    "Iannucci"
+  ],
+  "theorems": [
+    "Iannucci.quotient_sq",
+    "Iannucci.strong",
+    "Iannucci.conjecture_six"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 5,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Iannucci.quotient_sq": "∀ {p q M d a : ℤ} {J : ℕ},\n  2 ≤ d →\n    p = M + d →\n      d < M →\n        p < q →\n          a + p * q = M * (1 + p + q) →\n            ↑J * q ≤ a →\n              a < (↑J + 1) * q → (∀ i ≤ J, ∃ u v, a = ↑i * q + u * p + M + v ∧ 0 < v ∧ v < d) → (↑J + 1) ^ 2 < d",
+      "Iannucci.strong": "∀ {k p q : ℕ},\n  1 ≤ k →\n    Nat.Prime p →\n      Nat.Prime q →\n        2 < p →\n          p < q →\n            (2 ^ k * p * q).Weird →\n              have M := 2 ^ (k + 1) - 1;\n              have a := Iannucci.excess (2 ^ k * p * q);\n              M < a ∧ 3 * a < M * (M + 3)",
+      "Iannucci.conjecture_six": "∀ {k p q : ℕ},\n  1 ≤ k →\n    Nat.Prime p →\n      Nat.Prime q →\n        2 < p →\n          p < q →\n            (2 ^ k * p * q).Weird →\n              have M := 2 ^ (k + 1) - 1;\n              have a := Iannucci.excess (2 ^ k * p * q);\n              M < a ∧ 3 * a < (M + 1) * (M + 2)"
+    },
+    "map_sha256": "099bdaaa77a395d5b506713027b645674cb5f288de13c99e8d88bcf68135aeaf",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 16,
+      "edges": 21,
+      "external_refs": 537,
+      "modules": 6
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 56,
+      "build_s": 15
+    },
+    "external": {
+      "Mathlib.Algebra": 142,
+      "Init.Prelude": 86,
+      "Mathlib.Tactic": 78,
+      "Init.Data": 61,
+      "Mathlib.Data": 56,
+      "Init.Omega": 48,
+      "Mathlib.Order": 27,
+      "Init.Core": 16,
+      "Mathlib.NumberTheory": 12,
+      "Init.SimpLemmas": 4,
+      "Mathlib.Logic": 4,
+      "Mathlib.Basic": 2,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798333907609,
+  "done_at": 1798334610228,
+  "title": "the Iannucci bound for weird numbers of the form 2^k p q",
+  "about": "Lean verifies the Iannucci bound and its strengthened inequalities for this family, with earlier work of Yi Yu credited in the paper. Vincent Zhu directed the research. OpenAI Codex contributed the argument and formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

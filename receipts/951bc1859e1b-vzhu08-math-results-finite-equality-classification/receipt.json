@@ -1,0 +1,96 @@
+{
+  "id": "951bc1859e1b",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "cc7a47ce4111ce3e66eb680d91e12ec8672f1c3d",
+  "subdir": "results/rare-counts/finite-equality",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "StrongFKG.finite_equality_classification"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 21,
+      "n_without_module": 21,
+      "without_module": [
+        "AstraLive/AvoidMass.lean",
+        "AstraLive/Bottom.lean",
+        "AstraLive/CombineOdds.lean",
+        "AstraLive/Coordinate.lean",
+        "AstraLive/Edges.lean",
+        "AstraLive/Finite.lean",
+        "AstraLive/Gap.lean",
+        "AstraLive/Harris.lean",
+        "AstraLive/Independence.lean",
+        "AstraLive/NoThird.lean",
+        "AstraLive/Odds.lean",
+        "AstraLive/Partition.lean",
+        "AstraLive/Product.lean",
+        "AstraLive/Separate.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Support.lean",
+        "AstraLive/Transitions.lean",
+        "AstraLive/Two.lean",
+        "AstraLive/TwoGap.lean",
+        "AstraLive/Witness.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "StrongFKG.finite_equality_classification": "∀ (k : ℕ) (ps : List ℝ) (F : List Bool → StrongFKG.Level k),\n  (∀ p ∈ ps, 0 < p ∧ p < 1) →\n    StrongFKG.MonotoneLevel F →\n      have s := fun i => StrongFKG.labelMass ps F (StrongFKG.Level.branch i);\n      (∀ (i j : Fin k),\n          i ≠ j →\n            0 < s i →\n              0 < s j →\n                (StrongFKG.totalGap ps F = 0 ↔\n                  (∀ (a : Fin k), a ≠ i → a ≠ j → s a = 0) ∧\n                    ∀ (t : ℕ),\n                      ¬(StrongFKG.influential ps.length (StrongFKG.topOr F i) t ∧\n                          StrongFKG.influential ps.length (StrongFKG.topOr F j) t))) ∧\n        ((∀ (i j : Fin k), i ≠ j → s i = 0 ∨ s j = 0) →\n          (StrongFKG.totalGap ps F = 0 ↔\n            StrongFKG.labelMass ps F StrongFKG.Level.bottom * StrongFKG.labelMass ps F StrongFKG.Level.top = 0))"
+    },
+    "map_sha256": "4d2c01f664df209ab50ff51cea3211d6326c5bd8368fc44a0b198aba8c12a704",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 84,
+      "edges": 300,
+      "external_refs": 707,
+      "modules": 20
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 135,
+      "build_s": 14
+    },
+    "external": {
+      "Mathlib.Algebra": 187,
+      "Mathlib.Tactic": 125,
+      "Init.Prelude": 116,
+      "Init.Data": 56,
+      "Mathlib.Data": 42,
+      "Mathlib.Basic": 39,
+      "Init.SimpLemmas": 34,
+      "Init.Core": 32,
+      "Init.Omega": 28,
+      "Mathlib.Order": 28,
+      "Init.PropLemmas": 7,
+      "Batteries.Data": 5,
+      "Init.Classical": 4,
+      "Batteries.Logic": 2,
+      "Batteries.Classes": 1,
+      "Init.ByCases": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798333904195,
+  "done_at": 1798334172274,
+  "title": "Equality in the finite strong FKG inequality",
+  "about": "Lean verifies the complete finite equality classification on independent Boolean products after deterministic coordinates are fixed. Vincent Zhu directed the research. OpenAI Codex contributed the argument and formalization.",
+  "progress": "{\"files\":10,\"at\":1798334139687,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Check",
+  "theorem_names": [
+    "SpecialNumbers.classification",
+    "Kimberling.bounded_test",
+    "Kimberling.reconstruct"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Iannucci",
+  "theorem_names": [
+    "Iannucci.quotient_sq",
+    "Iannucci.strong",
+    "Iannucci.conjecture_six"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

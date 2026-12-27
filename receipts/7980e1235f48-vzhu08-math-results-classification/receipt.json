@@ -1,0 +1,89 @@
+{
+  "id": "7980e1235f48",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "5e881c951676b5a1e6c3ce42dd178ea144d8d50c",
+  "subdir": "results/kimberling-23/lean",
+  "modules": [
+    "Check"
+  ],
+  "theorems": [
+    "SpecialNumbers.classification",
+    "Kimberling.bounded_test",
+    "Kimberling.reconstruct"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 9,
+      "n_without_module": 9,
+      "without_module": [
+        "AstraLive/Binary.lean",
+        "AstraLive/Digits.lean",
+        "AstraLive/Floors.lean",
+        "AstraLive/Lattice.lean",
+        "AstraLive/Reconstruction.lean",
+        "AstraLive/Sieve.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Statement.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "SpecialNumbers.classification": "∀ (r : ℝ),\n  SpecialNumbers.Special r ↔ |r| ≤ 1 ∨ 1 < |r| ∧ SpecialNumbers.BoundedDigits (SpecialNumbers.sign r) (1 / |r|)",
+      "Kimberling.bounded_test": "∀ (x : ℝ),\n  0 ≤ x →\n    ∀ (z : ℕ → ℕ → ℝ) (M X R : ℕ → ℝ) (v : ℕ → ℕ → ℕ → ℝ) (test : ℕ → ℕ → ℕ → Prop),\n      (∀ (j i : ℕ), 0 ≤ z j i ∧ z j i < 1) →\n        (∀ (m : ℕ), 0 < M m) →\n          (∀ (m : ℕ), X m ≤ M m * x ∧ M m * x ≤ X m + 1) →\n            (∀ (j i m : ℕ), test j i m → 0 ≤ v j i m ∧ v j i m < M m ∧ ∃ k, |v j i m - M m * z j i - M m * ↑k| ≤ R m) →\n              (∀ (j i : ℕ) (ε : ℝ), 0 < ε → ∃ N, ∀ m ≥ N, test j i m ∧ 2 * R m + 1 < M m * ε) →\n                ((∃ j, ∀ (i : ℕ), z j i ≤ x) ↔\n                  ∃ b,\n                    ∀ (m : ℕ), ∃ j ≤ b, m < j ∨ ∀ (i : ℕ), test j i m → v j i m ≤ X m + R m + 1 ∨ M m - R m ≤ v j i m)",
+      "Kimberling.reconstruct": "∀ {V : Type} [inst : AddCommGroup V] [inst_1 : Module ℚ V] [Module.Finite ℚ V] (T : V →ₗ[ℚ] V)\n  (L : V →ₗ[ℚ] ℚ) (f : ℕ → V) (u N : ℕ → ℤ) (t : ℝ) (a l : ℕ),\n  1 < t →\n    Irrational t →\n      0 < l →\n        (∀ (n : ℕ), f (n + 1) = T (f n)) →\n          (∀ (n : ℕ), L (f n) = ↑(u n)) →\n            (∀ n ≥ a, 0 < u n) →\n              (∀ n ≥ a, 2 * u n < u (n + l)) →\n                (∀ n ≥ a, ↑(u n) ≤ t * ↑(N n) ∧ t * ↑(N n) ≤ ↑(u n) + 1) →\n                  have g := fun n => N (a + l * n);\n                  (∀ (n : ℕ), 0 < g n) ∧\n                    StrictMono g ∧\n                      (∀ (n : ℕ), ⌊t * ↑(g n)⌋ = u (a + l * n)) ∧\n                        ∃ c, (∃ i, c i ≠ 0) ∧ ∀ (n : ℕ), ∑ i, c i * ↑⌊t * ↑(g (n + ↑i))⌋ = 0"
+    },
+    "map_sha256": "471c7fb372bcdc56c000b6c5a8460e839346fecccfe0fb04cb683eec1257a588",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 52,
+      "edges": 172,
+      "external_refs": 789,
+      "modules": 9
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 60,
+      "build_s": 15
+    },
+    "external": {
+      "Mathlib.Algebra": 277,
+      "Init.Prelude": 109,
+      "Init.Data": 73,
+      "Mathlib.Tactic": 70,
+      "Mathlib.Data": 56,
+      "Mathlib.Basic": 55,
+      "Mathlib.Order": 45,
+      "Init.Omega": 35,
+      "Init.Core": 21,
+      "Mathlib.LinearAlgebra": 10,
+      "Init.SimpLemmas": 9,
+      "Mathlib.Logic": 9,
+      "Mathlib.RingTheory": 8,
+      "Init.Classical": 5,
+      "Mathlib.GroupTheory": 3,
+      "Mathlib.NumberTheory": 3,
+      "Init.PropLemmas": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798333908963,
+  "done_at": 1798334688531,
+  "title": "A binary characterization of the Kimberling special numbers",
+  "about": "Lean verifies the characterization and its bounded-test and reconstruction arguments. The paper credits the earlier answer to Kimberling 23. Vincent Zhu directed the research. OpenAI Codex contributed the argument and formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
