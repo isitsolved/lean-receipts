@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "ActiveRow",
+  "theorem_names": [
+    "Letac.ActiveRow.compatibility",
+    "Letac.ActiveRow.traceGap",
+    "Letac.ActiveRow.lastGap",
+    "Letac.ActiveRow.activeCount",
+    "Letac.ActiveRow.normShift",
+    "Letac.ActiveRow.negativeDivisor",
+    "Letac.ActiveRow.shiftedRatio",
+    "Letac.ActiveRow.elimination",
+    "Letac.ActiveRow.exceptional",
+    "Letac.ActiveRow.exceptionalBound",
+    "Letac.ActiveRow.exceptionalIntegers",
+    "Letac.ActiveRow.combine",
+    "Letac.ActiveRow.ratioCap",
+    "Letac.ActiveRow.switchedTrace",
+    "Letac.ActiveRow.generalDifference",
+    "Letac.ActiveRow.cancellation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

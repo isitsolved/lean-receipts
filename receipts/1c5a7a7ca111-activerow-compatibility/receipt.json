@@ -1,0 +1,98 @@
+{
+  "id": "1c5a7a7ca111",
+  "repo": "zip:ActiveRow.zip",
+  "commit_sha": "147171cd3ae85b6fa32658a1a747b0db06756b5854a95d1a97fda93e18b24251",
+  "subdir": ".",
+  "modules": [
+    "ActiveRow"
+  ],
+  "theorems": [
+    "Letac.ActiveRow.compatibility",
+    "Letac.ActiveRow.traceGap",
+    "Letac.ActiveRow.lastGap",
+    "Letac.ActiveRow.activeCount",
+    "Letac.ActiveRow.normShift",
+    "Letac.ActiveRow.negativeDivisor",
+    "Letac.ActiveRow.shiftedRatio",
+    "Letac.ActiveRow.elimination",
+    "Letac.ActiveRow.exceptional",
+    "Letac.ActiveRow.exceptionalBound",
+    "Letac.ActiveRow.exceptionalIntegers",
+    "Letac.ActiveRow.combine",
+    "Letac.ActiveRow.ratioCap",
+    "Letac.ActiveRow.switchedTrace",
+    "Letac.ActiveRow.generalDifference",
+    "Letac.ActiveRow.cancellation"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "ActiveRow.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Letac.ActiveRow.compatibility": "∀ (T A h k p y G Z F P B E₁ E₂ E₃ : ℝ),\n  h + k = 3 →\n    3 * Z = T * P + F + 4 * B - 4 * T ^ 2 + E₁ →\n      Z + T * P = -F + 8 * h * (A - T) * p + 8 * (2 * A - T) + 4 * B - 4 * T ^ 2 + E₂ →\n        Z = 2 * B + 2 * A + T * (G - 2 * T) + 2 * (A - T) * (y - k * p) + E₃ →\n          4 * (T * G - 2 * (A - T) * (1 + 3 * p - y)) = E₁ + E₂ - 4 * E₃",
+      "Letac.ActiveRow.traceGap": "∀ (A T G p y : ℝ),\n  A ≤ T → 1 ≤ T → 1 ≤ G → 0 ≤ p → y ≤ 1 → 1 ≤ T * G - 2 * (A - T) * (1 + 3 * p - y)",
+      "Letac.ActiveRow.lastGap": "∀ (G p y : ℝ), p ≤ 1 → 0 ≤ y → G = 2 * (1 + 3 * p - y) → G ≤ 8",
+      "Letac.ActiveRow.activeCount": "∀ (k h I e d c R R' R₁ z z' z₁ p₁ r₁ : ℝ),\n  R' + h * z' = R + h * z →\n    R₁ - k * R' = -h * (z₁ - k * z') + e + h * (d - c) + I →\n      R₁ = r₁ - p₁ → r₁ - p₁ = k * R - h * (z₁ - k * z) + e + h * (d - c) + I",
+      "Letac.ActiveRow.normShift": "∀ (k h L q q₁ N d t : ℝ),\n  2 * h * N = L * (q₁ - k * q) + h * q * d → t = k * (L + 1) - h * d → q₁ * L = q * (t - k) + 2 * h * N",
+      "Letac.ActiveRow.negativeDivisor": "∀ (d R h z L w m T : ℝ),\n  d < 0 →\n    m + w ≤ -1 →\n      (L + 2) * (L + 2 * (T - 1)) ≥ -1 →\n        d * (2 * (R + h * z) + L + 2) = (L + 2) * (L + 2 * (T - 1)) - 4 * (w + m) → 2 * (R + h * z) + L + 2 < 0",
+      "Letac.ActiveRow.shiftedRatio": "∀ (q j t L k E v u : ℝ),\n  0 ≤ t →\n    0 ≤ k →\n      v * j ≤ 4 * q →\n        4 * q ≤ u * j →\n          j * L = q * (t - k) + j * E → 0 < j → v * t - u * k + 4 * E ≤ 4 * L ∧ 4 * L ≤ u * t - v * k + 4 * E",
+      "Letac.ActiveRow.elimination": "∀ (a b x u v : ℝ), 0 < a → b < 0 → 0 ≤ a * x + u → 0 ≤ b * x + v → 0 ≤ a * v - b * u",
+      "Letac.ActiveRow.exceptional": "∀ (q j L d N M D δ E : ℝ),\n  D = L - 2 * q →\n    δ = d - L - 2 * (j - q) →\n      6 * M = L - 3 * d - E → 4 * N = L * (j - q) + 2 * q * d → 6 * q * M = -D * (q - j) - q * δ - q * E - 4 * N",
+      "Letac.ActiveRow.exceptionalBound": "∀ (M N : ℝ), 6 * |M| ≤ |M| + 77 + 4 * |N| / 97 → 3 * |N| ≤ |M| + 2 → |M| < 16",
+      "Letac.ActiveRow.exceptionalIntegers": "∀ (N M : ℤ),\n  N ≠ 0 →\n    -15 ≤ M ∧ M ≤ 15 →\n      0 < N ∧ 341 * N - 7 < 100 * M ∧ 100 * M < 346 * N - 5 ∨ N < 0 ∧ 346 * N - 7 < 100 * M ∧ 100 * M < 341 * N - 5 →\n        False",
+      "Letac.ActiveRow.combine": "∀ (u v f g l w X Y : ℝ),\n  0 ≤ u →\n    0 ≤ v →\n      0 ≤ f →\n        0 ≤ g →\n          Y ≤ 0.36 * v + 0.34 * g + 0.8 →\n            3 * X ≥ 0.50 * u - 1.05 * v + 0.92 * f - g - 2.3 - 2e-3 * Y →\n              X ≤ -0.23 * u + 1.16 * v - 0.92 * l + w + 0.24 * f + 7.2 + 0.12 * Y →\n                w ≤ 2 → 0.39 * u + 66e-3 * f + 0.92 * l ≤ 1.56 * v + 0.38 * g + 10.2",
+      "Letac.ActiveRow.ratioCap": "∀ (v j q : ℝ), 2 ≤ j → q ≤ 3 * j + 1 → v * (j - 1.44) ≤ 4.72 * q + 3.2 → v ≤ 65",
+      "Letac.ActiveRow.switchedTrace": "∀ (T A I h W B a a' p p' r r' j j' z z' : ℝ),\n  T * (1 - (I + 2)) + h * (A + W) = 2 * A - T - B →\n    z' - z = j - j' →\n      a' + p' - (a + p) = (I + 2) * (z' - z) + j' - j →\n        r' - p' - (r - p) = -h * (z' - z) →\n          T * (a' - a) + (A + W) * (r' - r) - W * (p' - p) = (2 * A - T - B) * (j' - j) + (A - T) * (p' - p)",
+      "Letac.ActiveRow.generalDifference": "∀ (e h T A B I W L d c H m M dz dj di dp dr G : ℝ),\n  h = 2 - e →\n    h * W = I * T + e * A - B →\n      2 * c = L + d + 2 * (T - 1) →\n        3 * h * M = h * (L - T) * W + h * T * (c - m) - 4 * H - h * A * d →\n          dz = H - e - dj →\n            di + dp = (I + 2) * dz + dj + h * m - 1 →\n              dr = dp - h * dz + e + h * (d - c) + I →\n                G = T * di + (A + W) * dr - W * (dp + I + e) + h * ((T - 1) * W + M) →\n                  2 * G =\n                    2 *\n                        ((B + 2 * T - 2 * A - 4) * H - (B + T - 2 * A) * (e + dj) - T * (1 + e) + A * (e + I) +\n                          (A - T) * (dp - h * c)) +\n                      h * (W * (L + d - 2 * T) - 4 * M)",
+      "Letac.ActiveRow.cancellation": "∀ (J J₀ J₁ T A B k j j' j₁ p p' p₁ h c E : ℝ),\n  J = J₀ + (2 * A - T - B) * (j' - j) + (A - T) * (p' - p) →\n    J₁ - k * J = E - (B + T - 2 * A) * (j₁ - k * j') + (A - T) * (p₁ - k * p' - h * c) →\n      J₁ = k * J₀ + (B + T - 2 * A) * (k * j - j₁) + E + (A - T) * (p₁ - k * p - h * c)"
+    },
+    "map_sha256": "9c876ad3dfbec0987e4ef10b813876ef5d312a04151a4d8233e851e163efbddc",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 17,
+      "edges": 16,
+      "external_refs": 341,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 108,
+      "build_s": 12
+    },
+    "external": {
+      "Mathlib.Tactic": 96,
+      "Mathlib.Algebra": 84,
+      "Init.Prelude": 53,
+      "Mathlib.Data": 47,
+      "Init.Omega": 25,
+      "Init.Data": 21,
+      "Mathlib.Order": 9,
+      "Init.Core": 6
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798369258799,
+  "done_at": 1798369386245,
+  "title": "A forced active representation and exact trace compatibility in Letac’s three-against-four dice problem",
+  "about": "Active count, shift identities, trace algebra, elimination, exceptional norm obstruction, coarse bounds and compatibility. The mask inputs, estimates, limit passage, computation and assembly remain outside Lean.",
+  "progress": "{\"files\":8714,\"at\":1798369382723,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
