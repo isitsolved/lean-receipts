@@ -1,0 +1,65 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+Path   sha256 d599349ac1c1e328e4a405e3909527f6e4e3668b1b685502d520dbd5158d22c3
+'ASMPath.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.every_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.minimum_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.minimum_whole_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PathMinimum   sha256 2917df2299b40b423f82529f56140c0aa2664a948f30665257a8b737fab4a623
+'ASMPath.disjoint_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.disjoint_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.path_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.least_mass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.minimum_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.minimum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PathThreshold   sha256 b5c669040f497b710d8fb61a5823ca7d2e6af5f69ff18c80a2d7c6d9d58e2b43
+'ASMPath.threshold_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.threshold_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.threshold_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PathGenerating   sha256 619237f92b37a5cf87e5941cebf3f71d8f94ca141a23c18fc68b178965987d8e
+'ASMPath.count_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.generating_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PathReversal   sha256 503d40ebe6957be76a646c5d28d89aaa09efa3d4193ef68e233a6c3246b208d2
+'ASMPath.reverse_embedding' depends on axioms: [propext, Quot.sound]
+'ASMPath.only_traversals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.reverse_distinct' depends on axioms: [propext, Quot.sound]
+Exit code 0
+
+PathRuns   sha256 e8112069868c7bf6535afd8ceec4caf0664ea651bdc9ff44c313b2743ff0dded
+'ASMPath.run_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.empty_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PathLower   sha256 98ad5595c6703a5c9561716a133a2388513bb6ffdd17b980aa426539920cf9e7
+'ASMPath.alternating_lower_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PathSnake   sha256 50f86c4acb29ebee99a0cbefb93ccf5380d8d87fe44a46a7c5fe678e015ddabe
+'ASMPath.snake_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.alternating_snake' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PathAlternating   sha256 8ed18bbcb9cf9855fa1647cd6ff7f5b7f92411405b0491664ce7b23e5d4bc6ca
+'ASMPath.alternating_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.alternating_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PathImages   sha256 a6513a15a7a5c0681b2f849699ad7323b531e7ee912ca27f7c38ca5db2e75abf
+'ASMPath.indexed_image_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.count_unindexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ASMPath.count_unindexed_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Kernel replay
+Modules: [Path, PathAlternating, PathGenerating, PathImages, PathLower, PathMinimum, PathReversal, PathRuns, PathSnake, PathThreshold]
+External direct imports: 16. Safe total declarations before deduplication: 1050. Theorem entries: 870.
+OK. Replayed 1050 distinct safe total declarations, including 870 theorem entries.
+Exit code 0

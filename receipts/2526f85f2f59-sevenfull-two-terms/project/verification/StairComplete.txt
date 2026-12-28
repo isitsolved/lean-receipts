@@ -1,0 +1,102 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+StairTotal   sha256 b0842f896c05a52eed9a394a72756d9959ab153c7fce14150cb8ad0ced8a4634
+'Stair.stable_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairGenerating   sha256 a25881808b4a91d517368c387d1c041c2a02a1001154ce802131a1f18e881cb9
+'Stair.stable_generating' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairMoments   sha256 92f8359869c01d8c3ededbff7e6958a378413d270d3e667e5f8a28e0f0cc5eae
+'Stair.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairPredecessor   sha256 2b7ea512147e4895dd6cfd188c97c58ea0e66d20d17666af9f5c860040f512c4
+'Stair.predecessor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairChildren   sha256 58e1455a7a8e46d5e3fe0a026b68e29e1d7b72d38db87bd810506bb46f6a38bc
+'Stair.children_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.children_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairHeight   sha256 55b2a45cea4c03e52394429421fab347fdaecf8e345476921f27642f17136775
+'Stair.height_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.support_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairCount   sha256 687730798fd92f1e211b40d445afb76202505cbd0dc92e1f18f5f253ef5d6f31
+'Stair.partition_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.ofcore_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairArcs   sha256 b5e33c0a6be0c4ccba62a6ff5e305f7f5327a256df5f8b7550a1a031771e29df
+'Stair.extraEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairDeletions   sha256 59d4d21042e0a27831cc17601b43da2b43d8d315747035e90d3a356a187bd2bc
+'Stair.deletion_recovers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.deletion_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairBlocks   sha256 61d8e32b34d658cd63178f2d416fc440ed51f49b647b74a7001fb683cdb18cd5
+'Stair.square_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.product_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairMax   sha256 8222893ff3f0c20b0719434f7a67084d8f0617fcb90ea20be4c381751816ed79
+'Stair.ferrers_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.display_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.max_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairPack   sha256 56182685100d14e7bc02e74cb876a0596882bce2abea43e2c9a92e7edbdac9ea
+'Stair.ferrers_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.profile_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairUnpack   sha256 44a1a8f5a5c675b11d347525d3f0bfa8554977b011665f0d2403d4be06f8edc0
+'Stair.unpack_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairCorners   sha256 2ee8a7f51de27051dc405803687b0045c86d3c1b31adadd88f6655b4dad61258
+'Stair.sizes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.sizes_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.core_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.push_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Staircase   sha256 1fc0abfb58722ec1468efd34fcb4c1f63812566dfeb88144896d066985a507a8
+'Stair.same_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.stable_same_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.shape_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.edge_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.square_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.product_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.staircase_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.square_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.product_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.across_deletions' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairSeries   sha256 0164bc37d33e2f8587f8f34f67dba643675798b609ffa5b3d58d9a9714b1b9ca
+'Stair.series_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairRows   sha256 34c7e4c8382178d368123b9f5110f7d7988d0aa7fec94cb39f737140ab401c84
+'Stair.adjoin_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.support_adjoin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StairCritical   sha256 9c08f42fd47a0d37c1c08e569f27327beb914910731f62e8aabfcdda562aa436
+'Stair.square_edge_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stair.product_edge_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Kernel replay
+Modules: [StairArcs, StairBlocks, StairChildren, StairCorners, StairCount, StairCritical, StairDeletions, StairGenerating, StairHeight, StairMax, StairMoments, StairPack, StairPredecessor, StairRows, StairSeries, StairTotal, StairUnpack, Staircase]
+External direct imports: 15. Safe total declarations before deduplication: 856. Theorem entries: 700.
+OK. Replayed 856 distinct safe total declarations, including 700 theorem entries.
+Exit code 0

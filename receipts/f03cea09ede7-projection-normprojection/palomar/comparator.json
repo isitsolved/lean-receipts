@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Projection",
+  "theorem_names": [
+    "Letac.Projection.normProjection",
+    "Letac.Projection.singular",
+    "Letac.Projection.centeredTrace",
+    "Letac.Projection.rowBase",
+    "Letac.Projection.rowTrace",
+    "Letac.Projection.jointTrace",
+    "Letac.Projection.scaledStrip",
+    "Letac.Projection.affineStrip",
+    "Letac.Projection.deltaNorm",
+    "Letac.Projection.smallNegative",
+    "Letac.Projection.smallPositive",
+    "Letac.Projection.yCorrection",
+    "Letac.Projection.rowFromY",
+    "Letac.Projection.finalFirst",
+    "Letac.Projection.finalSecond",
+    "Letac.Projection.finalThird"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

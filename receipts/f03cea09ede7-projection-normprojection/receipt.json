@@ -1,0 +1,98 @@
+{
+  "id": "f03cea09ede7",
+  "repo": "zip:Projection.zip",
+  "commit_sha": "b1cc5ad4a36a82fd91d320a2a6998b639d5a9c6155364d5e8d109d2488b79169",
+  "subdir": ".",
+  "modules": [
+    "Projection"
+  ],
+  "theorems": [
+    "Letac.Projection.normProjection",
+    "Letac.Projection.singular",
+    "Letac.Projection.centeredTrace",
+    "Letac.Projection.rowBase",
+    "Letac.Projection.rowTrace",
+    "Letac.Projection.jointTrace",
+    "Letac.Projection.scaledStrip",
+    "Letac.Projection.affineStrip",
+    "Letac.Projection.deltaNorm",
+    "Letac.Projection.smallNegative",
+    "Letac.Projection.smallPositive",
+    "Letac.Projection.yCorrection",
+    "Letac.Projection.rowFromY",
+    "Letac.Projection.finalFirst",
+    "Letac.Projection.finalSecond",
+    "Letac.Projection.finalThird"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Projection.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Letac.Projection.normProjection": "∀ (D d R G h N : ℤ),\n  2 * h * N = (D - d) * (d + R) + (G + d + R - D) * d → d * G = 2 * h * N - D * R",
+      "Letac.Projection.singular": "∀ (D d R h N T : ℤ), D ≠ 0 → d * 0 = 2 * h * N - D * R → 4 * h * N = T * D → 2 * R = T",
+      "Letac.Projection.centeredTrace": "∀ (M W A T h D d R g b C : ℝ),\n  2 * h * M = h * (W + T - A) * (D / 2 + T - 1) - h * W * (2 * T - 1) + g * (d + R) + C →\n    h * M = h * (W + A) * (D / 2 + T - 1 + R) - h * (T - 1) * W - T * b - C →\n      (2 * h * (W + A) - g) * (D + 4 * R) =\n        (-2 * h * (2 * A - T) - g) * D - 4 * h * (W + 3 * A - T) * (T - 1) - 4 * h * W + 4 * g * d + 8 * T * b + 12 * C",
+      "Letac.Projection.rowBase": "∀ (d D T W m p r z h Q : ℝ),\n  d ≠ 0 →\n    2 * d * r = (D - d) * D - 2 * d * (D - d + h * z) + 2 * T * (D - d) + 4 * (T - 1) - 4 * (W + m) + 2 * d * (p - 1) →\n      2 * d * (Q + 3 * D / 2 + T + 1) = D ^ 2 + 2 * T * D + 4 * (T - 1) - 4 * (W + m) → r - p = Q + d - h * z",
+      "Letac.Projection.rowTrace": "∀ (h W T A M D d z Q E J B : ℝ),\n  M = E + (2 * A - T) * (Q + d - h * z) + (A - T) * (D - d + 1) + J + B * z - (T + D - d + h * z) * W →\n    (h * (2 * A - T + W) - B) * z = E + (2 * A - T) * Q + (A - T) * (D + 1) + J - (T + D) * W - M + (A + W) * d",
+      "Letac.Projection.jointTrace": "∀ (h W T A M D d R z Q E J B l G C g c K : ℝ),\n  h * z = G + d + R - D + h * l →\n    (h * (K + W) - B) * z = E + K * Q + (A - T) * (D + 1) + J - (T + D) * W - M + (A + W) * d →\n      4 * h * M = h * W * (D - 2 * T) + 2 * (C + g * (d + R) - (A - T) * h * c) →\n        K = 2 * A - T →\n          (h * (K + W) - B) * G =\n            h * (E + K * (Q + D - R - h * l) + (A - T) * (D + 1) + J - W * (T / 2 + (D + 4 * R) / 4 + h * l)) +\n                  B * (R - D + h * l) -\n                (C + g * R - (A - T) * h * c) / 2 +\n              (-h * (A - T) + B - g / 2) * d",
+      "Letac.Projection.scaledStrip": "∀ (S U T h W M N b H L A c d m u σ κ : ℝ),\n  h * W = T * U - b →\n    h * m = h * u - H * S →\n      M = N * S + κ →\n        S = U + σ →\n          3 * h * M = (L - T) * (h * W) + h * T * c - T * (h * m) - 4 * H - h * A * d →\n            (T * (L + H - T) - 3 * h * N) * S =\n              b * (L - T) + T * (L - T) * σ - h * T * c + 4 * H + h * A * d + 3 * h * κ + T * h * u",
+      "Letac.Projection.affineStrip": "∀ (U T h W M N b H L A c d m u σ j : ℝ),\n  h * W = T * U - b →\n    h * m = h * u - H * (U + σ) →\n      M = N * U + j →\n        3 * h * M = (L - T) * (h * W) + h * T * c - T * (h * m) - 4 * H - h * A * d →\n          (T * (L + H - T) - 3 * h * N) * U =\n            T * h * u - T * H * σ + 3 * h * j + b * (L - T) - h * T * c + 4 * H + h * A * d",
+      "Letac.Projection.deltaNorm": "∀ (h M N a W T D C g H A c δ κ : ℝ),\n  a * M = N + a * κ →\n    δ = h * W * a - T →\n      4 * h * M = h * W * (D - 2 * T) + 2 * (C + g * H - (A - T) * h * c) →\n        4 * h * N - T * D = δ * (D - 2 * T) - 2 * T ^ 2 + 2 * a * (C + g * H - (A - T) * h * c) - 4 * h * a * κ",
+      "Letac.Projection.smallNegative": "∀ (q q₁ M : ℤ), 97 ≤ max q q₁ → q₁ ≤ 2 * q → -51 ≤ 2 * M → M ≤ 42 - 2 * q → False",
+      "Letac.Projection.smallPositive": "∀ (N M : ℤ), 100 ≤ N → 2 * N - 2 ≤ M → 2 * M ≤ 59 → False",
+      "Letac.Projection.yCorrection": "∀ (d y W m T L c : ℝ),\n  2 * c = L + d + 2 * (T - 1) →\n    -2 * m + 2 * (-W + T - 1) = -d * y - L * (1 + c) → 2 * (m + W) - (L + 2) * c = d * (y - 1)",
+      "Letac.Projection.rowFromY": "∀ (D d W m T p r z h y : ℝ),\n  2 * (m + W) - (D - d + 2) * (D / 2 + T - 1) = d * (y - 1) →\n    y = p - r - (D - d) - 1 - h * z →\n      2 * d * r = (D - d) * D - 2 * d * (D - d + h * z) + 2 * T * (D - d) + 4 * (T - 1) - 4 * (W + m) + 2 * d * (p - 1)",
+      "Letac.Projection.finalFirst": "∀ (y i p j J r z : ℤ),\n  2 * (-29 + 1) - (-40 + 2) * -19 = 2 * (y - 1) →\n    0 ≤ i →\n      0 ≤ p →\n        0 ≤ j →\n          j ≤ 1 →\n            -1 ≤ J →\n              z = 189 - j →\n                i + p = 3 * z + j - 565 →\n                  r = p - y + 39 - z → -25 = i + 3 * r - 39 + 5 - 3 * j - 2 * J - 3 * z - (1 - 40 + z) → False",
+      "Letac.Projection.finalSecond": "∀ (y i p j J r z : ℤ),\n  2 * (-96 + 10) - (-32 + 2) * -14 = 4 * (y - 1) →\n    0 ≤ i →\n      0 ≤ p →\n        0 ≤ j →\n          j ≤ 1 →\n            -1 ≤ J →\n              z = 61 - j →\n                i + p = 12 * z + j - 724 →\n                  r = p - y + 31 - z → -96 = i + 3 * r - 31 + 5 - 3 * j - 2 * J - 3 * z - 10 * (1 - 32 + z) → False",
+      "Letac.Projection.finalThird": "∀ (y i p j J r z : ℤ),\n  2 * (-11 + 2) - (-15 + 2) * -6 = y - 1 →\n    0 ≤ i →\n      0 ≤ p →\n        0 ≤ j →\n          j ≤ 1 →\n            -1 ≤ J →\n              z = 49 - j →\n                i + p = 3 * z + j - 145 →\n                  r = p - y + 14 - z → -14 = 2 * i + 2 * r + 4 - 2 * j - 2 * J - 2 * z - 2 * (2 - 15 + z) → False"
+    },
+    "map_sha256": "b44a680d6cf21cb702ce09ef49c02fc8dacd33a2d33c7480c2c3cc7faf9b8496",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 17,
+      "edges": 16,
+      "external_refs": 282,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 221,
+      "build_s": 73
+    },
+    "external": {
+      "Mathlib.Tactic": 79,
+      "Mathlib.Algebra": 64,
+      "Init.Prelude": 45,
+      "Mathlib.Data": 34,
+      "Init.Omega": 31,
+      "Init.Data": 20,
+      "Mathlib.Order": 5,
+      "Init.Core": 4
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798450186384,
+  "done_at": 1798450486570,
+  "title": "Excluding the larger second primary in the simultaneous independent quartic case of Letac's three-against-four problem",
+  "about": "Corrected y coefficient, centered traces, norm projection, affine reconstruction, small-parameter arithmetic and three terminal contradictions. The search, mask inputs and full theorem assembly are not formalized.",
+  "progress": "{\"files\":8713,\"at\":1798450429395,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

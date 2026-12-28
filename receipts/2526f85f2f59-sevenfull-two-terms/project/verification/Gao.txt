@@ -1,0 +1,408 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+Gao.BaseCase   sha256 13dd5401f342beac15fc8b1969c541b95a7bdd45aa733e9c0f17961ddfd0e961
+Exit code 0
+
+Gao.Chord   sha256 63b366f6bb11592b90b582efacf5987145ae5c56ca4658dbc64add234ec72d78
+Exit code 0
+
+Gao.CurvatureRoot   sha256 6e2726659ea045a11d186cd99fa2864425b973294654ac57a2d0c10e758e4c51
+Exit code 0
+
+Gao.Curve   sha256 7ebe3eb09c62fc2d52753b42b26ed586962d0f73378d81f4bfe62304a7234fef
+Exit code 0
+
+Gao.EM   sha256 dad06bd59c7ecf4fb1608c2939b3acd8db779db5fa4767f706a43ac21da97de2
+Exit code 0
+
+Gao.EMModel   sha256 51a998266ece91b76820f31eee81001dac8225192235523baffa7e506400ae3d
+Exit code 0
+
+Gao.EMSum   sha256 eacb2b420f41d65549585f08360b210f4ae01484fbd9698e5162cd8d02521953
+Exit code 0
+
+Gao.Estimates   sha256 5e84e9336f75947e77b2ddfdcb4ef45f2ad78486dfdad8e0efe73ca7f52f4daa
+Exit code 0
+
+Gao.Example   sha256 b4f77cf6b7a755d049442a2f3b87533aa59020a4c993278877f934895c3c019e
+Exit code 0
+
+Gao.Function   sha256 02b54f9d347ecc3433758d541d3c61a2b413b419e7460c0af143ae11479f5ee4
+Exit code 0
+
+Gao.Hurwitz   sha256 74d2eaf49665b0cb7f505756f378ad99593887b3f855ecac57e08b497f6cc358
+Exit code 0
+
+Gao.Identification   sha256 38b226f34a192ed18b27501a524f9ac9ce5ff7088a18d8b691f02d6592262fa2
+Exit code 0
+
+Gao.IntegralAnalytic   sha256 2995f5afe31cab2cd7148a02d58d295e7f76e7ed779b36adf6c6f94c24b69a2d
+Exit code 0
+
+Gao.Lower   sha256 e038571d1c3d17d7e679e4e87e17b9e5d7db5290771c5c88ec19c3c658772893
+Exit code 0
+
+Gao.Main   sha256 b398e14514ae235773b7de536fb4da1c7bf5af532c52cda3e71a54c49d796f88
+Exit code 0
+
+Gao.Midpoint   sha256 041474290ce70c02384a202e89e079df5a82ee94e1cd52eb07edccc2e418fbf7
+Exit code 0
+
+Gao.Parameter   sha256 7956b34c039d42e9341f5997585943b9a6638bcb142760cc5bbb19978bc4a2a1
+Exit code 0
+
+Gao.Psi   sha256 bc56184ce3d9e1091964048e2acc0627a505938c14f806ae0ebd4a7a8f4df2ef
+Exit code 0
+
+Gao.Remainder   sha256 78bea56d2f73b42ffa77b41740b8ec7876c069d6c41eb9e88b9b7b8305364560
+Exit code 0
+
+Gao.Shape   sha256 7abd44f4664e337229f12ee00280f992541aa280893e6ec663c8f60683ed5924
+Exit code 0
+
+Gao.Stirling   sha256 bb5634fe1d18346e371b92c13858be79884f8a04f322e1204a121e0ab219f81a
+Exit code 0
+
+Gao.Upper   sha256 c15603e8101580fd3be9d710c84d9f9f2bbe7f854b2a6952cc2ab84005f03831
+Exit code 0
+
+Gao.ZetaHalf   sha256 310684d2294ad70d1da89b0f265ba023a063aabaa319b16b3ad251e9ca8d08ef
+Exit code 0
+
+Gao   sha256 cd89798c08369229564fcad0c59f131a97580b65201744d6055371f7412812a0
+Exit code 0
+
+CheckMain   sha256 3e18cd5743e5e807dcf99d58db34813cdca71a568cd93e43f867fcca96d2b1e3
+Gao.gao :
+  ∃ L Q U,
+    1 < L ∧
+      L < Real.eulerMascheroniConstant + 1 / 2 ∧
+        Real.eulerMascheroniConstant + 1 / 2 < Real.exp 1 ∧
+          Real.exp 1 < Q ∧
+            Q < 3 ∧
+              3 < U ∧
+                U < 4 ∧
+                  (∃! s, s ∈ Set.Ioo 0 1 ∧ Gao.F L s = s ∧ deriv (Gao.F L) s = 1) ∧
+                    ∀ q > 0,
+                      StrictMonoOn (Gao.F q) (Set.Ioo 0 1) ∧
+                        ((∀ s ∈ Set.Ioo 0 1, s < Gao.F q s) ↔ q < L) ∧
+                          (StrictConvexOn ℝ (Set.Ioo 0 1) (Gao.F q) ↔ q ≤ Q) ∧
+                            ((∀ s ∈ Set.Ioo 0 1, Gao.F q s < Gao.chord (Gao.F q) s) ↔ q ≤ U) ∧
+                              (∀ (g : ℝ → ℝ), Gao.IsLeastAffineMajorant (Gao.F q) g ↔ g = Gao.chord (Gao.F q) ∧ q ≤ U) ∧
+                                ((¬∃ g, Gao.IsLeastAffineMajorant (Gao.F q) g) ↔ U < q) ∧
+                                  (Gao.lowerMin Gao.F q = 0 ↔ q = L) ∧
+                                    (deriv (deriv (Gao.F q)) 0 = 0 ↔ q = Q) ∧
+                                      (Gao.F q 1 - Gao.F q 0 = deriv (Gao.F q) 0 ↔ q = U)
+'Gao.gao' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Audit   sha256 be3f8a8680075fb155fa32beebb67e2bec8c74d30f689a8dc5b2c06641bb6f46
+Gao.gao :
+  ∃ L Q U,
+    1 < L ∧
+      L < Real.eulerMascheroniConstant + 1 / 2 ∧
+        Real.eulerMascheroniConstant + 1 / 2 < Real.exp 1 ∧
+          Real.exp 1 < Q ∧
+            Q < 3 ∧
+              3 < U ∧
+                U < 4 ∧
+                  (∃! s, s ∈ Set.Ioo 0 1 ∧ Gao.F L s = s ∧ deriv (Gao.F L) s = 1) ∧
+                    ∀ q > 0,
+                      StrictMonoOn (Gao.F q) (Set.Ioo 0 1) ∧
+                        ((∀ s ∈ Set.Ioo 0 1, s < Gao.F q s) ↔ q < L) ∧
+                          (StrictConvexOn ℝ (Set.Ioo 0 1) (Gao.F q) ↔ q ≤ Q) ∧
+                            ((∀ s ∈ Set.Ioo 0 1, Gao.F q s < Gao.chord (Gao.F q) s) ↔ q ≤ U) ∧
+                              (∀ (g : ℝ → ℝ), Gao.IsLeastAffineMajorant (Gao.F q) g ↔ g = Gao.chord (Gao.F q) ∧ q ≤ U) ∧
+                                ((¬∃ g, Gao.IsLeastAffineMajorant (Gao.F q) g) ↔ U < q) ∧
+                                  (Gao.lowerMin Gao.F q = 0 ↔ q = L) ∧
+                                    (deriv (deriv (Gao.F q)) 0 = 0 ↔ q = Q) ∧
+                                      (Gao.F q 1 - Gao.F q 0 = deriv (Gao.F q) 0 ↔ q = U)
+Gao.hasSum_hurwitz_cpow {q : ℝ} (hq : 0 < q) {s : ℂ} (hs : 1 < s.re) :
+  HasSum (fun n => 1 / (↑n + ↑q) ^ s) (Gao.hurwitz q s)
+Gao.analyticAt_hurwitz (q : ℝ) {s : ℂ} (hs : s ≠ 1) : AnalyticAt ℂ (Gao.hurwitz q) s
+Gao.hurwitz_real {q : ℝ} (hq : 0 < q) {s : ℝ} (hs : s ≠ 1) : (Gao.hurwitz q ↑s).im = 0
+Gao.F_eq (q : ℝ) {s : ℝ} (hs : s < 1) :
+  Gao.F q s = (Gao.hurwitz q ↑s).re - deriv Real.Gamma (1 - s) / Real.Gamma (1 - s)
+Gao.F_continuous_endpoint (q : ℝ) :
+  Filter.Tendsto (fun s => (Gao.hurwitz q ↑s).re - Gao.psi (1 - s)) (nhdsWithin 1 (Set.Iio 1)) (nhds (Gao.F q 1))
+Gao.F_at_zero {q : ℝ} (hq : 0 < q) : Gao.F q 0 = Real.eulerMascheroniConstant + 1 / 2 - q
+Gao.F_at_one {q : ℝ} (hq : 0 < q) : Gao.F q 1 = Real.eulerMascheroniConstant - Gao.psi q
+Gao.deriv_F_zero {q : ℝ} (hq : 0 < q) :
+  deriv (Gao.F q) 0 = Real.log (Real.Gamma q) - 1 / 2 * Real.log (2 * Real.pi) + Real.pi ^ 2 / 6
+Gao.third_positive {q s : ℝ} (hq : 0 < q) (hs : s ∈ Set.Icc 0 1) : 0 < deriv (deriv (deriv (Gao.F q))) s
+Gao.B_one_pos : 0 < Gao.lowerMin Gao.F 1
+def Gao.F : ℝ → ℝ → ℝ :=
+fun q s => Gao.Z q s - Gao.psi (2 - s)
+def Gao.Z : ℝ → ℝ → ℝ :=
+fun q s => (Gao.regular q ↑s).re
+def Gao.regular : ℝ → ℂ → ℂ :=
+fun q s => dslope (Gao.poleRemoved ↑(Gao.base q)) 1 s - ∑ k ∈ Finset.range (Gao.cut q), Gao.zterm (↑k + Gao.base q) s
+def Gao.poleRemoved : UnitAddCircle → ℂ → ℂ :=
+fun a => Function.update (fun s => (s - 1) * HurwitzZeta.hurwitzZeta a s) 1 1
+def Gao.hurwitz : ℝ → ℂ → ℂ :=
+fun q s => HurwitzZeta.hurwitzZeta (↑(Gao.base q)) s - ∑ k ∈ Finset.range (Gao.cut q), Gao.zterm (↑k + Gao.base q) s
+def Gao.base : ℝ → ℝ :=
+fun q => q - ↑(Gao.cut q)
+def Gao.cut : ℝ → ℕ :=
+fun q => ⌈q⌉₊ - 1
+def Gao.zterm : ℝ → ℂ → ℂ :=
+fun x s => Complex.exp (-s * ↑(Real.log x))
+def Gao.psi : ℝ → ℝ :=
+fun q => deriv Real.Gamma q / Real.Gamma q
+def Gao.chord : (ℝ → ℝ) → ℝ → ℝ :=
+fun f s => (1 - s) * f 0 + s * f 1
+def Gao.IsAffineLine : (ℝ → ℝ) → Prop :=
+fun g => ∃ a b, ∀ (s : ℝ), g s = a + b * s
+def Gao.IsAffineMajorant : (ℝ → ℝ) → (ℝ → ℝ) → Prop :=
+fun f g => Gao.IsAffineLine g ∧ ∀ s ∈ Set.Ioo 0 1, f s ≤ g s
+def Gao.IsLeastAffineMajorant : (ℝ → ℝ) → (ℝ → ℝ) → Prop :=
+fun f g => Gao.IsAffineMajorant f g ∧ ∀ (k : ℝ → ℝ), Gao.IsAffineMajorant f k → ∀ s ∈ Set.Ioo 0 1, g s ≤ k s
+def Gao.lowerMin : (ℝ → ℝ → ℝ) → ℝ → ℝ :=
+fun F q => sInf ((fun s => F q s - s) '' Set.Icc 0 1)
+'Gao.riemann_half_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.riemann_half_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_one_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.chord_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.chord_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.chord_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsAffineLine.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsAffineLine.chord_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictConvexOn_deriv_of_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_zero_lt_sub_of_strictConvexOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_zero_le_of_le_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.lt_chord_of_deriv_zero_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.chord_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.chord_iff_of_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictConvexOn_dslope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsAffineMajorant.chord_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.chord_least_of_le_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.exists_endpoint_majorants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsLeastAffineMajorant.eq_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.leastAffineMajorant_iff_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.leastAffineMajorant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.existsUnique_leastAffineMajorant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.not_exists_leastAffineMajorant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emCurvature_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emCurvature_strictAntiOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emCurvature_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictMonoOn_deriv2_of_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictConvexOn_unit_of_deriv2_zero_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv2_zero_nonneg_of_convexOn_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictConvexOn_unit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_pos_of_strictConvexOn_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.quadratic_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.midpoint_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.positive_of_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.above_diagonal_of_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_emZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.Z_eq_emZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_eq_emModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_em_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emModel_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emModel_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emModel_deriv3_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emModel_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emModel_deriv2_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emModel_deriv2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emModel_deriv2_one_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emModel_deriv2_three_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.em_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.em_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.boundary_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hurwitz_em_of_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.bernoulliThree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.bernoulliThree_fract_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.third_derivative_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.log_three_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvatureT_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvatureT_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvatureT_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.log_div_six_mul_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvature_derivative_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.cubic_tail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.riemannZeta_three_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.zeta_three_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvatureExpr_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvatureExpr_one_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvatureExpr_three_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.log_pow_div_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.logWeight_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.logWeight_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.second_remainder_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.third_remainder_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_F' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_F_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.Z_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_continuous_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hurwitz_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.Z_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.pow_neg_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_F_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv2_F_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv3_F_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.positive_by_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv3_F_pos_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_F_pos_of_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.base_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.zterm_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.zterm_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.diff_zterm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hasSum_hurwitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hasSum_hurwitz_cpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.diff_poleRemoved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.diff_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.regular_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_hurwitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.regular_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.regular_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hurwitz_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_power_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_finite_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_bernoulli_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.lowerMin_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.lowerMin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.lowerMin_pos_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.lowerMin_continuousOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.lowerMin_strictAntiOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.lowerMin_neg_of_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.diagonal_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.lower_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvature_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.chord_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.B_one_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.B_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.B_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.diagonal_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.gao' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.riemannReal_hasDeriv_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.riemannReal_deriv_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_one_midpoint_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_one_midpoint_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_one_above_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_one_above_diagonal_of_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_param_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_param_continuousAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_joint_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_Gamma_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.analyticAt_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.differentiableAt_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hasDerivAt_log_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.psi_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.psi_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.log_Gamma_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.psi_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.monotoneOn_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictMonoOn_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictConvexOn_log_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.psi_lt_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.log_lt_psi_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictConcaveOn_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.inv_lt_deriv_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_psi_add_one_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.log_lt_psi_add_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_psi_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv2_psi_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv3_psi_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictConvexOn_deriv_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictMonoOn_deriv2_psi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv3_psi_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv3_psi_two_sub_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.neg_deriv2_psi_two_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.log_Gamma_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.gamma_sub_psi_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.gamma_half_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hasSum_trigamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_psi_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_psi_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.psi_unit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.psi_nat_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.euler_gamma_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emRemainder_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emKernel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emMoment_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emMoment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emRemainder_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emRemainder_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emRemainder_deriv2_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emRemainder_deriv2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emRemainder_deriv3_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_F_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv2_F_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.third_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.second_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_strictConvex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_diff_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_convex_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_chord_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.curvature_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.convex_to_e' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.first_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_strictMono_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.stirlingError_hasDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictAntiOn_stirlingError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.tendsto_stirlingError_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.tendsto_stirlingError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emMoment_zero_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.tendsto_emRemainder_deriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.eq_of_shift_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.deriv_F_zero_of_em' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.endpointConstant_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.endpointSlope_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hasDerivAt_upperGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.upperGap_deriv_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.strictAntiOn_upperGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.tendsto_upperGap_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.upperGap_shift_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.upperGap_pos_of_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.upperGap_four_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.upperGap_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.upperGap_eq_endpointGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.upper_family_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.log_two_pi_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.reflectionCoefficient_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.emRemainder_four_half_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.zeta_half_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdditionalAudit   sha256 38891db13504a75ba72fca2c71735a653e5870963e83d2bcc8afda924dcba0c5
+def Gao.IsHurwitzZeta : ℝ → (ℂ → ℂ) → Prop :=
+fun q zeta => DifferentiableOn ℂ zeta {1}ᶜ ∧ ∀ (s : ℂ), 1 < s.re → HasSum (fun n => 1 / (↑n + ↑q) ^ s) (zeta s)
+Gao.hurwitz_spec {q : ℝ} (hq : 0 < q) : Gao.IsHurwitzZeta q (Gao.hurwitz q)
+Gao.IsHurwitzZeta.eq_hurwitz {q : ℝ} {zeta : ℂ → ℂ} (hz : Gao.IsHurwitzZeta q zeta) (hq : 0 < q) {z : ℂ} (hne : z ≠ 1) :
+  zeta z = Gao.hurwitz q z
+Gao.IsHurwitzZeta.F_eq_complex_Gamma {q s : ℝ} {zeta : ℂ → ℂ} (hz : Gao.IsHurwitzZeta q zeta) (hq : 0 < q)
+  (hs : s ∈ Set.Ioo 0 1) : ↑(Gao.F q s) = zeta ↑s - deriv Complex.Gamma (1 - ↑s) / Complex.Gamma (1 - ↑s)
+Gao.IsHurwitzZeta.endpoint_zero {q : ℝ} {zeta : ℂ → ℂ} (hz : Gao.IsHurwitzZeta q zeta) (hq : 0 < q) :
+  Filter.Tendsto (fun s => zeta ↑s - ↑(deriv Real.Gamma (1 - s) / Real.Gamma (1 - s))) (nhdsWithin 0 (Set.Ioi 0))
+    (nhds ↑(Real.eulerMascheroniConstant + 1 / 2 - q))
+Gao.IsHurwitzZeta.endpoint_one {q : ℝ} {zeta : ℂ → ℂ} (hz : Gao.IsHurwitzZeta q zeta) (hq : 0 < q) :
+  Filter.Tendsto (fun s => zeta ↑s - ↑(deriv Real.Gamma (1 - s) / Real.Gamma (1 - s))) (nhdsWithin 1 (Set.Iio 1))
+    (nhds ↑(Real.eulerMascheroniConstant - Gao.psi q))
+Gao.square_shift_counterexamples (n : ℕ) : Gao.F (1 + ↑n ^ 2) (1 / 2) ≤ Gao.F 1 (1 / 2) - ↑n
+Gao.F_two_half_neg : Gao.F 2 (1 / 2) < 0
+'Gao.hurwitz_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsHurwitzZeta.eq_hurwitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_eq_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsHurwitzZeta.F_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.psi_ofReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsHurwitzZeta.F_eq_complex_Gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsHurwitzZeta.endpoint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.IsHurwitzZeta.endpoint_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.hurwitz_endpoint_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_shift_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.square_shift_counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gao.F_two_half_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Kernel replay
+Modules: [AdditionalAudit, Audit, CheckMain, Gao, Gao.BaseCase, Gao.Chord, Gao.CurvatureRoot, Gao.Curve, Gao.EM, Gao.EMModel, Gao.EMSum, Gao.Estimates, Gao.Example, Gao.Function, Gao.Hurwitz, Gao.Identification, Gao.IntegralAnalytic, Gao.Lower, Gao.Main, Gao.Midpoint, Gao.Parameter, Gao.Psi, Gao.Remainder, Gao.Shape, Gao.Stirling, Gao.Upper, Gao.ZetaHalf]
+External direct imports: 37. Safe total declarations before deduplication: 427. Theorem entries: 376.
+OK. Replayed 427 distinct safe total declarations, including 376 theorem entries.
+Exit code 0

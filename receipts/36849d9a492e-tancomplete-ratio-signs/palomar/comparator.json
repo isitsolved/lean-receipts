@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "TanComplete",
+  "theorem_names": [
+    "TanTail.ratio_signs",
+    "TanTail.first_guess",
+    "TanTail.second_guess_plus",
+    "TanTail.second_guess_minus",
+    "TanTail.first_expansion",
+    "TanTail.rec_sign",
+    "TanTail.coefficient_formula",
+    "TanTail.coefficient_odd"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

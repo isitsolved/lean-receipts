@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A sharp Lubell bound for families avoiding an induced two-chain and an isolated point"
+  description: "Lean proof of the main results of \"A sharp Lubell bound for families avoiding an induced two-chain and an isolated point\""
+  authors: ["ZMD-Math-Lab (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "A sharp Lubell bound for families avoiding an induced two-chain and an isolated point"
+    id: "https://isitsolved.com/journal/f0bcab51204b"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Lubell.si_strong"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Lubell.interval_bound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 505103007837: no sorry, standard axioms, no native_decide); not reviewed by a person."

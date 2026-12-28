@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SevenFull",
+  "theorem_names": [
+    "Blockwise.two_terms",
+    "Gao.gao",
+    "BesselGeneral.coefficient_inequality",
+    "Prizmic.complete_minimum",
+    "Prizmic.prediction_exact",
+    "ASMPath.threshold_minimum",
+    "ASMPath.count_unindexed",
+    "ASMPath.alternating_asymptotic",
+    "Stair.square_decomposition",
+    "Stair.product_decomposition",
+    "Stair.stable_total",
+    "QiGeneral.arbitrary_truncation",
+    "QiArc.seventh_conjecture",
+    "QiSine.eighth_conjecture",
+    "QiArc.ninth_conjecture",
+    "QiReal.original_location"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

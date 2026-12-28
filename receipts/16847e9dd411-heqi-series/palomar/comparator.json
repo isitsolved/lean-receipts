@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "HeQi",
+  "theorem_names": [
+    "HeQi.series",
+    "HeQi.heqi_G",
+    "HeQi.heqi_H",
+    "HeQi.heqi_J",
+    "HeQi.heqi_K",
+    "HeQi.heqi_K_zero",
+    "HeQi.fifth"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

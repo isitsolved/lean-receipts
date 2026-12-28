@@ -1,0 +1,66 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+TanComplete   sha256 cf6e8b7e57185a84563a39b0b139033097f4e9016b6e37b569d20bb5799d8ad8
+'TanTail.coefficient_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TanTail.coefficient_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TanTail.first_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TanTail.ratio_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TanTail.first_guess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TanTail.second_guess_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TanTail.second_guess_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+TanSeries   sha256 c589a03ccf405e9cfcb80696d37bfbafe881a0e7f4298d793c0ab0cf7a9335f9
+'TanTail.tan_sq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+TanPartial   sha256 306f4f3195a0b17dc230e876b63a843469fa267d50919a912bf79c5f2b318bd8
+'TanTail.tan_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+TanSmooth   sha256 1af135a43206edc34a9a0f02fe63f914057cc831f890f33b9a78651033b15dc8
+Exit code 0
+
+TanCoeffs   sha256 880436060121cca3fdcd4a106f2d5f48864edff8b3b5cab279233e6c9d49a87b
+Exit code 0
+
+TanRatio   sha256 723b316e265ef593296b15b01b0d88da7f15b3bfbf1755b3f5b1c26e57ea513d
+Exit code 0
+
+TanCut   sha256 90c1b1a830ea38f6f89d541ad340cdcc26e2e9410cf2fe98a34459437fe4803b
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Exit code 0
+
+TanW   sha256 9fa8552c10c4d7f36bd0ab7d8fbd39bb0615e77573b9dde1e791847023d96fff
+Exit code 0
+
+TanRec   sha256 f0986329772357d8efcdbb3a2dec3789023db7290f5cd13063f03df6111acd31
+'TanTail.rec_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+TanSum   sha256 e49d864ac93528f5445ecf0adb8900b2e91427011d59d08a5b98e719b9bff111
+Exit code 0
+
+TanCoeff   sha256 c4c614f110f8252825da623e28d521ba65b7f61374f11d2eaeab1bf6a7188a2e
+Exit code 0
+
+TanT   sha256 214797401ccc13bb644473880e7d4c62f9d574204e1bbf46a592ce89470117a1
+Exit code 0
+
+TanSigns   sha256 d0c2980f4f12dc9afa36026b60cbd77e8d730e6ad02bedd0add858b262926242
+Exit code 0
+
+TanRecip   sha256 9026b983c18bf28078a7d291da86b452b2fd8a491229dec73145bc95f1e834d1
+'TanTail.recip_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Kernel replay
+Modules: [TanCoeff, TanCoeffs, TanComplete, TanCut, TanPartial, TanRatio, TanRec, TanRecip, TanSeries, TanSigns, TanSmooth, TanSum, TanT, TanW]
+External direct imports: 22. Safe total declarations before deduplication: 193. Theorem entries: 170.
+OK. Replayed 193 distinct safe total declarations, including 170 theorem entries.
+Exit code 0

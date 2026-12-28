@@ -1,0 +1,153 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+PrizmicComplete   sha256 e10bf3b66300952da26d3efccb16a53375867bd8174186422b2ebf1c7408db93
+'Prizmic.complete_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.prediction_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+SmallOptimality   sha256 e8ced1e5ca9949b6e97d3f734685b7a7c29c44ecb9e9f30c744b650e30c13c35
+'Prizmic.Small.small_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+ScanSound   sha256 b7ee07e999b5908c8d0a4389a86c3804f9ba3fcf6a55759e8490a3dd64b0b2a3
+'Prizmic.Small.Instance.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+CutBills   sha256 e0ddf18204371870d48fa6de0dcce6ef541a67a4e6d097a16bba1c673d5f40bd
+'Prizmic.Small.Instance.spent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Thresholds   sha256 316f007451fb5db32013d7f2d7758c99335f1a7fc1d639b2a2f8a4da0d6332c4
+'Prizmic.Small.Instance.cut_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+SmallScan   sha256 dcb3f45548c1ebb7fd6b20e47f17c34f23c26d9000be42f7341ccb3b03d9141f
+Exit code 0
+
+EncodeGraph   sha256 a5eefe5653bced5329eb4c139524d24f984f58a4b242381d6b814e4686c30a73
+'Prizmic.Construct.degree_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+InternalPairs   sha256 07fdc57e3178ba018a67429c62a118e6b33f311881b3d8a318b340fa2655f9bd
+'Prizmic.boundary_small_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Boundary   sha256 608a45fdd68c2b28ecdfaf588080e20acf45eb2466d602b5dd2dd50b2575047b
+Exit code 0
+
+GraphCore   sha256 72437ba7fe68d2f3bf2617b6b61014b5693445bb8bd533101f354eac302d331b
+Exit code 0
+
+ClassSize   sha256 7faa7eddabdbf89b58b6180fb0f861db72e8e16c1debe007aa2df693181f2f8f
+'Prizmic.large_degree_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.all_degree_classes_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+ResidualCharge   sha256 428877a3c0ec0608a83902b8dc892b0972686fcb2e6f22b7dc050deafdfe2fed
+'Prizmic.aggregate_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.reserve_at_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StepCharge   sha256 53d9c12b28751653268b1e70e1a34166385405fc19679bc2acf2cd6c7a3c122a
+'Prizmic.class_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.class_above_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.step_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+LargeJump   sha256 572069a32f5927b588ba4e7c9ff2ffb110925db413491d0ed244474dd170633c
+'Prizmic.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.jump_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.permitted_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.minimum_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+ScaledCost   sha256 05cc55b441bd0efdb5554e414998b6528d7b73b97e28d26393748a8b5502c60e
+'Prizmic.cost_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.totalCost_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.edge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Crossing   sha256 1f7e63c24fc23d641796cbfee9454ba05a2a88daa5df04c47070c151d3803534
+'Prizmic.at_least_two_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Prizmic   sha256 84b842dfea6e2e33dfd8a22a214050d72e1d864606eaefbc2b41ea1976c26553
+'Prizmic.both_clauses_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.eleven_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+TwoClass   sha256 84abd5ca149ec94502519953f4fe9aff8b58ec8ac6132e19a9589d9725f98764
+'Prizmic.two_class_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+DoubledPrice   sha256 3689d54d668de048075843f3040348ddc9fdc725492399cff1607cf614a19e33
+'Prizmic.Small.doubled_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+ScanCertificates   sha256 1663110b287e8dc75a2cb41cd48caaa271bfe45e985d79ff5adf4e5628d53540
+'Prizmic.Small.certified' depends on axioms: [propext]
+Exit code 0
+
+ThreeProfile   sha256 ff9db23f3a61ac4994b127e576b7683f3176cf5900cdd3846d1b73188d57706b
+'Prizmic.Small.three_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+SmallTarget   sha256 49787c61053ffc1ef7911e22ca25145aefc1ec06e0c029e1108622dfc3536d8a
+'Prizmic.Small.value_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+SmallDomain   sha256 50a7788021583267eeb5989b673c8e753a916b96dfd16078bead8bd97ad3e362
+'Prizmic.Small.covered' depends on axioms: [propext, Quot.sound]
+'Prizmic.Small.exceptional_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+StandardGraph   sha256 84fb176ceb3e3008277e52399f7ab4c83855379a3a796c97b40663d985ac1a1d
+'Prizmic.standard_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.large_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+JoinBlocks   sha256 d0713de4a5977e6c058090ffb364aa5e83246ae521a6ef5a2819178f907a1ba2
+'Prizmic.Construct.Shape.conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.Construct.Shape.degree_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+CyclicBlock   sha256 e094df30dde17f68ae7db90f4f0454a915fc5dad117fa8ca211b62dcd496c850
+'Prizmic.Construct.cyclic_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+LargeOptimality   sha256 b0fdd4f66a619cffb0d0ea806908ddda64d7d15061d317d90c9cb0c6dd99650a
+'Prizmic.large_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+CutBudget   sha256 b0338c1cab576841d927350e068bd8dd103c65edd13b509e4835f6e052844b96
+'Prizmic.Candidate.cut_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.Candidate.even_low_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+DegreeGap   sha256 ec936fb80300e33509abdd146b82608a19263c44b387941353a168137a3c121a
+'Prizmic.Candidate.near_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.Candidate.second_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+DegreeMass   sha256 2dee4c1dc7fb4f36d330cc8ffd60a9ff7e81aeec5706411fa14cf6ddc64035a7
+'Prizmic.Candidate.four_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+CutPrices   sha256 7a31aefca8c990d27ff8440e7ec2581583e4defba6ee306fd0c2007c04941f78
+'Prizmic.high_three_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Prizmic.low_two_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+NoMiddle   sha256 7051ca71e837c34bd22b3604864d190c0790210a652cec3a80c4685f90c7992f
+'Prizmic.Candidate.no_middle_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+SpanRigidity   sha256 a758906d3f917e2153a6feea580b6bf60d285e8d24b74e28f5991ee07ac236ef
+'Prizmic.span_optimality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Kernel replay
+Modules: [Boundary, ClassSize, Crossing, CutBills, CutBudget, CutPrices, CyclicBlock, DegreeGap, DegreeMass, DoubledPrice, EncodeGraph, GraphCore, InternalPairs, JoinBlocks, LargeJump, LargeOptimality, NoMiddle, Prizmic, PrizmicComplete, ResidualCharge, ScaledCost, ScanCertificates, ScanSound, SmallDomain, SmallOptimality, SmallScan, SmallTarget, SpanRigidity, StandardGraph, StepCharge, ThreeProfile, Thresholds, TwoClass]
+External direct imports: 9. Safe total declarations before deduplication: 1268. Theorem entries: 1053.
+OK. Replayed 1264 distinct safe total declarations, including 1049 theorem entries.
+Exit code 0

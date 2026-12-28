@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Opposite",
+  "theorem_names": [
+    "Letac.Opposite.cubic",
+    "Letac.Opposite.fourth",
+    "Letac.Opposite.fourthDivisor",
+    "Letac.Opposite.removeM",
+    "Letac.Opposite.eliminateLimit",
+    "Letac.Opposite.diagonalInteger",
+    "Letac.Opposite.finalLimit",
+    "Letac.Opposite.auxiliaryBound",
+    "Letac.Opposite.positiveJoint",
+    "Letac.Opposite.positiveRounding",
+    "Letac.Opposite.zeroLift",
+    "Letac.Opposite.centralJoint",
+    "Letac.Opposite.tieRounding",
+    "Letac.Opposite.tailSquare",
+    "Letac.Opposite.tailTransfer",
+    "Letac.Opposite.tinyRound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

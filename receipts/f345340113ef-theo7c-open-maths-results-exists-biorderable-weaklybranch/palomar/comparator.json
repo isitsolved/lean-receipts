@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "BIWB7",
+  "theorem_names": [
+    "BIWB7.exists_biorderable_weaklyBranch",
+    "BIWB7.exists_biorderable_weaklyBranch_binary"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

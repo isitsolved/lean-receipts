@@ -1,0 +1,121 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+QiComplete   sha256 3e8ad7a194e254804fe6674ac23e986fe66120363cd06d415cce1f8d7dc3103a
+'QiSix.eighth_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSix.negative_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiGeneral.r_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiGeneral.arbitrary_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiGeneral.not_LAM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiArc.A_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiArc.seventh_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiArc.arctan_inflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSine.B_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSine.eighth_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSine.eighth_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiArc.ninth_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiArc.ninth_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiReal.original_inflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiReal.original_location' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiGeneral   sha256 3dbb585782b87b395c619b1af3da01bd77a5d6c8138f3c660b95c168a92ced73
+'QiGeneral.r_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiGeneral.arbitrary_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiGeneral.not_LAM' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiTail   sha256 9f6292ff75ce30e3f53ca2437b19237ff1b5e8e798ad739fa949ec995422166b
+Exit code 0
+
+QiBounds   sha256 07d8b2184fe7f40819b342cac16d66258006c6dfba28bcc17894cc7d19582ac4
+Exit code 0
+
+QiJets   sha256 10b3cb156fe021173b655ad5df4c51c9153e73fee416b64ccfd46c2d4e948872
+Exit code 0
+
+QiSix   sha256 5b489e5f408b13011cef82f9f9fd9742507babe0e2ecf99a38427eb5f3d446b6
+'QiSix.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSix.eighth_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSix.negative_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSix.eighth_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSix.negative_in_open_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSix.sixth_conjecture_fails_at_order_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiContradiction   sha256 9099b70469ab41a913cb919c455a5c6d6d1e95473546bb688d9cab86122a94ac
+Exit code 0
+
+QiUnique   sha256 da4af5ff6ca3db3d50d82a1d9807112299a755cb910db585e1607c53409454ff
+'QiArc.arctan_inflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiInflection   sha256 24a37064a35b0b80969a34914051528a017c28e09243182c70c08e529513595a
+Exit code 0
+
+QiSeventh   sha256 5e4734ecc32d54f98039bc514837733e8c86b21a9869762118c2080016fc16ad
+'QiArc.seventh_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiArc.seventh_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiPolynomial   sha256 b4e7a1377c5ea801bc48494a956e513ef3e2cf44ebc417d95ed77a5eb82daf8e
+Exit code 0
+
+QiArc   sha256 49df4950e63a43238e314c71ecdab823d312e4ba066868538d980462459f88a0
+Exit code 0
+
+QiCurvature   sha256 2808c3b3f36e94f79a2990f458b11e108955827b737d219320a8078272b0f8af
+Exit code 0
+
+QiNinth   sha256 aaec68ddc2a77b73167f88885a6fa8f18e6b3a19f87f0c7918b0019a79b998bf
+'QiArc.A_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiArc.ninth_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiArc.ninth_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiStrict   sha256 1753364c6ee791843d37fe56dd19194c4bbdffd1270c169bfccf0df9db9b2c33
+'QiSine.eighth_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiEighth   sha256 2203f7dc20fcc1bc722eec6cb9a7cdb2cc23cfadc00ab20fd171d59051ba26a7
+'QiSine.B_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiSine.eighth_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiVariance   sha256 a98f8e742284f298961875d999a059e5b481fff59ef3f7cabd6308100bb6a248
+Exit code 0
+
+QiSquare   sha256 22e1f93a41b8f8f133e1303c61a58f405ec35d28ffcc000747bf789eee284ed7
+Exit code 0
+
+QiStieltjes   sha256 992006b6d0b73f68aef6e1f6d4526a7637d43ec9198b9b89d94aa2c5e41a0db5
+Exit code 0
+
+QiBridge   sha256 ba7dad8cfbe552a30ed5675cddfc79153bdff7e95c9700f3fa7872c95ddfc3d6
+Exit code 0
+
+QiLocation   sha256 55c2a64a987b22df62dc2b0dbe7ef7f1b4b2cf65c8b3c2230287806cd53d23c5
+'QiReal.original_location' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiSandwich   sha256 8fd5d5362dad66cb0428d86a4ab6d30b2b14a5d90415fbe50a643f9dd87960bd
+Exit code 0
+
+QiCertificate   sha256 26f2b2f01319decd700b8c78fdc906fe5208c5371710d8b828709db555c605c8
+Exit code 0
+
+QiRealInflection   sha256 4b05ef579caf30c74a4b2ac9fbee70995334ee5ca09ee2afaac2cc499f4f1774
+'QiReal.inflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QiReal.original_inflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+QiRealBounds   sha256 a44ad0c144f1076858ea4ed8cb6665fe1036f30b64af12e606fefdf0b345d901
+Exit code 0
+
+QiReal   sha256 d40421fcb5b0d271faa839db7649f4099b62f6962e122b88d281f24a4870a72b
+Exit code 0
+
+Kernel replay
+Modules: [QiArc, QiBounds, QiBridge, QiCertificate, QiComplete, QiContradiction, QiCurvature, QiEighth, QiGeneral, QiInflection, QiJets, QiLocation, QiNinth, QiPolynomial, QiReal, QiRealBounds, QiRealInflection, QiSandwich, QiSeventh, QiSix, QiSquare, QiStieltjes, QiStrict, QiTail, QiUnique, QiVariance]
+External direct imports: 21. Safe total declarations before deduplication: 650. Theorem entries: 568.
+OK. Replayed 650 distinct safe total declarations, including 568 theorem entries.
+Exit code 0

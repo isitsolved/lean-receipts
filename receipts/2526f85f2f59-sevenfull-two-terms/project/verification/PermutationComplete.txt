@@ -1,0 +1,153 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+Permutations   sha256 5218f87eaf4a3ab76261e7fe126690a513a5c13d6b75c2bd35e048d3c092686f
+'Blockwise.conjecture_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Expansion   sha256 d7e607276515c86e85968b81e32c73568d0a31446db190c8610a0110c115b318
+'Blockwise.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PermBand   sha256 db82f53ac8190b8fdd06d5624337af11b0ef57ebc4e8cfb069cdec1d68e83dec
+Exit code 0
+
+PermBlow   sha256 5c4840982ca129a6f76af956d3e59311f5d5e21129b8909dd37266c912d95627
+Exit code 0
+
+PermCount   sha256 33e7adbb4aa162f3a23f3ac841057fae1fed0bec8e5331cee07fda6f4b1e987f
+'Blockwise.count_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PermFamily   sha256 2f8d1376d87fd46f4d3389d35e386fc0e64d726b6c2576fcf41b4c70cf51e4bc
+Exit code 0
+
+PermLower   sha256 cb8897f5a95efb70005f46a5a7177880208f3f938cf50789af6e8954d2ef4337
+PermLower.lean:43:30: warning: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  simp [loc,̵h̵z̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PermLower.lean:49:16: warning: This simp argument is unused:
+  hz
+
+Hint: Omit it from the simp argument list.
+  simp [loc,̵h̵z̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Exit code 0
+
+PermProject   sha256 223f26ff040a7eecb3329e6a2b5f29466bfc05e51ef74da22bf762594705db45
+Exit code 0
+
+PermSets   sha256 127689486ee2c3e39bf8d1fb63ea4daab1f3066b30feb0813377ceab5b5e6cbc
+Exit code 0
+
+PermSplit   sha256 00709aa07b5869d86dee42bb460f2b4e48b4e8f1a0679fda7a10523ee32703d4
+Exit code 0
+
+PermTop   sha256 cc133165f2eadd6080bea6340bfe8ca0c5bac5ee335a690804a2fa9ae5a609e7
+PermTop.lean:84:53: warning: unused variable `hb`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Exit code 0
+
+PermUnique   sha256 71e0792388ed502894cdadd35bda429dc324f8503342049b8b0ac1a6e1dd127a
+Exit code 0
+
+PermutationComplete   sha256 5fbf42ef312febef1a4d1abb817a1d2cd10d7ddf366ced244643540739b6123b
+'Blockwise.simple_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.conjecture_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.two_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.two_terms_bigO' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjDensity   sha256 84501c537c6399011c268e99576c83a4422c78fabf5d2ed4c57b17304d9437a7
+'Blockwise.AdjProb.contain_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.AdjProb.contain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjError   sha256 d4440f44a7125a23bf71b10e30fc44df8abb5009cdd4c84e4eeb27fb52d45d47
+'Blockwise.AdjProb.free_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjExceptions   sha256 358094fd1e26e27805b6825b83d891efe87703e7495d50f16ea4ac3dc0fd4c90
+'Blockwise.simple_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjFree   sha256 c4b32f68c293d6dbb32e3fd1edc8529eb56d946c5a8ca5795164c29b53f7feca
+Exit code 0
+
+AdjIE   sha256 007ec8664424cdf8142c80aaa2576bd627915f0bf9e91988d799755283269057
+'Blockwise.AdjProb.Q_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjMoments   sha256 8db2d618684665d8550c60365e28f14fdb00ef3f1ffef6bcd42281a7301ab396
+'Blockwise.AdjProb.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.AdjProb.second_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+SimpleProb   sha256 fbf4b81466863f9ece5e882cdab9682a84e59342ab85d360e9b93a6238248294
+'Blockwise.simple_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjEstimate   sha256 f3707b11e9d17448933b53862747b96ec76122e6dad0a510028a55bd8dd6181a
+'AdjEstimate.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjSeries   sha256 b36d8904a9b2e432de8fd1273349666d78f84f461f5160c0ea0289a472861302
+Exit code 0
+
+AdjToSimple   sha256 cc69d1a696fc20c628e0f228f26846f95f6c2c0c4bf179fa8c137c7a275008ee
+'AdjEstimate.toSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+EventExpansion   sha256 16c9e90474ac4389d2bd39af482b54945855b48de5d678a4d5cd448353ceafbb
+'Blockwise.event_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjBijection   sha256 5b3c9d55d2e64aa0d80a1e348189a41386be73ec0f748fb7c2df4e87ba7b6276
+'Blockwise.Adj.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjCorners   sha256 03ba3c950867a8d090cfa8473237d41834360e328a7dace36cd8be5ac3c86e0a
+'Blockwise.cornersEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjDefs   sha256 06f23bd36d2d0dd8ba46b89f31191158dc1081008e1c155b6487807c25cae092
+Exit code 0
+
+AdjExpand   sha256 6fa8e3e36cdf29fd48a039bdc6578a0c31e0d545a78c00d861c8b2feacff0d46
+'Blockwise.Adj.accept_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.Adj.exists_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjHit   sha256 542c3f998e6bcfc1c4440f7216f2d69710cc5d41e8cf78ddb94f128d0a16407f
+'Blockwise.hitCount_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+AdjInsert   sha256 9483529d0c285728705b3514825248c43394091ae87ed78e534bdb6d01725282
+'Blockwise.Adj.add_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.Adj.drop_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+CornerInsert   sha256 4d000c6c590d31ebd33189fa602363d960b299b07d9712b2d4b46534a5961115
+'Blockwise.Adj.free_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.Adj.unique_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PermReduction   sha256 8330b12ef0a273623005454d34c33eabd7fedd8c0f12feffa8345480514911f3
+'Blockwise.main_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PermSmall   sha256 6b586a00cdb9e7f65a94f70a4e6171e1c9c67a41db61188e018d560392226a3d
+'Blockwise.simples4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Blockwise.simples5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Kernel replay
+Modules: [AdjBijection, AdjCorners, AdjDefs, AdjDensity, AdjError, AdjEstimate, AdjExceptions, AdjExpand, AdjFree, AdjHit, AdjIE, AdjInsert, AdjMoments, AdjSeries, AdjToSimple, CornerInsert, EventExpansion, Expansion, PermBand, PermBlow, PermCount, PermFamily, PermLower, PermProject, PermReduction, PermSets, PermSmall, PermSplit, PermTop, PermUnique, PermutationComplete, Permutations, SimpleProb]
+External direct imports: 17. Safe total declarations before deduplication: 846. Theorem entries: 772.
+OK. Replayed 843 distinct safe total declarations, including 769 theorem entries.
+Exit code 0

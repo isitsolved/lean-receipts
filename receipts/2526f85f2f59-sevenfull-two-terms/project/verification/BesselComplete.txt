@@ -1,0 +1,292 @@
+Lean (version 4.27.0, x86_64-w64-windows-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+Bessel   sha256 a9e6b9da42238e4535fccc8aa91a0b8f2726a2aa6a17681c9db0bdb7544919a9
+'Bessel.first_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bessel.large_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+BesselKernel   sha256 d1f7901aefc5f3c4365459f9d4197f345567b5b41c6b9ba0cea070b5fa2b710d
+Exit code 0
+
+BesselProduct   sha256 a66cbdbc7448ceaf56c3723e601d68b4ef783a88d1c476dce75ee6858181dd28
+Exit code 0
+
+BesselRow   sha256 63de8dd1e08ddee00057784e2df0ff2abcc0169da5eba45fcafe11536c30ba64
+Exit code 0
+
+BesselResult   sha256 b9e132172562e3f5d7e578f46df40bdbeecc16dd650dbb83d2dfc6fbda988e4a
+'BesselGeneral.kap_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselGeneral.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselGeneral.antidiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselGeneral.all_orders_small_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselGeneral.all_parameters_small_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselGeneral.published_ranges_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Pack   sha256 4a704d8b43971aac8568870dfc357512e99bbdae3e83ffbfb8114b5ca7cd2616
+Exit code 0
+
+PackBits   sha256 8d8da122aee6460ae1e3c0c47ecc5fff8aac8f58323609385dc49909ee499995
+Exit code 0
+
+PackTerms   sha256 2c33a13662527b4dc3d9fece7b31d1982cbdab19ba8f565446136497c71db3d1
+Exit code 0
+
+PackDen   sha256 2aa17fd1939b9719b690a8bc1aafee14340dd78716cb42db1dd098fc4ebcf55d
+Exit code 0
+
+PackSound   sha256 77820e1aa06c209c48b4b7176f4dfe3771c043ab7322cff6d311604be5453f2a
+'Pack.good_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PackTransfer   sha256 8ffa18e5b3cdde508003219ded546547296921933ce7464a2a257153f97a3c13
+'Pack.P_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Proofs.GuFrac   sha256 9743194280ec0b0c47e36bed718fb1bb09e8149fa42f03bce16ec93fac30f58a
+Exit code 0
+
+Proofs.GuGamma   sha256 8bbbf3bc8677c951ea908a6d69de0ad0fbab90f9a8973be3a5332b1eae1a77a5
+Exit code 0
+
+Proofs.GuWeight   sha256 eed3ce0459792e336db91bcadc473412db462a4c19922bbbf5826af97bb30330
+Exit code 0
+
+Proofs.GuPoint   sha256 338d8040d3577051b940500f67b61148628a3684f08ce0db31046e61e8d3c05d
+Exit code 0
+
+Proofs.GuMain   sha256 87ae4a31669ea2a50be380e1b94979d9f103d41a934656e9ab0bc8259e657879
+Exit code 0
+
+Cert.M02   sha256 b61479c58b809e5a517837ef3c60d7d42b3478863018c1f8f4b49cedb80ea481
+'Pack.checked2' depends on axioms: [propext]
+'Pack.checked3' depends on axioms: [propext]
+'Pack.checked4' depends on axioms: [propext]
+'Pack.checked5' depends on axioms: [propext]
+'Pack.checked6' depends on axioms: [propext]
+'Pack.checked7' depends on axioms: [propext]
+'Pack.checked8' depends on axioms: [propext]
+'Pack.checked9' depends on axioms: [propext]
+Exit code 0
+
+Cert.M10   sha256 31c014ce1bb79cc798b281fb1222dcd07c95f087a75aaf82d6b642a47b31716c
+'Pack.checked10' depends on axioms: [propext]
+'Pack.checked11' depends on axioms: [propext]
+'Pack.checked12' depends on axioms: [propext]
+'Pack.checked13' depends on axioms: [propext]
+'Pack.checked14' depends on axioms: [propext]
+'Pack.checked15' depends on axioms: [propext]
+Exit code 0
+
+Cert.M16   sha256 a08a8da7c1fee39bbd61950cfabe5f40a4654632a8fa33652aefa4864a43b92b
+'Pack.checked16' depends on axioms: [propext]
+'Pack.checked17' depends on axioms: [propext]
+'Pack.checked18' depends on axioms: [propext]
+'Pack.checked19' depends on axioms: [propext]
+Exit code 0
+
+Cert.M20   sha256 fe4fda7b9d213deed9b5823a5f313ca159c4ab93f22f13883e618075d8368800
+'Pack.checked20' depends on axioms: [propext]
+'Pack.checked21' depends on axioms: [propext]
+'Pack.checked22' depends on axioms: [propext]
+Exit code 0
+
+Cert.M23   sha256 59ab1ac5011af131c073e02427e01d421ef392316422c962249dd83d17451436
+'Pack.checked23' depends on axioms: [propext]
+'Pack.checked24' depends on axioms: [propext]
+'Pack.checked25' depends on axioms: [propext]
+Exit code 0
+
+Cert.M26   sha256 66fe0a490d9a6d2fa321d4160bb3823b02dcbf1320f3e7f2a0fbcd0ef1874685
+'Pack.checked26' depends on axioms: [propext]
+'Pack.checked27' depends on axioms: [propext]
+Exit code 0
+
+Cert.M28   sha256 691afd5c4ab76638bf85d8016bc3015cd574bce16be83fe09c92a4dd7b2b32cf
+'Pack.checked28' depends on axioms: [propext]
+'Pack.checked29' depends on axioms: [propext]
+Exit code 0
+
+Cert.M30   sha256 adaab393861a069e68c9a7c66a7c44bc6271166c7df0ca688b84bba561847fbb
+'Pack.checked30' depends on axioms: [propext]
+'Pack.checked31' depends on axioms: [propext]
+Exit code 0
+
+Cert.M32   sha256 84062ed29c0c910e52bcc2fe989c7d4f56c9208145ac08593cc6773b79605086
+'Pack.checked32' depends on axioms: [propext]
+'Pack.checked33' depends on axioms: [propext]
+Exit code 0
+
+Cert.M34   sha256 056f1d2036450620362fcccb6cf6616a4b7fe4007a2146da9c0b9e4b56e54be1
+'Pack.checked34' depends on axioms: [propext]
+Exit code 0
+
+Cert.M35   sha256 3a38926d344ea3d1ea7d610a15306db54471bb12609a8b3bb339509c7edc1068
+'Pack.checked35' depends on axioms: [propext]
+Exit code 0
+
+Cert.M36   sha256 1380a365fb06a1efef758109fe8c5537d9ce5c1c1109026190500f7b794b0fc8
+'Pack.checked36' depends on axioms: [propext]
+Exit code 0
+
+Cert.M37   sha256 471ad8ec4655df58d2586314ce29131295ea996f8196d74457c7fcca10926555
+'Pack.checked37' depends on axioms: [propext]
+Exit code 0
+
+Cert.M38   sha256 234bb03fdc17897de34ebe060fd9f612003cc6ddda2b679278b4ce54a68d01cf
+'Pack.checked38' depends on axioms: [propext]
+Exit code 0
+
+Cert.M39   sha256 832ea71579431306d40d6ca0bd665de097d32f9ceb2dd4087441deb312e238a6
+'Pack.checked39' depends on axioms: [propext]
+Exit code 0
+
+Cert.M40   sha256 103c6f61625e42542d051e2c9a1e9a2b292ea9db04d6c741ec266ff9040e4c12
+'Pack.checked40' depends on axioms: [propext]
+Exit code 0
+
+Cert.M41   sha256 eebdd940ef619afecf2596a167cd525bc1bb814cdbb3bb3f47fa49b831699a02
+'Pack.checked41' depends on axioms: [propext]
+Exit code 0
+
+Cert.M42   sha256 ab539d1489049ca7729d193bfd30e0d1ef7a13a9c68d03be4a2dd40b78ad8514
+'Pack.checked42' depends on axioms: [propext]
+Exit code 0
+
+Cert.M43   sha256 4e9609dfb57ecbf5cfd752b924d6659c860a7ade2cf1516f50b810e33e804a25
+'Pack.checked43' depends on axioms: [propext]
+Exit code 0
+
+Cert.M44   sha256 3eb8e8302c48fe3088cad03b194507cdd3d634f0025916d93399ebe8de2621e1
+'Pack.checked44' depends on axioms: [propext]
+Exit code 0
+
+Cert.M45   sha256 a0ed81af4f256e86e8cb8e006c1b55ed9eb7fc1a68653557b3e9924bb5fb161a
+'Pack.checked45' depends on axioms: [propext]
+Exit code 0
+
+Cert.M46   sha256 342b75511677f64c3dd1be7f8f0b3346d08efe67697ae8dc8b0bc3b41178d1f9
+'Pack.checked46' depends on axioms: [propext]
+Exit code 0
+
+Cert.M47   sha256 b62b3bdaaae9700e860ee7afce08bc3b562c0f09cf254928f0057b0c6a8449ee
+'Pack.checked47' depends on axioms: [propext]
+Exit code 0
+
+Cert.M48   sha256 27264441e63540f22df44851ea1ee763fa9cf01d8f4feaf3cdac121739df2b1d
+'Pack.checked48' depends on axioms: [propext]
+Exit code 0
+
+Cert.M49   sha256 f7fbb8c34f1928bae654e727b3791035473bffa32f00df10bb8ba902c2cb819d
+'Pack.checked49' depends on axioms: [propext]
+Exit code 0
+
+Cert.M50   sha256 b6a00ce1098ede26260604547368b64a7704729a5ed345fc8b1cc669ab470f1f
+'Pack.checked50' depends on axioms: [propext]
+Exit code 0
+
+Cert   sha256 bdf9da5767872f5588bd43420487db095e1088b6ca40c409a37dc681dfeedd7d
+'Pack.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+PackComparison   sha256 14e2c1d0ba7dc6edee0096c5f0ff61cc585158183b92c673b06d6615c3702178
+'Pack.to_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+BesselComplete   sha256 5c45ee3eac0d0cba44d958429bbbffa05fbac6197e6ed3e31d3c56d50376a91f
+'BesselGeneral.checked_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselGeneral.published_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BesselGeneral.coefficient_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0
+
+Kernel replay
+Separate runs preserve the private declaration namespaces of distinct modules. The integer checks and Pack are replayed as a group. Every project source module is covered. The prior single-environment replay encountered colliding private notation and equation-lemma names.
+Modules: [Cert, Cert.M02, Cert.M10, Cert.M16, Cert.M20, Cert.M23, Cert.M26, Cert.M28, Cert.M30, Cert.M32, Cert.M34, Cert.M35, Cert.M36, Cert.M37, Cert.M38, Cert.M39, Cert.M40, Cert.M41, Cert.M42, Cert.M43, Cert.M44, Cert.M45, Cert.M46, Cert.M47, Cert.M48, Cert.M49, Cert.M50, Pack]
+External direct imports: 2. Safe total declarations before deduplication: 178. Theorem entries: 115.
+OK. Replayed 178 distinct safe total declarations, including 115 theorem entries.
+Exit code 0
+
+Modules: [Bessel]
+External direct imports: 8. Safe total declarations before deduplication: 33. Theorem entries: 26.
+OK. Replayed 33 distinct safe total declarations, including 26 theorem entries.
+Exit code 0
+
+Modules: [BesselKernel]
+External direct imports: 6. Safe total declarations before deduplication: 45. Theorem entries: 35.
+OK. Replayed 45 distinct safe total declarations, including 35 theorem entries.
+Exit code 0
+
+Modules: [BesselProduct]
+External direct imports: 2. Safe total declarations before deduplication: 77. Theorem entries: 68.
+OK. Replayed 77 distinct safe total declarations, including 68 theorem entries.
+Exit code 0
+
+Modules: [BesselRow]
+External direct imports: 3. Safe total declarations before deduplication: 44. Theorem entries: 39.
+OK. Replayed 44 distinct safe total declarations, including 39 theorem entries.
+Exit code 0
+
+Modules: [BesselResult]
+External direct imports: 2. Safe total declarations before deduplication: 28. Theorem entries: 23.
+OK. Replayed 28 distinct safe total declarations, including 23 theorem entries.
+Exit code 0
+
+Modules: [PackBits]
+External direct imports: 5. Safe total declarations before deduplication: 16. Theorem entries: 15.
+OK. Replayed 16 distinct safe total declarations, including 15 theorem entries.
+Exit code 0
+
+Modules: [PackTerms]
+External direct imports: 8. Safe total declarations before deduplication: 55. Theorem entries: 49.
+OK. Replayed 55 distinct safe total declarations, including 49 theorem entries.
+Exit code 0
+
+Modules: [PackDen]
+External direct imports: 3. Safe total declarations before deduplication: 51. Theorem entries: 46.
+OK. Replayed 51 distinct safe total declarations, including 46 theorem entries.
+Exit code 0
+
+Modules: [PackSound]
+External direct imports: 4. Safe total declarations before deduplication: 26. Theorem entries: 25.
+OK. Replayed 26 distinct safe total declarations, including 25 theorem entries.
+Exit code 0
+
+Modules: [PackTransfer]
+External direct imports: 2. Safe total declarations before deduplication: 27. Theorem entries: 23.
+OK. Replayed 27 distinct safe total declarations, including 23 theorem entries.
+Exit code 0
+
+Modules: [Proofs.GuFrac]
+External direct imports: 8. Safe total declarations before deduplication: 22. Theorem entries: 18.
+OK. Replayed 22 distinct safe total declarations, including 18 theorem entries.
+Exit code 0
+
+Modules: [Proofs.GuGamma]
+External direct imports: 12. Safe total declarations before deduplication: 11. Theorem entries: 7.
+OK. Replayed 11 distinct safe total declarations, including 7 theorem entries.
+Exit code 0
+
+Modules: [Proofs.GuWeight]
+External direct imports: 2. Safe total declarations before deduplication: 20. Theorem entries: 18.
+OK. Replayed 20 distinct safe total declarations, including 18 theorem entries.
+Exit code 0
+
+Modules: [Proofs.GuPoint]
+External direct imports: 2. Safe total declarations before deduplication: 1. Theorem entries: 1.
+OK. Replayed 1 distinct safe total declarations, including 1 theorem entries.
+Exit code 0
+
+Modules: [Proofs.GuMain]
+External direct imports: 5. Safe total declarations before deduplication: 88. Theorem entries: 77.
+OK. Replayed 88 distinct safe total declarations, including 77 theorem entries.
+Exit code 0
+
+Modules: [PackComparison]
+External direct imports: 3. Safe total declarations before deduplication: 6. Theorem entries: 4.
+OK. Replayed 6 distinct safe total declarations, including 4 theorem entries.
+Exit code 0
+
+Modules: [BesselComplete]
+External direct imports: 3. Safe total declarations before deduplication: 5. Theorem entries: 5.
+OK. Replayed 5 distinct safe total declarations, including 5 theorem entries.
+Exit code 0

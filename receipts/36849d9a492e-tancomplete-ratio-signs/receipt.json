@@ -1,0 +1,103 @@
+{
+  "id": "36849d9a492e",
+  "repo": "zip:TanComplete.zip",
+  "commit_sha": "49f4068b3e6d775f5e07ac5c64852a0572cc7e829b9832b7d985b9c343a1e1b6",
+  "subdir": ".",
+  "modules": [
+    "TanComplete"
+  ],
+  "theorems": [
+    "TanTail.ratio_signs",
+    "TanTail.first_guess",
+    "TanTail.second_guess_plus",
+    "TanTail.second_guess_minus",
+    "TanTail.first_expansion",
+    "TanTail.rec_sign",
+    "TanTail.coefficient_formula",
+    "TanTail.coefficient_odd"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 14,
+      "n_without_module": 14,
+      "without_module": [
+        "TanCoeff.lean",
+        "TanCoeffs.lean",
+        "TanComplete.lean",
+        "TanCut.lean",
+        "TanPartial.lean",
+        "TanRatio.lean",
+        "TanRec.lean",
+        "TanRecip.lean",
+        "TanSeries.lean",
+        "TanSigns.lean",
+        "TanSmooth.lean",
+        "TanSum.lean",
+        "TanT.lean",
+        "TanW.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "TanTail.ratio_signs": "∀ (n : ℕ),\n  0 < n →\n    (StrictConcaveOn ℝ (Set.Ioo (-(Real.pi / 2)) (Real.pi / 2)) fun x => TanTail.T (n + 1) x / TanTail.T n x) ∧\n      (∀ (m : ℕ),\n          0 < m →\n            ∀ (x : ℝ), 0 < x → x < Real.pi / 2 → iteratedDeriv m (fun x => TanTail.T (n + 1) x / TanTail.T n x) x < 0) ∧\n        ∀ (m : ℕ) (x : ℝ),\n          0 < x → x < Real.pi / 2 → 0 < iteratedDeriv m (fun x => TanTail.T n x / TanTail.T (n + 1) x) x",
+      "TanTail.first_guess": "∀ (n : ℕ),\n  0 < n → StrictConcaveOn ℝ (Set.Ioo (-(Real.pi / 2)) (Real.pi / 2)) fun x => TanTail.T (n + 1) x / TanTail.T n x",
+      "TanTail.second_guess_plus": "∀ (n : ℕ),\n  0 < n →\n    ∀ (m : ℕ) (x : ℝ), 0 < x → x < Real.pi / 2 → 0 < iteratedDeriv m (fun t => TanTail.T n t / TanTail.T (n + 1) t) x",
+      "TanTail.second_guess_minus": "∀ (n : ℕ),\n  0 < n →\n    ∀ (m : ℕ) (x : ℝ),\n      -(Real.pi / 2) < x → x < 0 → 0 < (-1) ^ m * iteratedDeriv m (fun t => TanTail.T n t / TanTail.T (n + 1) t) x",
+      "TanTail.first_expansion": "∀ (n : ℕ),\n  0 < n →\n    ∃ u,\n      (∀ (k : ℕ), 0 < u k) ∧\n        TanTail.Expansion u (fun k => 2 * k + 2) (Real.pi / 2)\n          ((fun x => 1) - fun x => TanTail.T (n + 1) x / TanTail.T n x)",
+      "TanTail.rec_sign": "∀ (A B ρ : ℝ) (c : ℕ → ℝ),\n  0 < A →\n    0 < ρ →\n      ρ < 1 →\n        (2 - ρ) * B < A →\n          (∀ (k : ℕ), 0 ≤ c k) →\n            (∃ T, HasSum (fun k => c k * (1 / ρ) ^ (k + 2)) T ∧ A - B * (1 / ρ) + T ≤ 0) →\n              ∃ b,\n                (∀ (k : ℕ), 0 < b k) ∧\n                  ∀ (z : ℝ),\n                    |z| < 1 →\n                      ∀ (T : ℝ),\n                        HasSum (fun k => c k * z ^ (k + 2)) T →\n                          ∃ U,\n                            HasSum (fun k => b k * z ^ k) U ∧\n                              (1 - z) ^ 2 = (A - B * z + T) * (1 / A + (B / A - 2) / A * z + z ^ 2 * U)",
+      "TanTail.coefficient_formula": "∀ (k : ℕ), 0 < k → TanTail.κ k = 8 / Real.pi ^ 2 * TanTail.a k * (2 / Real.pi) ^ (2 * k)",
+      "TanTail.coefficient_odd": "∀ (k : ℕ), iteratedDeriv (2 * k + 1) (fun x => Real.tan x ^ 2) 0 = 0"
+    },
+    "map_sha256": "39eb9db30ccce9224bda1319e567ca0cfd2ba45c4d3f47cec16906a7356102bc",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 81,
+      "edges": 260,
+      "external_refs": 1068,
+      "modules": 15
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 103,
+      "build_s": 42
+    },
+    "external": {
+      "Mathlib.Algebra": 311,
+      "Mathlib.Tactic": 178,
+      "Mathlib.Analysis": 128,
+      "Mathlib.Data": 116,
+      "Init.Prelude": 94,
+      "Mathlib.Topology": 77,
+      "Mathlib.Order": 47,
+      "Init.Data": 41,
+      "Init.Omega": 32,
+      "Init.Core": 21,
+      "Init.SimpLemmas": 12,
+      "Mathlib.LinearAlgebra": 4,
+      "Mathlib.Logic": 3,
+      "Batteries.Logic": 2,
+      "Init.WF": 1,
+      "Mathlib.MeasureTheory": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1798460076396,
+  "done_at": 1798460271973,
+  "title": "All derivative signs for ratios of adjacent normalized remainders of the squared tangent",
+  "about": "Lean proofs for iis:2612.02011 (ZMD Math Lab). The forward ratio is strictly concave, all positive-order derivatives are negative on the positive half-interval and the reciprocal has strict derivative signs on both halves.",
+  "progress": "{\"files\":7898,\"at\":1798460242341,\"prev\":null}",
+  "handle": "ZMD-Math-Lab",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

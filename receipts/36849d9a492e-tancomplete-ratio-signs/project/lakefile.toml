@@ -1,0 +1,50 @@
+name = "zmd_tancomplete"
+version = "1.0.0"
+defaultTargets = ["TanComplete"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.27.0"
+
+[[lean_lib]]
+name = "TanCoeff"
+
+[[lean_lib]]
+name = "TanCoeffs"
+
+[[lean_lib]]
+name = "TanComplete"
+
+[[lean_lib]]
+name = "TanCut"
+
+[[lean_lib]]
+name = "TanPartial"
+
+[[lean_lib]]
+name = "TanRatio"
+
+[[lean_lib]]
+name = "TanRec"
+
+[[lean_lib]]
+name = "TanRecip"
+
+[[lean_lib]]
+name = "TanSeries"
+
+[[lean_lib]]
+name = "TanSigns"
+
+[[lean_lib]]
+name = "TanSmooth"
+
+[[lean_lib]]
+name = "TanSum"
+
+[[lean_lib]]
+name = "TanT"
+
+[[lean_lib]]
+name = "TanW"

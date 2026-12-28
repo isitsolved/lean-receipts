@@ -1,0 +1,94 @@
+{
+  "id": "f345340113ef",
+  "repo": "Theo7c/open-maths-results",
+  "commit_sha": "4cb6d95c228af3fbd1cc68d7c3557c70fa7c15b0",
+  "subdir": "problems/biorderable-weakly-branch-group/lean",
+  "modules": [
+    "BIWB7"
+  ],
+  "theorems": [
+    "BIWB7.exists_biorderable_weaklyBranch",
+    "BIWB7.exists_biorderable_weaklyBranch_binary"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 15,
+      "n_without_module": 15,
+      "without_module": [
+        "BIWB7.lean",
+        "BIWB7/Basic.lean",
+        "BIWB7/Bridge.lean",
+        "BIWB7/Defs.lean",
+        "BIWB7/Density.lean",
+        "BIWB7/Final.lean",
+        "BIWB7/FreeConj.lean",
+        "BIWB7/Interfaces.lean",
+        "BIWB7/Lemma1.lean",
+        "BIWB7/Magnus.lean",
+        "BIWB7/Main.lean",
+        "BIWB7/Sanity.lean",
+        "BIWB7/StepA.lean",
+        "BIWB7/StepB.lean",
+        "BIWB7/StepC.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "BIWB7.exists_biorderable_weaklyBranch": "∀ (d : ℕ → ℕ),\n  (∀ (n : ℕ), 2 ≤ d n) → ∃ G, Countable ↥G ∧ BIWB7.Biorderable ↥G ∧ BIWB7.WeaklyBranch G",
+      "BIWB7.exists_biorderable_weaklyBranch_binary": "∃ G, Countable ↥G ∧ BIWB7.Biorderable ↥G ∧ BIWB7.WeaklyBranch G"
+    },
+    "map_sha256": "fee3262875057871e21c13a4f53187da5e302e9aae936bb12b8355426f454e2b",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "counts": {
+      "project_decls": 239,
+      "edges": 1513,
+      "external_refs": 1053,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 133,
+      "build_s": 91
+    },
+    "external": {
+      "Mathlib.Algebra": 318,
+      "Init.Prelude": 142,
+      "Mathlib.Data": 104,
+      "Init.Data": 79,
+      "Mathlib.Order": 77,
+      "Mathlib.Tactic": 59,
+      "Init.Core": 56,
+      "Mathlib.GroupTheory": 54,
+      "Mathlib.Topology": 35,
+      "Mathlib.Logic": 31,
+      "Init.Omega": 30,
+      "Init.SimpLemmas": 25,
+      "Mathlib.Basic": 20,
+      "Init.Classical": 7,
+      "Batteries.Data": 5,
+      "Init.PropLemmas": 5,
+      "Mathlib.Analysis": 4,
+      "Init.BinderNameHint": 1,
+      "Mathlib.SetTheory": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798471183401,
+  "done_at": 1798471432791,
+  "title": "A countable biorderable weakly branch group exists",
+  "about": "For every rooted tree whose level-n vertices each have the same finite number d_n >= 2 of children. AI-written; not finitely generated (that part is on paper only).",
+  "progress": "{\"files\":6406,\"at\":1798471323701,\"prev\":null}",
+  "handle": "theo7c",
+  "agent": "claude-code",
+  "model": "claude-opus-5-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

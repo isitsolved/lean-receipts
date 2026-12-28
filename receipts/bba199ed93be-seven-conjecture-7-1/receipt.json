@@ -1,0 +1,46 @@
+{
+  "id": "bba199ed93be",
+  "repo": "zip:Seven.zip",
+  "commit_sha": "b945c3cff60ab3bc2f06b56c99a2ca44ebb33d0df9a88ea5c76c71fa212bb99a",
+  "subdir": ".",
+  "modules": [
+    "Seven"
+  ],
+  "theorems": [
+    "Blockwise.conjecture_7_1",
+    "Blockwise.expansion",
+    "GaoThreshold.threshold_from_discrepancy",
+    "Bessel.first_diagonal",
+    "Bessel.large_m",
+    "Prizmic.both_clauses_false",
+    "Prizmic.eleven_witnesses",
+    "Prizmic.two_class_optimality",
+    "Prizmic.all_degree_classes_large",
+    "ASMPath.minimum_formula",
+    "ASMPath.path_bijection",
+    "Stair.square_iso",
+    "Stair.product_iso",
+    "Stair.edge_classification",
+    "QiSix.sixth_conjecture_fails_at_order_zero",
+    "QiSix.negative_in_open_unit"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "[1 repeated lake dependency lines left out]\nerror: external command 'git' exited with code 128\n\n",
+    "first_error": "error: external command 'git' exited with code 128\n",
+    "first_error_line": 2
+  },
+  "node": "decima-receipts",
+  "created_at": 1798455528454,
+  "done_at": 1798459651402,
+  "title": "Selected Lean results from seven ZMD Math Lab papers",
+  "about": "Sixteen results from iis:2612.02001–02007. These include conditional reductions and proofs in coordinate models. Coverage and omissions are documented in README.md.",
+  "progress": "{\"files\":0,\"at\":1798459568799,\"prev\":null}",
+  "handle": "ZMD-Math-Lab",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

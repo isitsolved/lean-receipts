@@ -1,0 +1,74 @@
+{
+  "id": "505103007837",
+  "repo": "zip:Lubell.zip",
+  "commit_sha": "637532301d3b0be6bdc1eed2c16a1cf28ead4b7181dc949beeedcf69255a5e39",
+  "subdir": ".",
+  "modules": [
+    "Lubell"
+  ],
+  "theorems": [
+    "Lubell.si_strong",
+    "Lubell.interval_bound"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Lubell.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Lubell.si_strong": "∀ (n : ℕ),\n  4 ≤ n →\n    (∀ (F : Finset (Finset (Fin n))), Lubell.Legal F → Lubell.wt n F ≤ 1 + (↑(n.choose 2))⁻¹) ∧\n      ∃ F, Lubell.Legal F ∧ Lubell.wt n F = 1 + (↑(n.choose 2))⁻¹",
+      "Lubell.interval_bound": "∀ {α : Type} [inst : Fintype α] [DecidableEq α] {L U : Finset α} {F : Finset (Finset α)}\n  (n : ℕ),\n  4 ≤ n → U.card ≤ n → L ⊂ U → Lubell.Legal F → Lubell.Inside L U F → Lubell.wt n F ≤ Lubell.allowance n L.card U.card"
+    },
+    "map_sha256": "3c9b071c95212eefdd7b5afbb8db4f9bc6d9ea63fe1a650f3ac34bf33c8eb63b",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 28,
+      "edges": 50,
+      "external_refs": 604,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 115,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 159,
+      "Mathlib.Data": 117,
+      "Init.Prelude": 89,
+      "Mathlib.Tactic": 89,
+      "Init.Data": 48,
+      "Init.Omega": 35,
+      "Init.Core": 30,
+      "Mathlib.Order": 26,
+      "Init.SimpLemmas": 8,
+      "Init.Classical": 1,
+      "Init.WF": 1,
+      "Mathlib.Combinatorics": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798455093786,
+  "done_at": 1798455253675,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":7885,\"at\":1798455238122,\"prev\":null}",
+  "handle": "ZMD-Math-Lab",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

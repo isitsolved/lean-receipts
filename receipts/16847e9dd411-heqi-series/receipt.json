@@ -1,0 +1,86 @@
+{
+  "id": "16847e9dd411",
+  "repo": "zip:HeQi.zip",
+  "commit_sha": "bc636733bcaaaf2dcbeee0989382dcfdac0606970cdeb4e74cc8bcf013a47032",
+  "subdir": ".",
+  "modules": [
+    "HeQi"
+  ],
+  "theorems": [
+    "HeQi.series",
+    "HeQi.heqi_G",
+    "HeQi.heqi_H",
+    "HeQi.heqi_J",
+    "HeQi.heqi_K",
+    "HeQi.heqi_K_zero",
+    "HeQi.fifth"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "HeQi.lean"
+      ],
+      "over_10000_lines": []
+    },
+    "statements": {
+      "HeQi.series": "∀ (m i : ℕ) (x : ℝ), HasSum (fun j => x ^ j / (↑j.factorial * ↑((j + m + i).choose i))) (HeQi.S m i x)",
+      "HeQi.heqi_G": "∀ (m n k l : ℕ),\n  HeQi.AM fun x => HeQi.S m (n + l) x * HeQi.S (m + k) n x - HeQi.S m n x * HeQi.S (m + k) (n + l) x",
+      "HeQi.heqi_H": "∀ (n a b c d : ℕ),\n  a ≤ b →\n    a ≤ c →\n      a + d = b + c → HeQi.AM fun x => HeQi.S d (n + 1) x * HeQi.S a (n + 1) x - HeQi.S c (n + 1) x * HeQi.S b (n + 1) x",
+      "HeQi.heqi_J": "∀ (m a b c d : ℕ),\n  a ≤ b →\n    b ≤ c →\n      a + d = b + c →\n        ∀ (A : ℝ),\n          (HeQi.AM fun x => HeQi.S m c x * HeQi.S m b x - A * (HeQi.S m d x * HeQi.S m a x)) ↔\n            A ≤ ↑b.factorial * ↑c.factorial / (↑a.factorial * ↑d.factorial)",
+      "HeQi.heqi_K": "∀ (m a b c d : ℕ),\n  a < b →\n    b ≤ c →\n      a + d = b + c →\n        ∀ (B : ℝ),\n          (HeQi.AM fun x => HeQi.S m d x * HeQi.S m a x - B * (HeQi.S m c x * HeQi.S m b x)) ↔ B ≤ ↑a * ↑d / (↑b * ↑c)",
+      "HeQi.heqi_K_zero": "∀ (m b c d : ℕ),\n  0 < b → 0 < c → ∀ (B : ℝ), 0 < B → ¬HeQi.AM fun x => HeQi.S m d x * HeQi.S m 0 x - B * (HeQi.S m c x * HeQi.S m b x)",
+      "HeQi.fifth": "(∀ (n : ℕ),\n    0 < n → HeQi.AM fun x => HeQi.P 0 (n + 1) x * HeQi.P 1 n x - HeQi.P 1 (n + 1) x * HeQi.P 0 n x) ∧\n  (∀ (n : ℕ), 0 < n → HeQi.AM fun x => HeQi.P 2 n x * HeQi.P 0 n x - HeQi.P 1 n x ^ 2) ∧\n    ∀ (n : ℕ), HeQi.AM fun x => HeQi.P 1 (n + 1) x ^ 2 - (↑n + 1) / (↑n + 2) * (HeQi.P 1 (n + 2) x * HeQi.P 1 n x)"
+    },
+    "map_sha256": "dea90be93291c56395c59f5062dd5668cc5822cb168254ff5d52a67a1d59ef13",
+    "toolchain": "leanprover/lean4:v4.27.0",
+    "mathlib": "a3a10db0e9d66acbebf76c5e6a135066525ac900",
+    "counts": {
+      "project_decls": 56,
+      "edges": 181,
+      "external_refs": 814,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 134,
+      "build_s": 43
+    },
+    "external": {
+      "Mathlib.Algebra": 203,
+      "Mathlib.Tactic": 112,
+      "Mathlib.Analysis": 108,
+      "Init.Prelude": 83,
+      "Mathlib.Data": 81,
+      "Mathlib.Topology": 56,
+      "Mathlib.Order": 48,
+      "Init.Data": 32,
+      "Mathlib.MeasureTheory": 30,
+      "Init.Omega": 29,
+      "Init.Core": 20,
+      "Init.SimpLemmas": 8,
+      "Init.ByCases": 2,
+      "Batteries.Logic": 1,
+      "Init.WF": 1
+    }
+  },
+  "node": "decima-receipts",
+  "created_at": 1798455495215,
+  "done_at": 1798455723985,
+  "title": null,
+  "about": null,
+  "progress": "{\"files\":5431,\"at\":1798455662395,\"prev\":null}",
+  "handle": "ZMD-Math-Lab",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
