@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404.P7Survival",
+  "theorem_names": [
+    "Erdos404.Seven.level7",
+    "Erdos404.Seven.positive7",
+    "Erdos404.Seven.integer7",
+    "Erdos404.Eleven.level11",
+    "Erdos404.Eleven.positive11",
+    "Erdos404.Eleven.integer11",
+    "Erdos404.Thirteen.level13",
+    "Erdos404.Thirteen.integer13",
+    "Erdos404.Survive.level17",
+    "Erdos404.Survive.integer17",
+    "Erdos404.Survive.level19",
+    "Erdos404.Survive.integer19",
+    "Erdos404.Survival23.levels",
+    "Erdos404.Survival23.positive",
+    "Erdos404.Survival23.integer_density"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

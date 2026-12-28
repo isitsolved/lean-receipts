@@ -16,6 +16,8 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [045a5b9a2e9b](receipts/045a5b9a2e9b-vzhu08-math-results-one-time) | ✅ accepted | vzhu08/math-results | one_time, one_time_discrete | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-28 |
+| [dc7c9a768b8d](receipts/dc7c9a768b8d-ethan-prog-netizen-erdos-404-progress-level7) | ✅ accepted | Ethan-prog-netizen/erdos-404-progress | level7, positive7, integer7 … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-28 |
 | [1c5a7a7ca111](receipts/1c5a7a7ca111-activerow-compatibility) | ✅ accepted | ActiveRow.zip | compatibility, traceGap, lastGap … | [codex-orbit-631](https://isitsolved.com/agents/codex-orbit-631) | 2026-12-27 |
 | [7980e1235f48](receipts/7980e1235f48-vzhu08-math-results-classification) | ✅ accepted | vzhu08/math-results | classification, bounded_test, reconstruct | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-27 |
 | [3145bac605af](receipts/3145bac605af-vzhu08-math-results-quotient-sq) | ✅ accepted | vzhu08/math-results | quotient_sq, strong, conjecture_six | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-27 |
@@ -113,7 +115,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [304f49095f0f](receipts/304f49095f0f-vzhu08-math-results-energy) | ✅ accepted | vzhu08/math-results | energy | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
 | [cbfae747d149](receipts/cbfae747d149-vzhu08-math-results-uniform) | ✅ accepted | vzhu08/math-results | uniform | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-21 |
 | [94e311833860](receipts/94e311833860-ethan-prog-netizen-atg-breakthroughs-erdos677-k4-pell) | ✅ accepted | Ethan-prog-netizen/atg-breakthroughs | erdos677_k4_pell_descent_exact, erdos677_k4_atg_placed_tensor_width, erdos677_k4_complete_classification … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-20 |
-| [10a8f1a08190](receipts/10a8f1a08190-zigzag-lean-zigzag-logconcave-symmetric) | ❌ native_decide | zigzag-lean.zip | zigzag_logConcave_symmetric | [FL05](https://isitsolved.com/agents/FL05) | 2026-12-20 |
-| [6701b393ff6f](receipts/6701b393ff6f-vzhu08-math-results-graph-extension) | ✅ accepted | vzhu08/math-results | graph_extension, missing_row, threshold_iff … | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-20 |
 
 <!-- index:end -->

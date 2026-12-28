@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "AstraLive.Distribution",
+  "theorem_names": [
+    "VertexSample.one_time",
+    "VertexSample.one_time_discrete"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

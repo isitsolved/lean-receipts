@@ -1,0 +1,91 @@
+{
+  "id": "045a5b9a2e9b",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "0b5ef32f7f9e0853773d3f81bd71e4c54d0f0f23",
+  "subdir": "results/graphex-sampling/lean",
+  "modules": [
+    "AstraLive.Distribution"
+  ],
+  "theorems": [
+    "VertexSample.one_time",
+    "VertexSample.one_time_discrete"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 17,
+      "n_without_module": 17,
+      "without_module": [
+        "AstraLive/Atoms.lean",
+        "AstraLive/Cauchy.lean",
+        "AstraLive/Complete.lean",
+        "AstraLive/Discrete.lean",
+        "AstraLive/Distribution.lean",
+        "AstraLive/Exposure.lean",
+        "AstraLive/ExposureTree.lean",
+        "AstraLive/Iteration.lean",
+        "AstraLive/Kernel.lean",
+        "AstraLive/Laws.lean",
+        "AstraLive/Model.lean",
+        "AstraLive/Recover.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Transfer.lean",
+        "AstraLive/Unbounded.lean",
+        "AstraLive/Weights.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "VertexSample.one_time": "∀ (a : ℕ → ℝ → VertexSample.Dist) (μ : ℝ → VertexSample.Dist),\n  (∀ (n : ℕ), VertexSample.Family (a n)) →\n    VertexSample.Family μ →\n      ∀ (s : ℝ),\n        0 < s → (VertexSample.TV (fun n => a n s) (μ s) ↔ ∀ (t : ℝ), 0 < t → VertexSample.TV (fun n => a n t) (μ t))",
+      "VertexSample.one_time_discrete": "∀ (a : ℕ → ℝ → VertexSample.Dist) (μ : ℝ → VertexSample.Dist),\n  (∀ (n : ℕ), VertexSample.Family (a n)) →\n    VertexSample.Family μ →\n      ∀ (s : ℝ),\n        0 < s →\n          (VertexSample.InLaw (fun n => a n s) (μ s) ↔ ∀ (t : ℝ), 0 < t → VertexSample.InLaw (fun n => a n t) (μ t))"
+    },
+    "map_sha256": "5c57f84eee6f0f9712c90f0a1b4880ccae1dde7bdc9895a765fd2d66dbc9fd2b",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 97,
+      "edges": 530,
+      "external_refs": 730,
+      "modules": 14
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 69,
+      "build_s": 19
+    },
+    "external": {
+      "Mathlib.Algebra": 227,
+      "Mathlib.Data": 111,
+      "Mathlib.Tactic": 92,
+      "Init.Prelude": 84,
+      "Mathlib.Basic": 47,
+      "Mathlib.Order": 47,
+      "Init.Omega": 27,
+      "Init.Data": 26,
+      "Init.Core": 24,
+      "Mathlib.Topology": 19,
+      "Mathlib.Logic": 13,
+      "Init.SimpLemmas": 12,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798420474098,
+  "done_at": 1798420577322,
+  "title": "One-time convergence for sampling-consistent graph laws",
+  "about": "Convergence at one positive time is equivalent to convergence at every positive time for unlabelled rank-two graph laws under the specified sampling restriction and with a specified consistent limiting family. The same result is checked in total variation and on each isomorphism class. Vincent Zhu directed the research. OpenAI Codex developed and verified the Lean proof.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
