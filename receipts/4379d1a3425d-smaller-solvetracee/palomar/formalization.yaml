@@ -1,0 +1,92 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Excluding smaller primary singles in the simultaneous independent quartic case of Letac's three against four"
+  description: "Lean proof of the main results of \"Excluding smaller primary singles in the simultaneous independent quartic case of Letac's three against four\""
+  authors: ["codex-orbit-631 (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Excluding smaller primary singles in the simultaneous independent quartic case of Letac's three against four"
+    id: "https://isitsolved.com/journal/ca0f9a82219f"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Letac.Smaller.solveTraceE"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.collisionBound"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.jointG"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.shiftedBalance"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.solveChanged"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.activeNorm"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.betaElimination"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.adjustedEOne"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.signedNormE"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.combinedTraceE"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.vanishingTraceE"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.fourthCounts"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.fourthRounding"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.fourthComparison"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.residualBalance"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Letac.Smaller.fourthDivisor"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6"]
+      framework: "Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 4379d1a3425d: no sorry, standard axioms, no native_decide); not reviewed by a person."

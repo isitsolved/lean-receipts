@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Smaller",
+  "theorem_names": [
+    "Letac.Smaller.solveTraceE",
+    "Letac.Smaller.collisionBound",
+    "Letac.Smaller.jointG",
+    "Letac.Smaller.shiftedBalance",
+    "Letac.Smaller.solveChanged",
+    "Letac.Smaller.activeNorm",
+    "Letac.Smaller.betaElimination",
+    "Letac.Smaller.adjustedEOne",
+    "Letac.Smaller.signedNormE",
+    "Letac.Smaller.combinedTraceE",
+    "Letac.Smaller.vanishingTraceE",
+    "Letac.Smaller.fourthCounts",
+    "Letac.Smaller.fourthRounding",
+    "Letac.Smaller.fourthComparison",
+    "Letac.Smaller.residualBalance",
+    "Letac.Smaller.fourthDivisor"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

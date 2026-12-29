@@ -1,0 +1,97 @@
+{
+  "id": "4379d1a3425d",
+  "repo": "zip:Smaller.zip",
+  "commit_sha": "86a2a5e0afac19a9c3ead48a104cad3f112749051a506a7bc492b74fac2d2a66",
+  "subdir": ".",
+  "modules": [
+    "Smaller"
+  ],
+  "theorems": [
+    "Letac.Smaller.solveTraceE",
+    "Letac.Smaller.collisionBound",
+    "Letac.Smaller.jointG",
+    "Letac.Smaller.shiftedBalance",
+    "Letac.Smaller.solveChanged",
+    "Letac.Smaller.activeNorm",
+    "Letac.Smaller.betaElimination",
+    "Letac.Smaller.adjustedEOne",
+    "Letac.Smaller.signedNormE",
+    "Letac.Smaller.combinedTraceE",
+    "Letac.Smaller.vanishingTraceE",
+    "Letac.Smaller.fourthCounts",
+    "Letac.Smaller.fourthRounding",
+    "Letac.Smaller.fourthComparison",
+    "Letac.Smaller.residualBalance",
+    "Letac.Smaller.fourthDivisor"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Smaller.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Letac.Smaller.solveTraceE": "∀ (T A W d M X Y D l c K : ℤ),\n  M = T * D + c * W + K →\n    12 * M = 4 * l * W + T * Y - 8 * X - 4 * d * A →\n      4 * (3 * c - l) * W = T * Y - 8 * X - 4 * d * A - 12 * T * D - 12 * K",
+      "Letac.Smaller.collisionBound": "∀ (n d X i s z H P t : ℝ),\n  0 ≤ i →\n    0 ≤ z →\n      2 ≤ t →\n        i + s + z = 3 * X - 2 →\n          P = s + 2 * z + 3 * (H - 1 - n + d) → P ≤ 7 - 2 * t + 3 * H - t * i → 3 * (X + d) + 2 * t - 12 ≤ 3 * n",
+      "Letac.Smaller.jointG": "∀ (n d X T A W L K i j z y B m D M t : ℤ),\n  4 * B = (1 - n) * X + 2 * d * m →\n    M =\n        (4 - T) * D + (2 * T - 4) * i + A + (A - W) * n + (2 * A - 4) * (m - i - z) + (4 * W - 4) * z + 4 - T - 2 * L +\n          (T - 1) * W →\n      3 * d * D = (n - 1) * W + X + (5 - 3 * n - 2 * T) * t + d * (2 * A - 3) →\n        (4 - T) * t = (5 + n) * W - 2 * X - d * A - 3 * M →\n          2 * M = (n + d + 3 - 2 * y) * W - A * (X - 1 + 2 * d - y) - (T - A) * j + K →\n            3 *\n                ((16 - 8 * A) * B + (2 * A * T - 3 * A - 2 * T) * X +\n                          (W - A) * ((10 - 4 * T - 2 * y - 8 * z) * d + 6 * n * y + (4 * T - 10) * y + 1) +\n                        d * ((A - T) * (4 * i + j) - A * (y + 4 * z) - 3 * A + K + 4 * L) +\n                      3 * n * ((T - A) * j + A * (y - 1) - K) +\n                    (5 - 2 * T) * ((A - T) * j - A * y + K) +\n                  (6 - 2 * T) * A) =\n              3 * (n - d) * ((n + d) * W - A * (X + 2 * d))",
+      "Letac.Smaller.shiftedBalance": "∀ (T A W i r i₁ r₁ m R n h z P P₁ G H D L L₁ M : ℤ),\n  M = (4 - T) * D + 2 * (T - A) * i + (A - W) * n + (2 * A - 4) * m + 2 * W * z + A + 4 - T - 2 * L + (T - 1) * W →\n    M = L₁ - 2 * L - T * (i₁ - 2 * i) - (A - W) * (r₁ - 2 * r) + W * (2 * P - P₁ - G + H + T - 1) →\n      R = i + r →\n        n = R - m →\n          h = i₁ + r₁ - R →\n            (4 - T) * D =\n              (4 - A - W) * m - 2 * W * z - (A - W) * h + W * (2 * P - P₁ - G + H + 2 * i - i₁) + (A - T) * i₁ + L₁ -\n                  A -\n                (4 - T)",
+      "Letac.Smaller.solveChanged": "∀ (M d D A T W X n C J t : ℤ),\n  M = (4 - T) * D + C →\n    3 * d * D = (n - 1) * W + 2 * X + J * t + d * (2 * A - 3) →\n      (4 - T) * t = (5 + n) * W - 4 * X - d * A - 3 * M →\n        3 * (d + J) * M =\n          3 * d * C + (4 - T) * ((n - 1) * W + 2 * X + d * (2 * A - 3)) + J * ((5 + n) * W - 4 * X - d * A)",
+      "Letac.Smaller.activeNorm": "∀ (B d n X m R k h : ℤ),\n  2 * B = (1 - n) * X + d * m → X = 1 + k - m → d = h - k - n → n = R - m → 2 * B = (1 - R) * (1 + k) + m * h",
+      "Letac.Smaller.betaElimination": "∀ (d V M w T A j q B J L k H K : ℤ),\n  (4 * d + 3 * V + 2 * T - 6) * M - ((d + V - T) * d - (d + V - 1) ^ 2 - T * (d + V - 1) - T + 1) * w +\n          d * (2 * (A - T) * j + (4 - 2 * A) * (q + 1) + (2 * A - 2 * B) * (q + 1 - J) - 2 * A + 2 * L + 2 * T - 4) +\n        (T + 2 * (d + V - 1) - 2) * k =\n      0 →\n    4 * M = -(V + 2 * T - 2) * w - (4 - B) * k + H →\n      K = (d + V) * k - 2 * d * q →\n        (T - 1) * (T - 2) = 0 →\n          (V - 2 * T + 2) ^ 2 * w + (4 * B - 8) * K + ((4 - B) * V + 2 * B * T - 6 * B - 4 * T + 8) * k +\n                (3 * V + 2 * T - 6) * H +\n              4 * d * (H + 2 * (B - A) * J + 2 * (A - T) * j - 2 * A - 2 * B + 2 * L + 2 * T) =\n            0",
+      "Letac.Smaller.adjustedEOne": "∀ (M W T A B i j z I E K d l η θ : ℝ),\n  K = T * i + (A - W) * (d + η - 1 - j) + W * ((d - l - 2) / 2 - E + η - j + z) + M →\n    i = W - θ + I + j + I * z →\n      T * θ = 3 * M - l * W + 4 * η + d * A →\n        B = T * I + A + W →\n          2 * M = B - 2 * A + (T - A) * j + (B - A) * z - (4 - A) * η + W * ((l - d - 2) / 2 + T - E) - K",
+      "Letac.Smaller.signedNormE": "∀ (N H R q k D d t : ℤ),\n  2 * N = H * q - R * k → D = H - R → d = D - (k - q) → t = q - R → 2 * N = d * R + t * D",
+      "Letac.Smaller.combinedTraceE": "∀ (M M0 W E T P d l c η : ℝ),\n  (d + 3 * (l - 1) + 2 * T - 3) * M + ((l - T) * d - (l - 1) ^ 2 - T * (l - 1) - T + 1) * W + 2 * d * P +\n        (2 * T + 4 * l - 8) * η =\n      0 →\n    2 * M = M0 + (2 * T - 2 - c - E) * W →\n      d = 2 * c + l - 2 * T + 2 →\n        (T - 1) * (T - 2) = 0 →\n          ((4 * l + 2 * c - 4) * E + 2 * c ^ 2) * W = (4 * l + 2 * c - 4) * M0 + 4 * d * P + (4 * T + 8 * l - 16) * η",
+      "Letac.Smaller.vanishingTraceE": "∀ (M W T A D S d U c a b l E u η : ℝ),\n  3 * M = (l + T) * W + D * (T * S - 4) + d * (4 - A - T * (S - U)) + T * (c - a) * b →\n    d = D - η →\n      2 * c = d - l + 2 * T - 2 →\n        U = E + u * S →\n          A = T * E + W → 3 * M = (3 * T - 2 - 2 * c) * W + η * (T * S - 4) + d * T * u * S + T * (c - a) * b",
+      "Letac.Smaller.fourthCounts": "∀ (d C η B0 B2 B3 c p z j E I q R J Z m4 r4 s4 z4 j4 p4 : ℝ),\n  d + η = -C →\n    m4 = 1 - B0 + η * B3 + q * J + η * Z →\n      m4 = j4 + s4 + z4 →\n        r4 - s4 - z4 = d * (B3 + Z) + (R - 1 - q) * J →\n          p4 - s4 - 2 * z4 = B2 + (1 + c) * B3 + (p - 1 - z + j - q) * J + (c + E - I) * Z →\n            r4 + j4 = 1 - B0 + (R - 1) * J - C * (Z + B3) ∧\n              p4 - z4 + j4 = 1 - B0 + B2 + (1 + c + η) * B3 + (p - 1 - z + j) * J + (c + η + E - I) * Z",
+      "Letac.Smaller.fourthRounding": "∀ (d C η S u v g a E c θ W : ℝ),\n  d + η = -C →\n    S = E + 1 - a + (u + v) * S →\n      d * u * S = g - c + c * a + θ - W - d * E - η * S →\n        C * u * S + (C + d) * v * S + (c + η) * a + g = d * E + η * (E + 1) + c - θ + W",
+      "Letac.Smaller.fourthComparison": "∀ (T L4 err mix self shift bound : ℝ),\n  0 ≤ bound →\n    -10 ≤ err →\n      err ≤ 10 →\n        T = 1 ∧ err = mix - (L4 - T) ∧ 0 ≤ mix ∨\n            T = 2 ∧ err = L4 - T + mix - self + shift ∧ mix ≤ 0 ∧ -self + shift ≤ bound + 1 →\n          -(bound + 16) ≤ L4",
+      "Letac.Smaller.residualBalance": "∀ (t d M α β χ z X K L b : ℝ),\n  2 * b = t - d →\n    K = 2 * X + L →\n      d * z = t * b + d * χ →\n        M = β + L * z - X * t → 2 * M = α + X * t - K * b → (d + 2 * t) * M = t * α + d * (β + L * χ)",
+      "Letac.Smaller.fourthDivisor": "∀ (d N C W T M : ℤ),\n  (T - 1) * (T - 2) = 0 →\n    d ∣ 16 * (N ^ 4 - T * N ^ 3 * C + (W + T - 1) * N ^ 2 * C ^ 2 - M * N * C ^ 3 + N * C ^ 4) →\n      d ∣ 4 * ((3 * M - 4 * C) * C ^ 2 - (2 * W + T * (T - 1)) * N * C + T * N ^ 2) →\n        d ∣ 16 * N * (3 * N ^ 3 - 2 * T * N ^ 2 * C + (W + T - 1) * N * C ^ 2 - C ^ 4)"
+    },
+    "map_sha256": "4f4a7425fff065d7924d75ab2a21186689a91b5aa708417d89250a4bd90c0938",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 17,
+      "edges": 16,
+      "external_refs": 261,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 150,
+      "build_s": 22
+    },
+    "external": {
+      "Mathlib.Tactic": 92,
+      "Mathlib.Algebra": 68,
+      "Mathlib.Data": 39,
+      "Init.Prelude": 35,
+      "Init.Data": 14,
+      "Mathlib.Order": 8,
+      "Init.Core": 5
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1798527879106,
+  "done_at": 1798528113885,
+  "title": "Excluding smaller primary singles in the simultaneous independent quartic case of Letac's three against four",
+  "about": "Local algebraic implications including the fourth row, the reversal inequality, a residual balance and integer divisibility. The analytic estimates, interval searches, mask inputs and complete theorem assembly are outside Lean.",
+  "progress": "{\"files\":8,\"at\":1798528024181,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

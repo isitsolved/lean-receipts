@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Unequal",
+  "theorem_names": [
+    "Letac.Unequal.parityCopy",
+    "Letac.Unequal.oddMixed",
+    "Letac.Unequal.seventhParity",
+    "Letac.Unequal.evenMiddle",
+    "Letac.Unequal.mixedRestriction",
+    "Letac.Unequal.fourthBit",
+    "Letac.Unequal.mixedDivisor",
+    "Letac.Unequal.fieldPolynomial",
+    "Letac.Unequal.transferFourth",
+    "Letac.Unequal.transferCounts",
+    "Letac.Unequal.primaryDifferences",
+    "Letac.Unequal.primaryProjection",
+    "Letac.Unequal.betweenMultiples",
+    "Letac.Unequal.incompatible",
+    "Letac.Unequal.additionOverflow",
+    "Letac.Unequal.fifthRow"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

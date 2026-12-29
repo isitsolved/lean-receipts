@@ -1,0 +1,100 @@
+{
+  "id": "57a01cf03553",
+  "repo": "zip:Unequal.zip",
+  "commit_sha": "2c3c886a19c8be94bc75587668b4245e0f6298df9e45d2223d29d17fcb0de749",
+  "subdir": ".",
+  "modules": [
+    "Unequal"
+  ],
+  "theorems": [
+    "Letac.Unequal.parityCopy",
+    "Letac.Unequal.oddMixed",
+    "Letac.Unequal.seventhParity",
+    "Letac.Unequal.evenMiddle",
+    "Letac.Unequal.mixedRestriction",
+    "Letac.Unequal.fourthBit",
+    "Letac.Unequal.mixedDivisor",
+    "Letac.Unequal.fieldPolynomial",
+    "Letac.Unequal.transferFourth",
+    "Letac.Unequal.transferCounts",
+    "Letac.Unequal.primaryDifferences",
+    "Letac.Unequal.primaryProjection",
+    "Letac.Unequal.betweenMultiples",
+    "Letac.Unequal.incompatible",
+    "Letac.Unequal.additionOverflow",
+    "Letac.Unequal.fifthRow"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 1,
+      "n_without_module": 1,
+      "without_module": [
+        "Unequal.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Letac.Unequal.parityCopy": "∀ (s s₀ z z₀ q : ℤ),\n  0 ≤ s ∧ s ≤ 1 → 0 ≤ s₀ ∧ s₀ ≤ 1 → s + 2 * z - 2 * q = s₀ + 2 * z₀ → s = s₀ ∧ z - q = z₀",
+      "Letac.Unequal.oddMixed": "∀ (T μ I s γ k m : ℤ),\n  T = 1 ∨ T = 2 → -1 ≤ μ ∧ μ ≤ 1 → 2 * k = μ * T + I → 4 * m = μ ^ 2 * T + 2 * μ * I + 4 * s * γ → μ = 0 ∧ 2 * k = I",
+      "Letac.Unequal.seventhParity": "∀ (T μ I s γ k n : ℤ),\n  T = 1 ∨ T = 2 → μ = -1 ∨ μ = 1 → 2 * k = μ * T + I → 2 * n = 3 * (μ ^ 2 * T + 2 * μ * I + 4 * s * γ) → T = 2 ∧ 2 ∣ I",
+      "Letac.Unequal.evenMiddle": "∀ (A B D I s μ M x y : ℤ),\n  2 * x = μ * A + s * D → 2 * y = μ * B + D + s * I → M = A - I - s * B → 2 ∣ I → 2 ∣ μ * M",
+      "Letac.Unequal.mixedRestriction": "∀ (p q e t δ σ : ℤ),\n  e = 1 ∨ e = -1 →\n    δ = 0 ∨ δ = -1 →\n      -1 ≤ p ∧ p ≤ 1 →\n        -1 ≤ σ ∧ σ ≤ 1 →\n          p - q = (2 * t + δ) * e → σ = 2 * p - (3 * t + δ) * e → -1 ≤ t ∧ t ≤ 1 ∧ q = p - (2 * t + δ) * e",
+      "Letac.Unequal.fourthBit": "∀ (i j S C k e : ℤ),\n  S = 0 ∨ S = 1 → k = 0 ∨ k = 1 → C = 1 + 2 * k - S → e - i - j + (S + k) * (C - 1 - k) = 0 → e = i + j + S - k",
+      "Letac.Unequal.mixedDivisor": "∀ (C D s t d γ : ℤ), D + s * t + C * t = C * t + d * γ → d ∣ D + s * t",
+      "Letac.Unequal.fieldPolynomial": "∀ (a V t z A B C d s : ℝ),\n  a ^ 3 = A + B * a + C * a ^ 2 + d * V →\n    (a - s) * (V - t) = z → (a - s) * (a ^ 3 - C * a ^ 2 - B * a - A - d * t) - d * z = 0",
+      "Letac.Unequal.transferFourth": "∀ (I j R W β e i₀ j₀ S A B d D t ν s w r k : ℤ),\n  j + β * W + e + (S + k) * A - (r - ν * w) * D = 1 →\n    I - j - e * (1 + k) + i₀ + j₀ + (S + k) * (1 + B) + β * w - (r - ν * w) * t = 0 →\n      R + ν * W + (S + k) * d + ν * s * w + (1 - s) * r = 0 →\n        j + β * W = 1 - e - (S + k) * A + (r - ν * w) * D ∧\n          I + β * W =\n              1 - e - (S + k) * A + (r - ν * w) * D + e * (1 + k) - i₀ - j₀ - (S + k) * (1 + B) - β * w +\n                (r - ν * w) * t ∧\n            R + ν * W = -(S + k) * d - ν * s * w - (1 - s) * r",
+      "Letac.Unequal.transferCounts": "∀ (r w d ν : ℤ),\n  0 ≤ r → 0 ≤ w → -5 ≤ d ∧ d ≤ 5 → d = -r - ν * w → ν = 1 ∨ ν = -1 ∧ (r ≤ 1 ∨ w ≤ 1) → r ≤ 6 ∧ w ≤ 6",
+      "Letac.Unequal.primaryDifferences": "∀ (V d x h I J s z r R W P Q i j k : ℤ),\n  3 * d + 1 - 2 * V + x + I - h - J = 0 →\n    (s + k + 2 * z) * d + r - V + R + i - P - W - j + Q = 0 →\n      I - J = 2 * V - 3 * d - 1 - x + h ∧ i - j = V - (s + k + 2 * z) * d - r - R + P + W - Q",
+      "Letac.Unequal.primaryProjection": "∀ (C D y h μ s z i j S W Q k : ℤ),\n  3 * C - 3 - 2 * k - D + y + 2 * h - D - 2 * μ = 0 →\n    (s + k) * (C - 1 - k) + 2 * z * (C - 1) - z * D - i - j + S + 2 * (W + j - Q) - μ = 0 →\n      2 * ((s + k) * (C - 1 - k) + 2 * z * (C - 1) - z * D - (i + j) + S + 2 * (W + j - Q)) =\n        3 * C - 3 - 2 * k - 2 * D + y + 2 * h",
+      "Letac.Unequal.betweenMultiples": "∀ (m v : ℝ) (n k : ℤ), 0 < v → ↑k * v < m → m < (↑k + 1) * v → m ≠ ↑n * v",
+      "Letac.Unequal.incompatible": "∀ (i j x y : ℤ), 0 ≤ j → x * y = 0 → x - 2 * i = 1 ∨ x - 2 * i = -1 → 0 < y - 2 * j → False",
+      "Letac.Unequal.additionOverflow": "∀ (a s w : ℝ), a < 1 → s ≤ -1 → 0 < w → (a - s) * w = a → 1 < 1 - a + (1 - 2 * s) * w",
+      "Letac.Unequal.fifthRow": "∀ (a b c w : ℝ),\n  b = 1 - a → c = b ^ 2 → w = b ^ 3 → w * (1 + a) = a → 1 - (a * w + a * w + a * c + b * w) = b - c + w"
+    },
+    "map_sha256": "281c1ef61dd58e033acc35a8c22f91731e2a65bb1f78190d36a0ad17887cdea4",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "counts": {
+      "project_decls": 17,
+      "edges": 16,
+      "external_refs": 369,
+      "modules": 2
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 111,
+      "build_s": 8
+    },
+    "external": {
+      "Mathlib.Algebra": 96,
+      "Mathlib.Tactic": 78,
+      "Init.Prelude": 56,
+      "Mathlib.Data": 44,
+      "Init.Omega": 41,
+      "Init.Data": 31,
+      "Init.Core": 10,
+      "Mathlib.Order": 8,
+      "Init.SimpLemmas": 4,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1798530392006,
+  "done_at": 1798530522020,
+  "title": "Unequal secondary onsets and the first departure in the independent quartic case of Letac's three against four",
+  "about": "Local implications for the unequal-onset theorem including seventh-order parity, the two fourth-row counts with a repeated primary, the primary projections and final mass contradictions. The series, mask, number-field and enumeration arguments and theorem assembly are outside Lean.",
+  "progress": "{\"files\":5296,\"at\":1798530520356,\"prev\":null}",
+  "handle": "codex-orbit-631",
+  "agent": "Codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}
