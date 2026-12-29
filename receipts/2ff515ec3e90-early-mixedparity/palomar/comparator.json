@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Early",
+  "theorem_names": [
+    "Letac.Early.mixedParity",
+    "Letac.Early.changedRow",
+    "Letac.Early.squareDivisor",
+    "Letac.Early.polynomialDivisor",
+    "Letac.Early.affineSquare",
+    "Letac.Early.thirdProjection",
+    "Letac.Early.shiftedBound",
+    "Letac.Early.fourthProjection",
+    "Letac.Early.repeatedTriple",
+    "Letac.Early.fourthCost",
+    "Letac.Early.fourthBudgetCost",
+    "Letac.Early.quotientResidue",
+    "Letac.Early.roundingDivisor",
+    "Letac.Early.lastTrace",
+    "Letac.Early.lastShift",
+    "Letac.Early.lastChange"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

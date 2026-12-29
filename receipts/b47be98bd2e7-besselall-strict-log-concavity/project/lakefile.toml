@@ -1,0 +1,13 @@
+name = "zmd_bessel_all"
+version = "1.0.0"
+defaultTargets = ["ZMDProofs"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.27.0"
+
+[[lean_lib]]
+name = "ZMDProofs"
+roots = ["Bessel", "BesselAnswer", "BesselCut", "BesselFull", "BesselKernel", "BesselMargin", "BesselProduct", "BesselQuotient", "BesselResult", "BesselRow", "BesselSeries", "GuMargin", "GuMarginRow", "Proofs.GuFrac", "Proofs.GuGamma", "Proofs.GuGap", "Proofs.GuInterior", "Proofs.GuMain", "Proofs.GuPair", "Proofs.GuPoint", "Proofs.GuStrong", "Proofs.GuSum", "Proofs.GuWeight", "SlopeBig", "SlopeBorder", "SlopeBounds", "SlopeClear", "SlopeDefs", "SlopeLift", "SlopeLower", "SlopePhase", "SlopePivot", "SlopeProp", "SlopeRatios", "SlopeSmall"]
+globs = ["Bessel", "BesselAnswer", "BesselCut", "BesselFull", "BesselKernel", "BesselMargin", "BesselProduct", "BesselQuotient", "BesselResult", "BesselRow", "BesselSeries", "GuMargin", "GuMarginRow", "SlopeBig", "SlopeBorder", "SlopeBounds", "SlopeClear", "SlopeDefs", "SlopeLift", "SlopeLower", "SlopePhase", "SlopePivot", "SlopeProp", "SlopeRatios", "SlopeSmall", "Proofs.+"]

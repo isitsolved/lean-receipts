@@ -1,0 +1,48 @@
+Checks with Python 3.12.7, SymPy 1.13.2
+
+verify_all.py  SHA-256 2b67804468ef3e6574e113ef76b60a4efac13fce2d67231ff2c85b8235e3d662
+weighted slack positive terms 549 denominator a*b*(a + b - i)*(b - i + 1)*(b - j + 1)*(a + b - i + 1)*(a + b - j + 1)*(a + b - i - j + 1)*(a + b - i - j + 2)
+small t, k≥3 positive terms 12 denominator 1
+small t, k=2 positive terms 3 denominator 1
+k=2 and t≥5 positive terms 9 denominator 3*m*(m + 1)*(2*m + 3)*(2*t + 1)
+large induction positive terms 779 denominator 5*t*(k - 1)*(k + 1)**3*(k + 2)**2*(k + 2*m)*(k + t)*(m - 1)**2*(5*t - 2)*(k + 2*m - 2)*(k + t - 1)
+large slope positive terms 97 denominator 5*k*t*(k + 2)*(k + m)*(k + 2*t)*(m - 1)*(k + 2*m - 1)*(k + 2*t - 1)
+Finished in 32.1 seconds
+
+verify_factors.py  SHA-256 dc35c4fc8618af4a47d69a0ee5a305fd1f7c07aac3430ed0a0f74016c2e5e832
+weighted gap 85 positive terms, denominator 1
+quadratic leading coefficient 49 positive terms, denominator (k - 1)*(k + 1)**3*(k + 2*m)*(k + t)*(k + 2*m - 2)*(k + t - 1)
+quadratic base value 146 positive terms, denominator 5*t*(k - 1)*(k + 1)*(k + 2)**2*(k + 2*m)*(k + t)*(m - 1)**2*(5*t - 2)*(k + t - 1)
+
+bessel_signs.py  SHA-256 cd6c51b34b6bf279fb9108ab38c97b47388a0b74a050d1f449c703237fab441d
+Liu diagonal numerator terms 448 constant 0 denominator terms 690 constant 8
+off-diagonal (2) numerator terms 6485 constant 1152 denominator terms 7310 constant 1152
+small t, k>=3 numerator terms 12 constant 552 denominator terms 13 constant 320
+k=2,t=5 numerator terms 3 constant 60 denominator terms 3 constant 132
+k=2,t>=5 numerator terms 12 constant 5640 denominator terms 12 constant 13200
+C identity numerator terms 0 constant 0 denominator terms 19 constant 288
+rho-1 numerator terms 12 constant 382 denominator terms 19 constant 1400
+tau-1 numerator terms 12 constant 240 denominator terms 19 constant 420
+sigma-1 numerator terms 12 constant 540 denominator terms 19 constant 2100
+H-1/sigma numerator terms 72 constant 23280 denominator terms 35 constant 10560
+large pivot (5) numerator terms 3943 constant 29068967854080000 denominator terms 1498 constant 31155683328000000
+base k=1 numerator terms 4 constant 360 denominator terms 7 constant 720
+large slope (6) numerator terms 205 constant 967680 denominator terms 174 constant 1036800
+
+bessel_direct.py  SHA-256 44d5809f9ef1bb6c5d2c94da68fb729b7e5a6ee63df91f495f96379aefed86dd
+Passed 279 distinct (t,N) cases over 50 parameter values.
+entries 8043
+strict_gaps 7501
+quantitative_equalities 510
+slope_tests 71343
+ratio_increases 0
+product_tests 4145
+empty 48
+below 162
+at 11
+above 58
+
+gamma_obstruction.py  SHA-256 740aa233363c565dbfb3717e50c9b0c7478799c3674f1b72941e61a5c0d135a0
+ULC order 400 p222, p223 1.0688906150198745 1.0731514028366214 strictly increasing? True
+ULC order 800 p222, p223 0.32917392642480564 0.32919895719598263 strictly increasing? True
+certified 32917/10^5 < p222 < 32918/10^5 < p223 < 32920/10^5

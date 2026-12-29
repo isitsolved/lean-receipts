@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Bessel",
+  "theorem_names": [
+    "BesselAnswer.strict_log_concavity",
+    "BesselAnswer.determinant_bound",
+    "BesselAnswer.degree_zero",
+    "BesselAnswer.endpoints",
+    "BesselAnswer.interior_positive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
