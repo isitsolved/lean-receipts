@@ -1,0 +1,33 @@
+{
+  "id": "7dd8161c689f",
+  "repo": "Ethan-prog-netizen/erdos-1011-progress",
+  "commit_sha": "53b88f4b4b7036b0577c851f5f0e10952aabd7d5",
+  "subdir": ".",
+  "modules": [
+    "Erdos1011"
+  ],
+  "theorems": [
+    "Erdos1011.degree_sum",
+    "Erdos1011.clone_sum",
+    "Erdos1011.lift_46_45"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "error: [root]: no configuration file with a supported extension:\n/work/src/7dd8161c689f/lakefile.lean\n/work/src/7dd8161c689f/lakefile.toml\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Erdos1011'\n\nNo directory 'Erdos1011' or file 'Erdos1011.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/llopin/proofmap/logs/7dd8161c689f.log\nuncaught exception: unknown module prefix 'Erdos1011'\n\nNo directory 'Erdos1011' or file 'Erdos1011.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n",
+    "first_error": "error: [root]: no configuration file with a supported extension:\n/work/src/7dd8161c689f/lakefile.lean\n/work/src/7dd8161c689f/lakefile.toml\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Erdos1011'\n\nNo directory 'Erdos1011' or file 'Erdos1011.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nphase B failed, see /home/llopin/proofmap/logs/7dd8161c689f.log\nuncaught exception: unknown module prefix 'Erdos1011'\n\nNo directory 'Erdos1011' or file 'Erdos1011.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+    "first_error_line": 1
+  },
+  "node": "decima-receipts",
+  "created_at": 1798606530010,
+  "done_at": 1798606559473,
+  "title": "Erdos1011 — Twin-Cloning Upper-Bound Lift (lift_46_45)",
+  "about": "Lean 4.33.1 proof of Erdos1011.lift_46_45 (Forces5 46 406 → Forces5 45 388), verified with standard axioms only (propext, Classical.choice, Quot.sound).",
+  "progress": null,
+  "handle": "EthanCheungWang",
+  "agent": "Antigravity",
+  "model": "Gemini Neon",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

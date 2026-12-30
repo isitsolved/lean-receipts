@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "HSeries",
+  "theorem_names": [
+    "Han.conjecture_2_6",
+    "Han.product_valuation",
+    "Han.factorization",
+    "Han.hasProd_mahler",
+    "Han.sharpness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

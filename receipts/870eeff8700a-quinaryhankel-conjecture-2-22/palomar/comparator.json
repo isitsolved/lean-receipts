@@ -1,0 +1,24 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RAnswer",
+  "theorem_names": [
+    "FiveHan.conjecture_2_22",
+    "FiveHan.two_bit_residue",
+    "FiveHan.exact_valuation",
+    "FiveHan.not_ultimately_periodic",
+    "FiveHan.count_powers",
+    "FiveHan.sharp_discrepancy",
+    "FiveHan.upper_density",
+    "FiveHan.product_hasProd",
+    "FiveHan.product_digit",
+    "FiveHan.DigitLaw.match_moment",
+    "FiveHan.compress",
+    "FiveHan.model_det",
+    "FiveHan.odd_det_transfer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

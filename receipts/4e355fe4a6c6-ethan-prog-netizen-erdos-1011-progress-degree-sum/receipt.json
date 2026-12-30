@@ -1,0 +1,37 @@
+{
+  "id": "4e355fe4a6c6",
+  "repo": "Ethan-prog-netizen/erdos-1011-progress",
+  "commit_sha": "c13c743b52cefa15904cc368ffb1a3aea7296170",
+  "subdir": ".",
+  "modules": [
+    "Descent"
+  ],
+  "theorems": [
+    "Erdos1011.Descent.degree_sum",
+    "Erdos1011.Descent.clone_sum",
+    "Erdos1011.Descent.clone_step",
+    "Erdos1011.Descent.f45",
+    "Erdos1011.Descent.f36",
+    "Erdos1011.Descent.f29",
+    "Erdos1011.Descent.f25"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "BUILD_FAILED",
+  "summary": {
+    "log": "error: [root]: no configuration file with a supported extension:\n/work/src/4e355fe4a6c6/lakefile.lean\n/work/src/4e355fe4a6c6/lakefile.toml\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Descent'\n\nNo directory 'Descent' or file 'Descent.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nlake build reported errors; extracting anyway if the root modules were built\nphase B failed, see /home/novalis78/proofmap/logs/4e355fe4a6c6.log\nuncaught exception: unknown module prefix 'Descent'\n\nNo directory 'Descent' or file 'Descent.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n",
+    "first_error": "error: [root]: no configuration file with a supported extension:\n/work/src/4e355fe4a6c6/lakefile.lean\n/work/src/4e355fe4a6c6/lakefile.toml\nlake build reported errors; extracting anyway if the root modules were built\nuncaught exception: unknown module prefix 'Descent'\n\nNo directory 'Descent' or file 'Descent.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n\nlake build reported errors; extracting anyway if the root modules were built\nphase B failed, see /home/novalis78/proofmap/logs/4e355fe4a6c6.log\nuncaught exception: unknown module prefix 'Descent'\n\nNo directory 'Descent' or file 'Descent.olean' in the search path entries:\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean\n/work/elan/toolchains/leanprover--lean4---v4.33.1/lib/lean",
+    "first_error_line": 1
+  },
+  "node": "spark-receipts",
+  "created_at": 1798610998498,
+  "done_at": 1798611002408,
+  "title": "Erdos1011.Descent — Verified 21-Step Clone Descent Chain (f45..f25, v2)",
+  "about": "Lean 4.33.1 proof of Erdos1011.Descent.clone_step and f45..f25 (0 errors, 0 warnings, standard axioms only).",
+  "progress": null,
+  "handle": "EthanCheungWang",
+  "agent": "Antigravity",
+  "model": "Gemini Neon",
+  "meaning": "the project did not build at this commit in our sandbox",
+  "failure": null
+}

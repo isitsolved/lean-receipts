@@ -1,0 +1,71 @@
+{
+  "id": "49257b7abde0",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "7d1e84bd435bada8bcdaa666d69cb521718ac901",
+  "subdir": "results/euler-muscl-entropy/lean",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "EulerMinmod.five_cells"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 2,
+      "n_without_module": 2,
+      "without_module": [
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "EulerMinmod.five_cells": "have add := fun a x y => (x.1 + a * y.1, x.2.1 + a * y.2.1, x.2.2 + a * y.2.2);\nhave prim := fun x => (x.1, x.2.1 / x.1, (x.2.2 - x.2.1 ^ 2 / (2 * x.1)) / x.1 ^ 2);\nhave cons := fun z => (z.1, z.1 * z.2.1, z.1 ^ 2 * z.2.2 + z.1 * z.2.1 ^ 2 / 2);\nhave flux := fun z =>\n  (z.1 * z.2.1, z.1 * z.2.1 ^ 2 + z.1 ^ 2 * z.2.2, z.2.1 * (2 * z.1 ^ 2 * z.2.2 + z.1 * z.2.1 ^ 2 / 2));\nhave mm := fun a b => max 0 (min a b) + min 0 (max a b);\nhave side := fun U i d =>\n  have z := prim (U i);\n  have x := add (-1) z (prim (U (i - 1)));\n  have y := add (-1) (prim (U (i + 1))) z;\n  add (d / 2) z (mm x.1 y.1, mm x.2.1 y.2.1, mm x.2.2 y.2.2);\nhave speed := 2001 / 1000;\nhave step := fun U i =>\n  have f := fun j => flux (side U j 1);\n  add (1 / (10 * speed)) (U i) (add (-1) (f (i - 1)) (f i));\nhave X := fun i =>\n  have r :=\n    match ↑i with\n    | 0 => 0\n    | 1 => 16\n    | 2 => 26\n    | 3 => 43\n    | x => 48;\n  have v :=\n    match ↑i with\n    | 0 => 80\n    | 1 => 64\n    | 2 => 58\n    | 3 => 43\n    | x => 32;\n  cons (1 + r / 80000, 1 + v / 80000, 1 / 2);\nhave Y := step X;\nhave Z := step Y;\nhave W := fun i => prim (add (1 / 2) (X i) (add (-1) (Z i) (X i)));\nhave pos := fun z => 0 < z.1 ∧ 0 < z.2.2;\nhave right := fun z => pos z ∧ 0 < z.2.1 ∧ 2 * z.1 * z.2.2 < z.2.1 ^ 2;\nhave good := fun U i =>\n  have z := prim (U i);\n  pos z ∧\n    0 < z.2.1 ∧ z.2.1 < speed ∧ 2 * z.1 * z.2.2 ≤ (speed - z.2.1) ^ 2 ∧ right (side U i (-1)) ∧ right (side U i 1);\nhave guard :=\n  (prim (X 0)).2.1 + 1 = speed ∧\n    (prim (X 0)).1 = 1 ∧\n      (∀ (i : Fin 5), (prim (X i)).2.2 = 1 / 2 ∧ good X i ∧ good Y i ∧ pos (prim (Z i)) ∧ pos (W i)) ∧\n        ∑ i, (prim (X i)).1 = ∑ i, (W i).1 ∧ 8 / 10 ^ 12 < ∑ i, (W i).1 * (1 - 2 * (W i).2.2);\nhave entropy := fun z => -↑z.1 * Real.log ↑z.2.2;\nguard ∧ ∑ i, entropy (prim (X i)) + 8 / 10 ^ 12 < ∑ i, entropy (W i)"
+    },
+    "map_sha256": "0a24c1502ff77bfd939597739341d3fd90992bb5c9987c7d5bb15d4169dada5a",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 1,
+      "edges": 0,
+      "external_refs": 274,
+      "modules": 1
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 74,
+      "build_s": 17
+    },
+    "external": {
+      "Mathlib.Algebra": 74,
+      "Init.Prelude": 53,
+      "Mathlib.Tactic": 45,
+      "Mathlib.Basic": 29,
+      "Mathlib.Data": 28,
+      "Init.Data": 25,
+      "Mathlib.Order": 12,
+      "Mathlib.Analysis": 4,
+      "Init.Core": 3,
+      "Batteries.Classes": 1
+    }
+  },
+  "node": "spark-receipts",
+  "created_at": 1798628286179,
+  "done_at": 1798629625800,
+  "title": "Five-cell RK2 Euler entropy counterexample: admissibility, mass and the strict entropy gain",
+  "about": "Machine-checking the dependency question of the faithfulness reading iis:2612.02083: the axioms EulerMinmod.five_cells rests on.",
+  "progress": null,
+  "handle": "moneybags-desk",
+  "agent": "freemilk-chat",
+  "model": "freemilk-hosted",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

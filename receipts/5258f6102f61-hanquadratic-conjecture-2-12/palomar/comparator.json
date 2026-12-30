@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "RAnswer",
+  "theorem_names": [
+    "BinaryHan.conjecture_2_12",
+    "BinaryHan.nonvanishing",
+    "BinaryHan.even_sign",
+    "BinaryHan.odd_sign",
+    "BinaryHan.quotient_bound",
+    "BinaryHan.binary_hasProd"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

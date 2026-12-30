@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404.Q2ExactClass",
+  "theorem_names": [
+    "Erdos404.Restart.exact_period",
+    "Erdos404.Restart.exact_class",
+    "Erdos404.Restart.aligned_chain",
+    "Erdos404.Restart.full_base",
+    "Erdos404.Restart.deterministic_chain",
+    "Erdos404.Restart.exact_gain_location",
+    "Erdos404.Restart.exact_gain_large_prime"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
