@@ -1,0 +1,79 @@
+{
+  "id": "3819350308d1",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "7d1e84bd435bada8bcdaa666d69cb521718ac901",
+  "subdir": "results/occupancy/finite-disk",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "Vacancy.zero_free"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 6,
+      "n_without_module": 6,
+      "without_module": [
+        "AstraLive/Contract.lean",
+        "AstraLive/Delete.lean",
+        "AstraLive/Identities.lean",
+        "AstraLive/Model.lean",
+        "AstraLive/Solution.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Vacancy.zero_free": "∀ {α : Type u_1} {Ω : Type u_2} [inst : DecidableEq α] [inst_1 : Fintype Ω] {B : ℕ},\n  1 ≤ B →\n    ∀ (w : α → ℂ),\n      (∀ (i : α), ‖w i‖ ≤ 1 / (100 * ↑B)) →\n        ∀ (rs : List (Vacancy.Row α Ω B)),\n          (∀ r ∈ rs, ∑ a, r.p a = 1) →\n            ∀ (J : Finset α),\n              Vacancy.Z w rs J ≠ 0 ∧\n                ∀ i ∉ J, ‖Vacancy.Z w (List.map (Vacancy.Row.ban i) rs) J / Vacancy.Z w rs J‖ ≤ Vacancy.bound i rs"
+    },
+    "map_sha256": "bfd92161d2ef9feca461eddeb6cc0ee3491f1a1fae7883e2cc488df115212014",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 17,
+      "edges": 47,
+      "external_refs": 496,
+      "modules": 5
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 75,
+      "build_s": 22
+    },
+    "external": {
+      "Mathlib.Algebra": 150,
+      "Init.Prelude": 66,
+      "Mathlib.Tactic": 64,
+      "Mathlib.Data": 52,
+      "Mathlib.Basic": 48,
+      "Mathlib.Analysis": 37,
+      "Mathlib.Order": 21,
+      "Init.Data": 18,
+      "Init.SimpLemmas": 17,
+      "Init.Core": 15,
+      "Init.PropLemmas": 3,
+      "Mathlib.Topology": 3,
+      "Init.ByCases": 1,
+      "Init.Classical": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798679499549,
+  "done_at": 1798680274138,
+  "title": "A zero-free polydisc for finite vacancy polynomials",
+  "about": "Finite independent rows with at most B labels each, nonvanishing on the closed polydisc of radius 1/(100B), and the tilted vacancy ratio bound. Countable and Poisson extensions are outside this receipt. Vincent Zhu directed the research. OpenAI Codex contributed to the proof and formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

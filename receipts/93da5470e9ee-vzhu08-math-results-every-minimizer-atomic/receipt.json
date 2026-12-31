@@ -1,0 +1,109 @@
+{
+  "id": "93da5470e9ee",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "7d1e84bd435bada8bcdaa666d69cb521718ac901",
+  "subdir": "results/heat-boundary-impulses/lean",
+  "modules": [
+    "AstraLive.Solution"
+  ],
+  "theorems": [
+    "HeatBoundary.every_minimizer_atomic"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 29,
+      "n_without_module": 29,
+      "without_module": [
+        "AstraLive/Analytic.lean",
+        "AstraLive/Atomic.lean",
+        "AstraLive/AtomicGap.lean",
+        "AstraLive/Atoms.lean",
+        "AstraLive/Base.lean",
+        "AstraLive/Bend.lean",
+        "AstraLive/Clip.lean",
+        "AstraLive/Concentration.lean",
+        "AstraLive/Convert.lean",
+        "AstraLive/Domination.lean",
+        "AstraLive/Duality.lean",
+        "AstraLive/First.lean",
+        "AstraLive/Fold.lean",
+        "AstraLive/GapInequality.lean",
+        "AstraLive/Interpolation.lean",
+        "AstraLive/Isolate.lean",
+        "AstraLive/Limits.lean",
+        "AstraLive/Mesh.lean",
+        "AstraLive/Moments.lean",
+        "AstraLive/Probe.lean",
+        "AstraLive/Quadrature.lean",
+        "AstraLive/Separate.lean",
+        "AstraLive/Small.lean",
+        "AstraLive/Solution.lean",
+        "AstraLive/Symmetry.lean",
+        "AstraLive/Terminal.lean",
+        "AstraLive/Threshold.lean",
+        "AstraLive/Unique.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "HeatBoundary.every_minimizer_atomic": "∀ (c : ℝ),\n  0 < c →\n    ∀ (y : ℝ → ℝ),\n      MeasureTheory.MemLp y 2 (MeasureTheory.volume.restrict (Set.Ioo 0 1)) →\n        (¬∀ᵐ (x : ℝ) ∂MeasureTheory.volume.restrict (Set.Ioo 0 1), y x = c) →\n          have ω := fun n => ↑n * Real.pi;\n          have σ := fun n => (-1) ^ (n + 1);\n          have b := fun n => (∫ (x : ℝ) in Set.Ioo 0 1, y x * Real.sin (ω n * x)) / ω n;\n          have feasible := fun S μ =>\n            (∀ (i : Bool), MeasureTheory.IsFiniteMeasure (μ i) ∧ (μ i) (Set.Icc 0 S)ᶜ = 0) ∧\n              ∀ (n : ℕ),\n                0 < n →\n                  ∫ (s : ℝ), Real.exp (-ω n ^ 2 * s) ∂μ false + σ n * ∫ (s : ℝ), Real.exp (-ω n ^ 2 * s) ∂μ true =\n                    (1 + σ n) * c / ω n ^ 2 - b n * Real.exp (-ω n ^ 2 * S);\n          have times := {S | 0 < S ∧ ∃ μ, feasible S μ ∧ ∀ (i : Bool), (μ i).AbsolutelyContinuous MeasureTheory.volume};\n          ∃ T,\n            0 < T ∧\n              IsGLB times T ∧\n                (∃ μ, feasible T μ) ∧\n                  (∀ (S : ℝ), 0 < S → S < T → ¬∃ μ, feasible S μ) ∧\n                    ∃ Q,\n                      (∀ (i : Bool),\n                          AnalyticOnNhd ℝ (Q i) (Set.Ioi 0) ∧ (∃ s, 0 < s ∧ Q i s ≠ 0) ∧ ∀ s ∈ Set.Ioc 0 T, 0 ≤ Q i s) ∧\n                        ∀ (μ : Bool → MeasureTheory.Measure ℝ),\n                          feasible T μ →\n                            ∀ (i : Bool),\n                              (μ i) {s | s ∈ Set.Ioc 0 T ∧ Q i s = 0}ᶜ = 0 ∧\n                                (∀ (ε : ℝ), 0 < ε → {s | ε ≤ s ∧ (μ i) {s} ≠ 0}.Finite) ∧\n                                  {s | (μ i) {s} ≠ 0}.Infinite ∧\n                                    Filter.Tendsto (fun h => ((μ i) (Set.Icc 0 h)).toReal / h)\n                                      (nhdsWithin 0 (Set.Ioi 0)) (nhds c)"
+    },
+    "map_sha256": "a2ed164976645907537072898f4917c6ba186c526ae00dd8e902869b0e14c43e",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 217,
+      "edges": 851,
+      "external_refs": 1766,
+      "modules": 15
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 72,
+      "build_s": 58
+    },
+    "external": {
+      "Mathlib.Algebra": 468,
+      "Mathlib.Topology": 225,
+      "Mathlib.Analysis": 166,
+      "Mathlib.Tactic": 164,
+      "Mathlib.MeasureTheory": 152,
+      "Mathlib.Order": 146,
+      "Init.Prelude": 113,
+      "Mathlib.Basic": 90,
+      "Mathlib.Data": 90,
+      "Init.Data": 39,
+      "Init.Core": 35,
+      "Init.Omega": 30,
+      "Init.SimpLemmas": 18,
+      "Mathlib.LinearAlgebra": 7,
+      "Init.Classical": 6,
+      "Init.PropLemmas": 5,
+      "Mathlib.Logic": 4,
+      "Mathlib.GroupTheory": 3,
+      "Batteries.Logic": 2,
+      "Mathlib.Geometry": 2,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798679497829,
+  "done_at": 1798680172280,
+  "title": "Atomicity of minimum-time boundary controls for the heat equation",
+  "about": "Existence at the positive infimum, common supports, atomicity and separate terminal mass laws for the endpoint-inclusive sine-moment terminal trace in the stated real L2 class. Vincent Zhu directed the research. OpenAI Codex contributed to the proof and formalization.",
+  "progress": "{\"files\":9176,\"at\":1798680157812,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

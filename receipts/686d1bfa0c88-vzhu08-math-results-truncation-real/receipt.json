@@ -1,0 +1,93 @@
+{
+  "id": "686d1bfa0c88",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "7d1e84bd435bada8bcdaa666d69cb521718ac901",
+  "subdir": "results/rare-patterns/truncation",
+  "modules": [
+    "AstraLive.RealCriterion"
+  ],
+  "theorems": [
+    "SparseHits.truncation_real"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 17,
+      "n_without_module": 17,
+      "without_module": [
+        "AstraLive/Balance.lean",
+        "AstraLive/Clip.lean",
+        "AstraLive/Coins.lean",
+        "AstraLive/Comparison.lean",
+        "AstraLive/Criterion.lean",
+        "AstraLive/HitModel.lean",
+        "AstraLive/Limits.lean",
+        "AstraLive/Marks.lean",
+        "AstraLive/Normalize.lean",
+        "AstraLive/Poisson.lean",
+        "AstraLive/RealCriterion.lean",
+        "AstraLive/RealCut.lean",
+        "AstraLive/Recover.lean",
+        "AstraLive/Threshold.lean",
+        "AstraLive/Trials.lean",
+        "AstraLive/Weights.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "SparseHits.truncation_real": "∀ (s : ℕ → SparseHits.Sample) (R : ℕ) (M t : ℝ),\n  0 ≤ t →\n    (∀ (n i : ℕ), i ∈ (s n).I → ((s n).B i).card ≤ R) →\n      (∀ (n : ℕ), (s n).mean (s n).I ≤ M) →\n        ∀ (δ : ℕ → ℝ),\n          Filter.Tendsto δ Filter.atTop (nhds 0) →\n            (∀ (n i : ℕ), i ∈ (s n).I → (s n).q i ≤ δ n) →\n              ((∀ (k : ℕ), Filter.Tendsto (fun n => (s n).pmf k) Filter.atTop (nhds (SparseHits.poi t k))) ↔\n                Filter.Tendsto\n                  (fun z =>\n                    have g := s z.2;\n                    have J := g.keepReal z.1;\n                    |g.mean J - t| + |g.var J - t| + g.bad J)\n                  SparseHits.iterReal (nhds 0))"
+    },
+    "map_sha256": "fb17d2c4633a9ef19cac52357a9ccf994c6c3f70e8f67b348377aaa421a057a9",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 102,
+      "edges": 468,
+      "external_refs": 975,
+      "modules": 16
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 64,
+      "build_s": 33
+    },
+    "external": {
+      "Mathlib.Algebra": 313,
+      "Mathlib.Tactic": 123,
+      "Mathlib.Data": 116,
+      "Init.Prelude": 98,
+      "Mathlib.Order": 65,
+      "Mathlib.Topology": 62,
+      "Mathlib.Basic": 43,
+      "Mathlib.Analysis": 39,
+      "Init.Data": 36,
+      "Init.Omega": 28,
+      "Init.Core": 26,
+      "Init.SimpLemmas": 20,
+      "Init.PropLemmas": 2,
+      "Batteries.Logic": 1,
+      "Init.BinderNameHint": 1,
+      "Init.Classical": 1,
+      "Mathlib.Logic": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798679492390,
+  "done_at": 1798679742711,
+  "title": "A Poisson criterion for marked counts with bounded hit mean",
+  "about": "Corollary 2.1 in both directions for real cutoffs, bounded expected hit count and positive integer marks. This request covers the complete bounded-mean criterion. Vincent Zhu directed the research. OpenAI Codex contributed to the proof and formalization.",
+  "progress": null,
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

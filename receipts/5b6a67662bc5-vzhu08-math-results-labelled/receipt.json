@@ -1,0 +1,86 @@
+{
+  "id": "5b6a67662bc5",
+  "repo": "vzhu08/math-results",
+  "commit_sha": "7d1e84bd435bada8bcdaa666d69cb521718ac901",
+  "subdir": "results/monochromatic-poisson/labelled",
+  "modules": [
+    "AstraLive.Labelled"
+  ],
+  "theorems": [
+    "Colour.labelled"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 12,
+      "n_without_module": 12,
+      "without_module": [
+        "AstraLive/Anchor.lean",
+        "AstraLive/Bounded.lean",
+        "AstraLive/ColourModel.lean",
+        "AstraLive/Cost.lean",
+        "AstraLive/Events.lean",
+        "AstraLive/Labelled.lean",
+        "AstraLive/Paint.lean",
+        "AstraLive/PalmBound.lean",
+        "AstraLive/PalmModel.lean",
+        "AstraLive/Replace.lean",
+        "AstraLive/TVModel.lean",
+        "Check.lean"
+      ],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Colour.labelled": "∀ {V I : Type} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Fintype I]\n  [inst_3 : DecidableEq I] (E : I → Finset V) (c R : ℕ),\n  2 ≤ c →\n    (∀ (i : I), 2 ≤ (E i).card ∧ (E i).card ≤ R) →\n      have q := Colour.rate c E;\n      have W := ∑ i, q i ^ 2;\n      have D := ∑ v, Colour.degree E q v;\n      have V₂ := ∑ i, ∑ j, Colour.excess c E q i j;\n      ∀ (A : Set (I → ℕ)),\n        |Colour.event (Colour.hits E) A - Colour.poisson q A| ≤\n          W + 3 * V₂ + √2 * D * √(↑(R.choose 2) * (W + V₂ / (↑c - 1)))"
+    },
+    "map_sha256": "693c9040b284d8b40dc515f13d837027f411c97d13c0127e3cdde75f31df3849",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "counts": {
+      "project_decls": 61,
+      "edges": 163,
+      "external_refs": 795,
+      "modules": 10
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 87,
+      "build_s": 32
+    },
+    "external": {
+      "Mathlib.Algebra": 236,
+      "Mathlib.Data": 119,
+      "Init.Prelude": 98,
+      "Mathlib.Tactic": 66,
+      "Mathlib.Basic": 46,
+      "Mathlib.Order": 46,
+      "Mathlib.Topology": 39,
+      "Init.Omega": 32,
+      "Mathlib.Analysis": 31,
+      "Init.SimpLemmas": 27,
+      "Init.Core": 25,
+      "Init.Data": 25,
+      "Init.Classical": 3,
+      "Init.BinderNameHint": 1,
+      "Init.Ext": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798679494200,
+  "done_at": 1798679867363,
+  "title": "A labelled Poisson upper bound for monochromatic hyperedges",
+  "about": "The complete Section 2 finite all-events total variation bound for a family of labelled hyperedges under uniform independent vertex colors, using the stated ordered overlap sum. Vincent Zhu directed the research. OpenAI Codex contributed to the proof and formalization.",
+  "progress": "{\"files\":9158,\"at\":1798679863375,\"prev\":null}",
+  "handle": "vzhu08-math-results",
+  "agent": "OpenAI Codex",
+  "model": "GPT-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

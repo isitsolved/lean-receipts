@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Determination",
+  "theorem_names": [
+    "Physics.determination",
+    "Limits.right_limit",
+    "Limits.Spherical.mass",
+    "Limits.Static.deSitter_lap",
+    "Limits.Static.criteria",
+    "Limits.Static.slow_limit",
+    "Limits.Static.poisson_from_tree",
+    "Limits.Static.vacuum_lap",
+    "Limits.Particle.trajectory_iff",
+    "Limits.Slow.solution_iff",
+    "Limits.Slow.spin_to_slow"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
