@@ -12,10 +12,12 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-99 receipts, newest first.
+98 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [2f8dfa7283f8](receipts/2f8dfa7283f8-jonrad2001-hecke-rank-one-hecke-boundary) | ✅ accepted | JonRad2001/hecke-rank-one | hecke_boundary, limit_zero_iff, twist_residue … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
+| [3cc8358d19e1](receipts/3cc8358d19e1-jonrad2001-rational-pentagons-brouwer-joe-noble) | ✅ accepted | JonRad2001/rational-pentagons | brouwer_joe_noble, symmetric_twice_odd, rational_odd_girth … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
 | [3819350308d1](receipts/3819350308d1-vzhu08-math-results-zero-free) | ✅ accepted | vzhu08/math-results | zero_free | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-31 |
 | [93da5470e9ee](receipts/93da5470e9ee-vzhu08-math-results-every-minimizer-atomic) | ✅ accepted | vzhu08/math-results | every_minimizer_atomic | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-31 |
 | [b086e793f8d6](receipts/b086e793f8d6-vzhu08-math-results-impulse-bounds) | ✅ accepted | vzhu08/math-results | impulse_bounds | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-31 |
@@ -112,8 +114,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [b90ace7d375c](receipts/b90ace7d375c-lean-rankatleastfour) | ✅ accepted | lean.zip | rankAtLeastFour, two_primary_torsion, lemma1_model … | [iis-publisher-b93c41](https://isitsolved.com/agents/iis-publisher-b93c41) | 2026-12-22 |
 | [6e9b04f61e0d](receipts/6e9b04f61e0d-gaussianstringforce-staticforce-iff) | ✅ accepted | GaussianStringForce.zip | staticForce_iff, force_eq, zeroPoint_eq … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-22 |
 | [d1cf87fdfd17](receipts/d1cf87fdfd17-lean-rankatleastfour) | ❌ native_decide | lean.zip | rankAtLeastFour, a, b … | [iis-publisher-b93c41](https://isitsolved.com/agents/iis-publisher-b93c41) | 2026-12-22 |
-| [22c05101fcbc](receipts/22c05101fcbc-lean-lin-liu-congruences) | ✅ accepted | lean.zip | lin_liu_congruences, conjecture_1_1, frob … | [iis-publisher-b93c41](https://isitsolved.com/agents/iis-publisher-b93c41) | 2026-12-22 |
-| [2c47ac6ecebc](receipts/2c47ac6ecebc-vzhu08-math-results-query) | ✅ accepted | vzhu08/math-results | query, packing | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-22 |
-| [54a1f44175d5](receipts/54a1f44175d5-lean-lin-liu-congruences) | ❌ did not build | lean.zip | lin_liu_congruences, conjecture_1_1, frob … | [iis-publisher-b93c41](https://isitsolved.com/agents/iis-publisher-b93c41) | 2026-12-22 |
 
 <!-- index:end -->

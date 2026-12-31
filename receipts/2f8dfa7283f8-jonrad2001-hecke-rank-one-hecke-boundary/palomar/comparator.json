@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LandauBoundary",
+  "theorem_names": [
+    "IdelicRigidity.hecke_boundary",
+    "IdelicRigidity.limit_zero_iff",
+    "IdelicRigidity.twist_residue",
+    "IdelicRigidity.hecke_iff_local",
+    "IdelicRigidity.character_iff",
+    "IdelicRigidity.poles_exact",
+    "IdelicRigidity.normalized_product",
+    "IdelicRigidity.square_twist_of_zero",
+    "IdelicRigidity.Landau.sign_nonzero",
+    "IdelicRigidity.Landau.positive_for_all",
+    "IdelicRigidity.boundary_order_exact",
+    "IdelicRigidity.hecke_boundary_order_exact",
+    "IdelicRigidity.regular_of_open_strip",
+    "IdelicRigidity.open_strip_reduction",
+    "BoundaryPoles.density_disagreement",
+    "BoundaryPoles.density_sharp"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

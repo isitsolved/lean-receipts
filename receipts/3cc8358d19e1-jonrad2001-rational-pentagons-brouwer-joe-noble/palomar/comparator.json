@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EuclideanSpectrum",
+  "theorem_names": [
+    "RationalPentagons.brouwer_joe_noble",
+    "RationalPentagons.symmetric_twice_odd",
+    "RationalPentagons.rational_odd_girth",
+    "RationalPentagons.rational_induced_lengths",
+    "RationalPentagons.metric_pentagon",
+    "RationalPentagons.metric_spectrum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
