@@ -12,10 +12,11 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 <!-- index:start -->
 
-98 receipts, newest first.
+99 receipts, newest first.
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [b3fb44279880](receipts/b3fb44279880-jonrad2001-rational-pentagons-thirds-checked) | ✅ accepted | JonRad2001/rational-pentagons | thirds_checked, over33_checked, jn_minimum … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2027-01-01 |
 | [3755c4d303d9](receipts/3755c4d303d9-erdos404-digitgain-lean-firstcrossing) | ✅ accepted | Erdos404-DigitGain-Lean.zip | firstCrossing, blockBudget | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2027-01-01 |
 | [1ed4a6ede20f](receipts/1ed4a6ede20f-jonrad2001-rational-pentagons-bau-johnson-noble-q3) | ✅ accepted | JonRad2001/rational-pentagons | bau_johnson_noble_q3, brouwer_joe_noble_c2, joe_noble_q2 … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
 | [a1220b3a3f6b](receipts/a1220b3a3f6b-jonrad2001-euler-sections-theorem-a) | ✅ accepted | JonRad2001/euler-sections | theorem_A, theorem_A_of_approx, continuation_iff_sparse_sections … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |

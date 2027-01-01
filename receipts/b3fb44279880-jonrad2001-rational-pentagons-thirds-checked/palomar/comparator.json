@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Grid358",
+  "theorem_names": [
+    "Grid358.thirds_checked",
+    "Grid358.over33_checked",
+    "Grid358.jn_minimum",
+    "Grid358.mirror_minimum"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
