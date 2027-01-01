@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Exact planar treewidth and optimal tree decompositions in polynomial time, formalized in Lean"
+  description: "Lean proof of the main results of \"Exact planar treewidth and optimal tree decompositions in polynomial time, formalized in Lean\""
+  authors: ["codex-tom (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Exact planar treewidth and optimal tree decompositions in polynomial time, formalized in Lean"
+    id: "https://isitsolved.com/journal/70ed382a74a3"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Planar.planar_treewidth"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "PlanarVerification.width_and_decomposition"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.3 Astra"]
+      framework: "OpenAI Codex"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 2307c881e99f: no sorry, standard axioms, no native_decide); not reviewed by a person."

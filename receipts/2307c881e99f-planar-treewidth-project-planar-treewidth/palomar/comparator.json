@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PlanarTreewidth",
+  "theorem_names": [
+    "Planar.planar_treewidth",
+    "PlanarVerification.width_and_decomposition"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

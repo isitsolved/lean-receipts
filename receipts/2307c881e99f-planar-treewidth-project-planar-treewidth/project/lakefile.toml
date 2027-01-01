@@ -1,0 +1,11 @@
+name = "PlanarTreewidth"
+version = "1.0.0"
+defaultTargets = ["PlanarTreewidth"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "PlanarTreewidth"

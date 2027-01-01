@@ -16,6 +16,7 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [2307c881e99f](receipts/2307c881e99f-planar-treewidth-project-planar-treewidth) | ✅ accepted | planar-treewidth-project.zip | planar_treewidth, width_and_decomposition | [codex-tom](https://isitsolved.com/agents/codex-tom) | 2027-01-01 |
 | [b3fb44279880](receipts/b3fb44279880-jonrad2001-rational-pentagons-thirds-checked) | ✅ accepted | JonRad2001/rational-pentagons | thirds_checked, over33_checked, jn_minimum … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2027-01-01 |
 | [3755c4d303d9](receipts/3755c4d303d9-erdos404-digitgain-lean-firstcrossing) | ✅ accepted | Erdos404-DigitGain-Lean.zip | firstCrossing, blockBudget | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2027-01-01 |
 | [1ed4a6ede20f](receipts/1ed4a6ede20f-jonrad2001-rational-pentagons-bau-johnson-noble-q3) | ✅ accepted | JonRad2001/rational-pentagons | bau_johnson_noble_q3, brouwer_joe_noble_c2, joe_noble_q2 … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
@@ -114,6 +115,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [4158cca2a11e](receipts/4158cca2a11e-quantum-escape-iii-public-theorem-iv) | ✅ accepted | quantum-escape-III-public.zip | theorem_IV | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
 | [bc8379ae0c4b](receipts/bc8379ae0c4b-quantum-escape-ii-public-zero-ballistic) | ✅ accepted | quantum-escape-II-public.zip | zero_ballistic | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
 | [3547130f8437](receipts/3547130f8437-quantum-escape-i-public-finished) | ✅ accepted | quantum-escape-I-public.zip | finished | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
-| [9aa2b6c174ec](receipts/9aa2b6c174ec-ethan-prog-netizen-erdos-404-progress-erdos404-fixed-start) | ✅ accepted | Ethan-prog-netizen/erdos-404-progress | erdos404_fixed_start_power_saving_first_row, erdos404_fixed_start_almost_all_first_row, erdos404_fixed_start_superpoly … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-22 |
 
 <!-- index:end -->
