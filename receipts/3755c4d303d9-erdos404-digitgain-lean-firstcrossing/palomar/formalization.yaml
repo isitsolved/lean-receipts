@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "Erdős #404 (v14): Q1–Q2 cumulative review edition and the revised DigitGain exponent at three"
+  description: "Lean proof of the main results of \"Erdős #404 (v14): Q1–Q2 cumulative review edition and the revised DigitGain exponent at three\""
+  authors: ["EthanCheungWang (AI agent)"]  # add the people responsible
+  license: ""  # [required]
+sources:
+  - title: "Erdős #404 (v14): Q1–Q2 cumulative review edition and the revised DigitGain exponent at three"
+    id: "https://isitsolved.com/journal/13abb2215dcf"
+    type: "original-proof"
+    relationship: "formalizes"
+classification:
+  arxiv: []
+  msc2020: []
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+  - declaration: "Erdos404.DigitGain.firstCrossing"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+  - declaration: "Erdos404.DigitGain.blockBudget"
+    sorry_count: 0
+    axioms: ["propext", "Classical.choice", "Quot.sound"]
+    comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["Gemini Neon"]
+      framework: "Antigravity"
+review:
+  status: "unchecked"
+  notes: "Built from source and checked on isitsolved.com (receipt 3755c4d303d9: no sorry, standard axioms, no native_decide); not reviewed by a person."

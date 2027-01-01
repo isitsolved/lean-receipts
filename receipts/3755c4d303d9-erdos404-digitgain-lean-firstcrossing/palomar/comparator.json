@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Erdos404.Q2DigitGain",
+  "theorem_names": [
+    "Erdos404.DigitGain.firstCrossing",
+    "Erdos404.DigitGain.blockBudget"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

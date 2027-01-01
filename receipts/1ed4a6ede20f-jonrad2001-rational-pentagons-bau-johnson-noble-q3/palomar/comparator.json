@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "SourceQuestions",
+  "theorem_names": [
+    "SourceQuestions.bau_johnson_noble_q3",
+    "SourceQuestions.brouwer_joe_noble_c2",
+    "SourceQuestions.joe_noble_q2",
+    "SourceQuestions.joe_noble_q3",
+    "SourceQuestions.metric_adj",
+    "SourceQuestions.no_edge_of_irrational_sq",
+    "SourceQuestions.reflection_formula",
+    "SourceQuestions.reflection_twice_odd",
+    "SourceQuestions.example_22",
+    "SourceQuestions.least_denominator_22"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

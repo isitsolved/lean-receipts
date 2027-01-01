@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PlanarCycles",
+  "theorem_names": [
+    "PlanarCycles.theorem_B",
+    "PlanarCycles.refined_frame_minima",
+    "PlanarCycles.choose_refined",
+    "PlanarCycles.perpendicular_scaled",
+    "PlanarCycles.prime_square_classes",
+    "PlanarCycles.prime_realization",
+    "PlanarCycles.prime_realization_scaled",
+    "PlanarCycles.three_squares_three_mod_eight",
+    "PlanarCycles.produce_frame",
+    "PlanarCycles.criterion",
+    "PlanarCycles.strict_criterion",
+    "PlanarCycles.no_walk_twice_prime",
+    "PlanarCycles.unbounded_nonexistence",
+    "PlanarCycles.seven_le_length",
+    "PlanarCycles.minimum_ninety",
+    "PlanarCycles.rational_seven_le"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

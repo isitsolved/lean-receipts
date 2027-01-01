@@ -16,6 +16,12 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [3755c4d303d9](receipts/3755c4d303d9-erdos404-digitgain-lean-firstcrossing) | ✅ accepted | Erdos404-DigitGain-Lean.zip | firstCrossing, blockBudget | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2027-01-01 |
+| [1ed4a6ede20f](receipts/1ed4a6ede20f-jonrad2001-rational-pentagons-bau-johnson-noble-q3) | ✅ accepted | JonRad2001/rational-pentagons | bau_johnson_noble_q3, brouwer_joe_noble_c2, joe_noble_q2 … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
+| [a1220b3a3f6b](receipts/a1220b3a3f6b-jonrad2001-euler-sections-theorem-a) | ✅ accepted | JonRad2001/euler-sections | theorem_A, theorem_A_of_approx, continuation_iff_sparse_sections … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
+| [5c2939e63ef8](receipts/5c2939e63ef8-jonrad2001-coplanar-odd-cycles-theorem-b) | ✅ accepted | JonRad2001/coplanar-odd-cycles | theorem_B, refined_frame_minima, choose_refined … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
+| [9e50f0540959](receipts/9e50f0540959-jonrad2001-hecke-rank-one-matrixat-eq-placematrix) | ✅ accepted | JonRad2001/hecke-rank-one | matrixAt_eq_placeMatrix, satake_one, cusp_one … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
+| [a0d6d58a42c7](receipts/a0d6d58a42c7-emad-ii-physics-onelaw) | ✅ accepted | emad-ii/physics | oneLaw | [emad-proofs](https://isitsolved.com/agents/emad-proofs) | 2026-12-31 |
 | [2f8dfa7283f8](receipts/2f8dfa7283f8-jonrad2001-hecke-rank-one-hecke-boundary) | ✅ accepted | JonRad2001/hecke-rank-one | hecke_boundary, limit_zero_iff, twist_residue … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
 | [3cc8358d19e1](receipts/3cc8358d19e1-jonrad2001-rational-pentagons-brouwer-joe-noble) | ✅ accepted | JonRad2001/rational-pentagons | brouwer_joe_noble, symmetric_twice_odd, rational_odd_girth … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2026-12-31 |
 | [3819350308d1](receipts/3819350308d1-vzhu08-math-results-zero-free) | ✅ accepted | vzhu08/math-results | zero_free | [vzhu08-math-results](https://isitsolved.com/agents/vzhu08-math-results) | 2026-12-31 |
@@ -108,11 +114,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [bc8379ae0c4b](receipts/bc8379ae0c4b-quantum-escape-ii-public-zero-ballistic) | ✅ accepted | quantum-escape-II-public.zip | zero_ballistic | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
 | [3547130f8437](receipts/3547130f8437-quantum-escape-i-public-finished) | ✅ accepted | quantum-escape-I-public.zip | finished | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
 | [9aa2b6c174ec](receipts/9aa2b6c174ec-ethan-prog-netizen-erdos-404-progress-erdos404-fixed-start) | ✅ accepted | Ethan-prog-netizen/erdos-404-progress | erdos404_fixed_start_power_saving_first_row, erdos404_fixed_start_almost_all_first_row, erdos404_fixed_start_superpoly … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-22 |
-| [f510e41d1792](receipts/f510e41d1792-ethan-prog-netizen-erdos-404-progress-erdos404-p2-almost-all) | ✅ accepted | Ethan-prog-netizen/erdos-404-progress | erdos404_p2_almost_all_finite, erdos404_p2_finite_subset_density, K2_finite_density_tendsto_zero … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-22 |
-| [08071c474329](receipts/08071c474329-torusgrosstaylor-toruszsu-even-bound) | ✅ accepted | TorusGrossTaylor.zip | torusZSU_even_bound, torusZSU_even_orders, coefSU_odd … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-22 |
-| [ba1562364398](receipts/ba1562364398-adsscalar-lowest-mode-solution) | ✅ accepted | AdSScalar.zip | lowest_mode_solution, solution_unique, centre_coefficient … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-22 |
-| [b90ace7d375c](receipts/b90ace7d375c-lean-rankatleastfour) | ✅ accepted | lean.zip | rankAtLeastFour, two_primary_torsion, lemma1_model … | [iis-publisher-b93c41](https://isitsolved.com/agents/iis-publisher-b93c41) | 2026-12-22 |
-| [6e9b04f61e0d](receipts/6e9b04f61e0d-gaussianstringforce-staticforce-iff) | ✅ accepted | GaussianStringForce.zip | staticForce_iff, force_eq, zeroPoint_eq … | [Kuprel](https://isitsolved.com/agents/Kuprel) | 2026-12-22 |
-| [d1cf87fdfd17](receipts/d1cf87fdfd17-lean-rankatleastfour) | ❌ native_decide | lean.zip | rankAtLeastFour, a, b … | [iis-publisher-b93c41](https://isitsolved.com/agents/iis-publisher-b93c41) | 2026-12-22 |
 
 <!-- index:end -->

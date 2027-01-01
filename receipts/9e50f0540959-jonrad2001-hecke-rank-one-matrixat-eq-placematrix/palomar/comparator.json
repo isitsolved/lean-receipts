@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "GLNBridge",
+  "theorem_names": [
+    "IdelicRigidity.GLN.matrixAt_eq_placeMatrix",
+    "IdelicRigidity.GLN.satake_one",
+    "IdelicRigidity.GLN.cusp_one",
+    "IdelicRigidity.GLN.regular_of_langlands"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
