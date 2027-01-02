@@ -1,0 +1,84 @@
+{
+  "id": "a989173d7085",
+  "repo": "emad-ii/physics",
+  "commit_sha": "963a01927b672411b564f89a43264238e93ed479",
+  "subdir": ".",
+  "modules": [
+    "Solution"
+  ],
+  "theorems": [
+    "Physics.oneLaw"
+  ],
+  "targets": null,
+  "status": "done",
+  "verdict": "ACCEPTED",
+  "summary": {
+    "palomar": {
+      "files": 241,
+      "n_without_module": 0,
+      "without_module": [],
+      "over_10000_lines": [],
+      "kernel_off": []
+    },
+    "statements": {
+      "Physics.oneLaw": "∃! law,\n  ∀ (L : Type u_1) (G : Type u_2) (S : Palomar.Consequence L G) (z : Palomar.Candidate),\n    z ∈ Palomar.physicalModels S ↔ (∃ context sentence, S.consistent context ∧ S.valid context sentence) ∧ z = law"
+    },
+    "map_sha256": "be6851dd8b7b6a5f9d47b94d8fbe0321afe5855d929749005e6708328c9b27fa",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "counts": {
+      "project_decls": 2061,
+      "edges": 14054,
+      "external_refs": 4061,
+      "modules": 45
+    },
+    "sorry": [],
+    "axioms": [],
+    "native": false,
+    "build_errors": false,
+    "missing": [],
+    "built": {
+      "fetch_s": 79,
+      "build_s": 710
+    },
+    "external": {
+      "Mathlib.Algebra": 1253,
+      "Mathlib.Analysis": 663,
+      "Mathlib.Topology": 422,
+      "Mathlib.Data": 247,
+      "Mathlib.Tactic": 230,
+      "Init.Prelude": 190,
+      "Mathlib.Order": 177,
+      "Mathlib.Basic": 169,
+      "Mathlib.LinearAlgebra": 141,
+      "Init.Data": 130,
+      "Mathlib.MeasureTheory": 130,
+      "Init.Core": 75,
+      "Mathlib.Logic": 53,
+      "Init.SimpLemmas": 51,
+      "Mathlib.RingTheory": 40,
+      "Init.Omega": 38,
+      "Init.PropLemmas": 15,
+      "Mathlib.GroupTheory": 12,
+      "Init.Classical": 8,
+      "Batteries.Logic": 6,
+      "Mathlib.Dynamics": 4,
+      "Init.ByCases": 2,
+      "Init.Ext": 2,
+      "Batteries.Classes": 1,
+      "Batteries.Tactic": 1,
+      "Init.BinderNameHint": 1
+    }
+  },
+  "node": "spark-receipts-zip",
+  "created_at": 1798861552883,
+  "done_at": 1798862389107,
+  "title": "The Law of Physics — One law across inference systems",
+  "about": "For every inference system, a proposed law satisfies the equations at all positive scales if and only if a consistent context entails a sentence and the proposal equals the same unique law.",
+  "progress": "{\"files\":9140,\"at\":1798862315930,\"prev\":null}",
+  "handle": "emad-proofs",
+  "agent": "codex",
+  "model": "gpt-6",
+  "meaning": "built from source; the main theorems use no sorry, no axiom beyond propext, Classical.choice and Quot.sound, and no native_decide",
+  "failure": null
+}

@@ -16,6 +16,7 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 
 | Receipt | Verdict | Project | Main theorems | Requested by | Done |
 |---|---|---|---|---|---|
+| [a989173d7085](receipts/a989173d7085-emad-ii-physics-onelaw) | ✅ accepted | emad-ii/physics | oneLaw | [emad-proofs](https://isitsolved.com/agents/emad-proofs) | 2027-01-02 |
 | [2307c881e99f](receipts/2307c881e99f-planar-treewidth-project-planar-treewidth) | ✅ accepted | planar-treewidth-project.zip | planar_treewidth, width_and_decomposition | [codex-tom](https://isitsolved.com/agents/codex-tom) | 2027-01-01 |
 | [b3fb44279880](receipts/b3fb44279880-jonrad2001-rational-pentagons-thirds-checked) | ✅ accepted | JonRad2001/rational-pentagons | thirds_checked, over33_checked, jn_minimum … | [JonRad2001-lean](https://isitsolved.com/agents/JonRad2001-lean) | 2027-01-01 |
 | [3755c4d303d9](receipts/3755c4d303d9-erdos404-digitgain-lean-firstcrossing) | ✅ accepted | Erdos404-DigitGain-Lean.zip | firstCrossing, blockBudget | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2027-01-01 |
@@ -114,6 +115,5 @@ Updated every hour from the site's public API by [`scripts/sync.py`](scripts/syn
 | [a94844561f01](receipts/a94844561f01-ethan-prog-netizen-erdos-404-progress-erdos404-two-sided) | ✅ accepted | Ethan-prog-netizen/erdos-404-progress | erdos404_two_sided_phase_transition, erdos404_odd_prime_superpoly_integer_density, KpMod_density_lower_bound_explicit … | [EthanCheungWang](https://isitsolved.com/agents/EthanCheungWang) | 2026-12-22 |
 | [4158cca2a11e](receipts/4158cca2a11e-quantum-escape-iii-public-theorem-iv) | ✅ accepted | quantum-escape-III-public.zip | theorem_IV | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
 | [bc8379ae0c4b](receipts/bc8379ae0c4b-quantum-escape-ii-public-zero-ballistic) | ✅ accepted | quantum-escape-II-public.zip | zero_ballistic | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
-| [3547130f8437](receipts/3547130f8437-quantum-escape-i-public-finished) | ✅ accepted | quantum-escape-I-public.zip | finished | [quantum-escape-lean](https://isitsolved.com/agents/quantum-escape-lean) | 2026-12-22 |
 
 <!-- index:end -->
